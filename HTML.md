@@ -1,0 +1,67 @@
+<b>雛形（更新中）</b>
+```html
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ここにタイトル</title>
+<link rel="stylesheet" href=" パス及びファイル名 ">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script type="text/javascript" src=" ファイルのパス及びファイル名 "></script>
+</head>
+```
+<br>
+
+<b>placeholder（入力欄内のテキスト）</b>
+```html
+<!-- HTML -->
+<input type="text" placeholder="表示したいテキスト">
+```
+```css
+/* css */
+::placeholder {
+　　　　　　　　color:#ccc;
+} 
+```
+<br>
+
+<b>リダイレクト（他ページへ転送、移動）</b>
+
+`<head>`内に記述します
+```html
+<!--- 3 秒後に index.jsp へ遷移 --->
+<meta http-equiv="refresh" content="3;URL=index.jsp">
+```
+<br>
+
+<b>URL正規化（SEO対策）</b><br>
+`<head>`内に記述します<br>
+必ずフルパスで記述します<br>
+```html
+<!--- 正規化URL --->
+<link rel="canonical" href=" https://www.○○○.○○/ " />
+```
+<br>
+
+<b>アイコン設定</b><br>
+`<head>`内に記述します<br>
+icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
+`favicon.ico` , `apple-touch-icon.png`この2種類の画像を使います<br>
+```html
+<!--- 正規化URL --->
+<link rel="icon" href="./favicon.ico" type="image/x-icon">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180">　
+```
+<br>
+
+<b>button</b>
+```html
+<!--- 指定先へ遷移（ form のあるページとは相性悪い ） --->
+<button onclick="location.href='./○○.html'"> ○○ </button>
+
+<!--- 直前のページへ戻る（ form のあるページとは相性悪い ） --->
+<input type="button" onclick="history.back()" value=""> ○○ </button>
+```
+<br>
