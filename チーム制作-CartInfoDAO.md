@@ -12,5 +12,11 @@ public ○○○ ○○○(String userId){
 		ResultSet rs = ps.executeQuery();
 		while(rs.next()){
 		}
+		}catch(SQLException e){
+			e.printStackTrace();
+		}finally{
+			con.close();
+		}
+		return ○○○;
 }
 ```
