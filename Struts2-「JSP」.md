@@ -1,0 +1,70 @@
+<b>雛形</b>
+```jsp
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<%@ taglib prefix="s" uri="/struts-tags"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" type="text/css" href="○○○○.css">
+<title> ○○○ </title>
+</head>
+```
+<br>
+
+`<s:form> </s:form>` ･･･ <b>フォーム宣言</b>（action ･･･ 送信先のアクションクラスを指定）</b><br>
+`<s:submit />` ･･･ <b>送信ボタン</b>（value ･･･ ボタン内に表示する文字）</b><br>
+`<s:textfield />` ･･･ <b>文字入力フィールド</b>（name･･･要素に名前指定）（value･･･フィールド内に表示する文字）（label･･･フィールド外側左に表示する文字）</b><br>
+`<s:password />` ･･･ <b>パスワード入力フィールド</b>（name･･･要素に名前指定）（label･･･フィールド外側左に表示する文字）</b><br>
+```jsp
+<s:form action="LoginAction"> <!-- LoginAction へフォーム送信 -->
+　<s:textfield name="loginUserId" />
+　<s:password name="loginPassword" />
+　<s:submit value="ログイン" />
+</s:form>
+```
+`<s:iterate />` ･･･ 繰り返し（）<br>
+`<s:hidden value="" \><br>
+<br>
+
+<b>property</b>　`<s:property />`
+```jsp
+<!--- ○○○DTO に格納されている Name を 表示 --->
+<s:property value="○○○DTO.Name"/>
+
+false の 使い方調査中
+```
+<br>
+
+<b>if</b>　`<s:if test="">`
+```jsp
+<!--- session の id が null ではない場合 true --->
+<s:if test="#session.id != null"> ･･･ </s:if>
+
+<!--- session.hungry の 値 が 5 の場合 true --->
+<s:if test="#session.hungry == 5">
+
+<!--- errorMessage errorMessage2 の どちらかに何か入ってる場合 true --->
+<s:if test="errorMessage != '' || errorMessage2 != '' ">
+
+<!--- 調査中 % を理解していない --->
+<s:if test="%{}">
+```
+<br>
+
+<b>url</b>　`<s:url action="" />`
+```jsp
+<!--- a クリックで TestAction 起動 --->
+<a href='<s:url action="TestAction" />'>こちら</a>
+```
+<br>
+
+<b>%{ ･･･ }（OGNL式）</b>　`value="%{ ･･･ }"`<br>
+%{ ･･･ }をつけないとvalue内の文字列がそのまま表示される<br>
+submit クリック後に error で入力欄の入力文字が消えるのを阻止
+```jsp
+<!--- 入力欄 に session.key の 値 が 表示される --->
+<s:textfield name="" value="%{#session.key}">
+```
+<br>
