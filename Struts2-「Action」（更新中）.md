@@ -8,14 +8,14 @@ public class ○○○Action extends ActionSupport implements SessionAware{ ･�
 ```java
 public class アクションクラス名 extends ActionSupport{
 
-　Private String name; // JSP から受け取る値を宣言
+	Private String name; // JSP から受け取る値を宣言
 
-　public String getName(){ // getter
-　　return name ;
-　}
-　public void setName(String name){ // setter
-　　this.name = name ;
-　}
+	public String getName(){ // getter
+		return name ;
+	}
+　	public void setName(String name){ // setter
+　　		this.name = name ;
+　	}
 }
 ```
 <br>
@@ -40,15 +40,20 @@ if(name.equals(dto.getName())){ ･･･ }
 
 // session の hungry の 値 を int型 に 変換しその値 が 1 より大きい場合
 if((Integer)(session.get("hungry")) >= 1){ ･･･ }
+
+// userInfoDTO に 格納されている loginId を 呼び出しその値 が null の 場合
+if(userInfoDTO.getLoginId() == null) { ･･･ }
 ```
 <br>
 
-map の 値を int へ 変換 +1 して上書き<br>
+<b>変換</b>
 ```java
+// map の 値を int へ 変換 +1 して上書き<br>
 int intHungry = Integer.parseInt(session.get("hungry").toString());
-int intStrength = Integer.parseInt(session.get("strength").toString());
-　session.put("hungry", intHungry +1);
-　session.put("strength", intStrength +1);
+session.put("hungry", intHungry +1);
+
+// session(map) の 値を int へ 変換 (internous式)
+int logined = Integer.parseInt(String.valueOf(session.get("logined")));
 ```
 <br>
 
@@ -72,13 +77,14 @@ private LoginDAO dao = new LoginDAO(); // インスタンス化
 private LoginDTO dto = new LoginDTO(); // インスタンス化
 
 public String execute() throws SQLException{ // execute 定義
-　String ret = ERROR ; // return 初期値設定
-　dto = dao.select(id, password); // DAO の select メソッドのデータ使用
+	String ret = ERROR ; // return 初期値設定
+	dto = dao.select(id, password); // DAO の select メソッドのデータ使用
 
-　if(id == dto.getId()){ // if id と dto に格納された id の値が同じ場合
-　　if(password.equals(dto.getPassword())){ // if password と dto に格納された password の値が同じ場合
-　　ret = SUCCESS ; // return 変数 ret を書き換える
-　}
-　return ret ; // 最後に値を返す
+	if(id == dto.getId()){ // if id と dto に格納された id の値が同じ場合
+		if(password.equals(dto.getPassword())){ // if password と dto に格納された password の値が同じ場合
+			ret = SUCCESS ; // return 変数 ret を書き換える
+		}
+　		return ret ; // 最後に値を返す
+	}
 }
 ```
