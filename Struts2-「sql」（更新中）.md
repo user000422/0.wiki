@@ -13,6 +13,7 @@ set foreign_key_checks = 0;
 
 <b>テーブルを作成</b><br>
 `create table テーブル名 ( ･･･ );` ･･･ テーブルを作成<br>
+テーブル名は複数形で `---s`<br>
 ```sql
 create table blueteam(
 　id int, -- id を 整数型の int で作成
