@@ -63,9 +63,9 @@
 <struts>
 <constant name="" value="" />
 <package name="" extends="struts-default">
-　<action name="" class="○○○.○○○.アクション名" method="">
-　<result name=""> ○○○.jsp </result>
-　</action>
+<action name="" class="○○○.○○○.アクション名" method="">
+	<result name=""> ○○○.jsp </result>
+</action>
 </package>
 </struts>
 ```
