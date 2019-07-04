@@ -51,7 +51,7 @@ if(userInfoDTO.getLoginId() == null) { ･･･ }
 
 <b>変換</b>
 ```java
-// map の 値を int へ 変換 +1 して上書き<br>
+// map の 値を int へ 変換 +1 して上書き (演算 if == 1 等で動作確認済み)
 int intHungry = Integer.parseInt(session.get("hungry").toString());
 session.put("hungry", intHungry +1);
 
