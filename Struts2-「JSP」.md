@@ -8,7 +8,7 @@
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" type="text/css" href="○○○○.css">
+<link rel="stylesheet" type="text/css" href="./css/○○○.css">
 <title> ○○○ </title>
 </head>
 ```
@@ -38,6 +38,15 @@ false の 使い方調査中
 ```
 <br>
 
+<b>checkbox</b>　`<s:checkbox property="" />`<br>
+`property` は必須<br>
+チェックした場合 `value` の値が送信される（指定がない場合 値`on`が送信される）<br>
+```jsp
+<!---  --->
+<s:checkbox />
+```
+<br>
+
 <b>if</b>　`<s:if test="">`
 ```jsp
 <!--- session の id が null ではない場合 true --->
@@ -48,9 +57,6 @@ false の 使い方調査中
 
 <!--- errorMessage errorMessage2 の どちらかに何か入ってる場合 true --->
 <s:if test="errorMessage != '' || errorMessage2 != '' ">
-
-<!--- 調査中 % を理解していない --->
-<s:if test="%{}">
 ```
 <br>
 
