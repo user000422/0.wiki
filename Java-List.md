@@ -1,9 +1,8 @@
-<b>ArrayList</b> `List< 型 > リスト名 = new ArrayList< 型 >();`<br>
-<b>構文</b>
+<b>構文</b><br>
+右側ダイアモンド内の型は省略可（ここでは省略で進めている）
 ```java
-List<String> リスト名 = new ArrayList<String>(); // String型を使いたい場合
-List<Integer> リスト名 = new ArrayList<Integer>(); // int型を使いたい場合
-List<String> リスト名 = new ArrayList<String>(Arrays.asList("a", "b", "c")); // インスタンス化時に値を設定
+List<String> リスト名 = new ArrayList<>(); // String型を使いたい場合
+List<Integer> リスト名 = new ArrayList<>(); // int型を使いたい場合
 List<String> リスト名 = new ArrayList<>(Arrays.asList("a", "b", "c")); // インスタンス化時に値を設定
 ```
 <br>
