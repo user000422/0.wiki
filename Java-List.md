@@ -17,7 +17,7 @@ List<String> リスト名 = new ArrayList<>(Arrays.asList("a", "b", "c")); // �
 
 リスト名.set(0, "氷"); // 文字列の上書き（ 0番目の要素を"氷"に上書き ）
 
-リスト名.get(2); // 要素を取得（ 2番目の要素を指定 ）
+リスト名.get(2); // 指定位置の要素を取得（ 2番目の要素を指定 ）
 
 リスト名.size() // 要素数を取得
 
@@ -29,4 +29,16 @@ List<String> リスト名 = new ArrayList<>(Arrays.asList("a", "b", "c")); // �
 
 <b>for</b>
 ```java
+for(型名 変数名 : リスト名) // 拡張for文
+for(String a : list) // 例）拡張for文
+```
+<br>
+
+<b>if</b>
+```java
+if(リスト名.size() >= 1) // リストの要素数を比較
+
+if(リスト名.isEmpty()) // リストが空か（ 空の場合 true ）
+
+if(リスト名.contains("a")) // リストに指定要素が存在するか
 ```
