@@ -24,6 +24,8 @@ create table blueteam(
 ```
 <br>
 
+`id int primary key not null auto_increment` … ID連番のテンプレート<br>
+
 <b>テーブルへデータを挿入</b><br>
 `INSERT INTO テーブル名 ( データA, データB ) VALUES(A挿入データ, B挿入データ) ;`<br>
 ```sql
