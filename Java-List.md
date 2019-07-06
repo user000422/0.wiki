@@ -3,6 +3,7 @@
 ```java
 List<String> リスト名 = new ArrayList<String>(); // String型を使いたい場合
 List<Integer> リスト名 = new ArrayList<Integer>(); // int型を使いたい場合
+List<String> リスト名 = new ArrayList<String>(Arrays.asList("a", "b", "c")); // インスタンス化時に値を設定
 List<String> リスト名 = new ArrayList<>(Arrays.asList("a", "b", "c")); // インスタンス化時に値を設定
 ```
 <br>
