@@ -9,6 +9,7 @@ set foreign_key_checks = 0;
 `drop database データベース名 ;` ･･･ データベースを削除<br>
 `create database データベース名 ;` ･･･ データベースを作成<br>
 `use データベース名 ;` ･･･ 使用するデータベースを選択<br>
+`drop database if exists データベース名 ;` …
 <br>
 
 <b>テーブルを作成</b><br>
