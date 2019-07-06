@@ -46,7 +46,7 @@ false の 使い方調査中
 ```
 <br>
 
-<b>if</b>　`<s:if test="">`
+<b>if</b>　`<s:if test="">` `<s:elseif test="">` `<s:else>`
 ```jsp
 <!--- session の id が null ではない場合 true --->
 <s:if test="#session.id != null"> ･･･ </s:if>
