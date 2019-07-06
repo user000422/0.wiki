@@ -36,6 +36,7 @@ li { ･･･ }
 input { ･･･ } /* input全般 */
 input[type="text"] { ･･･ } /* text入力欄 */
 input[type="password"] { ･･･ } /* password入力欄 */
+input[type="checkbox"] { ･･･ } /* checkbox */
 input[type="submit"] { ･･･ } /* submitボタン */
 ::placeholder { ･･･ } /* placeholder */
 input:focus { ･･･ } /* focus */
