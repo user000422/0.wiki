@@ -1,15 +1,16 @@
-<b>雛形</b><br>
+<b>雛形</b>
 ```sql
 set names utf8;
 set foreign_key_checks = 0;
 ```
 <br>
 
-<b>データベースを削除 , 作成 , 選択</b><br>
-`drop database データベース名 ;` ･･･ データベースを削除<br>
-`create database データベース名 ;` ･･･ データベースを作成<br>
-`use データベース名 ;` ･･･ 使用するデータベースを選択<br>
-`drop database if exists データベース名 ;` …
+<b>データベースを削除 , 作成 , 選択</b>
+```sql
+drop database if exists データベース名 ; -- データベースを削除
+create database if not exists データベース名 ; -- データベースを作成
+use データベース名 ; -- 使用するデータベースを選択
+```
 <br>
 
 <b>テーブルを作成</b><br>
