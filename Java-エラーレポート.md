@@ -67,11 +67,12 @@ xamppを停止し、エクスプローラで該当階層へアクセス<br>
 問題箇所） Create文の最後のデータ列に「,」をつけてた<br>
 誤）`password varchar(255),`<br>
 正）`password varchar(255)`<br>
-<br>
+
 check the manual that corresponds to your MySQL server version for the right syntax<br>
-to use near 'exists test' at line 1<br>
-誤）``<br>
-正）``<br>
+to use near 'exists データベース名' at line 1<br>
+誤）`create database if exists データベース名;`<br>
+正）`create database if not exists データベース名;`<br>
+<br>
 
 <b>エラー コンソール表示（ Table ‘テーブル名’ doesn’t exist ）</b><br>
 <b>java.lang.NullPointerException </b><br>
