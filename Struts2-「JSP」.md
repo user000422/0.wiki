@@ -38,7 +38,8 @@ false の 使い方調査中
 ```
 <br>
 
-<b>checkbox</b>　`<s:checkbox />`<br>
+<b>checkbox</b>　`<s:checkbox name="" />`<br>
+`name`は必須<br>
 チェックした場合 `value` の値が送信される（指定がない場合 値`on`が送信される）<br>
 ```jsp
 <!---  --->
