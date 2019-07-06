@@ -9,5 +9,12 @@ int型を使いたい場合は `List<Integer> リスト名 = new ArrayList<Integ
 
 リスト名.set(0, "氷"); // 文字列の上書き（ 0番目の要素を"氷"に上書き ）
 
-System.out.println(リスト名.get(2)); // 指定番数に格納されている要素を取得
+System.out.println(リスト名.get(2)); // 要素を取得（ 2番目の要素を指定 ）
+
+リスト名.remove(1); // 要素を削除（ 裏の追加処理で2番目の要素が1番目に移動 ）
+```
+<br>
+
+<b>for</b>
+```java
 ```
