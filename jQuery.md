@@ -15,7 +15,7 @@ $('指定先').fadeOut('時間オプション'); // フェードアウトさせ�
 
 $('指定先').css('opacity', '0.5'); // 透明度操作
 
-$('指定先').css('filter', 'drop-shadow( ･･･ )'); // shadow 追加
+$('指定先').css('filter', 'drop-shadow( … )'); // shadow 追加
 
 // placeholder 消去 & 設定（表示）
 $('指定先').removeAttr('placeholder'); // 消去
@@ -29,21 +29,28 @@ $('指定先').mouseover(function(){
 
 <b>イベント</b>
 ```javascript
-$('指定先').click(function(){ ･･･ }); // 指定先 が クリック されたとき
+$('指定先').click(function(){ … }); // 指定先 が クリック されたとき
 
-$('指定先').hover(function(){ ･･･ }); // hover
+$('指定先').hover(function(){ … }); // hover
 
-$('指定先').focus(function(){ ･･･ }); // input に focus したとき
+$('指定先').focus(function(){ … }); // input に focus したとき
 
-$('指定先').blur(function(){ ･･･ }); // input の focus が外れたとき
+$('指定先').blur(function(){ … }); // input の focus が外れたとき
 
-$(document).ready(function(){ ･･･ }); // ページ遷移後
+$(document).ready(function(){ … }); // ページ遷移後
 
 // マウスオーバー
-$('指定先').mouseover(function(){ ･･･ }); // マウスが乗ると
-$('指定先').mouseout(function(){ ･･･ }); // マウスが離れると
+$('指定先').mouseover(function(){ … }); // マウスが乗ると
+$('指定先').mouseout(function(){ … }); // マウスが離れると
 ```
 <br>
+
+<b>if</b>
+```javascript
+if($('指定先').prop('checked')){ … } // チェックボックスにチェックが入っていた場合
+```
+<br>
+
 
 <h2>ページ遷移時要素をゆっくり表示</h2>
 
