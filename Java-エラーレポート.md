@@ -13,10 +13,10 @@ xamppを停止し、エクスプローラで該当階層へアクセス<br>
 
 誤）`private static String url = "jdbc:mysql:localhost/ecsite";`<br>
 正）`private static String url = "jdbc:mysql://localhost/ecsite";`<br>
-<br>
+
 誤）`session.put("loginUser","loginDTO");`<br>
 正）`session.put("loginUser",loginDTO);`<br>
-<br>
+
 誤）`<a href='<s: url action`<br>
 正）`<a href='<s:url action`<br>
 <br>
@@ -28,7 +28,7 @@ xamppを停止し、エクスプローラで該当階層へアクセス<br>
 誤）`String sql = "select * from users where user_name=? and passwprd=?";`<br>
 正）`String sql = "select * from users where user_name=? and password=?";`<br>
 訂正後↓のエラーに継続<br>
-<br>
+
 <b>Q</b> . TestAction <br>
 <b>A</b> . TestDAO -> while(rs.next()){} -> Line number : 56<br>
 誤）`dto.setUsername(rs.getString("password"));`<br>
@@ -96,6 +96,8 @@ Form action defaulting to 'action' attribute's literal value.</h3>
 
 問題箇所） jsp の form の action="" が 無記入<br>
 
-<h3>■ コンソール（java.sql.SQLException: Column '○○○' not found.）</h3>
+<b>java.sql.SQLException: Column '○○○' not found.</b><br>
+問題箇所）DAO の rs.getString("○○○") が sql のカラム名と不一致<br><br>
 
-問題箇所） DAO の rs.getString("○○○") が sql のカラム名と不一致<br><br>
+<b>出力でSQLから受け取った値が空</b><br>
+問題箇所）DAO の SQL文 で 改行してる場合 に 半角スペース を 考慮していない<br><br>
