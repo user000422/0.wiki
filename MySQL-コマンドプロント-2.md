@@ -1,4 +1,15 @@
 「*」･･･は全てを意味します。<br>
+<b>コマンドプロント基本操作</b>
+```sql
+mysql -u root -p -- ログイン
+mysql -- パスワード入力
+show databases; -- データベース一覧を表示
+drop database データベース名; -- データベース削除
+use データベース名; -- 使用するデータベースを決定
+```
+<br>
+
+<b>SELECT（ 選択 ）</b>
 ```sql
 -- テーブルのデータを検索
 SELECT * FROM テーブル名;
@@ -62,7 +73,7 @@ UPDATE テーブル名 SET point = 100 WHERE id = 1;
 ```
 <br>
 
-<b>削除</b>
+<b>DELETE（ 削除 ）</b>
 ```sql
 -- 削除
 DELETE FROM テーブル名 WHERE 条件句;
