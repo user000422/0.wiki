@@ -1,0 +1,95 @@
+「*」･･･は全てを意味します。<br>
+```sql
+-- テーブルのデータを検索
+SELECT * FROM テーブル名;
+
+-- フィールド指定して検索 複数条件指定はカンマで区切る
+SELECT フィールド名 FROM テーブル名;
+
+-- 条件つき検索
+SELECT フィールド名 FROM テーブル名 WHERE 条件;
+
+-- 条件つき検索（ point が 80 以上 の データ ）
+SELECT * FROM テーブル名 WHERE point >= 80;
+
+-- 条件つき検索（ point が 60 以上かつ 80 以下 の データ ）
+SELECT * FROM テーブル名 WHERE point between 60 AND 80;
+
+-- 条件つき検索（ team が red と green の データ ）
+SELECT * FROM テーブル名 WHERE team IN ('red','green');
+
+-- 条件つき検索（ 名前 の 頭文字 が T で 始まる データ ）
+SELECT * FROM テーブル名 WHERE name like 'T%';
+```
+<br>
+
+<b>並び替え</b>
+```sql
+-- 昇順
+SELECT * FROM テーブル名 ORDER BY 基準フィールド;
+
+-- 降順
+SELECT * FROM テーブル名 ORDER BY 基準フィールド desc;
+
+-- 件数指定
+SELECT * FROM テーブル名 LIMIT 件数;
+```
+<br>
+
+<b>集計</b>
+```sql
+-- 件数
+SELECT COUNT(*) FROM テーブル名;
+
+-- 合計値
+SELECT SUM(フィールド名) FROM テーブル名;
+
+-- 最高値
+SELECT MAX(フィールド名) FROM テーブル名;
+
+-- 平均値
+SELECT AVG(フィールド名) FROM テーブル名;
+```
+<br>
+
+<b>更新</b>
+```sql
+-- テーブル の データ を 更新
+UPDATE テーブル名 SET フィールド名 = 値 WHERE 条件句;
+
+-- 更新（ id が 1 の point の データを 100 に 更新 ）
+UPDATE テーブル名 SET point = 100 WHERE id = 1;
+```
+<br>
+
+<b>削除</b>
+```sql
+-- 削除
+DELETE FROM テーブル名 WHERE 条件句;
+
+-- 削除（ point が 60 未満 の データ を 削除 ）
+DELETE FROM テーブル名 WHERE point < 60;
+
+-- 削除（ 指定 テーブル の データ を 全て 削除 ）
+DELETE FROM テーブル名;
+```
+<br>
+
+<b>構造変更</b>
+```sql
+-- 構造変更（ フィールド1 の 後 に 新フィールド を 追加 ）
+ALTER TABLE テーブル名 ADD 新フィールド名 AFTER フィールド1;
+
+-- 構造変更（ フィールド1 の 名称 を 新フィールド名 に 変更 ）
+ALTER TABLE テーブル名 CHANGE フィールド1 新フィールド;
+
+-- 構造変更（ 既存フィールド に オプション を 追加 ）（ primary key 等 ）
+ALTER TABLE テーブル名 ADD オプション名(フィールド名);
+
+-- 構造変更（ 既存フィールド に オプション を 追加 ）（ auto_increment 等 ）
+ALTER TABLE テーブル名 CHANGE フィールド名 フィールド名 データ型 not null オプション名;
+
+-- 構造変更（ フィールドオプション を 削除 ）
+ALTER TABLE テーブル名 DROP オプション名;
+```
+<br>
