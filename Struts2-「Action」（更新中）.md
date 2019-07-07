@@ -23,8 +23,7 @@ public class アクションクラス名 extends ActionSupport{
 ```
 <br>
 
-`containsKey` ･･･ if で Map の キー の存在の真偽<br>
-`dto.get○○○` ･･･ if で dtoに格納されている ○○○ の 値で真偽<br>
+<b>if</b>
 ```java
 // session に キー( login_user_id ) が存在してたら
 if(session.containsKey("login_user_id")){ ･･･ }
@@ -57,11 +56,8 @@ session.put("hungry", intHungry +1);
 
 // session(map) の 値を int へ 変換 (internous式)
 int logined = Integer.parseInt(String.valueOf(session.get("logined")));
-```
-<br>
 
-session内 Object型の値を String型へ変換<br>
-```java
+// session内 Object型の値を String型へ変換
 String 変数名 = session.get("キー").toString();
 ```
 <br>
