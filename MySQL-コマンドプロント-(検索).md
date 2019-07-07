@@ -1,30 +1,53 @@
 「*」･･･は全てを意味します。<br>
-<br>
-■テーブルのデータを検索<br>
-「select * from テーブル名;」
+```sql
+-- テーブルのデータを検索
+SELECT * FROM テーブル名;
 
-■フィールド指定して検索<br>
-「select フィールド名 from テーブル名;」･･･「,」で区切って複数の列指定も可。
+-- フィールド指定して検索 複数条件指定はカンマで区切る
+SELECT フィールド名 FROM テーブル名;
 
-■条件つき検索<br>
-「select フィールド名 from テーブル名 where 条件」<br>
-<br>
-例 ）pointが80以上のデータ<br>
-「select * from テーブル名 where point>=80;」<br>
-例 ）pointが60以上かつ80以下のデータ<br>
-「select * from テーブル名 where point between 60 and 80;」<br>
-例 ）team が red , green なデータ<br>
-「select * from テーブル名 where team in ('red','green');」<br>
-例 ）名前の最初がTで始まるデータ<br>
-「select * from テーブル名 where name like 'T%';」<br>
-<br>
-■並び替え<br>
-・昇順　　　「select * from テーブル名 order by 基準フィールド;」<br>
-・降順　　　「select * from テーブル名 order by 基準フィールド desc;」<br>
-・件数指定　「select * from テーブル名 limit 件数;」
+-- 条件つき検索
+SELECT フィールド名 FROM テーブル名 WHERE 条件;
 
-■集計<br>
-・件数　「select count(*) from テーブル名;」<br>
-・最高値「select max(フィールド名) from テーブル名;」<br>
-・合計値「select sum(フィールド名) from テーブル名;」<br>
-・平均値「select avg(フィールド名) from テーブル名;」<br>
+-- 条件つき検索（ point が 80 以上 の データ ）
+SELECT * FROM テーブル名 WHERE point >= 80;
+
+-- 条件つき検索（ point が 60 以上かつ 80 以下 の データ ）
+SELECT * FROM テーブル名 WHERE point between 60 AND 80;
+
+-- 条件つき検索（ team が red と green の データ ）
+SELECT * FROM テーブル名 WHERE team IN ('red','green');
+
+-- 条件つき検索（ 名前 の 頭文字 が T で 始まる データ ）
+SELECT * FROM テーブル名 WHERE name like 'T%';
+```
+<br>
+
+<b>並び替え</b>
+```sql
+-- 昇順
+SELECT * FROM テーブル名 ORDER BY 基準フィールド;
+
+-- 降順
+SELECT * FROM テーブル名 ORDER BY 基準フィールド desc;
+
+-- 件数指定
+SELECT * FROM テーブル名 LIMIT 件数;
+```
+<br>
+
+<b>集計</b>
+```sql
+-- 件数
+SELECT COUNT(*) FROM テーブル名;
+
+-- 合計値
+SELECT SUM(フィールド名) FROM テーブル名;
+
+-- 最高値
+SELECT MAX(フィールド名) FROM テーブル名;
+
+-- 平均値
+SELECT AVG(フィールド名) FROM テーブル名;
+```
+<br>
