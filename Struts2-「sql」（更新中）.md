@@ -13,8 +13,7 @@ use データベース名 ; -- 使用するデータベースを選択
 ```
 <br>
 
-<b>テーブルを作成</b><br>
-`create table テーブル名 ( ･･･ );` ･･･ テーブルを作成<br>
+<b>テーブルを作成</b> `create table テーブル名 ( … );`<br>
 テーブル名は複数形で `---s`<br>
 ```sql
 create table blueteam(
