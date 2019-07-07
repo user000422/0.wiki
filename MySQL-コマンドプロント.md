@@ -1,9 +1,3 @@
-<b>・ログイン</b> `mysql -u root -p` <br>
-<b>・データベース一覧を表示する</b> `show databases;` <br>
-<b>・新しくデータベースを作成する</b> `create database データベース名;` <br>
-<b>・データベースの削除</b> `drop database データベース名;` <br>
-<b>・使用するデータベースを決定する</b> `use データベース名;` <br>
-<br>
 
 <b>・テーブル一覧を表示する</b> `show tables;` ･･･ テーブルが存在しない場合は「Empty set」と表示される。
 
