@@ -22,9 +22,9 @@
 `<s:password />` ･･･ <b>パスワード入力フィールド</b>（name･･･要素に名前指定）（label･･･フィールド外側左に表示する文字）</b><br>
 ```jsp
 <s:form action="LoginAction"> <!-- LoginAction へフォーム送信 -->
-　<s:textfield name="loginUserId" />
-　<s:password name="loginPassword" />
-　<s:submit value="ログイン" />
+	<s:textfield name="loginUserId" />
+	<s:password name="loginPassword" />
+	<s:submit value="ログイン" />
 </s:form>
 ```
 `<s:iterate />` ･･･ 繰り返し（）<br>
