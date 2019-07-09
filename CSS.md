@@ -45,6 +45,7 @@ input:focus { ･･･ } /* focus */
 <b>番数指定</b>
 ```css
 li:nth-child(3){ … } /* li の 3番目 */
+li:last-child{ … } /* li の 最後 */
 ```
 <br>
 
