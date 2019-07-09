@@ -9,8 +9,8 @@
 <a href=" #○○○○ " class=" open "> clickOpen </a>
 
 <div class="modal" id="○○○○">
-　<div class="overlay"></div>
-　<a class="close"> clickClose </a>
+	<div class="overlay"></div>
+	<a class="close"> clickClose </a>
 </div>
 ```
 
