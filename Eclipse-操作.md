@@ -10,7 +10,6 @@
 
 <br>
 <b>CSS ファイル作成及び階層パス</b><br>
-
 WebContent 直下に作成<br>
 jsp に記述するパス `href="./css/style.css"`<br>
 
