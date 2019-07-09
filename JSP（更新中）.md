@@ -27,7 +27,17 @@
 	<s:submit value="ログイン" />
 </s:form>
 ```
-`<s:iterate />` ･･･ 繰り返し（）<br>
+<br>
+
+<b>iterator</b>　`<s:iterator>`
+```jsp
+<!--- List に 格納されている値 を 配列数分 表示 --->
+<s:iterator value="リスト名">
+	test
+</s:iterator>
+```
+<br>
+
 `<s:hidden value="" \><br>
 <br>
 
