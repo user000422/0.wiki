@@ -44,8 +44,11 @@ input:focus { ･･･ } /* focus */
 
 <b>番数指定</b>
 ```css
-li:nth-child(3){ … } /* li の 3番目 */
-li:last-child{ … } /* li の 最後 */
+li:nth-child(3){ … } /* 3番目 */
+li:last-child{ … } /* 最後 */
+li:nth-child(n+4){ … } /* 4番目以降全てに適応 */
+li:nth-child(odd){ … } /* 奇数 */
+li:nth-child(even){ … } /* 偶数 */
 ```
 <br>
 
