@@ -28,7 +28,6 @@ input:focus{outline:0;}
 <br>
 
 <b>id名, class名 使わずに指定する名前</b>
-
 ```css
 form { ･･･ }
 ul { ･･･ }
@@ -40,6 +39,12 @@ input[type="checkbox"] { ･･･ } /* checkbox */
 input[type="submit"] { ･･･ } /* submitボタン */
 ::placeholder { ･･･ } /* placeholder */
 input:focus { ･･･ } /* focus */
+```
+<br>
+
+<b>番数指定</b>
+```css
+li:nth-child(3){ … } /* li の 3番目 */
 ```
 <br>
 
