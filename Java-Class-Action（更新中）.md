@@ -40,8 +40,10 @@ if(name.equals("")){ ･･･ }
 // name と dto に格納されている name が 同じ場合 
 if(name.equals(dto.getName())){ ･･･ }
 
+// どちらが正しいか調査する必要あり
 // session の hungry の 値 を int型 に 変換しその値 が 1 より大きい場合
 if((Integer)(session.get("hungry")) >= 1){ ･･･ }
+if((Integer)session.get("hungry") >= 1){ ･･･ }
 
 // userInfoDTO に 格納されている loginId を 呼び出しその値 が null の 場合
 if(userInfoDTO.getLoginId() == null) { ･･･ }
