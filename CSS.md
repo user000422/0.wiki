@@ -72,6 +72,12 @@ background: linear-gradient(225deg, #fff, #eee);
 画像の透明度を変更するのに適しているのは 「 opacity 」<br>
 <br>
 
+<b>flexbox</b>
+```css
+display: flex;
+```
+<br>
+
 <b>shadow</b><br>
 <b>px px px px</b>　水平方向の距離, 垂直方向の距離, ぼかし距離, 広がり距離<br>
 <b>rgba( 0, 0, 0, 0.5 )</b>　色, 透明度<br>
