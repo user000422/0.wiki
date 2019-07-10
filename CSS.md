@@ -14,6 +14,8 @@ input:focus{outline:0;}
 /* 考察中 */ 
 /* 記述省略 input:focus -> :focus */
 /* img に 全てのリセットかける 最低限 border:0; は必須 */
+/* table,thead,tbody,tr,th,td
+{margin:0; padding:0; border:0; font:inherit; vertical-align:baseline; font-size:100%; outline:0; box-sizing:border-box; } */
 ```
 <br>
 
