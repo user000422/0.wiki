@@ -2,7 +2,6 @@
 
 `<display-name>` ･･･ プロジェクト名<br>
 `<welcome-file-list>` ･･･ 最初に表示されるページ指定<br>
-
 ```xml
 <welcome-file-list>
 　<welcome-file>index.jsp</welcome-file>
@@ -13,7 +12,6 @@
 `<filter>` ･･･ 各プログラム要素を格納<br>
 `<filter-name>` ･･･ フィルタプログラムの名前<br>
 `<filter-class>` ･･･ 作成したフィルタプログラムを指定（固定）<br>
-
 ```xml
 <filter>
 	<filter-name>struts2</filter-name>
@@ -25,7 +23,6 @@
 `<filter-mapping>` ･･･ フィルタ処理を適用する条件をURLで指定<br>
 `<filter-name>` ･･･ `<filter>`で指定した名前を入力<br>
 `<url-pattern>` ･･･ フィルタ処理が適用されるURL条件、基本は「/*」<br>
-
 ```xml
 <filter-mapping>
 	<filter-name>struts2</filter-name>
@@ -34,10 +31,21 @@
 ```
 <br>
 
-<h2>struts.xml（JavaとJSPの連携）</h2>
-「Javaリソース」->「src」を右クリック ->「新規」->「その他」->「XML」->「XMLファイル」->「次へ」->ファイル名「struts.xml」->「完了」<br>
-<b>上部決まり文句</b>
+`<error-page>` ･･･ 調査中<br>
+`<error-code>` ･･･ 調査中<br>
+`<location>` ･･･ 調査中<br>
+```xml
+<error-page>
+	<error-code>404</error-code>
+	<location>/systemError.html</location>
+</error-page>
+```
+<br>
 
+<h2>struts.xml（JavaとJSPの連携）</h2>
+
+`Javaリソース` -> `src`を右クリック -> `新規` -> `その他` -> `XML` -> `XMLファイル`<br>
+<b>上部決まり文句</b>
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE struts PUBLIC
