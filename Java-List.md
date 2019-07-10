@@ -42,3 +42,14 @@ if(リスト名.isEmpty()) // リストが空か（ 空の場合 true ）
 
 if(リスト名.contains("a")) // リストに指定要素が存在するか
 ```
+<br>
+
+<b>例文</b>
+```java
+private List<Integer> ○○○; // フィールド宣言
+○○○ = new ArrayList<Integer>();
+for(int i=1 ; i<=5 ; i++){
+	○○○.add(i);
+}
+```
+<br>
