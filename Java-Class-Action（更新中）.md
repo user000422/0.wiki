@@ -61,6 +61,9 @@ int logined = Integer.parseInt(String.valueOf(session.get("logined")));
 
 // session内 Object型の値を String型へ変換
 String 変数名 = session.get("キー").toString();
+
+// session内 Object型の値を String型へ変換
+String.valueOf(session.get("○○○"))
 ```
 <br>
 
