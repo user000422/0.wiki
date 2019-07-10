@@ -10,6 +10,10 @@ table{border-collapse:collapse; border-spacing:0;}
 header,footer,menu,nav,section{display:block;}
 input{margin:0; padding:0; box-sizing:border-box;}
 input:focus{outline:0;}
+
+/* 考察中 */ 
+/* 記述省略 input:focus -> :focus */
+/* img に 全てのリセットかける 最低限 border:0; は必須 */
 ```
 <br>
 
