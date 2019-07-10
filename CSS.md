@@ -16,6 +16,7 @@ input:focus{outline:0;}
 /* img に 全てのリセットかける 最低限 border:0; は必須 */
 /* table,thead,tbody,tr,th,td
 {margin:0; padding:0; border:0; font:inherit; vertical-align:baseline; font-size:100%; outline:0; box-sizing:border-box; } */
+/* font:inherit; デフォルトのフォント成形を解除 */
 ```
 <br>
 
