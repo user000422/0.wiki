@@ -59,7 +59,7 @@ SELECT * FROM テーブル名 WHERE name like 'T%';
 SELECT * FROM テーブル名 ORDER BY 基準フィールド;
 
 -- 降順
-SELECT * FROM テーブル名 ORDER BY 基準フィールド desc;
+SELECT * FROM テーブル名 ORDER BY 基準フィールド DESC;
 
 -- 件数指定
 SELECT * FROM テーブル名 LIMIT 件数;
