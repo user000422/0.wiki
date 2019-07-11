@@ -44,6 +44,7 @@ input[type="text"] { ･･･ } /* text入力欄 */
 input[type="password"] { ･･･ } /* password入力欄 */
 input[type="checkbox"] { ･･･ } /* checkbox */
 input[type="submit"] { ･･･ } /* submitボタン */
+button[type="button"] { ･･･ } /* buttonボタン <button type="button"></button> */
 ::placeholder { ･･･ } /* placeholder */
 input:focus { ･･･ } /* focus */
 ```
