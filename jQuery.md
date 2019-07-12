@@ -5,6 +5,9 @@ Googleで「 jQuery google API 」と検索<br>
 `$("div#touch")` ･･･ このような使い方を見かけたけどdivそのものという意味なのかな<br>
 <br>
 
+https://webupup.blogspot.com/2018/10/jquery.html
+<br>
+
 <b>操作</b>
 ```javascript
 $('[name= ○○○ ]'); // name属性を指定（input等の）
