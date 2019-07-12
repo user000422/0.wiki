@@ -76,6 +76,10 @@ background: url('../img/○○○.png') #FFF center center no-repeat;
 /*--- グラデーション（ 方向, 色A, 色B ） ---*/
 /*--- 0deg（ 下から上 ）, 90deg（ 左から右 ）, 180deg（ 上から下 ）---*/
 background: linear-gradient(225deg, #fff, #eee);
+
+/*--- ポインター ---*/
+cursor: pointer; /*--- 手 ---*/
+cursor: default; /*--- 矢印 ---*/
 ```
 
 <b>opacity と RGBa の使い分け</b><br>
