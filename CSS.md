@@ -30,23 +30,25 @@ input:focus{outline:0;}
 
 <b>複数に付与</b>
 ```css
-.test1, .test2, .test3{ background: #fff; }
+.test1, .test2, .test3{ … }
+
+.test1.test2{ … } /* 半角で複数指定している class を 指定 */
 ```
 <br>
 
 <b>id名, class名 使わずに指定する名前</b>
 ```css
-form { ･･･ }
-ul { ･･･ }
-li { ･･･ }
-input { ･･･ } /* input全般 */
-input[type="text"] { ･･･ } /* text入力欄 */
-input[type="password"] { ･･･ } /* password入力欄 */
-input[type="checkbox"] { ･･･ } /* checkbox */
-input[type="submit"] { ･･･ } /* submitボタン */
-button[type="button"] { ･･･ } /* buttonボタン <button type="button"></button> */
-::placeholder { ･･･ } /* placeholder */
-input:focus { ･･･ } /* focus */
+form { … }
+ul { … }
+li { … }
+input { … } /* input全般 */
+input[type="text"] { … } /* text入力欄 */
+input[type="password"] { … } /* password入力欄 */
+input[type="checkbox"] { … } /* checkbox */
+input[type="submit"] { … } /* submitボタン */
+button[type="button"] { … } /* buttonボタン <button type="button"></button> */
+::placeholder { … } /* placeholder */
+input:focus { … } /* focus */
 ```
 <br>
 
