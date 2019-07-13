@@ -5,7 +5,7 @@ Googleで「 jQuery google API 」と検索<br>
 `$("div#touch")` ･･･ このような使い方を見かけたけどdivそのものという意味なのかな<br>
 <br>
 
-https://webupup.blogspot.com/2018/10/jquery.html
+
 <br>
 
 <b>操作</b>
@@ -49,6 +49,18 @@ $(document).ready(function(){ … }); // ページ遷移後
 // マウスオーバー
 $('指定先').mouseover(function(){ … }); // マウスが乗ると
 $('指定先').mouseout(function(){ … }); // マウスが離れると
+```
+<br>
+
+<b>セレクタ指定（ 指定先名 ）</b>https://webupup.blogspot.com/2018/10/jquery.html 
+```javascript
+$('○○○').eq(0) // インデックス指定（  0 … 1番目 ）
+
+$('input[type="submit"]') // input タイプ属性submit
+
+$('button[type="button"]') // button タイプ属性button
+
+$('[name="○○○"]') // name属性
 ```
 <br>
 
