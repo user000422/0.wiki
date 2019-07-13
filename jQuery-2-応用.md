@@ -1,5 +1,4 @@
-<h2>ページ遷移時要素をゆっくり表示</h2>
-
+<b>ページ遷移時要素をゆっくり表示</b><br>
 この例の対象は `<div class="○○○"></div>` です<br>
 ```javascript
 /*  */
@@ -12,8 +11,7 @@ $(window).on("load",function() {
 ```
 <br>
 
-<h2>選択中のメニューの要素を変更</h2>
-
+<b>選択中のメニューの要素を変更</b>
 ```javascript
 /* 選択されたメニューの（URLに表示された文字列を参考にして） 背景色 を 変更 */
 $(function(){
@@ -33,8 +31,7 @@ $(function(){
 ```
 <br>
 
-<h2>入力欄に入力されるまで submit ボタン封じ</h2>
-
+<b>入力欄に入力されるまで submit ボタン封じ</b><br>
 同名のクラスを使うことが多いので `eq()` で差別化していく<br>
 .cssおすすめ ･･･ "opacity" , "transition" , "filter:drop-shadow()"<br>
 ```jsp
@@ -70,8 +67,7 @@ $(function(){
 ```
 <br>
 
-<h2>入力欄への focus による label & placeholder 表示非表示 （レイアウトデザイン）</h2>
-
+<b>入力欄への focus による label & placeholder 表示非表示 （レイアウトデザイン）</b><br>
 省略のため eq(0) のみ扱っています<br>
 ```jsp
 <!--- jsp --->
