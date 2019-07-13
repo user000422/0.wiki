@@ -42,6 +42,8 @@ $('指定先').focus(function(){ … }); // input に focus したとき
 
 $('指定先').blur(function(){ … }); // input の focus が外れたとき
 
+setTimeout(function(){ … },指定秒数); // 指定秒数後 に 実行
+
 $(document).ready(function(){ … }); // ページ遷移後
 
 // マウスオーバー
