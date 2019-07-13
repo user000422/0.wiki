@@ -63,6 +63,16 @@ $('input[type="submit"]') // input タイプ属性submit
 $('button[type="button"]') // button タイプ属性button
 
 $('[name="○○○"]') // name属性
+
+var 変数名 = location.pathname
+変数名.match('○○○.jsp') // URL に ○○○.jsp の文字列が含まれているページ
+```
+<br>
+
+<b>変数</b>
+```javascript
+// var を 先頭につけると ローカル変数（ 関数内のみ適用 ）
+// var を 先頭につけないと グローバル変数（ プログラム内全てで適用 ）
 ```
 <br>
 
