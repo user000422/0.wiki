@@ -56,6 +56,8 @@ $('指定先').mouseout(function(){ … }); // マウスが離れると
 ```javascript
 $('○○○').eq(0) // インデックス指定（  0 … 1番目 ）
 
+$('○○○').next() // 指定要素の次の要素を指定（ position干渉悩みで使いました ）
+
 $('input[type="submit"]') // input タイプ属性submit
 
 $('button[type="button"]') // button タイプ属性button
