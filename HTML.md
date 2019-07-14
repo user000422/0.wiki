@@ -71,3 +71,15 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 <input type="button" onclick="history.back()" value=""> ○○ </button>
 ```
 <br>
+
+<b>Google icon</b><br>
+https://material.io/tools/icons/?style=baseline
+```html
+<!--- head に 記述 --->
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+<!-- 各種アイコン body に 記述 -->
+<i class="material-icons">menu</i> <!-- ハンバーガー -->
+<i class="material-icons">search</i> <!-- 虫眼鏡 -->
+```
+<br>
