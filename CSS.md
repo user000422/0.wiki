@@ -1,5 +1,6 @@
 <b>雛形</b>
 ```css
+@charset "UTF-8";
 @import url('https://fonts.googleapis.com/css?family=Noto+Sans+JP|Roboto:400,700&display=swap');
 html,body,div,span,section,h1,h2,h3,h4,p,a,span,button,ul,li,nav,figure,header,footer
 {margin:0; padding:0; border:0; font:inherit; vertical-align:baseline; font-size:100%; outline:0;}
