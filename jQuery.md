@@ -79,6 +79,8 @@ var 変数名 = location.pathname
 <b>if</b>
 ```javascript
 if($('指定先').prop('checked')){ … } // チェックボックスにチェックが入っていた場合
+
+if($('指定先').css('display') == 'none'){ … } // 指定先が display: none; の場合
 ```
 <br>
 
