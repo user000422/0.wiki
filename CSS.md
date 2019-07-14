@@ -17,6 +17,7 @@ input:focus{outline:0;}
 /* table,thead,tbody,tr,th,td
 {margin:0; padding:0; border:0; font:inherit; vertical-align:baseline; font-size:100%; outline:0; box-sizing:border-box; } */
 /* font:inherit; デフォルトのフォント成形を解除 */
+/* a に color: inherit; で colorを解除 */
 ```
 <br>
 
