@@ -64,6 +64,9 @@ String 変数名 = session.get("キー").toString();
 
 // session内 Object型の値を String型へ変換
 String.valueOf(session.get("○○○"))
+
+// session内 Object型の値を int型へ変換
+(int)session.get("○○○")
 ```
 <br>
 
