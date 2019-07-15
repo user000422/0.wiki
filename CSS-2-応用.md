@@ -11,7 +11,7 @@ header {
 ```
 <br>
 
-<b>test</b><br>
+<b>画像マウスオーバー で テキスト表示</b><br>
 出典 : http://phiary.me/css3-tips-image-hover-effect/#post-h2-id-0<br>
 ```html
 <!-- html -->
@@ -21,11 +21,11 @@ header {
 ```
 ```css
 /* css */
-figure.○○○{
+figure.○○○ {
 　　　　　　display: inline-block;
 　　　　　　position: relative;
 }
-figure.○○○:hover img{
+figure.○○○:hover img {
 　　　　　　transition: 500ms;
 　　　　　　display: block;
 　　　　　　-webkit-filter: grayscale(100%) brightness(50%);　/* 新システムを使ってみる */
