@@ -72,6 +72,9 @@ String sql = "SELECT * FROM テーブルA WHERE id = ? AND password = ?";
 // 更新中 SELECT文 演算( テーブルA 全件照会 , id と password の 値を後述で設定
 String sql = "SELECT SUM() FROM テーブル WHERE ";
 
+// SELECT文 演算（ データA と データB を 乗算し 結果 を total という名前で新データ作成
+String sql = "SELECT (データA * データB) AS total FROM テーブル … 省略 …";
+
 // INSERT文
 
 
