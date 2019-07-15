@@ -81,5 +81,6 @@ https://material.io/tools/icons/?style=baseline
 <!-- 各種アイコン body に 記述 -->
 <i class="material-icons">menu</i> <!-- ハンバーガー -->
 <i class="material-icons">search</i> <!-- 虫眼鏡 -->
+<i class="material-icons">clear</i> <!-- ばつ印 -->
 ```
 <br>
