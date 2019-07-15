@@ -1,0 +1,42 @@
+<b>固定ヘッダー</b>
+```css
+/* css */
+header {
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 2;
+}
+○○○ { padding-top: ○○px; }
+```
+<br>
+
+<b>test</b><br>
+出典 : http://phiary.me/css3-tips-image-hover-effect/#post-h2-id-0<br>
+```html
+<!-- html -->
+<figure class="○○○" alt=" ここに表示する文字を入力 ">
+	<img src="">
+</figure>
+```
+```css
+/* css */
+figure.○○○{
+　　　　　　display: inline-block;
+　　　　　　position: relative;
+}
+figure.○○○:hover img{
+　　　　　　transition: 500ms;
+　　　　　　display: block;
+　　　　　　-webkit-filter: grayscale(100%) brightness(50%);　/* 新システムを使ってみる */
+}
+figure.○○○:hover:after {
+　　　　　　content: attr(alt);　/* 対象の要素の属性（alt）をテキスト指定し表示する */
+　　　　　　color: white;　/* 表示する文字の色 */
+　　　　　　position: absolute;
+　　　　　　top: 50%;
+　　　　　　left: 50%;
+　　　　　　transform: translate(-50%, -50%);
+}
+```
+<br>
