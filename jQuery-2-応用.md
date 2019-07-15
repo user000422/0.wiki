@@ -15,7 +15,7 @@ $(window).on("load",function() {
 ```javascript
 /* 選択されたメニューの（URLに表示された文字列を参考にして） 背景色 を 変更 */
 $(function(){
-	/* 必須 */
+
 	path = location.pathname
 
 	/* URL に test.jsp の文字列が含まれていたら */
