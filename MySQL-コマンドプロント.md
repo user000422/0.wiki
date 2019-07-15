@@ -61,6 +61,9 @@ SELECT * FROM テーブル名 ORDER BY 基準フィールド;
 -- 降順
 SELECT * FROM テーブル名 ORDER BY 基準フィールド DESC;
 
+-- 複数指定
+SELECT * FROM テーブル名 ORDER BY 基準フィールドA DESC, 基準フィールドB DESC;
+
 -- 件数指定
 SELECT * FROM テーブル名 LIMIT 件数;
 ```
