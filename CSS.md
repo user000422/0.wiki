@@ -96,6 +96,8 @@ cursor: default; /*--- 矢印 ---*/
 <b>flexbox</b>
 ```css
 display: flex;
+justify-content: center; /* 左右中央寄せ */
+align-items: center; /* 上下中央寄せ */
 ```
 <br>
 
@@ -136,15 +138,15 @@ filter:drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 
 ```css
 /*--- css ---*/
-.○○○{
-　position:relative;
-　width:100%; /*--- 変更可 ---*/
+.○○○ {
+	position: relative;
+	width: 100%; /*--- 変更可 ---*/
 }
-.○○○ a{
-　display:block;
-　position:absolute;
-　top:0; left:0;
-　width:100%; height:100%;
+.○○○ a {
+	display: block;
+	position: absolute;
+	top: 0; left: 0;
+	width: 100%; height: 100%;
 }
 ```
 <br>
@@ -175,39 +177,6 @@ filter:drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 }
 ```
 <br>
-
-<h2>横並び</h2>
-
-```html
-<!--- html --->
-<ul>
-　<li>TEST</li>
-　<li>TEST</li>
-</ul>
-```
-```css
-/*--- css ---*/
-ul{
-　display:flex; /* 必須 */
-　justify-content:center; /* 左右中央寄せ */
-　align-items:center; /* 上下中央寄せ */
-}
-```
-<br>
-
-<h2>縦並び（更新中）</h2>
-
-```html
-<!--- html --->
-<ul>
-　<li>TEST</li>
-　<li>TEST</li>
-</ul>
-```
-```css
-/*--- css ---*/
-ul{}
-```
 
 <h2>宛先フォーム等の縦並び横並び混合</h2>
 
