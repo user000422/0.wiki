@@ -54,8 +54,8 @@ false の 使い方調査中
 `name`は必須<br>
 チェックした場合 `value` の値が送信される（指定がない場合 値`on`が送信される）<br>
 ```jsp
-<!---  --->
-<s:checkbox />
+<!-- 例文 OGNL式でjavaとやり取りする値を設定 -->
+<s:checkbox name="○○○" fieldValue='%{productId}' />
 ```
 <br>
 
