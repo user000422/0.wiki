@@ -1,17 +1,17 @@
 <h2>web.xml</h2>
 
-`<display-name>` ･･･ プロジェクト名<br>
-`<welcome-file-list>` ･･･ 最初に表示されるページ指定<br>
+`<display-name>` … プロジェクト名<br>
+`<welcome-file-list>` … 最初に表示されるページ指定<br>
 ```xml
 <welcome-file-list>
-　<welcome-file>index.jsp</welcome-file>
+	<welcome-file>index.jsp</welcome-file>
 </welcome-file-list>
 ```
 <br>
 
-`<filter>` ･･･ 各プログラム要素を格納<br>
-`<filter-name>` ･･･ フィルタプログラムの名前<br>
-`<filter-class>` ･･･ 作成したフィルタプログラムを指定（固定）<br>
+`<filter>` … 各プログラム要素を格納<br>
+`<filter-name>` … フィルタプログラムの名前<br>
+`<filter-class>` … 作成したフィルタプログラムを指定（固定）<br>
 ```xml
 <filter>
 	<filter-name>struts2</filter-name>
@@ -20,9 +20,9 @@
 ```
 <br>
 
-`<filter-mapping>` ･･･ フィルタ処理を適用する条件をURLで指定<br>
-`<filter-name>` ･･･ `<filter>`で指定した名前を入力<br>
-`<url-pattern>` ･･･ フィルタ処理が適用されるURL条件、基本は「/*」<br>
+`<filter-mapping>` … フィルタ処理を適用する条件をURLで指定<br>
+`<filter-name>` … `<filter>`で指定した名前を入力<br>
+`<url-pattern>` … フィルタ処理が適用されるURL条件、基本は「/*」<br>
 ```xml
 <filter-mapping>
 	<filter-name>struts2</filter-name>
@@ -31,9 +31,9 @@
 ```
 <br>
 
-`<error-page>` ･･･ 調査中<br>
-`<error-code>` ･･･ 調査中<br>
-`<location>` ･･･ 調査中<br>
+`<error-page>` … 調査中<br>
+`<error-code>` … 調査中<br>
+`<location>` … 調査中<br>
 ```xml
 <error-page>
 	<error-code>404</error-code>
