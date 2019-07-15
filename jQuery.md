@@ -28,7 +28,7 @@ $('指定先').attr('placeholder', 'ここに表示したいテキスト'); // �
 
 $('指定先').val(''); // 入力欄のテキスト削除（ 文字無しの意 ）
 
-$('指定先').mouseover(function(){
+$('指定先').animate({width:'toggle'}); // display: none; と display: block; 切り替え & 横からスライド表示
 ```
 <br>
 
