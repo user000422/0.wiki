@@ -75,9 +75,12 @@ String sql = "SELECT SUM() FROM テーブル WHERE ";
 // SELECT文 演算（ データA と データB を 乗算し 結果 を total という名前で新データ作成
 String sql = "SELECT (データA * データB) AS total FROM テーブル … 省略 …";
 
-// INSERT文
-
+// INSERT文 カラム名 へ 現在日時 を 登録
+String sql = "テーブル名(カラム名) VALUES(NOW())";
 
 // UPDATE文 (
 String sql = "UPDATE status SET hungry = hungry+1 , strength = strength+1 WHERE id=1";
+
+// UPDATE文 カラム名 へ 現在日時 を 登録
+String sql = "UPDATE テーブル名 SET カラム名 = NOW() WHERE … 省略 …";
 ```
