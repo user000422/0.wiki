@@ -20,6 +20,7 @@ input:focus{outline:0;}
 /* font:inherit; デフォルトのフォント成形を解除 */
 /* a に color: inherit; で colorを解除 */
 /* a に display: block; やはり欲しい */
+/* ul の margin: 0; padding: 0; は ほぼ確定*/
 ```
 <br>
 
