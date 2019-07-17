@@ -1,3 +1,29 @@
+<b>1行内での要素2つの左寄せ右寄せ分離</b><br>
+ブロック要素だったら text-align の代わりに width: ○%<br>
+```html
+<!--- html --->
+<div class="box">
+	<div class="left"> ○○ </div>
+	<div class="right"> ○○ </div>
+</div>
+```
+```css
+/*--- css ---*/
+.box{
+	width: 100%;
+	display: table;
+}
+.left{
+	display: table-cell;
+	text-align: left;
+}
+.right{
+	display: table-cell;
+	text-align: right;
+}
+```
+<br>
+
 <b>固定ヘッダー</b>
 ```css
 /* css */
