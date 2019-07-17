@@ -5,8 +5,7 @@ private Connection con = db.getConnection() ;
 ```
 <br>
 
-<h3>try（例外処理）</h3>
-
+<b>try（例外処理）</b><br>
 <b>catch</b> ･･･ 例外が発生した場合の処理<br>
 　`catch( 例外クラス 変数名 ){ 変数名.実行文 }`<br>
 　Exception ･･･ 検査エラー<br>
