@@ -31,6 +31,7 @@ body { font-size: 1.6em; line-height: 1; font-family: 'Noto Sans JP', 'Roboto', 
 a { vertical-align: baseline; background: transparent; text-decoration: none; color: inherit; }
 ul { list-style: none; }
 table { border-collapse: collapse; border-spacing: 0; }
+button { border :none; }
 ```
 <br>
 
