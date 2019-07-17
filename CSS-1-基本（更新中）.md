@@ -21,6 +21,18 @@ input:focus{outline:0;}
 /* a に color: inherit; で colorを解除 */
 /* a に display: block; やはり欲しい */
 /* ul の margin: 0; padding: 0; は ほぼ確定*/
+/* form は デフォルトで margin & padding 指定されているか調査必要 */
+
+/* 完成予定 */
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css?family=Noto+Sans+JP|Roboto:400,700&display=swap');
+html, body, ul
+{ margin: 0; padding: 0; }
+html { font-size: 62.5%; }
+body { font-size: 1.6em; line-height: 1; }
+a { vertical-align: baseline; background: transparent; text-decoration: none; color: inherit; }
+ul { list-style: none; }
+table { border-collapse: collapse; border-spacing: 0; }
 ```
 <br>
 
