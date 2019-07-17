@@ -1,6 +1,7 @@
 <b>ショートカット</b><br>
 `F3` ･･･ メソッドや宣言部分までジャンプ<br>
-`Javadoc` ･･･ Javadocをつける<br>
+`Alt` + `Shift` + `J` ･･･ Javadocをつける<br>
+`Alt` + `Shift` + `S` ･･･ getter, setter 自動生成<br>
 <br>
 
 <b>プロジェクトの名前変更</b><br>
