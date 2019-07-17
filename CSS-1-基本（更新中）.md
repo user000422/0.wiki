@@ -163,33 +163,6 @@ filter:drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 ```
 <br>
 
-<h2>1行内での要素2つの左寄せ右寄せ分離</h2>
-
-ブロック要素だったら text-align の代わりに width: ○%<br>
-```html
-<!--- html --->
-<div class="box">
-	<div class="left"> ○○ </div>
-	<div class="right"> ○○ </div>
-</div>
-```
-```css
-/*--- css ---*/
-.box{
-	width: 100%;
-	display: table;
-}
-.left{
-	display: table-cell;
-	text-align: left;
-}
-.right{
-	display: table-cell;
-	text-align: right;
-}
-```
-<br>
-
 <h2>宛先フォーム等の縦並び横並び混合</h2>
 
 HTML の ul li を 複数設定する
