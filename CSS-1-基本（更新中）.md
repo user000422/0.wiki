@@ -12,7 +12,6 @@ header,footer,menu,nav,section{display:block;}
 input{margin:0; padding:0; box-sizing:border-box;}
 input:focus{outline:0;}
 
-/* 考察中 */ 
 /* 記述省略 input:focus -> :focus */
 /* img に 全てのリセットかける 最低限 border:0; は必須 */
 /* table,thead,tbody,tr,th,td
@@ -20,7 +19,6 @@ input:focus{outline:0;}
 /* font:inherit; デフォルトのフォント成形を解除 */
 /* a に color: inherit; で colorを解除 */
 /* a に display: block; やはり欲しい */
-/* ul の margin: 0; padding: 0; は ほぼ確定*/
 /* form は デフォルトで margin & padding 指定されているか調査必要 */
 
 /* 完成予定 */
@@ -29,7 +27,7 @@ input:focus{outline:0;}
 html, body, ul
 { margin: 0; padding: 0; }
 html { font-size: 62.5%; }
-body { font-size: 1.6em; line-height: 1; }
+body { font-size: 1.6em; line-height: 1; font-family: 'Noto Sans JP', 'Roboto', sans-serif; }
 a { vertical-align: baseline; background: transparent; text-decoration: none; color: inherit; }
 ul { list-style: none; }
 table { border-collapse: collapse; border-spacing: 0; }
@@ -38,9 +36,9 @@ table { border-collapse: collapse; border-spacing: 0; }
 
 <b>メディアクエリ</b>
 ```css
-@media screen and (min-width: 480px){ … } /*--- スマホ縦 ---*/
-@media screen and (min-width: 896px){ … } /*--- スマホ横 ---*/
-@media screen and (min-width: 1024px){ … } /*--- タブレット縦 ---*/
+@media screen and (min-width: 480px) { … } /*--- スマホ縦 ---*/
+@media screen and (min-width: 896px) { … } /*--- スマホ横 ---*/
+@media screen and (min-width: 1024px) { … } /*--- タブレット縦 ---*/
 ```
 <br>
 
