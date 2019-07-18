@@ -6,3 +6,5 @@
 
 `try-catch` ･･･ 複数の`catch`がある場合、後続にサブクラスを指定すると辿り着けなくなりコンパイルエラー<br>
 例）1番目 ･･･ `catch{exception e}` , 2番目 `catch{RuntimeException e}`
+
+`indexOf`メソッド ･･･ 空白も指定可能
