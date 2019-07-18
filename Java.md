@@ -16,6 +16,11 @@ color = (code == 1) ? "red" : "blue" ;
 <br>
 
 <b>例外</b><br>
-`Exception` ･･･ <br>
 `RuntimeException` ･･･ <br>
-`test` ･･･ <br>
+　・`NullPointerException` ･･･ <br>
+　・`NumberFormatException` ･･･ 文字列を数値型に変換しようとした際、文字列の形式が正しくない場合<br>
+<br>
+`Error` ･･･ システム上重大な回復不能な異常<br>
+<br>
+`Exception` ･･･ 上記2種以外の例外（例外処理の記述必須）<br>
+<br>
