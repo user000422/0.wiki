@@ -15,10 +15,11 @@ color = (code == 1) ? "red" : "blue" ;
 ```
 <br>
 
-<b>例外</b><br>
-`RuntimeException` ･･･ <br>
+<b>例外（編集中）</b><br>
+`RuntimeException` ･･･ コンパイルエラーとして検出しきれないプログラムのコーディングミス<br>
 　・`NullPointerException` ･･･ <br>
 　・`NumberFormatException` ･･･ 文字列を数値型に変換しようとした際、文字列の形式が正しくない場合<br>
+　・`IndexOutOfBoundsException` ･･･ インデックス (配列、文字列、ベクトルなど) が範囲外<br>
 <br>
 `Error` ･･･ システム上重大な回復不能な異常<br>
 <br>
