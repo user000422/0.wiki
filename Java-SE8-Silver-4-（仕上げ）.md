@@ -8,3 +8,5 @@
 例）1番目 ･･･ `catch{exception e}` , 2番目 `catch{RuntimeException e}`
 
 `indexOf`メソッド ･･･ 空白も指定可能
+
+`long`型 から `String`型 への型変換は不可
