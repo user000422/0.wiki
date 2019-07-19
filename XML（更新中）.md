@@ -42,6 +42,15 @@
 ```
 <br>
 
+`<session-config>` … セッションタイムアウト処理<br>
+`<session-timeout>` … セッションタイムアウトの時間指定（ 初期 30分 ）<br>
+```xml
+<session-config>
+	<session-timeout>1</session-timeout>
+</session-config>
+```
+<br>
+
 <h2>struts.xml（JavaとJSPの連携）</h2>
 
 `Javaリソース` -> `src`を右クリック -> `新規` -> `その他` -> `XML` -> `XMLファイル`<br>
