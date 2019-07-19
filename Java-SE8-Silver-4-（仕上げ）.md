@@ -30,3 +30,6 @@ SecurityException ･･･ JVMセキュリティポリシーに反した処理�
 IllegalArgumentException ･･･ 不正な引数、不適切な引数をメソッドに渡した際に発生する例外
 
 `instanceof`演算子 ･･･ 指定した型でインスタンスを扱えるか調べる
+
+繰り返し処理の途中に`continue`がある場合、それ以降の処理がスキップされるので<br>
+もし`continue`以降に処理があった場合、辿り着けずコンパイルエラー
