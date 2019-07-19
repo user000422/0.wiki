@@ -62,8 +62,7 @@ public LoginDTO select(int id, String password)throws SQLException{
 `executeUpdate` ･･･ 更新された件数を返す<br>
 <br>
 
-<h2>SQL</h2>
-
+<b>SQL</b>
 ```java
 // SELECT文 ( テーブルA 全件照会 , id と password の 値を後述で設定
 String sql = "SELECT * FROM テーブルA WHERE id = ? AND password = ?";
@@ -82,4 +81,18 @@ String sql = "UPDATE status SET hungry = hungry+1 , strength = strength+1 WHERE 
 
 // UPDATE文 カラム名 へ 現在日時 を 登録
 String sql = "UPDATE テーブル名 SET カラム名 = NOW() WHERE … 省略 …";
+```
+<br>
+
+<b>throwsしない自己例外処理</b>
+```java
+try{
+	//
+}catch(  ){
+	//
+}try{
+	con.close();
+}catch(  ){
+	//
+}
 ```
