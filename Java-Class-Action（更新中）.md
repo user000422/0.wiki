@@ -4,7 +4,7 @@ public class ○○○Action extends ActionSupport implements SessionAware{ ･�
 ```
 <b>ActionSupport クラスについて</b><br>
 インターフェースで宣言されているので`return`の際に<br>
-ダブルクオーテーションを付けずに`SUCCESS`と`ERROR`を使うことができる<br>
+ダブルクオーテーションを付けずに`SUCCESS`や`ERROR`や`LOGIN`を使うことができる<br>
 他の文字種だとダブルクオーテーション必須<br>
 <br>
 
