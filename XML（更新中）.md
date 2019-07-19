@@ -46,7 +46,7 @@
 `<session-timeout>` … セッションタイムアウトの時間指定（ 初期 30分 ）<br>
 ```xml
 <session-config>
-	<session-timeout>1</session-timeout>
+	<session-timeout>30</session-timeout>
 </session-config>
 ```
 <br>
