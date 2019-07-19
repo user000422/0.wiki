@@ -31,9 +31,9 @@
 ```
 <br>
 
-`<error-page>` … 調査中<br>
-`<error-code>` … 調査中<br>
-`<location>` … 調査中<br>
+`<error-page>` … エラー処理<br>
+`<error-code>` … エラーコード指定（ 404等 ）<br>
+`<location>` … 遷移先指定<br>
 ```xml
 <error-page>
 	<error-code>404</error-code>
