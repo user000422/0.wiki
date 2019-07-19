@@ -16,10 +16,11 @@ use データベース名 ; -- 使用するデータベースを選択
 <b>テーブルを作成</b> `create table テーブル名 ( … );`<br>
 テーブル名は複数形で `---s`<br>
 ```sql
-create table blueteam(
-　id int, -- id を 整数型の int で作成
-　password varchar(16), -- password を 文字列16文字以下の varchar(16) で作成
-　type int DEFAULT 1 -- type の 初期値（指定されない場合のデフォルト値）設定
+create table テーブル名(
+	id int, -- id を 整数型の int で作成
+	password varchar(16), -- password を 文字列16文字以下の varchar(16) で作成
+	type int DEFAULT 1, -- type の 初期値（指定されない場合のデフォルト値）設定
+	update_date datetime -- 更新日用のカラム
 );
 ```
 <br>
