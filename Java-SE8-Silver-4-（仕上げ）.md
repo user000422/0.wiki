@@ -28,3 +28,5 @@ Staticで修飾されていないメソッドはインスタンスを生成し�
 Javaに存在する例外クラスを選びなさいという資格のためだけの質問<br>
 SecurityException ･･･ JVMセキュリティポリシーに反した処理への例外<br>
 IllegalArgumentException ･･･ 不正な引数、不適切な引数をメソッドに渡した際に発生する例外
+
+`instanceof`演算子 ･･･ 指定した型でインスタンスを扱えるか調べる
