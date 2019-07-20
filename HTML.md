@@ -83,6 +83,7 @@ https://material.io/tools/icons/?style=baseline
 <i class="material-icons">search</i> <!-- 虫眼鏡 -->
 <i class="material-icons">clear</i> <!-- ばつ印 -->
 <i class="material-icons">settings</i> <!-- 設定 -->
+<i class="material-icons">create</i> <!-- えんぴつ -->
 <i class="material-icons">arrow_back_ios</i> <!-- 矢（左向き） -->
 ```
 <br>
