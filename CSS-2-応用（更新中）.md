@@ -1,5 +1,5 @@
 <b>1行内での要素2つの左寄せ右寄せ分離</b><br>
-ブロック要素だったら text-align の代わりに width: ○%<br>
+旧式はtable-cellでした<br>
 ```html
 <!--- html --->
 <div class="box">
@@ -9,16 +9,14 @@
 ```
 ```css
 /*--- css ---*/
-.box{
-	width: 100%;
-	display: table;
+.box {
+	display: flex;
+	justify-content: space-between;
 }
-.left{
-	display: table-cell;
+.left {
 	text-align: left;
 }
-.right{
-	display: table-cell;
+.right {
 	text-align: right;
 }
 ```
