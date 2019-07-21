@@ -13,12 +13,8 @@
 	display: flex;
 	justify-content: space-between;
 }
-.left {
-	text-align: left;
-}
-.right {
-	text-align: right;
-}
+.left { text-align: left; }
+.right { text-align: right; }
 ```
 <br>
 
