@@ -4,7 +4,7 @@
 
 <b>日本語化のため my.ini 書き換え</b><br>
 `[mysqld]` 最後の行付近<br>
-`#init-connect=\'SET NAMES utf8\'` の先頭 `#` 削除<br>
+`#init-connect=\'SET NAMES utf8\'` の先頭 `#` と `/` 削除<br>
 `#collation_server=utf8_unicode_ci` の先頭 `#` 削除<br>
 `#character_set_server=utf8` の先頭 `#` 削除<br>
 `#skip-character-set-client-handshake` の先頭 `#` 削除<br>
