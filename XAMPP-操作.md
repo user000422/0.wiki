@@ -15,4 +15,4 @@ phpMyAdminへのアクセス方法<br>
 phpMyAdminのパスワードを設定<br>
 `C:/xampp/phpMyAdmin` -> `config.inc.php`<br>
 `$cfg['Servers'][$i]['password'] = '';` の部分を書き換える<br>
-`$cfg['Servers'][$i]['password'] = '(rootアカウントのパスワードを記述)';`<br>
+`$cfg['Servers'][$i]['password'] = 'rootアカウントのパスワードを記述';`<br>
