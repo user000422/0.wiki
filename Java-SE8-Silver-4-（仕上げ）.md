@@ -48,5 +48,7 @@ IllegalArgumentException ･･･ 不正な引数、不適切な引数をメソ
 
 if文内の後置インクリメントも実行される<br>
 
+switch文 default内にbreakがない場合、breakが見つかるまで後続実行<br>
+
 【酷いので棄てる】
 【10章-64】arraycopy<br>
