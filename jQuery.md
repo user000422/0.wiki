@@ -49,6 +49,11 @@ $(document).ready(function(){ … }); // ページ遷移後
 // マウスオーバー
 $('指定先').mouseover(function(){ … }); // マウスが乗ると
 $('指定先').mouseout(function(){ … }); // マウスが離れると
+
+// aタグ 無効化（ なぜかdisabled効かない ）
+$('a').click(function(){
+	return false;
+})
 ```
 <br>
 
