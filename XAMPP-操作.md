@@ -7,3 +7,12 @@
 <b>パスワードの設定</b><br>
 `mysql -u root` もしくは `mysql -u root -p` -> `mysql` で入る<br>
 `set password=password('ここに新しいパスワード記述');` で完了<br>
+
+<b>phpMyAdminの設定</b><br>
+phpMyAdminへのアクセス方法<br>
+`xamppコントロールパネル` -> `MySQL`列の`Admin`ボタン押下<br>
+
+phpMyAdminのパスワードを設定<br>
+`C:/xampp/phpMyAdmin` -> `config.inc.php`<br>
+`$cfg['Servers'][$i]['password'] = '';` の部分を書き換える<br>
+`$cfg['Servers'][$i]['password'] = '(rootアカウントのパスワードを記述)';`<br>
