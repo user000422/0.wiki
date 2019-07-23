@@ -101,3 +101,9 @@ Form action defaulting to 'action' attribute's literal value.</h3>
 
 <b>出力でSQLから受け取った値が空</b><br>
 問題箇所）DAO の SQL文 で 改行してる場合 に 半角スペース を 考慮していない<br><br>
+
+<b>Unknown column 'カラム名' in 'where clause'</b><br>
+指摘箇所） test<br>
+問題箇所） ○○○.jsp -> &lt;s:form&gt;<br>
+誤）`test`<br>
+正）`test`<br>
