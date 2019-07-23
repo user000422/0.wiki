@@ -84,17 +84,14 @@ to use near 'exists データベース名' at line 1<br>
 誤）`"INSERT INTO monster (name, password, type) VALUES(?,?,?)";`<br>
 正）`"INSERT INTO user (name, password, type) VALUES(?,?,?)";`<br>
 
-<h3>■ 数値がどこかの箇所と等しくなってしまう</h3>
-
+<b>数値がどこかの箇所と等しくなってしまう</b><br>
 問題箇所） Action の session の 設定している名前が等しい箇所と同じに<br>
 誤）`int intStrength = Integer.parseInt(session.get("hungry").toString());`<br>
-正）`int intStrength = Integer.parseInt(session.get("strength").toString());`<br>
+正）`int intStrength = Integer.parseInt(session.get("strength").toString());`<br><br>
 
-<h3>■ コンソール（警告<br>
-No configuration found for the specified action: '' in namespace: ''.<br>
-Form action defaulting to 'action' attribute's literal value.</h3>
-
-問題箇所） jsp の form の action="" が 無記入<br>
+<b>No configuration found for the specified action: '' in namespace: ''.<br>
+Form action defaulting to 'action' attribute's literal value.</b><br>
+問題箇所） jsp の form の action="" が 無記入<br><br>
 
 <b>java.sql.SQLException: Column '○○○' not found.</b><br>
 問題箇所）DAO の rs.getString("○○○") が sql のカラム名と不一致<br><br>
@@ -103,4 +100,4 @@ Form action defaulting to 'action' attribute's literal value.</h3>
 問題箇所）DAO の SQL文 で 改行してる場合 に 半角スペース を 考慮していない<br><br>
 
 <b>Unknown column 'カラム名' in 'where clause'</b><br>
-問題箇所） DAO の SQL文 で 指定カラム名のスペルミス<br>
+問題箇所） DAO の SQL文 で 指定カラム名のスペルミス<br><br>
