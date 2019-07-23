@@ -17,6 +17,11 @@
 実装を持たない`抽象メソッド` 、 実装を持つ`具象メソッド`を定義可<br>
 `抽象メソッド`を定義する場合は `abstract` で修飾する必要がある<br>
 
+検査例外は`try-catch`か`throws`を使う必要がある<br>
+非検査例外は必要なし<br>
+`RuntimeException`は非検査例外<br>
+`Error`クラスは非検査例外、プログラムから復帰できない例外<br>
+
 `try-catch` ･･･ 複数の`catch`がある場合、後続にサブクラスを指定すると辿り着けなくなりコンパイルエラー<br>
 例）1番目 ･･･ `catch{exception e}` , 2番目 `catch{RuntimeException e}`
 
