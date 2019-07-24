@@ -67,7 +67,9 @@ IllegalArgumentException ･･･ 不正な引数、不適切な引数をメソ
 
 if文内の後置インクリメントも実行される<br>
 
-★switch文 default内にbreakがない場合、breakが見つかるまで後続実行<br>
+★<br>
+`switch` ･･･ default内にbreakがない場合、breakが見つかるまで後続実行<br>
+`switch` ･･･ `long`, `doublr`型の使用は不可<br>
 
 無限ループになってしまうパターン<br>
 while文記述が`{ }`がなく、`;`で終わってる場合<br>
