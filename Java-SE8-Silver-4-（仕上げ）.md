@@ -67,7 +67,7 @@ if文内の後置インクリメントも実行される<br>
 
 ★<br>
 `switch` ･･･ default内にbreakがない場合、breakが見つかるまで後続実行<br>
-`switch` ･･･ `long`, `doublr`型の使用は不可<br>
+`switch` ･･･ `long`, `double`型の使用は不可<br>
 
 無限ループになってしまうパターン<br>
 while文記述が`{ }`がなく、`;`で終わってる場合<br>
