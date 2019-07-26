@@ -67,7 +67,7 @@ IllegalArgumentException ･･･ 不正な引数、不適切な引数をメソ
 
 if文内の後置インクリメントも実行される<br>
 
-★<br>
+★★<br>
 `switch` ･･･ default内にbreakがない場合、breakが見つかるまで後続実行<br>
 `switch` ･･･ `long`, `double`型の使用は不可<br>
 
