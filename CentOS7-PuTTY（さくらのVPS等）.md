@@ -6,8 +6,8 @@
 ` # yum update `<br>
 
 <b>Java（Java 8 JDK）インストール</b><br>
-` # yum install java-1.8.0-openjdk `<br>
-` # yum install java-1.8.0-openjdk-devel `<br>
+` # yum install java-1.8.0-openjdk ` … ランタイム<br>
+` # yum install java-1.8.0-openjdk-devel ` … 開発環境<br>
 
 <b>Java バージョン確認</b><br>
 ` # java -version `<br>
