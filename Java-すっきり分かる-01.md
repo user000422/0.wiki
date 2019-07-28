@@ -12,20 +12,8 @@ int 変数名 = new java.util.Scanner ( System.in ) .nextInt () ; // 1 つの整
 ```
 <br>
 
-<h1>IF（分岐）,  WHILE（繰り返し）</h1>
-
-<b>IF</b> `boolean 変数名 = 真偽 ;`　`if ( 変数名 == 真偽 ) {} else {}`<br>
-<b>WHILE</b> `boolean 変数名 = 真偽 ;`　`while ( 変数名 == 真偽 ) {} else {}`<br>
-※ If や While 文の条件式内でのイコールは関係演算子「 == 等 」を使う<br>
-
-```java
-boolean 変数名 = true ;
-if (変数名 == true ) {
-　System.out.println ("歩く") ;
-} else {
-　System.out.println ("走る") ;
-} 　　　　　　　　　　　　　　　
-```
+<b>IF</b> `if ( 変数名 == 真偽 ) {} else {}`<br>
+<b>WHILE</b> `while ( 変数名 == 真偽 ) {} else {}`<br>
 <b>条件式での文字列比較</b> `文字列型の変数名.equals (比較相手の文字列)`<br>
 例）もし、s が "晴れ" なら true<br>
 
