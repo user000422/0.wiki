@@ -9,6 +9,9 @@
 ` # systemctl restart firewalld ` … 何か変更した時用 firewall 再起動<br>
 ` # firewall-cmd --add-service=http --zone=public --permanent ` … http 遮断解除<br>
 ` # firewall-cmd --add-service=https --zone=public --permanent ` … https 遮断解除<br>
+
+` # firewall ` … ポート○○○○番を開ける<br>
+
 ` # test ` … test<br>
 
 <b>MariaDB インストール</b><br>
