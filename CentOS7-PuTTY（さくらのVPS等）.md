@@ -12,5 +12,8 @@
 <b>Java バージョン確認</b><br>
 ` # java -version `<br>
 
+<b>Tomcat インストール</b><br>
+` # yum install tomcat ` … test<br>
+
 <b>パケットフィルタで接続許可設定（さくらVPSコントロールパネル）</b><br>
 web接続する場合「web 80/443」を利用設定する必要がある<br>
