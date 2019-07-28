@@ -2,8 +2,11 @@
 
 <b>PuTTY</b> … SSHクライアント（ SSH通信ができる専用のソフトウェア ）<br>
 
-<b>OSを最新の状態にアップデート</b><br>
-` # yum update `<br>
+<b>基本コマンド</b>
+```java
+# yum update  // OSを最新の状態にアップデート
+# adduser ○○○ // ユーザー新規作成
+```
 
 <b>firewall 設定</b><br>
 ` # systemctl restart firewalld ` … 何か変更した時用 firewall 再起動<br>
