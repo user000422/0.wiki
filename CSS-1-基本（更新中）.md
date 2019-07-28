@@ -45,8 +45,7 @@ button { border :none; }
 
 <b>複数に付与</b>
 ```css
-.test1, .test2, .test3{ … }
-
+.test1, .test2, .test3{ … } /* test */
 .test1.test2{ … } /* 半角で複数指定している class を 指定 */
 ```
 <br>
