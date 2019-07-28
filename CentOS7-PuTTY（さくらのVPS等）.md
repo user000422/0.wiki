@@ -5,6 +5,12 @@
 <b>OSを最新の状態にアップデート</b><br>
 ` # yum update `<br>
 
+<b>firewall 設定</b><br>
+` # systemctl restart firewalld ` … 何か変更した時用 firewall 再起動<br>
+` # firewall-cmd --add-service=http --zone=public --permanent ` … http 遮断解除<br>
+` # firewall-cmd --add-service=https --zone=public --permanent ` … https 遮断解除<br>
+` # test ` … test<br>
+
 <b>MariaDB インストール</b><br>
 ` # yum install mariadb-server ` … MariaDB<br>
 ` # systemctl enable mariadb ` … MariaDB 自動起動設定<br>
