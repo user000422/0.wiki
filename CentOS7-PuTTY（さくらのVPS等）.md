@@ -1,21 +1,22 @@
-<b>ここではPuTTYを使います</b>
-
-<b>PuTTY</b> … SSHクライアント（ SSH通信ができる専用のソフトウェア ）<br>
+<b>ここでは PuTTY（ SSHクライアント ）を使います</b><br>
 
 <b>基本コマンド</b>
 ```java
 # yum update  // OSを最新の状態にアップデート
 # adduser ○○○ // ユーザー新規作成
 ```
+<br>
 
-<b>firewall 設定</b><br>
-` # systemctl restart firewalld ` … 何か変更した時用 firewall 再起動<br>
-` # firewall-cmd --add-service=http --zone=public --permanent ` … http 遮断解除<br>
-` # firewall-cmd --add-service=https --zone=public --permanent ` … https 遮断解除<br>
+<b>firewall</b><br>
+```java
+# systemctl restart firewalld  // 何か変更した時用 firewall 再起動<br>
+# firewall-cmd --add-service=http --zone=public --permanent  // http 遮断解除<br>
+# firewall-cmd --add-service=https --zone=public --permanent  // https 遮断解除<br>
 
-` # firewall ` … ポート○○○○番を開ける<br>
-
-` # test ` … test<br>
+# firewall  // ポート○○○○番を開ける<br>
+# test  // test<br>
+```
+<br>
 
 <b>MariaDB インストール</b><br>
 ` # yum install mariadb-server ` … MariaDB<br>
