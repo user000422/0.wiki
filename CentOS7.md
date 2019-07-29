@@ -1,7 +1,9 @@
 ここでは <b>PuTTY（ SSHクライアント ）</b> を使います<br>
 
-コメントアウト 1行 ･･･ `#` , 複数行 ･･･ 始 `<< COMMENTOUT` 終 `COMMENTOUT`<br>
+コメントアウト 1行 … `#` , 複数行 … 始 `<< COMMENTOUT` 終 `COMMENTOUT`<br>
 `yum` コマンドの直後に `-y` をつけると、全自動で `yes` になる<br>
+
+`vim` … CentOS7 に 標準でインストールされているエディタ<br>
 <br>
 
 <b>ディレクトリ</b><br>
