@@ -2,6 +2,17 @@
 
 コメントアウト 1行 ･･･ `#` , 複数行 ･･･ 始 `<< COMMENTOUT` 終 `COMMENTOUT`<br>
 `yum` コマンドの直後に `-y` をつけると、全自動で `yes` になる<br>
+<br>
+
+<b>ディレクトリ</b><br>
+https://qiita.com/uhooi/items/c1388f8d803641bfb8f3
+```shell
+/opt # アプリケーションソフトウェアパッケージのインストール先
+/usr # 全ユーザーが使用するアプリケーションソフトウェアやライブラリ群
+/usr/bin # 一般ユーザー向けの基本でないコマンド群(perl, openssl など)
+/usr/lib # /usr/bin/ や /usr/sbin/ にある基本コマンドの実行に必要なライブラリ群
+```
+<br>
 
 <b>基本コマンド</b>
 ```shell
