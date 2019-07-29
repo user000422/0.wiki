@@ -20,6 +20,8 @@ https://qiita.com/uhooi/items/c1388f8d803641bfb8f3
 ```shell
 yum update  # OSを最新の状態にアップデート
 adduser ○○○ # ユーザー新規作成
+passwd ○○○ # パスワード設定
+su - # ユーザー切り替え
 ```
 <br>
 
