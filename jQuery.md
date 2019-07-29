@@ -50,6 +50,12 @@ $(document).ready(function(){ … }); // ページ遷移後
 $('指定先').mouseover(function(){ … }); // マウスが乗ると
 $('指定先').mouseout(function(){ … }); // マウスが離れると
 
+// checkbox を クリックしたとき チェックされてるか
+$('input[type="checkbox"]').click(function() {
+	if($(this).prop('checked')){
+	}
+});
+
 // aタグ 無効化（ なぜかdisabled効かない ）
 $('a').click(function(){
 	return false;
