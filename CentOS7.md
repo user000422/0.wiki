@@ -47,8 +47,17 @@ java -version # Java バージョン確認
 ```
 <br>
 
-<b>Tomcat インストール</b><br>
-` # yum install tomcat ` … 考察中<br>
+<b>Tomcat</b>
+```shell
+# Tomcat ダウンロード & インストール（ ver 気をつけてね ）
+cd /opt
+wget http://ftp.riken.jp/net/apache/tomcat/tomcat-9/v9.0.8/bin/apache-tomcat-9.0.8.tar.gz
+tar -xvzf apache-tomcat-9.0.8.tar.gz
+
+ln -s /opt/apache-tomcat-9.0.8 /opt/tomcat # 今後発生するVupによるパス差分をシンボリックリンクで吸収しておく
+
+vi /etc/systemd/system/tomcat.service # Tomcatサービスファイル新規作成
+```
 
 <b>パケットフィルタで接続許可設定（さくらVPSコントロールパネル）</b><br>
 web接続する場合「web 80/443」を利用設定する必要がある<br>
