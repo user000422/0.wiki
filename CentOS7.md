@@ -53,14 +53,25 @@ java -version # Java バージョン確認
 
 <b>Tomcat</b>
 ```shell
-# Tomcat ダウンロード & インストール（ ver 気をつけてね ）
-cd /opt
-wget http://ftp.riken.jp/net/apache/tomcat/tomcat-9/v9.0.8/bin/apache-tomcat-9.0.8.tar.gz
-tar -xvzf apache-tomcat-9.0.8.tar.gz
+# Tomcat ダウンロード & インストール（ ver 気をつけてね ）（2019-07 ver 9.0.22）
 
-ln -s /opt/apache-tomcat-9.0.8 /opt/tomcat # 今後発生するVupによるパス差分をシンボリックリンクで吸収しておく
+cd /opt # 階層移動
+wget http://ftp.riken.jp/net/apache/tomcat/tomcat-9/v9.0.22/bin/apache-tomcat-9.0.22.tar.gz
+tar -xvzf apache-tomcat-9.0.22.tar.gz # ダウンロード
 
-vi /etc/systemd/system/tomcat.service # Tomcatサービスファイル新規作成
+tar -xvzf apache-tomcat-9.0.22.tar.gz # インストール
+
+ln -s /opt/apache-tomcat-9.0.22 /opt/tomcat # 今後発生するVupによるパス差分をシンボリックリンクで吸収しておく
+
+# 環境変数設定
+vim /etc/profile # 階層移動しvimで書き換えスタート
+export JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.171-8.b10.el7_5.x86_64 # Tomcatの起動に利用するJavaを指定する
+export JRE_HOME=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.171-8.b10.el7_5.x86_64/jre # Tomcatの起動に利用するJavaを指定する
+export CATALINA_HOME=/opt/tomcat # Tomcatを解凍した場所を指定する
+
+上が記載されていたが下を使う
+# vi /etc/systemd/system/tomcat.service # Tomcatサービスファイル新規作成
+vim /etc/systemd/system/tomcat.service # Tomcatサービスファイル新規作成
 ```
 
 <b>パケットフィルタで接続許可設定（さくらVPSコントロールパネル）</b><br>
