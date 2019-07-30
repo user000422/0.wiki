@@ -43,18 +43,8 @@ button { border :none; }
 ```
 <br>
 
-<b>複数に付与</b>
-```css
-.test1, .test2, .test3{ … } /* test */
-.test1.test2{ … } /* 半角で複数指定している class を 指定 */
-```
-<br>
-
 <b>id名, class名 使わずに指定する名前</b>
 ```css
-form { … }
-ul { … }
-li { … }
 input { … } /* input全般 */
 input[type="text"] { … } /* text入力欄 */
 input[type="password"] { … } /* password入力欄 */
@@ -67,8 +57,13 @@ input:focus { … } /* focus */
 ```
 <br>
 
-<b>番数指定</b>
+<b>指定</b>
 ```css
+/* 複数に付与 */
+.test1, .test2, .test3{ … } /* 複数指定 */
+.test1.test2{ … } /* 半角で複数指定している class を 指定 */
+
+/* 番数指定 */
 li:nth-child(3){ … } /* 3番目 */
 li:last-child{ … } /* 最後 */
 li:nth-child(n+4){ … } /* 4番目以降全てに適応 */
@@ -128,7 +123,7 @@ display: grid;
 box-shadow: 10px 10px 10px 10px rgba(0,0,0,0.5);
 
 /*--- filter:drop-shadow ( PNG 対応 ) ---*/
-filter:drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
+filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 ```
 <br>
 
@@ -163,37 +158,6 @@ filter:drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 }
 ```
 <br>
-
-<h2>宛先フォーム等の縦並び横並び混合</h2>
-
-HTML の ul li を 複数設定する
-```html
-<!--- html --->
-<ul class="○○○"> <!--- 縦並びの入力フォーム用 --->
-　<li><ul class="×××"> <!--- 横並びの入力フォーム用 --->
-　　<li></li>
-　　<li></li>
-　</li></ul> <!--- / 横並びの入力フォーム用 --->
-　<li></li>
-</ul>
-```
-```css
-/*--- css ---*/
-ul.○○○{}
-ul.○○○ li{}
-
-/*--- 綺麗な隙間のつくり方を紹介 ---*/
-ul.×××{
-　display: table;
-　table-layout: fixed;
-}
-ul.××× li{
-　display: table-cell;
-　padding: 0px 10px 0px 10px; /*--- 隙間サイズ ---*/
-}
-ul.××× li:first-child{padding-left: 0px;} /*--- 両端に出来る隙間を消去 ---*/
-ul.××× li:last-child{padding-right: 0px;} /*--- 両端に出来る隙間を消去 ---*/
-```
 
 <h2>検索フォーム（修正の余地あり）</h2>
 
