@@ -54,6 +54,7 @@ java -version # Java バージョン確認
 <b>Tomcat</b>
 ```shell
 # Tomcat ダウンロード & インストール（ ver 気をつけてね ）（2019-07 ver 9.0.22）
+# https://qiita.com/shimatter/items/441ac14a6890ba093a92
 
 cd /opt # 階層移動
 wget http://ftp.riken.jp/net/apache/tomcat/tomcat-9/v9.0.22/bin/apache-tomcat-9.0.22.tar.gz # ダウンロード
@@ -85,9 +86,54 @@ vim /etc/firewalld/services/tomcat.xml # Tomcat サービス設定ファイル �
 firewall-cmd --add-service=tomcat --zone=public --permanent # tomcat 遮断解除
 firewall-cmd --reload # firewall 再起動
 
+# SELinux無効化
+# サーバーとして動作させる際に、予期せぬ制約がかかることが多いので無効化しておく
+vim /etc/selinux/config # 階層移動しvimで書き換えスタート
+# enforcing を disabled へ 書き換え
+SELINUX=enforcing
+SELINUX=disabled
+
+reboot # 再起動
+
+getenforce # 再起動後に設定確認
+
+/opt/tomcat/bin/startup.sh # Tomcat 起動
+# ブラウザで確認 -> URL -> http://localhost:8080
+
+# Tomcat 自動起動 設定
 # 上が記載されていたが下を使う
 # vi /etc/systemd/system/tomcat.service # Tomcatサービスファイル新規作成
 vim /etc/systemd/system/tomcat.service # Tomcatサービスファイル新規作成
+# 以下をコピペ記述し保存
+[Unit]
+Description=Apache Tomcat 9
+After=network.target
+
+[Service]
+User=tomcat
+Group=tomcat
+Type=oneshot
+PIDFile=/opt/tomcat/tomcat.pid
+RemainAfterExit=yes
+
+ExecStart=/opt/tomcat/bin/startup.sh
+ExecStop=/opt/tomcat/bin/shutdown.sh
+ExecReStart=/opt/tomcat/bin/shutdown.sh;/opt/tomcat/bin/startup.sh
+
+[Install]
+WantedBy=multi-user.target
+
+# 反映
+systemctl daemon-reload # 反映
+
+systemctl enable tomcat # 自動起動有効化
+
+chown -R tomcat:tomcat /opt/tomcat # ユーザーグループ tomcat に 変更
+
+reboot # 自動起動設定の確認
+
+systemctl status tomcat # 再起動後にステータスを確認 （active に なっていれば OK）
+# ブラウザで確認 -> URL -> http://[IPアドレス]:8080
 ```
 <br>
 
