@@ -1,7 +1,8 @@
-Welcome to the 0 wiki!<br>
+JavaScript ( TypeScript ・ React )<br>
+
 https://github.com/internousdevwork<br>
 
-これ<br>
+Webサービス作成までの道のり(その2)<br>
 https://qiita.com/shimatter/items/441ac14a6890ba093a92<br>
 
 https://qiita.com/LowSE01/items/2c735f22d220f53a6b2f<br>
