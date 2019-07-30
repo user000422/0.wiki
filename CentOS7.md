@@ -1,5 +1,9 @@
 ここでは <b>PuTTY（ SSHクライアント ）</b> を使います<br>
 
+Job for tomcat.<br>
+service failed because the control process exited with error code.<br>
+See "systemctl status tomcat.service" and "journalctl -xe" for details.<br>
+
 コメントアウト 1行 … `#` , 複数行 … 始 `<< COMMENTOUT` 終 `COMMENTOUT`<br>
 `yum` コマンドの直後に `-y` をつけると、全自動で `yes` になる<br>
 
