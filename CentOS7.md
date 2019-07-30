@@ -138,6 +138,10 @@ reboot # 自動起動設定の確認
 systemctl status tomcat # 再起動後にステータスを確認 （active に なっていれば OK）
 # ブラウザで確認 -> URL -> http://[IPアドレス]:8080
 ```
+```shell
+# 独自でコマンドメモ
+systemctl start tomcat # Tomcat 起動
+```
 <br>
 
 <b>Apache Tomcat 連携</b>
