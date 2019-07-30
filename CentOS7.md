@@ -68,6 +68,10 @@ export JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.171-8.b10.el7_5.x86_64 # 
 export JRE_HOME=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.171-8.b10.el7_5.x86_64/jre # Tomcatの起動に利用するJavaを指定する
 export CATALINA_HOME=/opt/tomcat # Tomcatを解凍した場所を指定する
 
+source /etc/profile # 環境変数設定を反映
+
+/opt/tomcat/bin/version.sh # 環境変数設定反映を確認
+
 上が記載されていたが下を使う
 # vi /etc/systemd/system/tomcat.service # Tomcatサービスファイル新規作成
 vim /etc/systemd/system/tomcat.service # Tomcatサービスファイル新規作成
