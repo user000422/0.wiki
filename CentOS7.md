@@ -137,5 +137,23 @@ systemctl status tomcat # 再起動後にステータスを確認 （active に 
 ```
 <br>
 
+<b>Apache Tomcat 連携</b>
+```shell
+view /opt/tomcat/conf/server.xml # AJPプロトコルの設定があることを確認
+# 下記があれば OK
+<Connector port="8009" protocol="AJP/1.3" redirectPort="8443" />
+
+vim /etc/httpd/conf.modules.d/00-proxy.conf # モジュール有効設定（コメントアウトされてたら外す）
+# 下記2種類
+LoadModule proxy_module modules/mod_proxy.so
+LoadModule proxy_ajp_module modules/mod_proxy_ajp.so
+
+ProxyPass / ajp://localhost:8009/ # Apache httpdのリクエストをすべてtomcatに引き渡す設定
+
+systemctl restart httpd # Apache httpd 再起動
+
+
+```
+
 <b>パケットフィルタで接続許可設定（さくらVPSコントロールパネル）</b><br>
 web接続する場合「web 80/443」を利用設定する必要がある<br>
