@@ -27,6 +27,7 @@ su - # ユーザー切り替え
 
 <b>firewall</b>
 ```shell
+systemctl status firewalld  # firewall 設定 確認
 systemctl restart firewalld  # 何か変更した時用 firewall 再起動
 firewall-cmd --add-service=http --zone=public --permanent  # http 遮断解除
 firewall-cmd --add-service=https --zone=public --permanent  # https 遮断解除
