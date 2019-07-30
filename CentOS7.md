@@ -151,9 +151,8 @@ LoadModule proxy_ajp_module modules/mod_proxy_ajp.so
 ProxyPass / ajp://localhost:8009/ # Apache httpdのリクエストをすべてtomcatに引き渡す設定
 
 systemctl restart httpd # Apache httpd 再起動
-
-
 ```
+<br>
 
 <b>パケットフィルタで接続許可設定（さくらVPSコントロールパネル）</b><br>
 web接続する場合「web 80/443」を利用設定する必要がある<br>
