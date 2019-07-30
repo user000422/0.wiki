@@ -21,16 +21,10 @@
 ```
 <br>
 
-<b>placeholder（入力欄内のテキスト）</b>
+<b>placeholder</b>
 ```html
 <!-- HTML -->
 <input type="text" placeholder="表示したいテキスト">
-```
-```css
-/* css */
-::placeholder {
-　　　　　　　　color:#ccc;
-} 
 ```
 <br>
 
