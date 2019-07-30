@@ -56,8 +56,7 @@ java -version # Java バージョン確認
 # Tomcat ダウンロード & インストール（ ver 気をつけてね ）（2019-07 ver 9.0.22）
 
 cd /opt # 階層移動
-wget http://ftp.riken.jp/net/apache/tomcat/tomcat-9/v9.0.22/bin/apache-tomcat-9.0.22.tar.gz
-tar -xvzf apache-tomcat-9.0.22.tar.gz # ダウンロード
+wget http://ftp.riken.jp/net/apache/tomcat/tomcat-9/v9.0.22/bin/apache-tomcat-9.0.22.tar.gz # ダウンロード
 
 tar -xvzf apache-tomcat-9.0.22.tar.gz # 解凍
 
