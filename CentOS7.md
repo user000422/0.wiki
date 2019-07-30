@@ -73,6 +73,7 @@ export CATALINA_HOME=/opt/tomcat # Tomcatを解凍した場所を指定する
 # vi /etc/systemd/system/tomcat.service # Tomcatサービスファイル新規作成
 vim /etc/systemd/system/tomcat.service # Tomcatサービスファイル新規作成
 ```
+<br>
 
 <b>パケットフィルタで接続許可設定（さくらVPSコントロールパネル）</b><br>
 web接続する場合「web 80/443」を利用設定する必要がある<br>
