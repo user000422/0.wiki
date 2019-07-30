@@ -1,4 +1,5 @@
 JavaScript ( TypeScript ・ React )<br>
+AWS<br>
 
 https://github.com/internousdevwork<br>
 
