@@ -59,7 +59,7 @@ cd /opt # 階層移動
 wget http://ftp.riken.jp/net/apache/tomcat/tomcat-9/v9.0.22/bin/apache-tomcat-9.0.22.tar.gz
 tar -xvzf apache-tomcat-9.0.22.tar.gz # ダウンロード
 
-tar -xvzf apache-tomcat-9.0.22.tar.gz # インストール
+tar -xvzf apache-tomcat-9.0.22.tar.gz # 解凍
 
 ln -s /opt/apache-tomcat-9.0.22 /opt/tomcat # 今後発生するVupによるパス差分をシンボリックリンクで吸収しておく
 
