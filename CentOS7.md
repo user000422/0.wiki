@@ -72,7 +72,20 @@ source /etc/profile # 環境変数設定を反映
 
 /opt/tomcat/bin/version.sh # 環境変数設定反映を確認
 
-上が記載されていたが下を使う
+vim /etc/firewalld/services/tomcat.xml # Tomcat サービス設定ファイル 新規作成
+# 以下をコピペ記述し保存
+<?xml version="1.0" encoding="utf-8"?>
+<service>
+  <short>Apache Tomcat 9</short>
+  <description>Apache Tomcat 9</description>
+  <port protocol="tcp" port="8080"/>
+</service>
+
+# firewall 設定 Tomcat 設定
+firewall-cmd --add-service=tomcat --zone=public --permanent # tomcat 遮断解除
+firewall-cmd --reload # firewall 再起動
+
+# 上が記載されていたが下を使う
 # vi /etc/systemd/system/tomcat.service # Tomcatサービスファイル新規作成
 vim /etc/systemd/system/tomcat.service # Tomcatサービスファイル新規作成
 ```
