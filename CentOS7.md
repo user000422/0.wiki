@@ -56,6 +56,8 @@ java -version # Java バージョン確認
 # Tomcat ダウンロード & インストール（ ver 気をつけてね ）（2019-07 ver 9.0.22）
 # https://qiita.com/shimatter/items/441ac14a6890ba093a92
 
+useradd -s /sbin/nologin tomcat # Tomcat用 ユーザー作成
+
 cd /opt # 階層移動
 wget http://ftp.riken.jp/net/apache/tomcat/tomcat-9/v9.0.22/bin/apache-tomcat-9.0.22.tar.gz # ダウンロード
 
