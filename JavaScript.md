@@ -19,3 +19,8 @@ console.log('○○○'); // 文字列表示
 console.log(○○○); // 英字、数字表示（シングルクオテーション必要なし）
 ```
 <br>
+
+<b>use strict</b> ･･･ ルーズな動作を精査しエラーを吐くモード
+```javascript
+'use strict'; // <script>タグ内の1行目に記述
+```
