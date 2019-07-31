@@ -20,7 +20,7 @@ console.log(○○○); // 英字、数字表示（シングルクオテーシ�
 ```
 <br>
 
-<b>use strict</b> ･･･ ルーズな動作を精査しエラーを吐くモード
+<b>use strict</b> ･･･ ルーズな動作を精査しエラーを吐く strictモード
 ```javascript
 'use strict'; // <script>タグ内の1行目に記述
 ```
