@@ -15,6 +15,7 @@ alert('○○○'); // 省略
 
 <b>console</b> ･･･ コンソール操作
 ```javascript
-// test
+console.log('○○○'); // 文字列表示
+console.log(○○○); // 英字、数字表示（シングルクオテーション必要なし）
 ```
 <br>
