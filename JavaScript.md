@@ -20,7 +20,15 @@ console.log(○○○); // 英字、数字表示（シングルクオテーシ�
 ```
 <br>
 
+<b>変数</b> ･･･ test
+```javascript
+// 1文字目に数字は不可 , @ は不可
+var ○○○; // 変数宣言
+```
+<br>
+
 <b>use strict</b> ･･･ ルーズな動作を精査しエラーを吐く strictモード
 ```javascript
 'use strict'; // <script>タグ内の1行目に記述
 ```
+<br>
