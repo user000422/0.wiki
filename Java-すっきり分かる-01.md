@@ -100,26 +100,9 @@ public class Main{
 ```
 return はメソッドの終了も行うので return文の後に書いた処理は実行できずエラーになる<br>
 
-<h2>オーバーロード（同じ名前のメソッドを複数定義）</h2>
-仮引数の型や個数が異なれば同じ名前のメソッドを複数定義することができる<br>
+<b>オーバーロード（ 同じ名前のメソッドを複数定義 ）</b><br>
+引数の型や個数が異なれば同じ名前のメソッドを複数定義することができる<br>
 
-```java
-public Class Main{
-　public static int add(int x, int y){
-　　return x + y ;
-}
-　public static int add(int x, int y, int z){
-　　return x + y + z ;
-}
-　public static void main(String[] args){
-　　System.out.println("10+20=" + add( 10, 20 ));
-　　System.out.println("10+20+30" + add( 10, 20, 30 ));
-　}
-}
-// 実行結果
-// 10+20=30
-// 10+20+30=60
-```
 <h2>コマンドライン引数（プログラム起動時の追加情報）</h2>
 
 `java プログラム名 引数リスト(半角スペース区切り)`<br>
