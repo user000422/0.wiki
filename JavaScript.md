@@ -1,6 +1,7 @@
 ES6ブラウザ対応 ･･･ https://kangax.github.io/compat-table/es6/<br>
 
 直接HTMLに書く場合は `</body>` 直前に記述<br>
+`<head>` 内に記述する場合は、CSSの `<link>` より後ろに記述<br>
 
 オブジェクト.メソッド;<br>
 
