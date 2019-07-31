@@ -11,3 +11,10 @@ ES6ブラウザ対応 ･･･ https://kangax.github.io/compat-table/es6/<br>
 window.alert('○○○'); // 未省略
 alert('○○○'); // 省略
 ```
+<br>
+
+<b>console</b> ･･･ コンソール操作
+```javascript
+// test
+```
+<br>
