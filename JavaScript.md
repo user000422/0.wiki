@@ -10,6 +10,9 @@ ES6ブラウザ対応 … https://kangax.github.io/compat-table/es6/<br>
 // ページ遷移時 アラート表示 windowオブジェクトは省略可
 window.alert('○○○'); // 未省略
 alert('○○○'); // 省略
+
+document.getElementById('○○○') // ID属性の要素を取得
+document.getElementById('○○○').textContent = '○○○'; // 指定ID属性のテキストを書き換える
 ```
 <br>
 
