@@ -13,6 +13,7 @@ alert('○○○'); // アラート表示
 
 document.getElementById('○○○') // ID属性の要素を取得
 document.getElementById('○○○').textContent = '○○○'; // 指定ID属性のテキストを書き換える
+document.getElementById('○○○').textContent = ○○○[x]; // 指定ID属性のテキストを配列 x番目の値で書き換える
 ```
 <br>
 
@@ -20,6 +21,7 @@ document.getElementById('○○○').textContent = '○○○'; // 指定ID属�
 ```javascript
 console.log('○○○'); // 文字列表示
 console.log(○○○); // 英字、数字表示（シングルクオテーション必要なし）
+console.log(○○○[x]); // 配列 x番目の値をコンソール表示
 ```
 <br>
 
@@ -32,11 +34,17 @@ var ○○○; // 変数宣言
 var ○○○ = 10; // 変数宣言と代入同時処理
 ○○○ = 100; // 変数に代入された値を書き換える
 var ○○○ = 10 + '%'; // 数値と文字列を連結し変数に代入（ 10% ）
+```
+<br>
 
-// 配列
+<b>配列</b> … no
+```javascript
 var ○○○ = []; // 配列宣言
 var ○○○ = ['○○○', '○○○', '○○○']; // 配列宣言と同時に値を代入
 var ○○○ = ['文字列', 10]; // 文字列と数値が混合してても問題なし
+
+○○○[x]; // 配列 x番目の値を読み出す
+○○○[x] = '○○○'; // 配列 x番目の値を書き換える
 ```
 <br>
 
