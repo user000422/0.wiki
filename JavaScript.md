@@ -12,6 +12,9 @@ alert('○○○'); // アラート表示
 document.getElementById('○○○') // ID属性の要素を取得
 document.getElementById('○○○').textContent = '○○○'; // 指定ID属性のテキストを書き換える
 document.getElementById('○○○').textContent = ○○○[x]; // 指定ID属性のテキストを配列 x番目の値で書き換える
+
+// xxx = HTML出力用のテンプレート変数名 , HTML 出力
+document.getElementById('○○○').innerHTML = xxx;
 ```
 <br>
 
