@@ -7,9 +7,9 @@ ES6ブラウザ対応 … https://kangax.github.io/compat-table/es6/<br>
 
 <b>DOM操作</b> … HTMLを書き換える
 ```javascript
-// ページ遷移時 アラート表示 windowオブジェクトは省略可
-window.alert('○○○'); // 未省略
-alert('○○○'); // 省略
+// ページ遷移時に動作させるwindowオブジェクトはES6から省略可
+
+alert('○○○'); // アラート表示
 
 document.getElementById('○○○') // ID属性の要素を取得
 document.getElementById('○○○').textContent = '○○○'; // 指定ID属性のテキストを書き換える
