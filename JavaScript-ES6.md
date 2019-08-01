@@ -117,8 +117,7 @@ while(○○○ <= xxx.length){ … } // ○○○の文字数 が xxxの文字�
 <b>function</b>
 ```javascript
 function ○○○(パラメータ){
-// 処理内容
-	return 値;
+	return 処理内容と返す値;
 }
 ```
 
