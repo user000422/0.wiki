@@ -23,7 +23,9 @@ document.getElementById('○○○').innerHTML = xxx;
 // イベント
 document.getElementById('○○○').onclick = function(){ … }; // 指定ID属性が クリックされた場合
 
-// HTMLタグのデフォルト動作をキャンセルさせる（aタグ等）
+// HTMLタグの デフォルト動作 をキャンセルさせる
+// aタグ … クリックされたら href で指定されているページへ遷移
+// formタグ … action属性 で指定されているURLへ入力内容を送信しページ遷移
 document.getElementById('○○○').onclick = function(event){
 	event.preventDefault();
 	// 処理内容
@@ -39,6 +41,9 @@ document.getElementById('○○○').classList.containes('クラス名'); // 取
 document.getElementById('○○○').onclick = function(event){
 	event.currentTarget.classList.toggle('クラス名'); // 例で toggle 使用
 };
+
+// ○○○ … formタグのID属性
+document.getElementById('○○○').onsubmit = function(){ … } // 指定 form 内 submit の ID属性 が クリックされた場合
 ```
 <br>
 
