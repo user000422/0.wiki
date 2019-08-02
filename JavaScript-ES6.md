@@ -34,6 +34,11 @@ document.getElementById('○○○').classList.add('クラス名'); // 取得要
 document.getElementById('○○○').classList.remove('クラス名'); // 取得要素からクラス名を削除
 document.getElementById('○○○').classList.toggle('クラス名'); // 取得要素にクラス名があれば削除, なければ追加
 document.getElementById('○○○').classList.containes('クラス名'); // 取得要素にクラス名があればtrue, なければfalse
+
+// event.currentTarget イベント要素を取得
+document.getElementById('○○○').onclick = function(event){
+	event.currentTarget.classList.toggle('クラス名'); // 例で toggle 使用
+};
 ```
 <br>
 
