@@ -19,6 +19,8 @@ document.getElementById('○○○').textContent = ○○○[x]; // 指定ID属�
 
 // xxx = HTML出力用のテンプレート変数名 , HTML 出力
 document.getElementById('○○○').innerHTML = xxx;
+
+document.getElementById('○○○').onclick = function(){ … }; // 指定ID属性が クリックされた場合
 ```
 <br>
 
@@ -60,6 +62,8 @@ var ○○○ = now.getHours(); // 時間取得
 const ○○○ = setInterval(function(){
 	// 時間を空けて処理する内容
 }, ミリ秒); // 1秒 = 1000
+
+clearInterval(○○○); // タイマー機能（setInterval）を 止める
 ```
 
 <b>var , let , const</b> … 変数
