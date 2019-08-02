@@ -44,6 +44,7 @@ document.getElementById('○○○').onclick = function(event){
 
 // ○○○ … formタグのID属性
 document.getElementById('○○○').onsubmit = function(){ … } // 指定 form 内 submit の ID属性 が クリックされた場合
+document.getElementById('○○○').xxx.value // 指定 form 内 指定タグのname属性（xxx） の value を読み出す
 ```
 <br>
 
