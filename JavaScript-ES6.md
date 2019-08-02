@@ -20,7 +20,20 @@ document.getElementById('○○○').textContent = ○○○[x]; // 指定ID属�
 // xxx = HTML出力用のテンプレート変数名 , HTML 出力
 document.getElementById('○○○').innerHTML = xxx;
 
+// イベント
 document.getElementById('○○○').onclick = function(){ … }; // 指定ID属性が クリックされた場合
+
+// HTMLタグのデフォルト動作をキャンセルさせる（aタグ等）
+document.getElementById('○○○').onclick = function(event){
+	event.preventDefault();
+	// 処理内容
+};
+
+// classListプロパティ
+document.getElementById('○○○').classList.add('クラス名'); // 取得要素にクラス名を追加
+document.getElementById('○○○').classList.remove('クラス名'); // 取得要素からクラス名を削除
+document.getElementById('○○○').classList.toggle('クラス名'); // 取得要素にクラス名があれば削除, なければ追加
+document.getElementById('○○○').classList.containes('クラス名'); // 取得要素にクラス名があればtrue, なければfalse
 ```
 <br>
 
