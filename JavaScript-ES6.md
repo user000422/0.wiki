@@ -74,7 +74,7 @@ var ○○○ = new Date(年, 月, 日, 時, 分, 秒, ミリ秒); // 取得日�
 var ○○○ = now.getHours(); // 時間取得
 // Date メソッド
 ○○○.getFullYear(); // 年 を 取得
-○○○.getMonth(); // 月 を 取得
+○○○.getMonth(); // 月 を 取得（1月 … 0）
 ○○○.getDate(); // 日 を 取得
 ○○○.getHours(); // 時 を 取得
 ○○○.getMinutes(); // 分 を 取得
@@ -91,6 +91,17 @@ var ○○○ = now.getHours(); // 時間取得
 // substrメソッド … 文字列指定部分取り出し
 ○○○.substr(取り出す最初の文字のインデックス番号, 取り出す文字数)
 ○○○ = xxx.substr(取り出す最初の文字のインデックス番号, 取り出す文字数); // 取り出した文字列を代入
+
+// Math オブジェクト
+// Math メソッド
+Math.abs(数値); // 絶対値 を 計算
+Math.ceil(数値); // 小数点以下 を 切り上げ
+Math.floor(数値); // 小数点以下 を 切り下げ
+Math.round(数値); // 四捨五入して整数に
+Math.max(数値1, 数値2); // 最大値 を 返す
+Math.min(数値1, 数値2); // 最小値 を 返す
+Math.pow(数値x, 数値y); // x の y 乗
+Math.random(); // 0以上 1未満 の 乱数
 
 ○○○.length // 文字数取得
 
