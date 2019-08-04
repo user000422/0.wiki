@@ -61,3 +61,14 @@ Date ○○○ = new Date(); // 現在日時取得
 Instant ○○○ = Instant.now(); // 現在日時取得（ナノ秒まで）
 ```
 <br>
+
+<b>コレクションフレームワーク</b>
+```java
+// ArrayList
+import java.util.ArrayList;
+ArrayList<String> ○○○ = new ArrayList<>(); // String型のデータを扱う
+ArrayList<Integer> ○○○ = new ArrayList<>(); // int型のデータを扱う
+○○○.add(); // 要素を末尾に追加
+○○○.add(int, x); // 要素をint番目に挿入
+○○○.set(int, x); // int番目の要素を上書き 
+```
