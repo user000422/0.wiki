@@ -54,3 +54,10 @@ String xxx = ○○○.toString(); // StringBuilder変数をString型に変換�
 ○○○.replaceALL(" 正規表現 ", "x"); // 正規表現で指定した箇所を x で置換
 ```
 <br>
+
+<b>日時</b>
+```java
+Date ○○○ = new Date(); // 現在日時取得
+Instant ○○○ = Instant.now(); // 現在日時取得（ナノ秒まで）
+```
+<br>
