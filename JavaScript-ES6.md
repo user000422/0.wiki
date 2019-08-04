@@ -273,3 +273,7 @@ console.log(○○○[x]); // 配列 x番目の値をコンソール表示
 'use strict'; // <script>タグ内の1行目に記述
 ```
 <br>
+
+<b>Node.js</b> … javascript 実行環境<br>
+https://node.js.org/ja/<br>
+`財団` -> `推奨版` -> ダウンロード<br>
