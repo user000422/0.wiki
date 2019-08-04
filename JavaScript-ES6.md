@@ -3,9 +3,7 @@ ES6ブラウザ対応 … https://kangax.github.io/compat-table/es6/<br>
 直接HTMLに書く場合は `</body>` 直前に記述<br>
 `<head>` 内に記述する場合は、CSSの `<link>` より後ろに記述<br>
 
-<b>値</b><br>
-文字列は `'文字列'` シングルクォーテーションが必要<br>
-数字は `数字` シングルクォーテーションが不必要<br>
+<b>値</b> … 文字列はシングルクォーテーションが必要, 数字は不必要<br>
 
 <b>DOM操作</b> … HTMLを書き換える
 ```javascript
@@ -71,7 +69,6 @@ var ○○○ = {
 // Date オブジェクト 時間操作
 var ○○○ = new Date(); // 現在日時取得 変数に代入
 var ○○○ = new Date(年, 月, 日, 時, 分, 秒, ミリ秒); // 取得日時指定（年と月のみ指定必須）
-var ○○○ = now.getHours(); // 時間取得
 // Date メソッド
 ○○○.getFullYear(); // 年 を 取得
 ○○○.getMonth(); // 月 を 取得（1月 … 0）
@@ -134,7 +131,7 @@ const ○○○ = '値'; // const変数宣言と代入同時処理
 ```
 <br>
 
-<b>配列</b> … test
+<b>配列</b>
 ```javascript
 var ○○○ = []; // 配列宣言
 var ○○○ = ['○○○', '○○○', '○○○']; // 配列宣言と同時に値を代入
@@ -161,7 +158,7 @@ const xxx = ○○○.shift(); // 先頭の値を削除し、その値を変数�
 ```
 <br>
 
-<b>if</b> … test
+<b>if</b>
 ```javascript
 confirm('ダイアログに表示させたい文字列'); // confirm メソッド
 var ○○○ = confirm('xxx'); // 返り値用変数宣言 "OK"が押されると"true" , "キャンセル"が押されると"false"
