@@ -23,4 +23,22 @@
 ○○○.toUpperCase() // 小文字を大文字に変換する
 ○○○.trim() // 前後の空白を除去する（全角スペースは除去されない）
 ○○○.replace(a, b) // 文字列を置き換える
+
+// StringBuilder 文字列連結
+StringBuilder ○○○ = new StringBuilder(); // StringBuilderインスタンス化
+○○○.append("文字列"); // StringBuilder変数に文字列追加
+String xxx = ○○○.toString(); // StringBuilder変数をString型に変換し代入
 ```
+<br>
+
+<b>正規表現</b>
+```java
+○○○.matches(); // 文字列がパターンに従っていれば true
+○○○.matches("文字列"); // 文字列が指定文字列と完全に一致していれば true
+○○○.matches("x.xx"); // ピリオドの位置の文字はどんな1文字でも true
+○○○.matches("x*xx"); // アスタリスク直前の1文字が何度続いても true
+○○○.matches(".*"); // どんな文字列でも true
+○○○.matches("xxx.*"); // xxxで始まるどんな文字列でも true
+○○○.matches(".*xxx"); // xxxで終わるどんな文字列でも true
+```
+<br>
