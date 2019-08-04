@@ -48,5 +48,7 @@ String xxx = ○○○.toString(); // StringBuilder変数をString型に変換�
 ○○○.matches("[abc]"); // [] 内文字のどれかと一致していれば true
 ○○○.matches("[a-z]"); // a-z の範囲（アルファベット小文字）と一致していれば true
 ○○○.matches("[0-9]"); // 0-9 の範囲（半角数字）と一致していれば true
+○○○.matches("[0-9]"); // 0-9 の範囲（半角数字）と一致していれば true
+○○○.matches("^xxx$"); // ^ … 文字列の先頭, $ … 文字列の末尾（必須ではない）
 ```
 <br>
