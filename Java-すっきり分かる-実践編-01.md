@@ -45,5 +45,8 @@ String xxx = ○○○.toString(); // StringBuilder変数をString型に変換�
 ○○○.matches("x{n,m}"); // {} 直前の文字の n 回以上 m 回以下の繰り返しで true
 ○○○.matches("x?"); // ? 直前の文字の 0回 または 1回 の繰り返しで true
 ○○○.matches("x+"); // + 直前の文字の 1回以上 の繰り返しで true
+○○○.matches("[abc]"); // [] 内文字のどれかと一致していれば true
+○○○.matches("[a-z]"); // a-z の範囲（アルファベット小文字）と一致していれば true
+○○○.matches("[0-9]"); // 0-9 の範囲（半角数字）と一致していれば true
 ```
 <br>
