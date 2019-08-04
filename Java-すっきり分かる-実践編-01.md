@@ -40,5 +40,10 @@ String xxx = ○○○.toString(); // StringBuilder変数をString型に変換�
 ○○○.matches(".*"); // どんな文字列でも true
 ○○○.matches("xxx.*"); // xxxで始まるどんな文字列でも true
 ○○○.matches(".*xxx"); // xxxで終わるどんな文字列でも true
+○○○.matches("x{n}"); // {} 直前の文字の n 回の繰り返しで true
+○○○.matches("x{n,}"); // {} 直前の文字の n 回以上の繰り返しで true
+○○○.matches("x{n,m}"); // {} 直前の文字の n 回以上 m 回以下の繰り返しで true
+○○○.matches("x?"); // ? 直前の文字の 0回 または 1回 の繰り返しで true
+○○○.matches("x+"); // + 直前の文字の 1回以上 の繰り返しで true
 ```
 <br>
