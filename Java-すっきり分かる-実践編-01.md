@@ -64,7 +64,7 @@ Instant ○○○ = Instant.now(); // 現在日時取得（ナノ秒まで）
 
 <b>コレクションフレームワーク</b>
 ```java
-// ArrayList
+// ArrayList（引数, 戻り値, ローカル変数には極力 List 型を使う）
 import java.util.ArrayList;
 ArrayList<String> ○○○ = new ArrayList<>(); // String型のデータを扱う
 ArrayList<Integer> ○○○ = new ArrayList<>(); // int型のデータを扱う
