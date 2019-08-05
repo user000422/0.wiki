@@ -109,4 +109,7 @@ Map<キー, 値> ○○○ = new HashMap<キー, 値>(); // HashMap インスタ
 ○○○.clear(); // 要素を全て削除
 ○○○.remove(キー); // 指定要素を削除
 ○○○.keySet(); // 格納されているキーの一覧を返す
+
+// コレクションフレームワーク ネスト
+Map<String, List<String>> ○○○ = new HashMap<>(); // Map の中に List
 ```
