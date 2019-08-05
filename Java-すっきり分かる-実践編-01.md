@@ -70,5 +70,12 @@ ArrayList<String> ○○○ = new ArrayList<>(); // String型のデータを扱�
 ArrayList<Integer> ○○○ = new ArrayList<>(); // int型のデータを扱う
 ○○○.add(); // 要素を末尾に追加
 ○○○.add(int, x); // 要素をint番目に挿入
-○○○.set(int, x); // int番目の要素を上書き 
+○○○.set(int, x); // int番目の要素を上書き
+○○○.get(int); // int番目の要素を取り出す
+○○○.size(); // 格納されている要素数を返す
+○○○.isEmpty(); // 要素数が0であるか判定
+○○○.contains(); // 指定要素が含まれているか判定
+○○○.indexOf(); // 指定要素が何番目にあるか検索
+○○○.clear(); // 要素を全て削除
+○○○.remove(int); // int番目の要素を削除 
 ```
