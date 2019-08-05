@@ -78,4 +78,14 @@ ArrayList<Integer> ○○○ = new ArrayList<>(); // int型のデータを扱う
 ○○○.indexOf(); // 指定要素が何番目にあるか検索
 ○○○.clear(); // 要素を全て削除
 ○○○.remove(int); // int番目の要素を削除 
+
+// HashSet … 要素の重複禁止, 順序の概念はない
+import java.util.HashSet;
+Set<String> ○○○ = new HashSet<>(); // String型のデータを扱う
+○○○.add(); // 要素を追加（重複した要素を追加しようとしても無視される）
+○○○.size(); // 格納されている要素数を返す
+○○○.isEmpty(); // 要素数が0であるか判定
+○○○.contains(); // 指定要素が含まれているか判定
+○○○.clear(); // 要素を全て削除
+○○○.remove(); // 指定要素を削除
 ```
