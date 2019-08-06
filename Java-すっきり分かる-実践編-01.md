@@ -145,3 +145,19 @@ public class ○○○ implements Comparable<○○○> {
 	}
 }
 ```
+<br>
+
+<b>clone</b> … インスタンス複製<br>
+```java
+// clone()メソッド オーバーライド
+public class ○○○ implements Cloneable {
+	// 処理省略
+	public ○○○ clone() {
+		○○○ result = new ○○○();
+		result.xxx = this.xxx; // shallow copy（浅いコピー）
+		result.zzz = this.zzz.clone(); // deep copy（深いコピー）
+		return result;
+	}
+}
+```
+<br>
