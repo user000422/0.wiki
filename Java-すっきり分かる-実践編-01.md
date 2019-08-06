@@ -115,12 +115,14 @@ Map<String, List<String>> ○○○ = new HashMap<>(); // Map の中に List
 ```
 <br>
 
-<b>equals</b> … 等価判定
+<b>equals</b> … 等価判定<br>
+クラスを作ったら必ず equals をオーバーライドする<br>
+等価判定をする予定のないクラスは オーバーライド 不要
 ```java
-// クラスを作ったら必ず equals をオーバーライドする
-// 等価判定をする予定のないクラスは オーバーライド 不要
 @Override
 public boolean equals(Object obj){
-
+	if(obj == this) return true;
+	if(obj == null) return false;
+	// 他処理
 }
 ```
