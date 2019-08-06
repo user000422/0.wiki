@@ -113,3 +113,14 @@ Map<キー, 値> ○○○ = new HashMap<キー, 値>(); // HashMap インスタ
 // コレクションフレームワーク ネスト
 Map<String, List<String>> ○○○ = new HashMap<>(); // Map の中に List
 ```
+<br>
+
+<b>equals</b> … 等価判定
+```java
+// クラスを作ったら必ず equals をオーバーライドする
+// 等価判定をする予定のないクラスは オーバーライド 不要
+@Override
+public boolean equals(Object obj){
+
+}
+```
