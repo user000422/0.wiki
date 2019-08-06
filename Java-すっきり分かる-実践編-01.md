@@ -120,9 +120,28 @@ Map<String, List<String>> ○○○ = new HashMap<>(); // Map の中に List
 等価判定をする予定のないクラスは オーバーライド 不要
 ```java
 @Override
-public boolean equals(Object obj){
+public boolean equals(Object obj) {
 	if(obj == this) return true;
 	if(obj == null) return false;
 	// 他処理
+}
+```
+<br>
+
+<b>Comparableインターフェース</b> … 自然順序宣言<br>
+`ArrayList` 等で `Collections.sort(○○○);` を使った場合に起きるエラー回避
+```java
+// compareTo()メソッド を オーバーライド し自然順序方法を宣言可能に
+public class ○○○ implements Comparable<○○○> {
+	// 処理省略
+	public 型 compareTo(○○○ obj) {
+		if(this.xxx < obj.xxx) {
+			return -1;
+		}
+		if(this.xxx > obj.xxx) {
+			return 1;
+		}
+		return 0;
+	}
 }
 ```
