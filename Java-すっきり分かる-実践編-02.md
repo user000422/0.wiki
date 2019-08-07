@@ -59,5 +59,11 @@ Java 8 から Collection を実装しているクラスは stream()メソッド�
 public boolean equals(object o) {
 	return EqualsBuilder.reflectionEquals(this, o); // この1行で OK に
 }
+
+// HashCodeBuilder … ハッシュ値生成
+// hashCode の オーバーライドが簡単に記述可能に
+public int hashCode() {
+	return HashCodeBuilder.reflectionHashCode(this); // この1行で OK に
+}
 ```
 <br>
