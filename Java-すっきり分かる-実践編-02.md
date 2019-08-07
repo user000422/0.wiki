@@ -49,3 +49,15 @@ Java 8 から Collection を実装しているクラスは stream()メソッド�
 ○○○.stream().forEach( x -> a );
 ```
 <br>
+
+<b>commons</b> … Apacheソフトウェア財団 の ライブラリ<br>
+`commons-lang` … http://commons.apache.org/lang<br>
+最新バージョンのzipをダウンロード -> 解凍 -> `commons-lang3-xxx-.jar`を取り出す<br>
+```java
+// EqualsBuilder … すべてのフィールドが等価ならインスタンスも等価と見なす機能
+// equals の オーバーライドが簡単に記述可能に
+public boolean equals(object o) {
+	return EqualsBuilder.reflectionEquals(this, o); // この1行で OK に
+}
+```
+<br>
