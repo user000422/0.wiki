@@ -41,3 +41,11 @@ IntToDoubleFunction ○○○ = x -> /* 処理内容 */ ; // 波カッコ と re
 // ラムダ式はアクセス可能な全ての変数を式内で利用可（書き換えは不可）
 ```
 <br>
+
+<b>stream</b><br>
+Java 8 から Collection を実装しているクラスは stream()メソッドを持つ
+```java
+// forEach … 各要素に対して繰り返し処理
+○○○.stream().forEach( x -> a );
+```
+<br>
