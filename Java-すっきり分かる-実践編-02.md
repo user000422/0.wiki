@@ -67,3 +67,29 @@ public int hashCode() {
 }
 ```
 <br>
+
+<b>ファイル操作</b><br>
+`throws IOException` 必須
+```java
+// FileWriter … 書き込み操作
+File Writer("パスとファイル名"); // 開く（上書き）
+File Writer("パスとファイル名", 真偽値); // 開く（上書き or 追記）
+void write("文字列"); // 書く（文字列）
+void write(int); // 書く（1文字）
+void flush(); // 強制書き込み
+void close(); // 閉じる
+
+// FileWriter インスタンス化 で ファイルを開く
+// 指定パス、ファイル名が存在しない場合 新規作成される
+// 第2引数が true … 末尾にデータを追記, false もしくは 省略 … 先頭からデータを上書き
+FileWriter ○○○ = new FileWriter("c:/xxx.dat", true); // インスタンス化
+
+○○○.flush(); // 閉じる前に記述し、強制で書き込ませる（必須）
+
+// FileReader … 読み込み操作
+FileReader("パスとファイル名"); // ファイルを開く
+int read(); // 読む（1文字）
+long skip(long); // 指定文字数読み飛ばす
+close(); // 閉じる
+```
+<br>
