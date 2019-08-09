@@ -109,7 +109,7 @@ try{
 	if(○○○ != null) {
 		try{
 			○○○.close();
-		}catch(IOException e) {
+		}catch(IOException e2) {
 			// 例外の場合の処理
 		}
 	}
