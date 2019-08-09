@@ -91,5 +91,12 @@ FileReader("パスとファイル名"); // ファイルを開く
 int read(); // 読む（1文字）
 long skip(long); // 指定文字数読み飛ばす
 close(); // 閉じる
+
+FileReader ○○○ = new FileReader("c:/xxx.dat"); // インスタンス化
+int i = ○○○.read(); // 1文字読む
+while(i != -1){
+	// 処理内容
+	i = read();
+}
 ```
 <br>
