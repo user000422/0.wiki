@@ -69,7 +69,8 @@ public int hashCode() {
 <br>
 
 <b>ファイル操作</b><br>
-`throws IOException` 必須
+`throws IOException` 必須<br>
+ディレクトリ（パス）の指定方法は、絶対相対どちらでも可
 ```java
 // FileWriter … 書き込み操作
 File Writer("パスとファイル名"); // 開く（上書き）
@@ -99,20 +100,12 @@ while(i != -1){
 	i = read();
 }
 
-// ファイル操作は必ず finally で閉じる
-FileWriter ○○○ = null; // tryブロック外で必ず初期化（null代入）すること
-try{
+// ファイル操作は必ず try-catch で閉じる
+// Java7 から finally や close() や try-catchネスト が必要なくなった
+try(FileWriter ○○○ = new FileWriter();) {
 	// ファイル操作処理
 }catch(IOException e) {
 	// 例外の場合の処理
-}finally {
-	if(○○○ != null) {
-		try{
-			○○○.close();
-		}catch(IOException e2) {
-			// 例外の場合の処理
-		}
-	}
 }
 ```
 <br>
