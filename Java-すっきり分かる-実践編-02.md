@@ -98,5 +98,21 @@ while(i != -1){
 	// 処理内容
 	i = read();
 }
+
+// ファイル操作は必ず finally で閉じる
+FileWriter ○○○ = null; // tryブロック外で必ず初期化（null代入）すること
+try{
+	// ファイル操作処理
+}catch(IOException e) {
+	// 例外の場合の処理
+}finally {
+	if(○○○ != null) {
+		try{
+			○○○.close();
+		}catch(IOException e) {
+			// 例外の場合の処理
+		}
+	}
+}
 ```
 <br>
