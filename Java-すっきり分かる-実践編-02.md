@@ -115,6 +115,7 @@ try(FileWriter ○○○ = new FileWriter();) {
 FileOutputStream ○○○ = new FileOutputStream("パスとファイル名"); // ファイル出力ストリーム
 
 // Filter … ストリーム中の変換処理
+// Filter は 複数連結して複数の変換処理も可
 CipherOutputStream // 暗号化
 OutputStreamWriter // 文字をバイトに変換
 
@@ -122,5 +123,19 @@ OutputStreamWriter // 文字をバイトに変換
 CipherOutputStream xxx = new CipherOutputStream(ストリーム変数, algo); // 暗号化ストリームを生成し接続
 xxx.write(値); // 暗号化しファイルに流す
 
-// Filter は 複数連結して複数の変換処理も可
+// バッファリングフィルタ … データを溜め込みまとまった量になったところで出力
+// ファイル操作では★必須★
+BufferedReader // 文字情報
+BufferedWriter // 文字情報
+BufferedInputStream // バイト情報
+BufferedOutputStream // バイト情報
+
+readLine(); // 改行までの1行文のデータを String型 で返す
+
+// 構文
+BufferedReader xxx = new BufferedReader(ストリーム変数);
+String line = null;
+while((line = xxx.readLine()) != null) {
+	// 処理内容
+}
 ```
