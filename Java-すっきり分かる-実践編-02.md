@@ -141,17 +141,18 @@ while((line = xxx.readLine()) != null) {
 ```
 <br>
 
-<b>ファイル操作（削除等）</b>
+<b>Java.nio.file</b> … ファイル操作（高度）（Java7 から可）
 ```java
-File ○○○ = new File("パスとファイル名"); // ファイル or フォルダ 指定
+Path ○○○ = Paths.get("パスとファイル名"); // ファイル or フォルダ 指定
 
 // メソッド
-public boolean delete(); // 削除
-public boolean renameTo(); // 名前変更
-public boolean exists(); // 存在確認
-public boolean isFile(); // ファイルであるか確認
-public boolean isDirectory(); // フォルダであるか確認
-public long length(); // ファイルサイズ取得
-public File[] listFiles(); // フォルダ内のファイル一覧を取得
+public static long copy( from, to ); // コピー
+public static long move( from, to ); // 移動（または改名）
+public static void delete( path ); // 削除
+public static void byte[] readAllBytes( path ); // 全て読み込む
+public static List<String> readAllLines( path ); // 全行読み込む
+public static boolean exists( path ); // 存在確認
+public static boolean isDirectory( path ); // フォルダであるか確認
+public static long size( path ); // ファイルサイズ取得
 ```
 <br>
