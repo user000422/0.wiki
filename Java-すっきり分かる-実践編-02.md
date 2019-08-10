@@ -109,3 +109,18 @@ try(FileWriter ○○○ = new FileWriter();) {
 }
 ```
 <br>
+
+<b>ストリーム</b>
+```java
+FileOutputStream ○○○ = new FileOutputStream("パスとファイル名"); // ファイル出力ストリーム
+
+// Filter … ストリーム中の変換処理
+CipherOutputStream // 暗号化
+OutputStreamWriter // 文字をバイトに変換
+
+// 構文
+CipherOutputStream xxx = new CipherOutputStream(ストリーム変数, algo); // 暗号化ストリームを生成し接続
+xxx.write(値); // 暗号化しファイルに流す
+
+// Filter は 複数連結して複数の変換処理も可
+```
