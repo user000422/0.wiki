@@ -14,13 +14,13 @@ public class アクションクラス名 extends ActionSupport implements Sessio
 
 <b>if</b>
 ```java
-if(session.containsKey("login_user_id")){ ･･･ } // session に 指定キー が存在してたら
+if(session.containsKey("キー")) // session に 指定キー が存在してたら
 
-if(name.length() < 6){ ･･･ } // 文字数 が 6 より小さい場合
+if(○○○.length() < 6) // 文字数 が 6 より小さい場合
 
-if(name.equals("")){ ･･･ } // 何も入っていない場合
+if(○○○.equals("")) // 何も入っていない場合
 
-if(name.equals(dto.getName())){ ･･･ } // name と dto に格納されている name が 同じ場合 
+if(○○○.equals(dto.getName())){ ･･･ } // ○○○ と dto に格納されている name が 同じ場合 
 
 // どちらが正しいか調査する必要あり
 // session の hungry の 値 を int型 に 変換しその値 が 1 より大きい場合
@@ -39,10 +39,10 @@ int intHungry = Integer.parseInt(session.get("hungry").toString());
 session.put("hungry", intHungry +1);
 
 // session(map) の 値を int へ 変換 (internous式)
-int logined = Integer.parseInt(String.valueOf(session.get("logined")));
+int ○○○ = Integer.parseInt(String.valueOf(session.get("キー")));
 
 // session内 Object型の値を String型へ変換
-String 変数名 = session.get("キー").toString();
+String ○○○ = session.get("キー").toString();
 
 // session内 Object型の値を String型へ変換
 String.valueOf(session.get("○○○"))
