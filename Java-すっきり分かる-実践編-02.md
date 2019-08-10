@@ -139,3 +139,19 @@ while((line = xxx.readLine()) != null) {
 	// 処理内容
 }
 ```
+<br>
+
+<b>ファイル操作（削除等）</b>
+```java
+File ○○○ = new File("パスとファイル名"); // ファイル or フォルダ 指定
+
+// メソッド
+public boolean delete(); // 削除
+public boolean renameTo(); // 名前変更
+public boolean exists(); // 存在確認
+public boolean isFile(); // ファイルであるか確認
+public boolean isDirectory(); // フォルダであるか確認
+public long length(); // ファイルサイズ取得
+public File[] listFiles(); // フォルダ内のファイル一覧を取得
+```
+<br>
