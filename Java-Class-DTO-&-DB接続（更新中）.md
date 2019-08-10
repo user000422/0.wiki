@@ -18,17 +18,12 @@ public class ○○○DTO {
 
 <h2>DB接続クラス</h2>
 
-MySQL JDBCドライバー
-<br>
-<h2>ダウンロード</h2>
-「https://dev.mysql.com/downloads/connector/j/5.1.html」<br>
-下部の Connector/J 5.1.xx の箇所<br>
-「Platform Independent」を選択<br>
-Zip Archive版をダウンロード<br>
-遷移先のページ下部の「No thanks, just start my download」をクリック<br>
+`MySQL JDBCドライバー` ダウンロード<br>
+https://dev.mysql.com/downloads/connector/j/5.1.html<br>
+下部 ` Connector/J 5.1.xx ` -> ` Platform Independent ` -> ` Zip Archive `<br>
+遷移先のページ下部の「 No thanks, just start my download 」をクリック<br>
 
-util パッケージの内部に作成<br>
-
+util パッケージの内部に作成
 ```java
 // フィールド宣言
 private static String driverName = "com.mysql.jdbc.Driver" ;
