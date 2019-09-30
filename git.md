@@ -1,14 +1,5 @@
-**コミット** … 履歴
-
-ユーザーネーム設定 `git config --global user.name "○○○○"` <br>
-メールアドレス設定 `git config --global user.email "○○○○@○○○○"`
-
-**設定確認** <br>
-リスト表示 `git config --global --list` <br>
-ユーザーネーム表示 `git config user.name`
-
-**GUI を使う** <br>
-起動 `git gui`
+**GUI を使う** 起動 `git gui`
+<br>
 
 **ディレクトリ操作** <br>
 ディレクトリ移動 `cd ディレクトリ名` <br>
@@ -16,14 +7,34 @@
 
 リポジトリにファイルを追加 `git add ファイル名` <br>
 
-コミット `git commit -m "コメント"` <br>
+**設定**
+```shell
+git config --global user.name "○○○○"        #ユーザーネーム設定
+git config --global user.email "○○○○@○○○○"  #メールアドレス設定 
+git config --global --list                  #リスト表示
+git config user.name                        #ユーザーネーム表示
+```
+<br>
 
-ログ確認 `git log` <br>
+**コミット**
+```shell
+git commit -m "メッセージ"                   #コミットメッセージ
+git commit -m "メッセージA" -m "メッセージB"  #コミットメッセージ2つ
+git commit --amend -m "メッセージ"           #コミットコメントを修正（直前の）
+```
+<br>
+
+**ログ**
+```shell
+git log  #ログ確認
+```
+<br>
 
 **リポジトリの作成**
-```sql
-cd ディレクトリ名 --作成場所のディレクトリ名
-mkdir ディレクトリ名 --作成するディレクトリ名
-cd ディレクトリ名 --今作成したディレクトリ名
-git init -- .git サブディレクトリ作成
+```shell
+cd ディレクトリ名     #作成場所のディレクトリ名
+mkdir ディレクトリ名  #作成するディレクトリ名
+cd ディレクトリ名     #今作成したディレクトリ名
+git init             # .git サブディレクトリ作成
 ```
+<br>
