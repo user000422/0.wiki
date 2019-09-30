@@ -1,6 +1,21 @@
-**ユーザーネーム と メールアドレス を設定する** <br>
-`git config --global user.name "○○○○"` <br>
-`git config --global user.email "○○○○@○○○○"`
+ユーザーネーム設定 `git config --global user.name "○○○○"` <br>
+メールアドレス設定 `git config --global user.email "○○○○@○○○○"`
 
 **設定確認** <br>
-`git config --global --list`
+リスト表示 `git config --global --list` <br>
+ユーザーネーム表示 `git config user.name`
+
+**GUI を使う** <br>
+起動 `git gui`
+
+**ディレクトリ操作** <br>
+ディレクトリ移動 `cd ディレクトリ名` <br>
+ディレクトリ作成 `mkdir プロジェクト名`
+
+**リポジトリの作成**
+```sql
+cd ディレクトリ名 --作成場所のディレクトリ名
+mkdir ディレクトリ名 --作成するディレクトリ名
+cd ディレクトリ名 --今作成したディレクトリ名
+git init -- .git サブディレクトリ作成
+```
