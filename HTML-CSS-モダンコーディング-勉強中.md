@@ -10,3 +10,16 @@ IDをHTMLやJs用にしておくと管理が楽<br>
 
 <b>CSSをリセット推奨する理由</b><br>
 UAスタイルシートはブラウザ毎で異なり、期待している表示にならないことがあるため<br>
+
+```css
+/* te */
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+
+/* te */
+a:link, a:visited, a:hover, a:active {
+	color: #d03c56;
+	text-decoration: none;
+}
+```
