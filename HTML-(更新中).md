@@ -61,6 +61,9 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 <!--- 最も重要な文書コンテンツ(ページ内で1つのみ使用可) --->
 <main> ○○○ </main>
 
+<!--- ナビゲーション(他のページへのリンクや、内部ページへのリンク) --->
+<nav> ○○○ </nav>
+
 <!--- 指定先へ遷移（ form のあるページとは相性悪い ） --->
 <button onclick="location.href='./○○.html'"> ○○○ </button>
 
