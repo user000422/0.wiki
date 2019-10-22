@@ -36,8 +36,8 @@ button { border :none; }
 ```
 <br>
 
-<b>em ( Emphasis )</b> … 親要素基準<br>
-<b>rem ( Root Emphasis )</b> … ルート要素(html要素)基準<br>
+<b>em ( Em )</b> … 親要素基準<br>
+<b>rem ( Root Em )</b> … ルート要素(html要素)基準<br>
 
 <b>メディアクエリ</b>
 ```css
