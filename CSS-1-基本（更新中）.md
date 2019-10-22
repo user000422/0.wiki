@@ -72,7 +72,7 @@ li:nth-child(even){ … } /* 偶数 */
 ```
 <br>
 
-<b>説明</b>
+<b>プロパティ</b>
 ```css
 height: 100vh; /* 縦幅100% */
 letter-spacing: 0.1em ; /* 文字幅（ em ･･･ 相対比率（ おすすめ 0.05 - 0.1 ））*/
@@ -93,6 +93,7 @@ background: linear-gradient(225deg, #fff, #eee);
 cursor: pointer; /*--- 手 ---*/
 cursor: default; /*--- 矢印 ---*/
 ```
+<br>
 
 <b>opacity と RGBa の使い分け</b><br>
 <b>opacity</b> … color , background 両方に影響<br>
@@ -134,6 +135,19 @@ filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 	top: 0.1em;
 }
 ```
+<br>
+
+<b>clearfix … float解除用テクニック</b>
+```css
+/* 専用の clearfix というセレクタを作る */
+/* float解除したい親要素HTMLタグにクラスを追加してあげる */
+.clearfix::after {
+	content: '';
+	display: block;
+	clear: both;
+}
+```
+<br>
 
 <h2>div 要素の範囲全体に a 要素のリンク範囲を設定</h2>
 
