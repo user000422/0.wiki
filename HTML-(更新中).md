@@ -71,6 +71,7 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 <!--- 最も重要な文書コンテンツ(ページ内で1つのみ使用可) --->
 <main> ○○○ </main>
 ```
+<br>
 
 <b>Google icon</b><br>
 https://material.io/tools/icons/?style=baseline
