@@ -3,13 +3,13 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge" />
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ここにタイトル</title>
-<link rel="stylesheet" href="○○○/○○○.css">
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-<script src="○○○/○○○.js"></script>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>ここにタイトル</title>
+	<link rel="stylesheet" href="○○○/○○○.css">
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+	<script src="○○○/○○○.js"></script>
 </head>
 ```
 <br>
@@ -56,20 +56,16 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 ```
 <br>
 
-<b>button</b>
-```html
-<!--- 指定先へ遷移（ form のあるページとは相性悪い ） --->
-<button onclick="location.href='./○○.html'"> ○○ </button>
-
-<!--- 直前のページへ戻る（ form のあるページとは相性悪い ） --->
-<input type="button" onclick="history.back()" value=""> ○○ </button>
-```
-<br>
-
-<b>main</b>
+<b>要素</b>
 ```html
 <!--- 最も重要な文書コンテンツ(ページ内で1つのみ使用可) --->
 <main> ○○○ </main>
+
+<!--- 指定先へ遷移（ form のあるページとは相性悪い ） --->
+<button onclick="location.href='./○○.html'"> ○○○ </button>
+
+<!--- 直前のページへ戻る（ form のあるページとは相性悪い ） --->
+<input type="button" onclick="history.back()" value="">
 ```
 <br>
 
