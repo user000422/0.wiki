@@ -158,31 +158,3 @@ filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 }
 ```
 <br>
-
-<h2>検索フォーム（修正の余地あり）</h2>
-
-左右のpaddingは合わせる<br>
-```html
-<!--- html --->
-<div class=" box ">
-	<ul>
-		<li class="left"><s:textfield name="" /></li>
-		<li class="right"><s:submit value="" onclick="" /></li>
-	</ul>
-</div>
-```
-```css
-/* css */
-.box{ display: flex; }
-ul{
-	display: flex;
-	align-items: center;
-}
-li.left{ width: 80%; }
-li.right{ width: 20%; }
-input[type="submit"]{
-	text-indent: -9999px;
-	background:url('../img/○○○.png') no-repeat center;
-	background-size: auto 100%;
-}
-```
