@@ -120,6 +120,8 @@ display: grid;
 ```
 <br>
 
+<b>line-height を height と同じ値にすることでテキストがその要素内で縦中央揃いされる</b>
+
 <b>shadow</b><br>
 <b>px px px px</b>　水平方向の距離, 垂直方向の距離, ぼかし距離, 広がり距離<br>
 <b>rgba( 0, 0, 0, 0.5 )</b>　色, 透明度<br>
