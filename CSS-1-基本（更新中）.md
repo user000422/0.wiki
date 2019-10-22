@@ -27,6 +27,7 @@ input:focus{outline:0;}
 html, body, ul
 { margin: 0; padding: 0; }
 html { font-size: 62.5%; }
+/* body を rem にするとブラウザでバグが起きるので em に */
 body { font-size: 1.6em; line-height: 1; font-family: 'Noto Sans JP', 'Roboto', sans-serif; }
 a { vertical-align: baseline; background: transparent; text-decoration: none; color: inherit; }
 ul { list-style: none; }
@@ -34,6 +35,9 @@ table { border-collapse: collapse; border-spacing: 0; }
 button { border :none; }
 ```
 <br>
+
+<b>em … 親要素基準</b><br>
+<b>rem … ルート要素基準</b><br>
 
 <b>メディアクエリ</b>
 ```css
