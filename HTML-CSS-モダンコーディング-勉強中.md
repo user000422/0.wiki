@@ -15,6 +15,12 @@ UAスタイルシートはブラウザ毎で異なり、期待している表示
 
 <b>リスト要素を横並びにするには display: inline-block; (flexと要考察)</b><br>
 
+<b>a要素の親要素がdivを囲める要素なら、a要素はdivを囲めるようになる(HTML5からの仕様)</b><br>
+
+<b></b><br>
+
+<b></b><br>
+
 ```css
 /* te */
 *, *::before, *::after {
