@@ -64,6 +64,10 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 <!--- ナビゲーション(他のページへのリンクや、内部ページへのリンク) --->
 <nav> ○○○ </nav>
 
+<!--- 文書コンテンツの区間を表す(子要素にh1～h6タグを使うのが推奨されている) --->
+<!--- div の代わりのような使い方をしてはいけない --->
+<section> ○○○ </section>
+
 <!--- 指定先へ遷移（ form のあるページとは相性悪い ） --->
 <button onclick="location.href='./○○.html'"> ○○○ </button>
 
