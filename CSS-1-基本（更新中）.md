@@ -78,10 +78,12 @@ li:nth-child(even){ … } /* 偶数 */
 
 <b>プロパティ</b>
 ```css
+.property {
+
 height: 100vh; /* 縦幅100% */
 letter-spacing: 0.1em ; /* 文字幅（ em ･･･ 相対比率（ おすすめ 0.05 - 0.1 ））*/
 transition: 0.2s ; /* 表示時間操作（ 0.2 秒後表示 ）*/
-position:fixed; top:0; left:0; /*  */
+position: fixed; top: 0; left: 0; /*  */
 text-indent: -9999px; /* input, submit 等の value文字を消去する */
 background: rgba(255,0,0,0); /* 背景色透明 */
 caret-color: #fff; /* 入力欄の縦棒（キャレット）の色設定 */
@@ -98,6 +100,8 @@ background: linear-gradient(225deg, #fff, #eee);
 /*--- ポインター ---*/
 cursor: pointer; /*--- 手 ---*/
 cursor: default; /*--- 矢印 ---*/
+
+}
 ```
 <br>
 
