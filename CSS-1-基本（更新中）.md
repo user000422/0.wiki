@@ -31,7 +31,7 @@ a { vertical-align: baseline; background: transparent; text-decoration: none; co
 img { border: none; }
 ul { list-style: none; }
 table { border-collapse: collapse; border-spacing: 0; }
-button { border :none; }
+button { border: none; }
 ```
 <br>
 
