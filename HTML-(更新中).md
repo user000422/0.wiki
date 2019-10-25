@@ -68,6 +68,9 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 <!--- div の代わりのような使い方をしてはいけない --->
 <section> ○○○ </section>
 
+<!--- 日時を意味する要素 datetime 属性を使うことで機械に正確な時間を伝えることもできる --->
+<time datetime="2019-01-01"> ○○○ </time>
+
 <!--- 指定先へ遷移（ form のあるページとは相性悪い ） --->
 <button onclick="location.href='./○○.html'"> ○○○ </button>
 
