@@ -86,6 +86,8 @@ text-indent: -9999px; /* input, submit 等の value文字を消去する */
 background: rgba(255,0,0,0); /* 背景色透明 */
 caret-color: #fff; /* 入力欄の縦棒（キャレット）の色設定 */
 
+line-height: 1.5; /* 行の高さを設定 , 値が数値のみの場合その数値をfont-sizeに掛けた高さになる */
+
 /* 背景画像指定 背景色 横 縦 繰り返し無し */
 background: url('../img/○○○.png') #FFF center center no-repeat;
 
