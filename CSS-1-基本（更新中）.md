@@ -19,17 +19,16 @@ input:focus{outline:0;}
 /* font:inherit; デフォルトのフォント成形を解除 */
 /* a に color: inherit; で colorを解除 */
 /* a に display: block; やはり欲しい */
-/* form は デフォルトで margin & padding 指定されているか調査必要 */
+/* body を rem にするとChromeブラウザでバグが起きるので em に */
 
 /* 完成予定 */
 @charset "UTF-8";
 @import url('https://fonts.googleapis.com/css?family=Noto+Sans+JP|Roboto:400,700&display=swap');
-html, body, ul
-{ margin: 0; padding: 0; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
 html { font-size: 62.5%; }
-/* body を rem にするとChromeブラウザでバグが起きるので em に */
 body { font-size: 1.6em; line-height: 1; font-family: 'Noto Sans JP', 'Roboto', sans-serif; }
 a { vertical-align: baseline; background: transparent; text-decoration: none; color: inherit; }
+img { border: none; }
 ul { list-style: none; }
 table { border-collapse: collapse; border-spacing: 0; }
 button { border :none; }
@@ -161,26 +160,3 @@ filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 ```
 <br>
 
-<h2>div 要素の範囲全体に a 要素のリンク範囲を設定</h2>
-
-```html
-<!--- html --->
-<div class="○○○">
-　<a href=""></a>
-</div>
-```
-
-```css
-/*--- css ---*/
-.○○○ {
-	position: relative;
-	width: 100%; /*--- 変更可 ---*/
-}
-.○○○ a {
-	display: block;
-	position: absolute;
-	top: 0; left: 0;
-	width: 100%; height: 100%;
-}
-```
-<br>
