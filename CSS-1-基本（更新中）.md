@@ -122,6 +122,19 @@ cursor: default; /*--- 矢印 ---*/
 ```
 <br>
 
+<b>transform</b>
+```css
+.transform {
+	/* 半角スペース区切りで複数繋げることも可 */
+	transform: scale(20, 10); /* 拡大・縮小（カンマで区切る場合 最初が横・最後が縦） */
+	transform: skewX(10deg); /* 傾斜（skewX … 左右傾斜 , skewY … 上下傾斜） */
+	transform: translate(20px, 10px); /* 移動（カンマで区切る場合 最初が右移動・最後が下移動） */
+	transform: translateX(10px); /* 移動（X … 横方向指定 , Y … 縦方向指定） */
+	transform: rotate(45deg); /* 角度指定回転（n度回転） */
+}
+```
+<br>
+
 <b>flex & grid</b>
 ```css
 .flex .grid {
