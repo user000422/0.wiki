@@ -29,7 +29,7 @@ html { font-size: 62.5%; }
 body { font-size: 1.6em; line-height: 1; font-family: 'Noto Sans JP', 'Roboto', sans-serif; }
 a { vertical-align: baseline; background: transparent; text-decoration: none; color: inherit; }
 img { border: none; }
-ul { list-style: none; }
+ol , ul { list-style: none; }
 table { border-collapse: collapse; border-spacing: 0; }
 button { border: none; }
 ```
@@ -37,6 +37,9 @@ button { border: none; }
 
 <b>em ( Em )</b> … 親要素基準<br>
 <b>rem ( Root Em )</b> … ルート要素(html要素)基準<br>
+
+<b>ol</b>… 順序に意味がある<br>
+<b>ul</b>… 順序に意味がない<br>
 
 <b>メディアクエリ</b>
 ```css
