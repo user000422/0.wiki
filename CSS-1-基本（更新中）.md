@@ -66,7 +66,8 @@ input:focus { … } /* focus */
 .test1, .test2, .test3{ … } /* 複数指定 */
 .test1.test2{ … } /* 半角で複数指定している class を 指定 */
 
-/* 番数指定 */
+/* 番数指定 (要復習) */
+/* nth-of-type … 同じ階層の要素ごと , nth-child … 同じ階層のすべて */
 li:nth-child(3){ … } /* 3番目 */
 li:last-child{ … } /* 最後 */
 li:nth-child(n+4){ … } /* 4番目以降全てに適応 */
