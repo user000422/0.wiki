@@ -111,18 +111,16 @@ cursor: default; /*--- 矢印 ---*/
 画像の透明度を変更するのに適しているのは 「 opacity 」<br>
 <br>
 
-<b>flexbox</b>
+<b>flex & grid</b>
 ```css
-display: flex;
-justify-content: center; /* 左右中央寄せ */
-align-items: center; /* 上下中央寄せ */
-flex-direction: column; /* 縦並び */
-```
-<br>
+.flex .grid {
+	display: flex;
+	justify-content: center; /* 左右中央寄せ */
+	align-items: center; /* 上下中央寄せ */
+	flex-direction: column; /* 縦並び */
 
-<b>grid</b>
-```css
-display: grid;
+	display: grid;
+}
 ```
 <br>
 
