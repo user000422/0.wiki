@@ -111,6 +111,14 @@ cursor: default; /*--- 矢印 ---*/
 画像の透明度を変更するのに適しているのは 「 opacity 」<br>
 <br>
 
+<b>transition</b>
+```css
+.transition {
+	transition: opacity 0.2s; /* 透明度変化のみ時間操作 */
+}
+```
+<br>
+
 <b>flex & grid</b>
 ```css
 .flex .grid {
