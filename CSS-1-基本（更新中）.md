@@ -168,4 +168,14 @@ filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 ```
 <br>
 
+<b>領域からはみ出したテキストを「…」にし省略(3種セットで運用)</b>
+```css
+.text-overflow {
+	white-space: nowrap; /*  */
+	over-flow: hidden; /* 親要素範囲をはみ出したテキストを非表示に */
+	text-overflow: ellipsis; /* 領域外で非表示になる手前で「…」に変換 */
+}
+```
+<br>
+
 
