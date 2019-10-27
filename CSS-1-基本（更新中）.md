@@ -1,17 +1,5 @@
-<b>雛形</b>
+<b>リセット</b>
 ```css
-@charset "UTF-8";
-@import url('https://fonts.googleapis.com/css?family=Noto+Sans+JP|Roboto:400,700&display=swap');
-html,body,div,span,section,h1,h2,h3,h4,p,a,span,button,ul,li,nav,figure,header,footer
-{margin:0; padding:0; border:0; font:inherit; vertical-align:baseline; font-size:100%; outline:0;}
-body{line-height:1; font-family:'Noto Sans JP', 'Roboto', sans-serif;}
-a{text-decoration:none;}
-ul{list-style:none;}
-table{border-collapse:collapse; border-spacing:0;}
-header,footer,menu,nav,section{display:block;}
-input{margin:0; padding:0; box-sizing:border-box;}
-input:focus{outline:0;}
-
 /* 記述省略 input:focus -> :focus */
 /* img に 全てのリセットかける 最低限 border:0; は必須 */
 /* table,thead,tbody,tr,th,td
@@ -40,6 +28,17 @@ button { border: none; }
 
 <b>ol</b>… 順序に意味がある<br>
 <b>ul</b>… 順序に意味がない<br>
+
+<b>ベンダープレフィックス http://caniuse.com (黄色いマーク)</b>
+```css
+.benderprefix {
+	-webkit-color: #fff; /* Google Chrome , Safari */
+	-ms-color: #fff; /* Internet Explorer */
+	-moz-color: #fff; /* Firefox */
+	-o-color: #fff; /* Opera */
+}
+```
+<br>
 
 <b>メディアクエリ</b>
 ```css
