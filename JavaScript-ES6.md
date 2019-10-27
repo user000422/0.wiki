@@ -276,3 +276,20 @@ console.log(○○○[x]); // 配列 x番目の値をコンソール表示
 <b>Node.js</b> … javascript 実行環境<br>
 https://node.js.org/ja/ -> `財団` -> `推奨版` -> ダウンロード<br>
 コマンドプロンプトでインストール確認 -> ` node -v ` -> バージョンが表示されたらOK<br>
+
+<b>Masonry</b> … レンガのように敷き詰めるライブラリ<br>
+https://masonry.desandro.com/ -> `CDN`
+```html
+<!-- body終わり直前に配置 -->
+<script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.js"></script>
+
+<!-- ここで書き換え -->
+<script>
+	new Masonry('body', {
+		itemSelector: '.item',  /* ボックス要素のセレクタ名 */
+		columnWidth: 180, /* グリッド横幅 */
+		gutter: 4 /* 左右のボックスとの間隔 */
+	});
+</script>
+</body>
+```
