@@ -9,14 +9,24 @@
 	<title>ここにタイトル</title>
 	<link rel="stylesheet" href="○○○/○○○.css">
 	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-	<script src="○○○/○○○.js"></script>
 </head>
+```
+<br>
+
+<b>HTML上でディレクトリ指定をする場合は必ず最後に " / " をつけること</b><br>
+
+<b>JavaScriptファイルは `</body>` 直前に指定すること</b><br>
+```html
+<body>
+ <!-- 省略 -->
+<script src="○○○.js"></script>
+</body>
 ```
 <br>
 
 <b>クエリストリング</b>
 ```html
-<!--- css更新の際に強制的にキャッシュを更新させるため( ? の後ろ自由 ) --->
+<!-- css更新の際に強制的にキャッシュを更新させるため( ? の後ろ自由 ) -->
 <link rel="stylesheet" href=" パス及びファイル名.css?ver=1.00 ">
 ```
 <br>
@@ -31,7 +41,7 @@
 <b>リダイレクト（他ページへ転送、移動）</b>
 `<head>`内に記述します
 ```html
-<!--- 3 秒後に index.jsp へ遷移 --->
+<!-- 3 秒後に index.jsp へ遷移 -->
 <meta http-equiv="refresh" content="3;URL=index.jsp">
 ```
 <br>
@@ -40,7 +50,7 @@
 `<head>`内に記述します<br>
 必ずフルパスで記述します<br>
 ```html
-<!--- 正規化URL --->
+<!-- 正規化URL -->
 <link rel="canonical" href=" https://www.○○○.○○/ " />
 ```
 <br>
@@ -50,7 +60,7 @@
 icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 `favicon.ico` , `apple-touch-icon.png`この2種類の画像を使います<br>
 ```html
-<!--- 正規化URL --->
+<!-- 正規化URL -->
 <link rel="icon" href="./favicon.ico" type="image/x-icon">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180">　
 ```
@@ -58,23 +68,23 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 
 <b>要素</b>
 ```html
-<!--- 最も重要な文書コンテンツ(ページ内で1つのみ使用可) --->
+<!-- 最も重要な文書コンテンツ(ページ内で1つのみ使用可) -->
 <main> ○○○ </main>
 
-<!--- ナビゲーション(他のページへのリンクや、内部ページへのリンク) --->
+<!-- ナビゲーション(他のページへのリンクや、内部ページへのリンク) -->
 <nav> ○○○ </nav>
 
-<!--- 文書コンテンツの区間を表す(子要素にh1～h6タグを使うのが推奨されている) --->
-<!--- div の代わりのような使い方をしてはいけない --->
+<!-- 文書コンテンツの区間を表す(子要素にh1～h6タグを使うのが推奨されている) -->
+<!-- div の代わりのような使い方をしてはいけない -->
 <section> ○○○ </section>
 
-<!--- 日時を意味する要素 datetime 属性を使うことで機械に正確な時間を伝えることもできる --->
+<!-- 日時を意味する要素 datetime 属性を使うことで機械に正確な時間を伝えることもできる -->
 <time datetime="2019-01-01"> ○○○ </time>
 
-<!--- 指定先へ遷移（ form のあるページとは相性悪い ） --->
+<!-- 指定先へ遷移（ form のあるページとは相性悪い ） -->
 <button onclick="location.href='./○○.html'"> ○○○ </button>
 
-<!--- 直前のページへ戻る（ form のあるページとは相性悪い ） --->
+<!-- 直前のページへ戻る（ form のあるページとは相性悪い ） -->
 <input type="button" onclick="history.back()" value="">
 ```
 <br>
