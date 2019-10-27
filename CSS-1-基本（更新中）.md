@@ -29,6 +29,15 @@ button { border: none; }
 <b>ol</b>… 順序に意味がある<br>
 <b>ul</b>… 順序に意味がない<br>
 
+<b>font-family</b>
+```css
+.body {
+	/* HTML5/CSS3 モダンコーディング SHOEISHA式 */
+	font-family: "Hiragino Kaku Gothic ProN",  Meiryo,  sans-serif;
+}
+```
+<br>
+
 <b>ベンダープレフィックス http://caniuse.com (黄色いマーク)</b>
 ```css
 .benderprefix {
