@@ -5,6 +5,8 @@ ES6ブラウザ対応 … https://kangax.github.io/compat-table/es6/<br>
 
 <b>値</b> … 文字列はシングルクォーテーションが必要, 数字は不必要<br>
 
+<b>DOM操作では、id属性を指定推奨</b> … classより速い<br>
+
 <b>DOM操作</b> … HTMLを書き換える
 ```javascript
 // ページ遷移時に動作させるwindowオブジェクトはES6から省略可
