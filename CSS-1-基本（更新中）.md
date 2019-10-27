@@ -94,7 +94,7 @@ li:nth-child(even){ … } /* 偶数 */
 <b>before after</b> … HTML上は存在しない擬似要素
 ```css
 /* beforeは要素内の最初 , afterは要素内の最後 に位置する */
-.a::before, .a::after {
+.test::before, .test::after {
 	content: ''; /* 空の擬似要素を配置したい場合でもこれが必須 */
 	content: url(/xxx/aaa/zzz.jpg); /* 擬似要素内に画像を配置 */
 }
