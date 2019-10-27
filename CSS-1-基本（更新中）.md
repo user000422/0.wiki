@@ -121,6 +121,7 @@ cursor: default; /*--- 矢印 ---*/
 ```css
 .transition {
 	transition: opacity 0.2s; /* 透明度変化のみ時間操作 */
+	transition: color 0.15s; /* 文字色変化のみ時間操作 */
 }
 ```
 <br>
