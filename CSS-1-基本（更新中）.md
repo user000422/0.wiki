@@ -142,6 +142,7 @@ cursor: default; /*--- 矢印 ---*/
 	transition: opacity 0.2s; /* 透明度変化のみ時間操作 */
 	transition: color 0.15s; /* 文字色変化のみ時間操作 */
 	transition: transform 0.3s; /* transformプロパティの時間操作 */
+	transition: width 0.3s ease-in-out; /* xxx */
 }
 ```
 <br>
