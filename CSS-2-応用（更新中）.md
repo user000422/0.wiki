@@ -4,6 +4,7 @@
 .wrapper /* 親要素 */ {
 	display: table;
 	table-layout: fixed; /* 子要素幅均等 */
+	width: 100%;
 }
 .box /* 子要素 */ {
 	display: table-cell;
