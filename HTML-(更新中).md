@@ -84,6 +84,10 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 <!-- 検索用テキストエリア -->
 <input type="search" name="">
 
+<!-- 日付選択（ブラウザ対策に難有り） -->
+<!-- value … 入力欄の既定値 書式（ yyyy-mm-dd ） -->
+<input type="date" value="2020-01-01">
+
 <!-- 指定先へ遷移（ form のあるページとは相性悪い ） -->
 <button onclick="location.href='./○○.html'"> ○○○ </button>
 
