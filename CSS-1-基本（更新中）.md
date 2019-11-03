@@ -1,7 +1,6 @@
 <b>CSSリセット</b><br>
 <b>CSSリセットを推奨する理由</b> … UAスタイルシートはブラウザ毎で異なり、期待している表示にならないことがあるため<br>
 ```css
-/* 記述省略 input:focus -> :focus */
 /* img に 全てのリセットかける 最低限 border:0; は必須 */
 /* table,thead,tbody,tr,th,td
 {margin:0; padding:0; border:0; font:inherit; vertical-align:baseline; font-size:100%; outline:0; box-sizing:border-box; } */
@@ -14,6 +13,7 @@
 @charset "UTF-8";
 @import url('https://fonts.googleapis.com/css?family=Noto+Sans+JP|Roboto:400,700&display=swap');
 * { margin: 0; padding: 0; box-sizing: border-box; }
+*:focus { outline: none; } /* アスタリスク解除でもいけるか試したい */
 html { font-size: 62.5%; }
 body { font-size: 1.6em; line-height: 1; font-family: 'Noto Sans JP', 'Roboto', sans-serif; }
 a { vertical-align: baseline; background: transparent; text-decoration: none; color: inherit; }
