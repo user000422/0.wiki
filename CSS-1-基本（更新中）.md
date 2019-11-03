@@ -23,8 +23,12 @@ button { border: none; }
 ```
 <br>
 
+要素名にスタイルを指定しない（ h1等にスタイルを指定する場合はクラスを付けて指定する ）<br>
+
 <b>em ( Em )</b> … 親要素基準<br>
 <b>rem ( Root Em )</b> … ルート要素(html要素)基準<br>
+
+line-height を height と同じ値にすることでテキストがその要素内で縦中央揃いされる<br>
 
 <b>ol</b>… 順序に意味がある<br>
 <b>ul</b>… 順序に意味がない<br>
@@ -74,8 +78,8 @@ input:focus { … } /* focus */
 <b>指定</b>
 ```css
 /* 複数に付与 */
-.test1, .test2, .test3{ … } /* 複数指定 */
-.test1.test2{ … } /* 半角で複数指定している class を 指定 */
+.test1, .test2, .test3 { … } /* 複数指定 */
+.test1.test2 { … } /* 半角で複数指定している class を 指定 */
 
 .A li { … } /* 子孫の指定要素すべて */
 .A > li { … } /* 直下の子要素のみ */
@@ -83,11 +87,11 @@ input:focus { … } /* focus */
 
 /* 番数指定 (要復習) */
 /* nth-of-type … 同じ階層の要素ごと , nth-child … 同じ階層のすべて */
-li:nth-child(3){ … } /* 3番目 */
-li:last-child{ … } /* 最後 */
-li:nth-child(n+4){ … } /* 4番目以降全てに適応 */
-li:nth-child(odd){ … } /* 奇数 */
-li:nth-child(even){ … } /* 偶数 */
+li:nth-child(3) { … } /* 3番目 */
+li:last-child { … } /* 最後 */
+li:nth-child(n+4) { … } /* 4番目以降全てに適応 */
+li:nth-child(odd) { … } /* 奇数 */
+li:nth-child(even) { … } /* 偶数 */
 ```
 <br>
 
@@ -174,8 +178,6 @@ li:nth-child(even){ … } /* 偶数 */
 }
 ```
 <br>
-
-<b>line-height を height と同じ値にすることでテキストがその要素内で縦中央揃いされる</b>
 
 <b>shadow</b><br>
 <b>px px px px</b>　水平方向の距離, 垂直方向の距離, ぼかし距離, 広がり距離<br>
