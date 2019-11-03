@@ -13,7 +13,7 @@
 @charset "UTF-8";
 @import url('https://fonts.googleapis.com/css?family=Noto+Sans+JP|Roboto:400,700&display=swap');
 * { margin: 0; padding: 0; box-sizing: border-box; }
-*:focus { outline: none; } /* アスタリスク解除でもいけるか試したい */
+*:focus { outline: none; } /* アスタリスク消してもいけるか試したい（:focus{}） */
 html { font-size: 62.5%; }
 body { font-size: 1.6em; line-height: 1; font-family: 'Noto Sans JP', 'Roboto', sans-serif; }
 a { vertical-align: baseline; background: transparent; text-decoration: none; color: inherit; }
