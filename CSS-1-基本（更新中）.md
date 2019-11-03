@@ -120,6 +120,8 @@ li:nth-child(even) { … } /* 偶数 */
 
 	line-height: 1.5; /* 行の高さを設定 , 値が数値のみの場合その数値をfont-sizeに掛けた高さになる */
 
+	backgroung-color: transparent; /* 背景透明 */
+
 	/* 背景画像指定 背景色 横 縦 繰り返し無し */
 	background: url('../img/○○○.png') #FFF center center no-repeat;
 
