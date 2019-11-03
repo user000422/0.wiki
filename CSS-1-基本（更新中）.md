@@ -62,15 +62,16 @@ line-height を height と同じ値にすることでテキストがその要素
 ```
 <br>
 
-<b>id名, class名 使わずに指定する名前</b>
+<b>HTML属性を指定</b><br>
+適用されなければ「" "」入れて試す input[type="○○○"]
 ```css
 input { … } /* input全般 */
-input[type="text"] { … } /* text入力欄 */
-input[type="password"] { … } /* password入力欄 */
-input[type="checkbox"] { … } /* checkbox */
-input[type="submit"] { … } /* submitボタン */
-button[type="button"] { … } /* buttonボタン */
-input[type="○○○"][value="○○○"] { … } /* value指定 */
+input[type=text] { … } /* text入力欄 */
+input[type=password] { … } /* password入力欄 */
+input[type=checkbox] { … } /* checkbox */
+input[type=submit] { … } /* submitボタン */
+button[type=button] { … } /* buttonボタン */
+input[type=○○○][value="○○○"] { … } /* value指定 */
 ::placeholder { … } /* placeholder */
 input:focus { … } /* focus */
 ```
