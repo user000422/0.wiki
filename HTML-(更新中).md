@@ -31,10 +31,13 @@
 ```
 <br>
 
-<b>placeholder</b>
+<b>placeholder</b><br>
+IE10以上でしか対応していないので、対策が必須（スクリプト埋め込む）
 ```html
 <!-- HTML -->
 <input type="text" placeholder="表示したいテキスト">
+
+<!-- /body 直前に ブラウザ対策 --><script src="lib/placeholders.min.js"></script>
 ```
 <br>
 
