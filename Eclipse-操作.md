@@ -16,7 +16,10 @@
 
 <br>
 
-<b>CSS ファイル作成及び階層パス</b><br>
+**HTML新規作成** ※WebContentディレクトリ以下に作成すること<br>
+`プロジェクト右クリック` -> `新規` -> `HTMLファイル` <br>
+
+**CSS ファイル作成及び階層パス**<br>
 WebContent 直下に作成<br>
 jsp に記述するパス `href="./css/style.css"`<br>
 <br>
