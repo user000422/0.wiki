@@ -10,3 +10,14 @@ Javaパッケージ「servlet」※何でもいいはず<br>
 -> `次へ` -> `次へ`<br>
 -> 継承された抽象メソッド と doGet のみチェック -> `完了`<br>
 doGetメソッドの中身（デフォルトの）は削除推奨<br>
+
+**サーブレットクラス doGetメソッド** … リクエストによって実行する処理を記述<br>
+HTMLを出力する記述は常に必須<br>
+```java
+// Java
+protected void doGet(HttpServletRequest request, HttpServletResponse response)
+throws ServletException, IOException {
+	// （HttpServletResponse の setContentTypeメソッド） HTML出力記述
+	response.setContentType("text/html; charset=UTF-8");
+}
+```
