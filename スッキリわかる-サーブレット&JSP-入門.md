@@ -27,3 +27,6 @@ throws ServletException, IOException {
 	out.println("</html>");
 }
 ```
+<br>
+
+**サーブレットクラスの実行方法**<br>
