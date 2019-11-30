@@ -17,7 +17,13 @@ HTMLを出力する記述は常に必須<br>
 // Java
 protected void doGet(HttpServletRequest request, HttpServletResponse response)
 throws ServletException, IOException {
-	// （HttpServletResponse の setContentTypeメソッド） HTML出力記述
+
+	// Content-Typeヘッダ設定 レスポンスのヘッダを指定
 	response.setContentType("text/html; charset=UTF-8");
+	// HTML出力
+	PrintWriter out = response.getWriter();
+	out.println("<html>");
+	out.println("…");
+	out.println("</html>");
 }
 ```
