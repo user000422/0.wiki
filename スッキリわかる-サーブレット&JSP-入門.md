@@ -41,3 +41,7 @@ throws ServletException, IOException {
 
 **サーブレット実行方法 2**<br>
 Eclipseで実行したいサーブレットクラスを右クリック -> `実行` -> `サーバで実行`<br>
+
+※勉強中にエラー遭遇（ブラウザ表示で文字化け）<br>
+原因：ソースコードの文字指定辺りでタイプミス<br>
+正`charset=UTF-8` , 誤`charsef=UTF-8`<br>
