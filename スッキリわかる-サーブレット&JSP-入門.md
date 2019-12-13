@@ -30,6 +30,7 @@ throws ServletException, IOException {
 
 **サーブレットクラスの実行方法**<br>
 サーブレットクラスのURL形式 … `http://サーバ名/アプリケーション名/URLパターン`<br>
+例）` http://localhost:8080/example/SampleServlet `<br>
 **Webアノテーション** で **URLパターン** を設定<br>
 ```java
 // Eclipseでサーブレットクラスを作成した場合、URLパターンは自動設定される
