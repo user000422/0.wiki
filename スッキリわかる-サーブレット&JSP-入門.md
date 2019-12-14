@@ -47,3 +47,5 @@ Eclipseで実行したいサーブレットクラスを右クリック -> `実�
 正`charset=UTF-8` , 誤`charsef=UTF-8`<br>
 
 **JSP（JavaServer Pages）**… リクエストされるとサーブレットクラスに変換され楽にHTML出力が可能<br>
+**JSPファイルの作成**<br>
+動的Webプロジェクトを右クリック -> `新規` -> `JSPファイル`<br>
