@@ -27,12 +27,16 @@
 **pageディレクティブ** … JSPファイルに関するさまざまな設定<br>
 属性は半角スペースで区切ることで複数設定可<br>
 `contentType` や `import` がよく使われる属性<br>
+EclipseでJSPファイル作成時に自動で書かれる<br>
 ```jsp
 <%@ page 属性名 = "値" %>
-<%@ page contentType = "text/html; charset=UTF-8" %> <%-- レスポンスのContent-Typeヘッダ --%>
-<%@ page import = "java.lang.*" %> <%-- インポートするクラス、インターフェース --%>
+<%@ page contentType="text/html; charset=UTF-8" %> <%-- レスポンスのContent-Typeヘッダ --%>
+<%@ page import="java.util.ArrayList" %> <%-- インポートするクラス、インターフェース --%>
 ```
 <br>
+
+**JSPコメントと、HTMLコメントについて** … 基本JSPコメント推奨 `<%-- x --%>`<br>
+HTMLコメント `<!-- x -->` は、ブラウザから閲覧可能なのでセキュリティに気をつけること<br>
 
 
 `<s:form> </s:form>` ･･･ <b>フォーム宣言</b>（action ･･･ 送信先のアクションクラスを指定）</b><br>
