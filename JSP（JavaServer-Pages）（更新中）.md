@@ -1,10 +1,3 @@
-<b>雛形（ 最上部 2行 ）</b>
-```jsp
-<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
-<%@ taglib prefix="s" uri="/struts-tags"%>
-```
-<br>
-
 **テンプレート** … HTMLで書かれた部分 、**スクリプト** … Javaで書かれた部分<br>
 
 **スクリプトレット** … Javaのコードを埋め込む（記述箇所は自由）<br>
@@ -37,6 +30,10 @@ EclipseでJSPファイル作成時に自動で書かれる<br>
 
 **JSPコメントと、HTMLコメントについて** … 基本JSPコメント推奨 `<%-- x --%>`<br>
 HTMLコメント `<!-- x -->` は、ブラウザから閲覧可能なのでセキュリティに気をつけること<br>
+
+**JSPファイルの実行方法**<br>
+**URL** `http://サーバ名/アプリケーション（Webプロジェクト）名/WebContentからのパス` <br>
+例） `http://localhost:8080/example/index.jsp`<br>
 
 
 `<s:form> </s:form>` ･･･ <b>フォーム宣言</b>（action ･･･ 送信先のアクションクラスを指定）</b><br>
