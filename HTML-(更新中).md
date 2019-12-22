@@ -16,10 +16,12 @@
 <b>考察中 HTML上でディレクトリ指定をする場合は必ず最後に " / " をつけること</b><br>
 
 <b>JavaScriptファイルは `</body>` 直前に指定すること</b><br>
+<b>HTML内に直接JavaScriptを記述する場合はtype属性を省略可能</b><br>
 ```html
 <body>
+<script> xxx </script> <!-- type属性省略可 -->
  <!-- 省略 -->
-<script src="○○○.js"></script>
+<script src="○○○.js"></script> <!-- Jsファイル読み込み body直前に指定 -->
 </body>
 ```
 <br>
