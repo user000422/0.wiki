@@ -101,6 +101,8 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 ```
 <br>
 
+aタグは `disabled` 属性を使えない<br>
+
 <b>Google icon</b><br>
 https://material.io/tools/icons/?style=baseline
 ```html
