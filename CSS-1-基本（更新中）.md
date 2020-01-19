@@ -24,6 +24,8 @@ button { border: none; }
 ```
 <br>
 
+**インデントはスペース2つ（タブは禁止）**<br>
+
 要素名にスタイルを指定しない（ h1等にスタイルを指定する場合はクラスを付けて指定する ）<br>
 
 0 の後の単位は省略すること（ 誤0px 正0 ）<br>
@@ -31,8 +33,6 @@ button { border: none; }
 可能な限り**ショートハンドプロパティ**を使用すること<br>
 
 ID名とクラス名はハイフンで区切ること（ #h1-red ）<br>
-
-<br>
 
 <b>em ( Em )</b> … 親要素基準<br>
 <b>rem ( Root Em )</b> … ルート要素(html要素)基準<br>
@@ -54,10 +54,10 @@ line-height を height と同じ値にすることでテキストがその要素
 <b>ベンダープレフィックス http://caniuse.com (黄色いマーク)</b>
 ```css
 .benderprefix {
-	-webkit-color: #fff; /* Google Chrome , Safari */
-	-ms-color: #fff; /* Internet Explorer */
-	-moz-color: #fff; /* Firefox */
-	-o-color: #fff; /* Opera */
+  -webkit-color: #fff; /* Google Chrome , Safari */
+  -ms-color: #fff; /* Internet Explorer */
+  -moz-color: #fff; /* Firefox */
+  -o-color: #fff; /* Opera */
 }
 ```
 <br>
@@ -109,8 +109,8 @@ li:nth-child(even) { … } /* 偶数 */
 ```css
 /* beforeは要素内の最初 , afterは要素内の最後 に位置する */
 .test::before, .test::after {
-	content: ''; /* 空の擬似要素を配置したい場合でもこれが必須 */
-	content: url(/xxx/aaa/zzz.jpg); /* 擬似要素内に画像を配置 */
+  content: ''; /* 空の擬似要素を配置したい場合でもこれが必須 */
+  content: url(/xxx/aaa/zzz.jpg); /* 擬似要素内に画像を配置 */
 }
 ```
 <br>
@@ -119,28 +119,28 @@ li:nth-child(even) { … } /* 偶数 */
 ```css
 .property {
 
-	height: 100vh; /* 縦幅100% */
-	letter-spacing: 0.1em ; /* 文字幅（ em ･･･ 相対比率（ おすすめ 0.05 - 0.1 ））*/
-	position: fixed; top: 0; left: 0; /*  */
-	text-indent: -9999px; /* input, submit 等の value文字を消去する */
-	background-color: transparent; /* 背景透明 */
-	background: rgba(255,0,0,0); /* 背景色透明 */
-	caret-color: #fff; /* 入力欄の縦棒（キャレット）の色設定 */
+  height: 100vh; /* 縦幅100% */
+  letter-spacing: 0.1em ; /* 文字幅（ em ･･･ 相対比率（ おすすめ 0.05 - 0.1 ））*/
+  position: fixed; top: 0; left: 0; /*  */
+  text-indent: -9999px; /* input, submit 等の value文字を消去する */
+  background-color: transparent; /* 背景透明 */
+  background: rgba(255,0,0,0); /* 背景色透明 */
+  caret-color: #fff; /* 入力欄の縦棒（キャレット）の色設定 */
 
-	line-height: 1.5; /* 行の高さを設定 , 値が数値のみの場合その数値をfont-sizeに掛けた高さになる */
+  line-height: 1.5; /* 行の高さを設定 , 値が数値のみの場合その数値をfont-sizeに掛けた高さになる */
 
-	/* 背景画像指定 背景色 横 縦 繰り返し無し */
-	background: url('../img/○○○.png') #FFF center center no-repeat;
+  /* 背景画像指定 背景色 横 縦 繰り返し無し */
+  background: url('../img/○○○.png') #FFF center center no-repeat;
 
-	background-size: cover; /* 比率を保ったまま、画像で要素を覆う（画像指定前提） */
+  background-size: cover; /* 比率を保ったまま、画像で要素を覆う（画像指定前提） */
 
-	/*--- グラデーション（ 方向, 色A, 色B ） ---*/
-	/*--- 0deg（ 下から上 ）, 90deg（ 左から右 ）, 180deg（ 上から下 ）---*/
-	background: linear-gradient(225deg, #fff, #eee);
+  /*--- グラデーション（ 方向, 色A, 色B ） ---*/
+  /*--- 0deg（ 下から上 ）, 90deg（ 左から右 ）, 180deg（ 上から下 ）---*/
+  background: linear-gradient(225deg, #fff, #eee);
 
-	/*--- ポインター ---*/
-	cursor: pointer; /*--- 手 ---*/
-	cursor: default; /*--- 矢印 ---*/
+  /*--- ポインター ---*/
+  cursor: pointer; /*--- 手 ---*/
+  cursor: default; /*--- 矢印 ---*/
 
 }
 ```
@@ -155,11 +155,11 @@ li:nth-child(even) { … } /* 偶数 */
 <b>transition</b>
 ```css
 .transition {
-	transition: 0.2s; /* 時間操作 */
-	transition: opacity 0.2s; /* 透明度変化のみ時間操作 */
-	transition: color 0.15s; /* 文字色変化のみ時間操作 */
-	transition: transform 0.3s; /* transformプロパティの時間操作 */
-	transition: width 0.3s ease-in-out; /* xxx */
+  transition: 0.2s; /* 時間操作 */
+  transition: opacity 0.2s; /* 透明度変化のみ時間操作 */
+  transition: color 0.15s; /* 文字色変化のみ時間操作 */
+  transition: transform 0.3s; /* transformプロパティの時間操作 */
+  transition: width 0.3s ease-in-out; /* xxx */
 }
 ```
 <br>
@@ -167,12 +167,12 @@ li:nth-child(even) { … } /* 偶数 */
 <b>transform</b>
 ```css
 .transform {
-	/* 半角スペース区切りで複数繋げることも可 */
-	transform: scale(20, 10); /* 拡大・縮小（カンマで区切る場合 最初が横・最後が縦） */
-	transform: skewX(10deg); /* 傾斜（skewX … 左右傾斜 , skewY … 上下傾斜） */
-	transform: translate(20px, 10px); /* 移動（カンマで区切る場合 最初が右移動・最後が下移動） */
-	transform: translateX(10px); /* 移動（X … 横方向指定 , Y … 縦方向指定） */
-	transform: rotate(45deg); /* 角度指定回転（n度回転） */
+  /* 半角スペース区切りで複数繋げることも可 */
+  transform: scale(20, 10); /* 拡大・縮小（カンマで区切る場合 最初が横・最後が縦） */
+  transform: skewX(10deg); /* 傾斜（skewX … 左右傾斜 , skewY … 上下傾斜） */
+  transform: translate(20px, 10px); /* 移動（カンマで区切る場合 最初が右移動・最後が下移動） */
+  transform: translateX(10px); /* 移動（X … 横方向指定 , Y … 縦方向指定） */
+  transform: rotate(45deg); /* 角度指定回転（n度回転） */
 }
 ```
 <br>
@@ -180,12 +180,12 @@ li:nth-child(even) { … } /* 偶数 */
 <b>flex & grid</b>
 ```css
 .flex .grid {
-	display: flex;
-	justify-content: center; /* 左右中央寄せ */
-	align-items: center; /* 上下中央寄せ */
-	flex-direction: column; /* 縦並び */
+  display: flex;
+  justify-content: center; /* 左右中央寄せ */
+  align-items: center; /* 上下中央寄せ */
+  flex-direction: column; /* 縦並び */
 
-	display: grid;
+  display: grid;
 }
 ```
 <br>
@@ -205,8 +205,8 @@ filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 <b>placeholder の縦中央揃え</b><br>
 ```css
 ○○○::placeholder{
-	position: relative;
-	top: 0.1em;
+  position: relative;
+  top: 0.1em;
 }
 ```
 <br>
@@ -216,9 +216,9 @@ filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 /* 専用の clearfix というセレクタを作る */
 /* float解除したい親要素HTMLタグにクラスを追加してあげる */
 .clearfix::after {
-	content: '';
-	display: block;
-	clear: both;
+  content: '';
+  display: block;
+  clear: both;
 }
 ```
 <br>
@@ -226,8 +226,8 @@ filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 <b>はみ出した要素をスクロールにする</b>
 ```css
 .scroll {
-	max-height: ○○○px; /* height か max-height で高さを固定 */
-	overflow-y: auto; /* 高さをはみ出した領域をスクロールに */
+  max-height: ○○○px; /* height か max-height で高さを固定 */
+  overflow-y: auto; /* 高さをはみ出した領域をスクロールに */
 }
 ```
 <br>
@@ -235,9 +235,9 @@ filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 <b>領域からはみ出したテキストを「…」にし省略(3種セットで運用)</b>
 ```css
 .text-overflow {
-	white-space: nowrap; /*  */
-	over-flow: hidden; /* 親要素範囲をはみ出したテキストを非表示に */
-	text-overflow: ellipsis; /* 領域外で非表示になる手前で「…」に変換 */
+  white-space: nowrap; /*  */
+  over-flow: hidden; /* 親要素範囲をはみ出したテキストを非表示に */
+  text-overflow: ellipsis; /* 領域外で非表示になる手前で「…」に変換 */
 }
 ```
 <br>
