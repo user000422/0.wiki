@@ -1,3 +1,16 @@
+**非活性要素にCSSを指定（検証はまだしていない）**
+```html
+<!-- html -->
+<input type="text" disabled>
+```
+```css
+/* css */
+input[type="text"]:disabled {
+	background-color: #ccc;
+}
+```
+<br>
+
 <b>横並び（ display:table 式 ）</b>
 ```css
 /* css */
