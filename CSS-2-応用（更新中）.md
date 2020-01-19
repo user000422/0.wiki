@@ -5,7 +5,7 @@
 ```
 ```css
 /* css */
-input[type="text"]:disabled {
+input[type="text"]:disabled { /* 擬似クラス :disabled */
 	background-color: #ccc;
 }
 ```
