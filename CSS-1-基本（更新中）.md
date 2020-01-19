@@ -45,8 +45,8 @@ line-height を height と同じ値にすることでテキストがその要素
 <b>font-family</b>
 ```css
 .body {
-	/* HTML5/CSS3 モダンコーディング SHOEISHA式 */
-	font-family: "Hiragino Kaku Gothic ProN",  Meiryo,  sans-serif;
+  /* HTML5/CSS3 モダンコーディング SHOEISHA式 */
+  font-family: "Hiragino Kaku Gothic ProN",  Meiryo,  sans-serif;
 }
 ```
 <br>
