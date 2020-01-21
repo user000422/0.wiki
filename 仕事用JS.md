@@ -4,11 +4,11 @@ idだと一意のものしかもってこれない<br>
     <input type="checkbox" id="allcheck" onclick="allcheck();">
     <label for="allcheck">一括選択</label>
     <br>
-    <input type="checkbox" id="inner_check" name="inner_check">
+    <input type="checkbox" name="inner_check">
     <label for="inner_check">ポーション</label>
-    <input type="checkbox" id="inner_check" name="inner_check">
+    <input type="checkbox" name="inner_check">
     <label for="inner_check">ハイポーション</label>
-    <input type="checkbox" id="inner_check" name="inner_check">
+    <input type="checkbox" name="inner_check">
     <label for="inner_check">エリクサー</label>
 ```
 <br>
