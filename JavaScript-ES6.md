@@ -45,6 +45,9 @@ document.getElementById('○○○').onclick = function(event){
 // ○○○ … formタグのID属性
 document.getElementById('○○○').onsubmit = function(){ … } // 指定 form 内 submit の ID属性 が クリックされた場合
 document.getElementById('○○○').xxx.value // 指定 form 内 指定タグのname属性（xxx） の value を読み出す
+
+// 2020_01 属性を正規表現で取得（古いかもしれないので要考察）
+document.querySelectorAll('[id^=○○○]'); // id名が○○○と完全一致
 ```
 <br>
 
