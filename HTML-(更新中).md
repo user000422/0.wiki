@@ -104,6 +104,11 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 <br>
 
 aタグは `disabled` 属性を使えない<br>
+`tabindex`属性を使い、値に負の整数を指定することで`TABキー`でフォーカスが当たるのを防ぐ<br>
+```html
+<a href="xxx" tabindex="-1"> xxx </a>
+```
+<br>
 
 <b>Google icon</b><br>
 https://material.io/tools/icons/?style=baseline
