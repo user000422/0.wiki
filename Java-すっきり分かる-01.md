@@ -1,16 +1,4 @@
 <b>クラス名の頭文字は必ず大文字</b><br>
-```java
-型 変数名 = 値 ; // 変数宣言 ※定数名は全て大文字が主流
-final 型 定数名 = 値 ; // 定数宣言 ※定数名は全て大文字が主流
-System.out.println(指定) // 画面に文字を出力
-// System.out.println( "記号を表示(￥")" ) ; // エスケープシーケンス（記号の前に「￥」マークで引用符記号等を表示する）
-int 変数名 = Math.max ( 値1 , 値2 ) ; // 大きい方の値を代入
-int 変数名 = Integer.parseInt ( 文字列 ) ; // 文字列を数字に変換
-int 変数名 = new java.util.Random() .nextInt(上限値) ; // 乱数を発生させる（ 0 から 上限値までの間の数値で ）
-String 変数名 = new java.util.Scanner ( System.in ) .nextLine () ;  // 1 行の文字列の入力を受け付ける
-int 変数名 = new java.util.Scanner ( System.in ) .nextInt () ; // 1 つの整数の入力を受け付ける
-```
-<br>
 
 <b>IF</b>
 ```java
