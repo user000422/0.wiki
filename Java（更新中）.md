@@ -18,7 +18,8 @@ String s = Integer.toString(n); // 変数nに代入されているint型の数�
 ```
 <br>
 
-IF<br>
+**IF**<br>
+※ブロックの内容が1行の場合は波括弧を省略できるが、ミス防止のため推奨されない<br>
 ```java
 if(check == true){ … } // 変数の中身が true の場合
 ```
