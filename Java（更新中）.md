@@ -22,7 +22,8 @@ String s = Integer.toString(n); // 変数nに代入されているint型の数�
 ブロック内で宣言された変数はブロックの外では利用できない（スコープ）<br>
 ※ブロックの内容が1行の場合は波括弧を省略できるが、ミス防止のため推奨されない<br>
 ```java
-if(check == true){ … } // 変数の中身が true の場合
+if(check == true) { … } // 変数の中身が true と等しい場合
+if(check != false) { … } // 変数の中身が false と異なる場合
 ```
 <br>
 
