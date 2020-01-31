@@ -16,3 +16,11 @@ String a = "1990"; // 文字列型として 1990 の文字列を変数aに代入
 int n = Integer.parseInt(a); // 変数aに代入されている文字列型の文字列をint型に変換
 String s = Integer.toString(n); // 変数nに代入されているint型の数字を文字列型に変換
 ```
+<br>
+
+IF<br>
+```java
+if(check == true){ … } // 変数の中身が true の場合
+```
+<br>
+
