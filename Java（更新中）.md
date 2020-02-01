@@ -40,8 +40,9 @@ if(b.equalsIgnoreCase("aA")) { … } // equalsIgnoreCaseメソッド 大文字�
 
 **for**<br>
 ```java
-// 基本形
-for(int i = 0; i < 5; i++) { … }
+for(int i = 0; i < 5; i++) { … } // ループ変数を1ずつ増やす
+for(int i = 5; i > 0; i--) { … } // ループ変数を1ずつ減少させる
+for(int i = 0; i < 5; i+=2) { … } // ループ変数を2ずつ増やす
 ```
 <br>
 
