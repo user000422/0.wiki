@@ -7,6 +7,7 @@
 ```
 ```javascript
 // Javascript
+// 改良の余地有 for of に
 function allcheck(){
   let allcheckflag = document.getElementById('allchk').checked;
   let xxx = document.getElementsByName('chk');
