@@ -55,6 +55,9 @@ int[] score = {10, 15, 20}; // 配列変数宣言と配列要素初期値代入�
 
 score[0] = 10; // 配列の要素に値を代入
 int len = score.length; // lengthメソッド 配列の要素数を算出
+
+// 拡張for文
+for(int value: score){ … } // xxx
 ```
 <br>
 
