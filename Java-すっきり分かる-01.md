@@ -1,15 +1,5 @@
 <b>クラス名の頭文字は必ず大文字</b><br>
 
-<b>配列を for ループで回す</b>　`for ( int i = 0 ; i < 配列変数名.length ; i++ ) {`<br>
-<b>★拡張 for 文</b>　`for ( 型 変数名 : 配列変数名 ) {`<br>
-```java
-int[] score = { 5 , 10 , 15 } ;
-for ( int value : score ) {
-　System.out.println ( value ) ;
-}
-```
-<br>
-
 <b>メソッドについて</b><br>
 位置や数に関係なくメソッドは必ず `main` から実行される<br>
 
