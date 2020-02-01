@@ -25,6 +25,7 @@ String s = Integer.toString(n); // 変数nに代入されているint型の数�
 if(a == true) { … } // 変数の中身が true と等しい場合
 if(a != false) { … } // 変数の中身が false と異なる場合
 if(a == '教') { … } // 変数の中身の1文字が「教」と等しい場合
+if(!(age == 18)) { … } // （否定演算子） 変数の値が 18 と異なる場合
 
 // 条件式 論理演算子
 if(age > 18 && gender == 1) { … } // && 両方の条件が true なら true
