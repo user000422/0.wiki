@@ -28,6 +28,7 @@ if(a == '教') { … } // 変数の中身の文字が「教」と等しい場合
 
 // String型変数の値（文字列）を比較する場合
 if(a.equals("健康")) { … } // equalsメソッド 変数の値（文字列）が「健康」と等しい場合
+if(!(a.equals("健康"))) { … } // equalsメソッド 変数の値（文字列）が「健康」と異なる場合
 if(b.equalsIgnoreCase("aA")) { … } // equalsIgnoreCaseメソッド 大文字、小文字を区別せずに比較
 ```
 <br>
