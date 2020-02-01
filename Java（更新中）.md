@@ -17,7 +17,7 @@ String s = Integer.toString(n); // 変数nに代入されているint型の数�
 ```
 <br>
 
-**IF**<br>
+**if**<br>
 ブロック内で宣言された変数はブロックの外では利用できない（スコープ）<br>
 ※ブロックの内容が1行の場合は波括弧を省略できるが、ミス防止のため推奨されない<br>
 ```java
@@ -37,4 +37,12 @@ if(!(a.equals("健康"))) { … } // equalsメソッド 変数の値（文字列
 if(b.equalsIgnoreCase("aA")) { … } // equalsIgnoreCaseメソッド 大文字、小文字を区別せずに比較
 ```
 <br>
+
+**for**<br>
+```java
+// 基本形
+for(int i = 0; i < 5; i++) { … }
+```
+<br>
+
 
