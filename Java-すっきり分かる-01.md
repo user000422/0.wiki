@@ -1,20 +1,5 @@
 <b>クラス名の頭文字は必ず大文字</b><br>
 
-<b>FOR</b><br>
-`for ( int 変数名 = 0 ; 変数名 < 10 ; 変数名 ++ ) { … }`<br>
-`for ( 初期化処理 = 繰り返し条件 ; 繰り返し時処理 ) { … }`<br>
-` break ` … 繰り返し自体中断<br>
-` continue ` … 今回の周だけ中断し次の周へ
-```java
-for ( int i = 1 ; i < 10 ; i++ ) {
-　if ( i == 3 ) {
-　break ;
-　} 
-　System.out.println ( i ) ;
-} 　　　　　　　　　　　　　　　
-```
-<br>
-
 <b>配列</b><br>
 配列の要素は 0 から始まる
 ```java
