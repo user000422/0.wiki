@@ -72,8 +72,8 @@ return文内では `return = xxx;` の後に処理を記述するとエラー<br
 public static void sample(String sample) { … } // メソッド定義
 sample("テスト"); // メソッド呼び出し
 
-// return文 int型の値を呼び出し元に返す
-public static int add(int x, int y) {
+// return文 値を呼び出し元に返す
+public static int add(int x, int y) { // int型の値を呼び出し元に返す
   int ans = x + y;
   return ans; // 呼び出し元に値を返す
 }
