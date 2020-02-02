@@ -68,6 +68,7 @@ for(int value: score){ … } // 配列要素数分ループし要素をすべて
 
 **メソッド**<br>
 return文内では `return = xxx;` の後に処理を記述するとエラー<br>
+オーバーロード … 同じメソッド名でも、引数の型や数が異なれば複数定義可能<br>
 ```java
 public static void sample(String sample) { … } // メソッド定義
 sample("テスト"); // メソッド呼び出し
