@@ -1,23 +1,3 @@
-引数の値を複数渡す場合はカンマで区切る` メソッド名 ( 値A, 値B, 値C ) ; `
-
-<h2>戻り値（呼び出されたメソッドから呼び出し元へ返すデータ）</h2>
-
-値の戻し方 `return 戻り値 ;` <br>
-メソッドを呼び出し、戻り値を受け取る `型 変数名 = メソッド名 (引数リスト) ;`
-
-```java
-public class Main{
-　public static int add(int x, int y){
-　　int ans = x + y ;
-　　return ans ;
-　}
-　public static void main(String[] args){
-　　int ans = add(100, 10) ;
-　　System.out.println("100 + 10 = " + ans) ;
-　}
-}
-```
-return はメソッドの終了も行うので return文の後に書いた処理は実行できずエラーになる<br>
 
 <b>オーバーロード（ 同じ名前のメソッドを複数定義 ）</b><br>
 引数の型や個数が異なれば同じ名前のメソッドを複数定義することができる<br>
