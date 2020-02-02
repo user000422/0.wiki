@@ -47,20 +47,17 @@ IE10以上でしか対応していないので、対策が必須（スクリプ�
 ```
 <br>
 
-<b>リダイレクト（他ページへ転送、移動）</b>
-`<head>`内に記述します
+**リダイレクト（他ページへ転送、移動）**<br>
+`<head>` 内に記述
 ```html
-<!-- 3 秒後に index.jsp へ遷移 -->
-<meta http-equiv="refresh" content="3;URL=index.jsp">
+<meta http-equiv="refresh" content="3;URL=index.jsp"> <!-- 3 秒後に index.jsp へ遷移 -->
 ```
 <br>
 
 <b>URL正規化（SEO対策）</b><br>
-`<head>`内に記述します<br>
-必ずフルパスで記述します<br>
+`<head>`内に必ずフルパスで記述<br>
 ```html
-<!-- 正規化URL -->
-<link rel="canonical" href=" https://www.○○○.○○/ " />
+<link rel="canonical" href=" https://www.○○○.○○/ " /> <!-- 正規化URL -->
 ```
 <br>
 
@@ -75,7 +72,7 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 ```
 <br>
 
-<b>要素</b>
+**要素**
 ```html
 <!-- 最も重要な文書コンテンツ(ページ内で1つのみ使用可) -->
 <main> ○○○ </main>
