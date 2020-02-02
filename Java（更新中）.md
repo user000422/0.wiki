@@ -85,5 +85,9 @@ public static int add(int x, int y) { // int型の値を呼び出し元に返す
 int ans = add(10, 100); // メソッド呼び出し
 
 int total = Calc.plus(x, y); // 別クラス（Calcクラス）のメソッドを呼び出す
+
+// this 同じクラスのフィールド変数へのアクセス
+// thisを省略もできるが、ローカル変数に同じ変数名がある場合優先されてしまうため省略は非推奨
+this.color = "blue";
 ```
 <br>
