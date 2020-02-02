@@ -1,25 +1,3 @@
-<b>クラス名の頭文字は必ず大文字</b><br>
-
-<b>メソッドについて</b><br>
-位置や数に関係なくメソッドは必ず `main` から実行される<br>
-
-<b>定義</b>　` public static 戻り値の型 メソッド名 (引数リスト) { メソッドが呼び出されたときに実行される具体的な処理 } ` <br>
-<b>メソッド呼び出し</b>　` メソッド名 (引数リスト) ; ` <br>
-<b>引数</b> ・・・ 値を渡し、メソッドを呼び出す<br>
-<br>
-例）引数 "晴れ" を渡し、呼び出す。
-```java
-public class Test {
-　public static void main (String[] args) {
-　　hello( "晴れ" ) ;
-　}
-　public static void hello(String weather) {
-　　System.out.println ( "おはよう、今日は" + weather + "ですね") ;
-　}
-}
-```
-<br>
-
 引数の値を複数渡す場合はカンマで区切る` メソッド名 ( 値A, 値B, 値C ) ; `
 
 <h2>戻り値（呼び出されたメソッドから呼び出し元へ返すデータ）</h2>
