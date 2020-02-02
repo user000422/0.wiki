@@ -68,6 +68,7 @@ for(int value: score){ … } // 配列要素数分ループし要素をすべて
 
 **メソッド**<br>
 return文内では `return = xxx;` の後に処理を記述するとエラー<br>
+別クラスからメソッドを呼び出す場合は、クラス名を明示的にする必要がある<br>
 オーバーロード … 同じメソッド名でも、引数の型や数が異なれば複数定義可能<br>
 ```java
 public static void sample(String sample) { … } // メソッド定義
@@ -78,6 +79,8 @@ public static int add(int x, int y) { // int型の値を呼び出し元に返す
   int ans = x + y;
   return ans; // 呼び出し元に値を返す
 }
-int ans = add(10, 100); メソッド呼び出し
+int ans = add(10, 100); // メソッド呼び出し
+
+int total = Calc.plus(x, y); // 別クラス（Calcクラス）のメソッドを呼び出す
 ```
 <br>
