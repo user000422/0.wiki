@@ -13,6 +13,4 @@ import文 `import calcapp.logics.CalcLogic ;` <br>
 省略前 `int total = calcapp.logics.CalcLogic.tasu (a, b) ;` <br>
 省略後 `int total = CalcLogic.tasu (a, b) ;` <br>
 
-<h2>API（Application Programing Interface）</h2>
 
-Java では 200 を超えるパッケージ、3500 を超えるクラスが標準で提供されている<br>
