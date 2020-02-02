@@ -27,13 +27,11 @@ if(a != false) { … } // 変数の中身が false と異なる場合
 if(a == '教') { … } // 変数の中身の1文字が「教」と等しい場合
 if(!(age == 18)) { … } // （否定演算子） 変数の値が 18 と異なる場合
 
-// 条件式 論理演算子
-if(age > 18 && gender == 1) { … } // && 両方の条件が true なら true
-if(age > 18 || gender == 1) { … } // || どちらかの条件さえ true なら true
+if(age > 18 && gender == 1) { … } // 論理演算子 && 両方の条件が true なら true
+if(age > 18 || gender == 1) { … } // 論理演算子 || どちらかの条件さえ true なら true
 
 // String型変数の値（文字列）を比較する場合
 if(a.equals("健康")) { … } // equalsメソッド 変数の値（文字列）が「健康」と等しい場合
-if(!(a.equals("健康"))) { … } // equalsメソッド 変数の値（文字列）が「健康」と異なる場合
 if(b.equalsIgnoreCase("aA")) { … } // equalsIgnoreCaseメソッド 大文字、小文字を区別せずに比較
 ```
 <br>
