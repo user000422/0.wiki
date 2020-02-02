@@ -66,10 +66,16 @@ for(int value: score){ … } // 配列要素数分ループし要素をすべて
 ```
 <br>
 
-**メソッド**<br>
-位置や数に関係なくメソッドは必ず `main` から実行される<br>
+**メソッド**
 ```java
 public static void sample(String sample) { … } // メソッド定義
 sample("テスト"); // メソッド呼び出し
+
+// return文 int型の値を呼び出し元に返す
+public static int add(int x, int y) {
+  int ans = x + y;
+  return ans; // 呼び出し元に値を返す
+}
+int ans = add(10, 100); メソッド呼び出し
 ```
 <br>
