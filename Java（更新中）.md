@@ -91,3 +91,9 @@ int total = Calc.plus(x, y); // 別クラス（Calcクラス）のメソッド�
 this.color = "blue";
 ```
 <br>
+
+**インスタンス**<br>
+```java
+```
+<br>
+
