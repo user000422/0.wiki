@@ -102,6 +102,7 @@ this.color = "blue";
 ```java
 Monster m = new Monster(); // インスタンス生成 基本構文
 m.name = "スライム"; // インスタンスのフィールドに値を代入
+m.atack(); // インスタンスのメソッド呼び出し
 ```
 <br>
 
