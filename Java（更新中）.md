@@ -119,6 +119,11 @@ public class Slime {
     this.hp = 100;
     this.name = name;
   }
+
+  Slime() {  // もちろんコンストラクタのオーバーロードも可
+    this.hp = 100;
+    this.name = "まだ名前はありません";
+  }
 }
 ```
 <br>
