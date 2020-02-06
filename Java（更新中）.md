@@ -115,7 +115,7 @@ public class Slime {
   int hp;
 
   // このクラスがインスタンス化された時、このメソッドが自動で実行される
-  Slime(String name) { // 引数指定も可
+  Slime(String name) { // 引数指定も可 呼び出す（new）する際に引数を指定する必要がある
     this.hp = 100;
     this.name = name;
   }
