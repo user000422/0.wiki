@@ -98,6 +98,7 @@ m.atack(); // インスタンスのメソッド呼び出し
 クラスをインスタンス化する時に、初期値を設定する手間を省ける（初期値を固定設定できる）<br>
 コンストラクタはメソッド名がクラス名と完全に等しくなければならない<br>
 コンストラクタはメソッド宣言に戻り値を記述してはならない<br>
+コンストラクタのオーバーロードも可<br>
 ```java
 public class Slime {
   int hp;
@@ -108,35 +109,22 @@ public class Slime {
     this.name = name;
   }
 
-  Slime() {  // もちろんコンストラクタのオーバーロードも可
-    this.hp = 100;
-    this.name = "まだ名前はありません";
-  }
-
-  Slime() { // ひとつ上のメソッドと重複するのでエラーになるが練習用なので許容してください
+  Slime() { // オーバーロード
     this("まだ名前はありません"); // 同クラス内の別のコンストラクタを呼び出す
   }
 }
 ```
 <br>
 
-**静的メンバ（ static ）**<br>
-静的フィールド（ static field ）… インスタンスでフィールドを共有<br>
+**静的フィールド（ static field ）**… インスタンスでフィールドを共有<br>
 静的フィールドを呼び出す場合は ` クラス名.静的フィールド名 `で呼び出す必要がある<br>
 多くの場合 ` static ` は ` final ` と一緒に指定される（変化しない定数として共有するため）<br>
-```java
-public class Slime {
-  String name;
-  static int mp; // 別々にインスタンス生成されても、このフィールドは共有される
-}
-```
-
-静的メソッド（ static method ）… xxx<br>
+**静的メソッド（ static method ）**… xxx<br>
 インスタンスではなく、クラスに属するようになるため ` クラス名.静的メソッド名(); ` で呼び出せる<br>
 静的メソッド内では、` static ` の付いていないフィールドやメソッドを利用することができない<br>
 ```java
 public class Slime {
-  static int mp;
+  static int mp; // 別々にインスタンス生成されても、このフィールドは共有される
 
   static void setRandomMp() { // staticメソッド
     Slime.mp = (int)(Math.random()*10);
