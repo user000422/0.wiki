@@ -157,6 +157,21 @@ public class Slime {
 | public | すべてのクラス |
 
 ```java
+public Class Slime {
+  private String name; // private 他クラスからアクセス不可
+
+  // getter 他クラスからこのクラスのフィールドにアクセスするためのメソッド
+  public String getName() {
+    return this.name;
+  }
+}
+
+// 別クラス
+public Class Demon {
+  void nameCall(Slime s) {
+    System.out.println(s.getName()); // getterを介し、他クラスのprivateフィールドへアクセス
+  }
+}
 ```
 <br>
 
