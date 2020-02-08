@@ -151,6 +151,11 @@ public Class Slime {
   public String getName() {
     return this.name;
   }
+
+  // setter 他クラスからこのクラスのフィールドの値を書き換えるためのメソッド
+  public void setName(String name) {
+    this.name = name;
+  }
 }
 
 // 別クラス
@@ -160,6 +165,7 @@ public Class Demon {
   void nameCall(Slime s) {
     System.out.println(s.name()); // 他クラスのprivateフィールドへアクセスできないため コンパイルエラー
     System.out.println(s.getName()); // getterを介し、他クラスのprivateフィールドへアクセス
+    s.setName("スライムB"); // setterを介し、他クラスのprivateフィールドの値を書き換える
   }
 }
 ```
