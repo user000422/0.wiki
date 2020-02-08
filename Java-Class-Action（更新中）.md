@@ -1,16 +1,3 @@
-<b>ActionSupport</b> … test
-```java
-// 基本構文
-public class アクションクラス名 extends ActionSupport implements SessionAware {
-
-	public String execute() {
-		// 処理内容
-	}
-
-	// getter & setter
-}
-```
-<br>
 
 <b>if</b>
 ```java
