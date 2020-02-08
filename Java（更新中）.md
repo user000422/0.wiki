@@ -133,7 +133,7 @@ public class Slime {
 
 **静的メンバ（ static ）**<br>
 静的フィールド（ static field ）… インスタンスでフィールドを共有<br>
-別クラスでインスタンス生成し、静的フィールドを呼び出す場合は ` クラス名.静的フィールド名 `で呼び出す必要がある<br>
+静的フィールドを呼び出す場合は ` クラス名.静的フィールド名 `で呼び出す必要がある<br>
 多くの場合 ` static ` は ` final ` と一緒に指定される（変化しない定数として共有するため）<br>
 ```java
 public class Slime {
@@ -143,6 +143,15 @@ public class Slime {
 ```
 
 静的メソッド（ static method ）… xxx<br>
+インスタンスではなく、クラスに属するようになるため ` クラス名.静的メソッド名(); ` で呼び出せる<br>
+静的メソッド内では、` static ` の付いていないフィールドやメソッドを利用することができない<br>
 ```java
+public class Slime {
+  static int mp;
+
+  static void setRandomMp() { // staticメソッド
+    Slime.mp = (int)(Math.random()*10);
+  }
+}
 ```
 <br>
