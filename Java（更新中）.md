@@ -131,3 +131,14 @@ public class Slime {
 ```
 <br>
 
+**静的メンバ（ static ）**<br>
+静的フィールド（ static field ）… インスタンスでフィールドを共有<br>
+別クラスでインスタンス生成し、静的フィールドを呼び出す場合は ` クラス名.静的フィールド名 `で呼び出す必要がある<br>
+```java
+public class Slime {
+  String name;
+  static int mp; // 別々にインスタンス生成されても、このフィールドは共有される
+}
+```
+<br>
+
