@@ -155,6 +155,8 @@ public Class Slime {
 
 // 別クラス
 public Class Demon {
+  Slime s = new Slime();
+
   void nameCall(Slime s) {
     System.out.println(s.name()); // 他クラスのprivateフィールドへアクセスできないため コンパイルエラー
     System.out.println(s.getName()); // getterを介し、他クラスのprivateフィールドへアクセス
