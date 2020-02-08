@@ -141,5 +141,8 @@ public class Slime {
   static int mp; // 別々にインスタンス生成されても、このフィールドは共有される
 }
 ```
-<br>
 
+静的メソッド（ static method ）… xxx<br>
+```java
+```
+<br>
