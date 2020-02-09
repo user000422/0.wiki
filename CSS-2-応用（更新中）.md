@@ -6,7 +6,7 @@
 ```css
 /* css */
 input[type="text"]:disabled { /* 擬似クラス :disabled */
-	background-color: #ccc;
+  background-color: #ccc;
 }
 ```
 <br>
@@ -15,12 +15,12 @@ input[type="text"]:disabled { /* 擬似クラス :disabled */
 ```css
 /* css */
 .wrapper /* 親要素 */ {
-	display: table;
-	table-layout: fixed; /* 子要素幅均等 */
-	width: 100%;
+  display: table;
+  table-layout: fixed; /* 子要素幅均等 */
+  width: 100%;
 }
 .box /* 子要素 */ {
-	display: table-cell;
+  display: table-cell;
 }
 ```
 <br>
@@ -87,3 +87,5 @@ figure.○○○:hover:after {
 }
 ```
 <br>
+
+**リスト要素を横並びにするには display: inline-block; (flexと要考察)**<br>
