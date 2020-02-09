@@ -188,6 +188,6 @@ public class KingSlime extends Slime {
   }
 }
 ```
-<br>
+
 継承元のコンストラクタが引数の値が必要なものしかない場合は、<br>
 継承先の子クラスのコンストラクタで` super(指定引数); `と記述する必要がある<br>
