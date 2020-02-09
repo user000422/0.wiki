@@ -39,3 +39,4 @@ Character c = new SuperHero(); // キャラクターだが中身はスーパー�
 Character c = new SuperHero();
 SuperHero s = (SuperHero) c ; // キャストで強制的に中身の型を SuperHero に
 ```
+<br>
