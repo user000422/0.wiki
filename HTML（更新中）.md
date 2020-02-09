@@ -1,4 +1,4 @@
-<b>雛形（更新中）</b>
+**雛形（更新中）**
 ```html
 <!DOCTYPE html>
 <html lang="ja">
