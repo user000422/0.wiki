@@ -1,21 +1,4 @@
-<h2>抽象クラス</h2>
 
-<b>詳細未定メソッド（抽象メソッド）を含むクラスの宣言</b> `アクセス修飾子 abstract class クラス名{}`<br>
-<b>詳細未定メソッド（抽象メソッド）</b>`アクセス修飾子 abstract 戻り値 メソッド名(引数リスト) ;`<br>
-　メソッド内部の処理を記載しない場合の記述方法<br>
-※抽象クラスは制約で new によるインスタンス化が禁止される<br>
-```java
-public abstract class Character{
-　String name;
-　public void run(){
-　　System.out.println(this.name + "は逃げ出した。");
-　}
-　public abstract void attack(Matango m);
-}
-```
-
-<b>抽象メソッドを含むクラスを継承したクラスは抽象メソッド部分をオーバーライドしなければならない（その子クラスがインスタンス化できなくなるから）</b><br>
-<br>
 <b>インターフェース（抽象すぎる抽象クラス）</b> `アクセス修飾子 interface インターフェース名`<br>
 ※インターフェース制約（抽象メソッドしか持たない）,（基本的にフィールドを持たない）<br>
 ※インターフェース内で宣言されたメソッドは自動的に public かつ abstract になる<br>
