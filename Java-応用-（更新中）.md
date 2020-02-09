@@ -23,6 +23,20 @@ boolean b = r.nextBoolean();  // 真偽値（true or false）を乱数生成
 ```
 <br>
 
+**setter**<br>
+```java
+public void setName(String name) {
+
+  // nullが代入されるのを阻止
+  if(name == null) {
+    throw new IllegalArgumentException
+    ("名前がnullなため処理を中断します。");
+  }
+  this.name = name;
+}
+```
+<br>
+
 
 <b>if</b>
 ```java
