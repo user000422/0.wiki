@@ -139,6 +139,9 @@ public class Slime {
 | protected | 自分と同じパッケージ or 自分を継承した子クラス |
 | public | すべてのクラス |
 
+**getter** … 他クラスからインスタンス元のフィールドにアクセスするためのメソッド<br>
+**setter** … 他クラスからインスタンス元のフィールドの値を書き換えるためのメソッド<br>
+setter内で値のチェックをすることがよくある<br>
 ```java
 public class Slime {
   private String name; // private 他クラスからアクセス不可
