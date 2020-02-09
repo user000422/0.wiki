@@ -26,6 +26,10 @@ boolean b = r.nextBoolean();  // 真偽値（true or false）を乱数生成
 
 <b>if</b>
 ```java
+// String型変数の値（文字列）を比較する場合
+if(a.equals("健康")) { … } // equalsメソッド 変数の値（文字列）が「健康」と等しい場合
+if(b.equalsIgnoreCase("aA")) { … } // equalsIgnoreCaseメソッド 大文字、小文字を区別せずに比較
+
 if(session.containsKey("キー")) // session に 指定キー が存在してたら
 
 if(○○○.length() < 6) // 文字数 が 6 より小さい場合
