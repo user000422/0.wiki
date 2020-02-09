@@ -144,7 +144,7 @@ public class Slime {
 | public | すべてのクラス |
 
 ```java
-public Class Slime {
+public class Slime {
   private String name; // private 他クラスからアクセス不可
 
   // getter 他クラスからこのクラスのフィールドにアクセスするためのメソッド
@@ -159,7 +159,7 @@ public Class Slime {
 }
 
 // 別クラス
-public Class Demon {
+public class Demon {
   Slime s = new Slime();
 
   void nameCall(Slime s) {
