@@ -192,3 +192,17 @@ public class KingSlime extends Slime {
 
 継承元のコンストラクタが引数の値が必要なものしかない場合は、<br>
 継承先の子クラスのコンストラクタで` super(指定引数); `と記述する必要がある<br>
+
+**抽象メソッド** … 継承元クラスのまだ処理を決定していないメソッド<br>
+抽象メソッドを1つでも含むクラスは必ず抽象クラスにしなくてはならない<br>
+抽象クラスをインスタンス化するとコンパイルエラー<br>
+抽象クラスを継承する場合、必ず抽象クラス内の抽象メソッドをオーバーライドしなければならない<br>
+```java
+// 抽象クラス abstractで宣言
+public abstract class Monster {
+
+  public abstract void attack(Slime s); // 抽象メソッド abstractで宣言
+}
+```
+<br>
+
