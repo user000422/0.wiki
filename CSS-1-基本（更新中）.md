@@ -153,9 +153,8 @@ li:nth-child(even) { … } /* 偶数 */
 ```
 <br>
 
-<b>opacity と RGBa の使い分け</b><br>
-<b>opacity</b> … color , background 両方に影響<br>
-<b>rgba</b> … background のみに影響<br>
+**opacity** … color , background 両方に影響<br>
+**rgba** … background のみに影響<br>
 画像の透明度を変更するのに適しているのは 「 opacity 」<br>
 <br>
 
@@ -206,15 +205,6 @@ box-shadow: 10px 10px 10px 10px rgba(0,0,0,0.5);
 
 /*--- filter:drop-shadow ( PNG 対応 ) ---*/
 filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
-```
-<br>
-
-<b>placeholder の縦中央揃え</b><br>
-```css
-○○○::placeholder{
-  position: relative;
-  top: 0.1em;
-}
 ```
 <br>
 
