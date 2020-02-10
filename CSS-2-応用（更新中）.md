@@ -1,3 +1,12 @@
+**placeholder の縦中央揃え**<br>
+```css
+○○○::placeholder{
+  position: relative;
+  top: 0.1em;
+}
+```
+<br>
+
 **非活性要素にCSSを指定（検証はまだしていない）**
 ```html
 <!-- html -->
