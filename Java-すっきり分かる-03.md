@@ -1,12 +1,4 @@
 
-<b>ダウンキャスト</b> … 型違いインスタンスの中身の型を強制的に使う<br>
-キャスト演算子で強制型変換<br>
-※is-a の関係にないダウンキャストはエラーになる（ClassCastException）<br>
-```java
-Character c = new SuperHero();
-SuperHero s = (SuperHero) c ; // キャストで強制的に中身の型を SuperHero に
-```
-<br>
 
 <h2>日時</h2>
 
