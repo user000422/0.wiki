@@ -200,8 +200,20 @@ public class KingSlime extends Slime {
 ```java
 // 抽象クラス abstractで宣言
 public abstract class Monster {
-
   public abstract void attack(Slime s); // 抽象メソッド abstractで宣言
+}
+```
+<br>
+
+**インターフェース** … 抽象メソッドしか持たない抽象クラス<br>
+インターフェースを実装（継承）する場合は、継承先クラスの宣言に` implements `を付ける<br>
+```java
+public interface Monster {
+  void attack(); // 自動的にpublicかつabstractになるため、この記述でOK
+}
+
+// インターフェースを実装（継承）するクラス implementsで宣言
+public class Slime implements Monster {
 }
 ```
 <br>
