@@ -87,3 +87,12 @@ String.valueOf(session.get("○○○"))
 session.remove("○○○");
 ```
 <br>
+
+**default（ Java8 ）** … デフォルト処理を持つ抽象メソッド<br>
+継承先でオーバーライドされなかった場合にデフォルト処理が適用される<br>
+```java
+default 戻り値 MethodName() {
+  // デフォルト処理記述
+}
+```
+<br>
