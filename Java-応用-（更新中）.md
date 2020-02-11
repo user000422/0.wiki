@@ -5,6 +5,12 @@ String s = Integer.toString(n); // 変数nに代入されているint型の数�
 ```
 <br>
 
+**日時（ java.util.Date ）**<br>
+```java
+Date d = new Date(); // インスタンス 現在日時取得
+```
+<br>
+
 **Math**<br>
 ```java
 // 引数の2つの値を比較 ifの代わりにもなる
