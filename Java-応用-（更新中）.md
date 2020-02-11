@@ -1,3 +1,6 @@
+**AutoBoxing AutoUnboxing（ Java5 ）**<br>
+ラッパー型とデータ型の型変換の際に変換用メソッドを使わなくても自動で変換してくれる仕様<br>
+
 **Integer（ int型変換 ）**<br>
 ```java
 int n = Integer.parseInt(a); // 変数aに代入されている文字列型の文字列をint型に変換
