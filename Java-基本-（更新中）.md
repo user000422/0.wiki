@@ -219,6 +219,7 @@ public class Slime implements Monster, Character { … }
 
 **多態性（polymorphism）**… 型をザックリ捉える（抽象化させる）ようにする<br>
 左辺のメソッドのみ扱うことができ、メソッドの処理内容は右辺に準じる<br>
+複数のインスタンスに対し、似た処理を行う時にひとまとめにすることができる（例がないと説明しづらい）<br>
 ```java
 // 左辺を右辺と異なる型にし、多態化させる
 Monster s = new Slime();
