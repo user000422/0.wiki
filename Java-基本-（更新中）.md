@@ -207,14 +207,17 @@ public abstract class Monster {
 
 **インターフェース** … 抽象メソッドしか持たない抽象クラス<br>
 インターフェースを実装（継承）する場合は、継承先クラスの宣言に` implements `を付ける<br>
+インターフェースの多重実装（継承）は可能（絶対に抽象メソッドしかないため）<br>
 ```java
 public interface Monster {
   void attack(); // 自動的にpublicかつabstractになるため、この記述でOK
 }
 
 // インターフェースを実装（継承）するクラス implementsで宣言
-public class Slime implements Monster {
-}
+public class Slime implements Monster { … }
+
+// インターフェースを多重実装（継承）するクラス
+public class Slime implements Monster, Character { … }
 ```
 <br>
 
