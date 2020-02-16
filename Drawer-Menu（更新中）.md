@@ -1,7 +1,7 @@
 **要件**<br>
-閉じる … 左にスライド、オーバーレイ下層クリック<br>
 visibility … ガタガタ動いたりtransitionを効かせるために<br>
 改善点 … ボタン消えない方が良い（押し戻しが位置替えなくて楽<br>
+改善点 … 左にスワイプしてドロワーメニューを閉じる（難しいか？<br>
 ```html
 <!-- html -->
 <i class="material-icons" id="drawer_menu_btn">menu</i> <!-- ドロワーメニューボタン -->
@@ -36,7 +36,6 @@ visibility … ガタガタ動いたりtransitionを効かせるために<br>
   opacity: 0.6;
   position: fixed;
   top: 0;
-  left: 0;
   z-index: 2; /* 基本位置より1つ上層 */
 }
 ```
