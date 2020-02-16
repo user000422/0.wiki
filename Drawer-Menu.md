@@ -1,26 +1,56 @@
 **要件**<br>
-閉じる … 左にスライド、ボタンクリック、 オーバーレイ下層クリック<br>
+閉じる … 左にスライド、オーバーレイ下層クリック<br>
+visibility … ガタガタ動いたりtransitionを効かせるために<br>
 ```html
 <!-- html -->
 <i class="material-icons" id="drawer_menu_btn">menu</i> <!-- ドロワーメニューボタン -->
+
+<div id="drawer_menu" class="drawer_box"> <!-- drawer_menu -->
+  <!-- 内容はココ -->
+</div>
+<div id="drawer_overlay"></div> <!-- overlay -->
 ```
 
 ```css
 /* css */
-#drawer_menu {
+.drawer_box {
+  visibility: hidden;
+  transition: all 0.4s;
+  width: 0%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 3; /* overlayより1つ上層 */
+}
+.drawer_animation {
+  visibility: visible;
+  width: 70%;
+}
+#drawer_overlay {
   display: none;
+  width: 100%;
+  height: 100vh;
+  background-color: #000;
+  opacity: 0.6;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2; /* 基本位置より1つ上層 */
 }
 ```
 
 ```javascript
 // javascript
 document.getElementById('drawer_menu_btn').onclick = function() {
-  let drawer_menu = document.getElementById('drawer_menu');
-  let style = window.getComputedStyle(drawer_menu);
-  if(style.display == 'none') {
-    drawer_menu.style.display = 'block';
-  }else{
-    drawer_menu.style.display = 'none';
-  }
+  this.style.visibility ="hidden";
+  document.getElementById('drawer_menu').classList.add('drawer_animation');
+  document.getElementById('drawer_overlay').style.display = 'block';
+}
+
+document.getElementById('drawer_overlay').onclick = function() {
+  document.getElementById('drawer_menu_btn').style.visibility ="visible";
+  document.getElementById('drawer_menu').classList.remove('drawer_animation');
+  this.style.display = 'none';
 }
 ```
