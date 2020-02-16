@@ -2,6 +2,7 @@
 visibility … ガタガタ動いたりtransitionを効かせるために<br>
 改善点 … ボタン消えない方が良い（押し戻しが位置替えなくて楽<br>
 改善点 … 左にスワイプしてドロワーメニューを閉じる（難しいか？<br>
+タグをnavにしたほうがいい？<br>
 ```html
 <!-- html -->
 <i class="material-icons" id="drawer_menu_btn">menu</i> <!-- ドロワーメニューボタン -->
