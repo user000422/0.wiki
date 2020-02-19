@@ -22,7 +22,6 @@ visibility … ガタガタ動いたりtransitionを効かせるために<br>
   top: 0;
   left: -70%;
   z-index: 3;
-  background-color: #555;
   transition: 0.4s;
 }
 #drawer_overlay {
