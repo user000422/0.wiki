@@ -7,7 +7,7 @@ visibility … ガタガタ動いたりtransitionを効かせるために<br>
 <!-- html -->
 <i class="material-icons" id="drawer_menu_btn">menu</i> <!-- ドロワーメニューボタン -->
 
-<div id="drawer_menu" class="drawer_box"> <!-- drawer_menu -->
+<div id="drawer_menu"> <!-- drawer_menu -->
   <!-- 内容はココ -->
 </div>
 <div id="drawer_overlay"></div> <!-- overlay -->
@@ -15,19 +15,15 @@ visibility … ガタガタ動いたりtransitionを効かせるために<br>
 
 ```css
 /* css */
-.drawer_box {
-  visibility: hidden;
-  transition: all 0.4s;
-  width: 0%;
+#drawer_menu {
+  width: 70%;
   height: 100vh;
   position: fixed;
   top: 0;
-  left: 0;
-  z-index: 3; /* overlayより1つ上層 */
-}
-.drawer_animation {
-  visibility: visible;
-  width: 70%;
+  left: -70%;
+  z-index: 3;
+  background-color: #555;
+  transition: 0.4s;
 }
 #drawer_overlay {
   display: none;
@@ -45,13 +41,13 @@ visibility … ガタガタ動いたりtransitionを効かせるために<br>
 // javascript
 document.getElementById('drawer_menu_btn').onclick = function() {
   this.style.visibility ='hidden';
-  document.getElementById('drawer_menu').classList.add('drawer_animation');
+  document.getElementById('drawer_menu').style.left ='0%';
   document.getElementById('drawer_overlay').style.display = 'block';
 }
 
 document.getElementById('drawer_overlay').onclick = function() {
   document.getElementById('drawer_menu_btn').style.visibility ='visible';
-  document.getElementById('drawer_menu').classList.remove('drawer_animation');
+  document.getElementById('drawer_menu').style.left ='-70%';
   this.style.display = 'none';
 }
 ```
