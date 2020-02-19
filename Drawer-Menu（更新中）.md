@@ -44,13 +44,13 @@ visibility … ガタガタ動いたりtransitionを効かせるために<br>
 ```javascript
 // javascript
 document.getElementById('drawer_menu_btn').onclick = function() {
-  this.style.visibility ="hidden";
+  this.style.visibility ='hidden';
   document.getElementById('drawer_menu').classList.add('drawer_animation');
   document.getElementById('drawer_overlay').style.display = 'block';
 }
 
 document.getElementById('drawer_overlay').onclick = function() {
-  document.getElementById('drawer_menu_btn').style.visibility ="visible";
+  document.getElementById('drawer_menu_btn').style.visibility ='visible';
   document.getElementById('drawer_menu').classList.remove('drawer_animation');
   this.style.display = 'none';
 }
