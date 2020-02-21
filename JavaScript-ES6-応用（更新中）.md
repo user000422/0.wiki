@@ -16,3 +16,15 @@ function allcheck(){
   }
 }
 ```
+<br>
+
+**HTMLタグの「デフォルト動作」をキャンセルさせる**<br>
+aタグ … クリックされたら href で指定されているページへ遷移<br>
+formタグ … action属性 で指定されているURLへ入力内容を送信しページ遷移<br>
+```javascript
+document.getElementById('○○○').onclick = function(event){
+	event.preventDefault();
+	// 処理内容
+};
+```
+<br>
