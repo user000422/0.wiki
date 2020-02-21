@@ -1,20 +1,23 @@
-**全選択するチェックボックス**
+**全選択するチェックボックス**<br>
+nameに同じ名前が…おかしいような？
 ```html
 <!-- html -->
-<input type="checkbox" id="allchk" onclick="allcheck();"> <!-- 全選択用チェックボックス -->
+<input type="checkbox" id="all-check"> <!-- 全選択用チェックボックス -->
 <input type="checkbox" name="chk"> <!-- 1つ目のチェックボックス -->
 <input type="checkbox" name="chk"> <!-- 2つ目のチェックボックス -->
 ```
 ```javascript
 // Javascript
 // 改良の余地有 for of に
-function allcheck(){
-  let allcheckflag = document.getElementById('allchk').checked;
+const ALL_CHECK_BOX = document.getElementById('all-check');
+
+ALL_CHECK_BOX.onclick = function() {
+  let all_check_flag = this.checked;
   let xxx = document.getElementsByName('chk');
-  for(let i = 0; i < xxx.length; i++){
+  for(let i = 0; i < xxx.length; i++) {
       xxx[i].checked = allcheckflag;
   }
-}
+};
 ```
 <br>
 
