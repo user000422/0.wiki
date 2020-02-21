@@ -19,7 +19,8 @@ document.getElementById('○○○').textContent = '○○○'; // 指定ID属�
 document.getElementById('○○○').innerHTML = xxx;
 
 // イベント
-document.getElementById('○○○').onclick = function(){ … }; // 指定ID属性が クリックされた場合
+document.getElementById('○○○').onclick = function(){ … }; // ID属性がクリックされた場合
+document.getElementById('○○○').onsubmit = function(){ … } // form内submitのID属性がクリックされた場合
 
 // classListプロパティ
 document.getElementById('○○○').classList.add('クラス名'); // 取得要素にクラス名を追加
@@ -32,9 +33,7 @@ document.getElementById('○○○').onclick = function(event){
 	event.currentTarget.classList.toggle('クラス名'); // 例で toggle 使用
 };
 
-// ○○○ … formタグのID属性
-document.getElementById('○○○').onsubmit = function(){ … } // 指定 form 内 submit の ID属性 が クリックされた場合
-document.getElementById('○○○').xxx.value // 指定 form 内 指定タグのname属性（xxx） の value を読み出す
+document.getElementById('○○○').xxx.value // name属性（xxx）のvalueを取得
 
 // 2020_01 属性を正規表現で取得（古いかもしれないので要考察）
 document.querySelectorAll('[id^=○○○]'); // id名が○○○と完全一致
