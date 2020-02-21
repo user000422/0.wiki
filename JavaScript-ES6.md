@@ -7,28 +7,19 @@ ES6ブラウザ対応 … https://kangax.github.io/compat-table/es6/<br>
 
 **DOM操作** … HTMLを書き換える<br>
 DOM操作では、id属性を指定推奨（classより速いため）<br>
+ページ遷移時に動作させるwindowオブジェクトはES6から省略可<br>
 ```javascript
-// ページ遷移時に動作させるwindowオブジェクトはES6から省略可
-
 alert('○○○'); // アラート表示
 
-document.getElementById('○○○') // ID属性の要素を取得
+document.getElementById('○○○'); // ID属性の要素を取得
+document.getElementsByClassName('○○○'); // CSS属性の要素を取得
 document.getElementById('○○○').textContent = '○○○'; // 指定ID属性のテキストを書き換える
-document.getElementById('○○○').textContent = ○○○[x]; // 指定ID属性のテキストを配列 x番目の値で書き換える
 
 // xxx = HTML出力用のテンプレート変数名 , HTML 出力
 document.getElementById('○○○').innerHTML = xxx;
 
 // イベント
 document.getElementById('○○○').onclick = function(){ … }; // 指定ID属性が クリックされた場合
-
-// HTMLタグの デフォルト動作 をキャンセルさせる
-// aタグ … クリックされたら href で指定されているページへ遷移
-// formタグ … action属性 で指定されているURLへ入力内容を送信しページ遷移
-document.getElementById('○○○').onclick = function(event){
-	event.preventDefault();
-	// 処理内容
-};
 
 // classListプロパティ
 document.getElementById('○○○').classList.add('クラス名'); // 取得要素にクラス名を追加
