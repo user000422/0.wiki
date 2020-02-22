@@ -4,6 +4,16 @@
 ```
 <br>
 
+**実行速度比較**<br>
+```javascript
+const startTime = performance.now(); // 開始時間
+yourFunction(); // 計測する処理
+const endTime = performance.now(); // 終了時間
+
+console.log(endTime - startTime);
+```
+<br>
+
 **全選択するチェックボックス**<br>
 nameに同じ名前が…おかしいような？
 ```html
