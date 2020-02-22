@@ -14,6 +14,7 @@ alert('○○○'); // アラート表示
 document.getElementById('○○○'); // ID属性の要素を取得
 document.getElementsByClassName('○○○'); // CSS属性の要素を取得
 document.getElementById('○○○').textContent = '○○○'; // 指定ID属性のテキストを書き換える
+document.querySelectorAll('[id^=○○○]'); // 正規表現 id名が○○○と完全一致
 
 // xxx = HTML出力用のテンプレート変数名 , HTML 出力
 document.getElementById('○○○').innerHTML = xxx;
@@ -35,8 +36,6 @@ document.getElementById('○○○').onclick = function(event){
 
 document.getElementById('○○○').xxx.value // name属性（xxx）のvalueを取得
 
-// 2020_01 属性を正規表現で取得（古いかもしれないので要考察）
-document.querySelectorAll('[id^=○○○]'); // id名が○○○と完全一致
 ```
 <br>
 
@@ -107,21 +106,15 @@ const ○○○ = setInterval(function(){
 clearInterval(○○○); // タイマー機能（setInterval）を 止める
 ```
 
-<b>var , let , const</b> … 変数
+**変数**<br>
+**let** … if文 , while文 処理（スコープ）内{ … }のみ有効な変数<br>
+**const** … 定数（書き換え不可）<br>
+1文字目に数字は不可 , @ は不可<br>
 ```javascript
-// 1文字目に数字は不可 , @ は不可
-var ○○○; // 変数宣言
-○○○ = 値; // 変数に値を代入
-var ○○○ = 値; // 変数宣言と代入同時処理
-○○○ = 値; // 変数に代入された値を書き換える
-var ○○○ = 10 + '%'; // 数値と文字列を連結し変数に代入（ 10% ）
+let ○○○; // 変数宣言
+let ○○○ = 値; // 変数宣言と代入同時処理
 
-// let 変数 … if文 , while文 処理内{ … }のみ有効な変数
-let ○○○; // let変数宣言
-let ○○○ = '値'; // let変数宣言と代入同時処理
-
-// const 変数 … 定数（書き換え不可）
-const ○○○ = '値'; // const変数宣言と代入同時処理
+let ○○○ = 10 + '%'; // 数値と文字列を連結し変数に代入（ 10% ）
 ```
 <br>
 
