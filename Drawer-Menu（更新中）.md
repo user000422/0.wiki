@@ -3,7 +3,7 @@
 改善点 … 左にスワイプしてドロワーメニューを閉じる（難しいか？<br>
 ```html
 <!-- html -->
-<i class="material-icons" id="drawer_menu_btn">menu</i> <!-- ドロワーメニューボタン -->
+<i class="material-icons" id="drawer-menu-btn">menu</i> <!-- ドロワーメニューボタン -->
 
 <nav id="drawer-menu" class="drawer-menu">
 <!-- 内容 -->
