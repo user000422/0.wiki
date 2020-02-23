@@ -1,14 +1,13 @@
 **要件**<br>
 改善点 … ボタン消えない方が良い（押し戻しが位置替えなくて楽<br>
 改善点 … 左にスワイプしてドロワーメニューを閉じる（難しいか？<br>
-タグをnavにしたほうがいい？<br>
 ```html
 <!-- html -->
 <i class="material-icons" id="drawer_menu_btn">menu</i> <!-- ドロワーメニューボタン -->
 
-<div id="drawer-menu" class="drawer-menu">
+<nav id="drawer-menu" class="drawer-menu">
 <!-- 内容 -->
-</div>
+</nav>
 <div id="drawer-overlay" class="drawer-overlay"></div>
 ```
 
