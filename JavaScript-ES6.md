@@ -25,6 +25,11 @@ document.getElementById('○○○').innerHTML = xxx;
 document.getElementById('○○○').onclick = function(){ … }; // ID属性がクリックされた場合
 document.getElementById('○○○').onsubmit = function(){ … } // form内submitのID属性がクリックされた場合
 
+// EventListener ES6
+document.getElementById('○○○').addEventListener('click', () => {
+  // 処理内容
+}, false);
+
 // classListプロパティ
 document.getElementById('○○○').classList.add('クラス名'); // 取得要素にクラス名を追加
 document.getElementById('○○○').classList.remove('クラス名'); // 取得要素からクラス名を削除
