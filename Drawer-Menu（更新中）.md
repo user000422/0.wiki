@@ -48,14 +48,14 @@ DRAWER_BTN.addEventListener('click', () => {
   DRAWER_BTN.style.visibility ='hidden';
   DRAWER_MENU.style.left ='0%';
   DRAWER_OVERLAY.style.visibility ='visible';
-}, false);
+},);
 
 // ドロワーメニューを閉じる
 DRAWER_OVERLAY.addEventListener('click', () => {
   DRAWER_BTN.style.visibility ='visible';
   DRAWER_MENU.style.left ='-70%';
   DRAWER_OVERLAY.style.visibility ='hidden';
-}, false);
+},);
 
 // スワイプ処理
 function drawerMenuSwipe() {
@@ -67,7 +67,7 @@ function drawerMenuSwipe() {
   DRAWER_MENU.addEventListener('touchstart', (event) => {
     event.preventDefault();
     start_x = event.touches[0].pageX;
-  },false);
+  },);
 
   // スワイプ時座標取得
   DRAWER_MENU.addEventListener('touchmove', (event) => {
@@ -75,10 +75,12 @@ function drawerMenuSwipe() {
     move_x = event.changedTouches[0].pageX;
 
     // スワイプ距離による、ドロワーメニューの表示制御
-    let w = window.innerWidth;
-    // （現在タッチ座標 / 画面幅 * 100） - （ドロワーメニュー幅 / 画面幅 * 100）
-    DRAWER_MENU.style.left = Math.round(move_x / w * 100 - DRAWER_MENU.offsetWidth / w * 100) + '%';
-  },false);
+    if(move_x < start_x) {
+      const w = window.innerWidth;
+      // （現在タッチ座標 / 画面幅 * 100） - （ドロワーメニュー幅 / 画面幅 * 100）
+      DRAWER_MENU.style.left = Math.round(move_x / w * 100 - DRAWER_MENU.offsetWidth / w * 100) + '%';
+    }
+  },);
 
   // スワイプ終了後イベント
   DRAWER_MENU.addEventListener('touchend', (event) => {
@@ -89,6 +91,7 @@ function drawerMenuSwipe() {
     }else{
       DRAWER_MENU.style.left ='0%';
     }
-  },false);
+  },);
 }
+drawerMenuSwipe();
 ```
