@@ -68,3 +68,22 @@ header {
 <br>
 
 **リスト要素を横並びにするには display: inline-block; (flexと要考察)**<br>
+
+xx<br>
+```css
+/* te */
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+
+/* te */
+a:link, a:visited, a:hover, a:active {
+	color: #d03c56;
+	text-decoration: none;
+}
+
+/* safariでopacityのtransitionがちらつく現象対策(古かったらごめんなさい) */
+body {
+	-webkit-font-smoothing: antialiased;
+}
+```
