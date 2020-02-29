@@ -1,4 +1,8 @@
 JavaScript ( Node.js ・ React ・ Vue.js )<br>
+Ajax<br>
+Javascriptに関しては、フロントエンド用と割り切って勉強するのがいい<br>
+Node.js（バックエンド）用としての勉強の優先度は落とす<br>
+
 AWS<br>
 
 <b>発見した課題</b><br>
