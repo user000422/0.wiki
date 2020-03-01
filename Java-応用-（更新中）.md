@@ -105,3 +105,46 @@ default 戻り値 MethodName() {
 }
 ```
 <br>
+
+<h2>DB接続クラス</h2>
+
+`MySQL JDBCドライバー` ダウンロード<br>
+https://dev.mysql.com/downloads/connector/j/5.1.html<br>
+下部 ` Connector/J 5.1.xx ` -> ` Platform Independent ` -> ` Zip Archive `<br>
+遷移先のページ下部の「 No thanks, just start my download 」をクリック<br>
+
+util パッケージの内部に作成
+```java
+// フィールド宣言
+private static String driverName = "com.mysql.jdbc.Driver" ;
+private static String url = "jdbc:mysql://localhost/データベース名" ;
+private static String user = "sql接続のユーザー名（基本は：root）" ;
+private static String password = "sql接続のパスワード" ;
+```
+
+```java
+　　　　　// 例外処理
+	public Connection getConnection(){
+		Connection con = null ;
+		try{
+			Class.forName(driverName);
+			con = (Connection) DriverManager.getConnection(url, user, password);
+		}catch (ClassNotFoundException e){
+			e.printStackTrace();
+		}catch (SQLException e){
+			e.printStackTrace();
+		}
+		return con;
+		}
+```
+
+**import**<br>
+`import java.sql.Connection;`<br>
+
+**ドライバロード及び接続設定**<br>
+`Class.forName(driverName);` ･･･ ドライバをロード<br>
+`con = (Connection) DriverManager.getConnection(url,user,password);` ･･･ データベースに接続<br>
+
+**エラー（ Establishing SSL connection without server's … ）**<br>
+SSLをOFFにする設定を追加記述<br>
+`jdbc:mysql://localhost:3306/データベース名?autoReconnect=true&useSSL=false`<br>
