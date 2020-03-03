@@ -4,6 +4,7 @@ CSS セレクタ{プロパティ:値;}<br>
 <b>CSSリセットを推奨する理由</b> … UAスタイルシートはブラウザ毎で異なり、期待している表示にならないことがあるため<br>
 ```css
 /* img に 全てのリセットかける 最低限 border:0; は必須 */
+/* ↑意味ないような気がするので一旦なしで */
 /* table,thead,tbody,tr,th,td
 {margin:0; padding:0; border:0; font:inherit; vertical-align:baseline; font-size:100%; outline:0; box-sizing:border-box; } */
 /* font:inherit; デフォルトのフォント成形を解除 */
@@ -19,7 +20,6 @@ CSS セレクタ{プロパティ:値;}<br>
 html { font-size: 62.5%; }
 body { font-size: 1.6em; line-height: 1; font-family: 'Noto Sans JP', 'Roboto', sans-serif; }
 a { vertical-align: baseline; background: transparent; text-decoration: none; color: inherit; }
-img { border: none; }
 ol , ul { list-style: none; }
 table { border-collapse: collapse; border-spacing: 0; }
 button { border: none; }
