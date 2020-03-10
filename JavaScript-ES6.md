@@ -3,13 +3,15 @@ ES6ブラウザ対応 … https://kangax.github.io/compat-table/es6/<br>
 直接HTMLに書く場合は `</body>` 直前に記述<br>
 `<head>` 内に記述する場合は、CSSの `<link>` より後ろに記述<br>
 
-<b>値</b> … 文字列はシングルクォーテーションが必要, 数字は不必要<br>
+**値** … 文字列はシングルクォーテーションが必要, 数字は不必要<br>
 
 **DOM操作** … HTMLを書き換える<br>
 DOM操作では、id属性を指定推奨（classより速いため）<br>
 ページ遷移時に動作させるwindowオブジェクトはES6から省略可<br>
 ```javascript
 alert('○○○'); // アラート表示
+
+console.log('○○○'); // コンソールに出力
 
 document.getElementById('○○○'); // ID属性の要素を取得
 document.getElementsByClassName('○○○'); // CSS属性の要素を取得
@@ -231,31 +233,7 @@ const ○○○ = パラメータ => (条件)? trueの場合 : falseの場合 ;
 ```
 <br>
 
-<b>テンプレート文字列</b> … クォート内で改行可能な文字列
-```javascript
-var ○○○ = `te
-st`; // バッククォートで囲む
-
-// "${ 変数名もしくは数字 }" を使うことで 文字列連結で "+" を使う必要無し
-var ○○○ = `test${ 変数名 }te
-st : ${ 数字 }`;
-
-// HTML 出力（例ではオブジェクトを使っています）
-var ○○○ = `<tr>
-	<td>${オブジェクト変数名.プロパティ名}</td>
-	<td>${オブジェクト変数名.プロパティ名}</td>
-</tr>`;
-```
-<br>
-
-<b>console</b> … コンソール操作
-```javascript
-console.log('○○○'); // 値表示
-console.log(○○○[x]); // 配列 x番目の値をコンソール表示
-```
-<br>
-
-<b>use strict</b> … ルーズな動作を精査しエラーを吐く strictモード
+**use strict** … ルーズな動作を精査しエラーを吐く strictモード
 ```javascript
 'use strict'; // <script>タグ内の1行目に記述
 ```
