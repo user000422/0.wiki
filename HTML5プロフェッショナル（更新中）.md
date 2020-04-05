@@ -13,3 +13,10 @@ IE（最新バージョンも含む）に対応させるには `<main role="main
 `<a>`<br>
 `<a href="/">` … リンク<br>
 `<a href="/" target="_blank">` … リンク先表示方法を指定（"_blank"は別タブで表示）<br>
+
+**強調要素**<br>
+`<h1>` … 見出し<br>
+`<em>` … 強調<br>
+`<strong>` … 重要<br>
+`<mark>` … 目立たせる<br>
+`<b>` … 上記以外<br>
