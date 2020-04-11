@@ -32,14 +32,14 @@
 ```
 <br>
 
-<b>クエリストリング</b>
+**クエリストリング**
 ```html
 <!-- css更新の際に強制的にキャッシュを更新させるため( ? の後ろ自由 ) -->
 <link rel="stylesheet" href=" パス及びファイル名.css?ver=1.00 ">
 ```
 <br>
 
-<b>placeholder</b><br>
+**placeholder**<br>
 IE10以上でしか対応していないので、対策が必須（スクリプト埋め込む）
 ```html
 <!-- HTML -->
@@ -56,7 +56,7 @@ IE10以上でしか対応していないので、対策が必須（スクリプ�
 ```
 <br>
 
-<b>URL正規化（SEO対策）</b><br>
+**URL正規化（SEO対策）**<br>
 `<head>`内に必ずフルパスで記述<br>
 ```html
 <link rel="canonical" href=" https://www.○○○.○○/ " /> <!-- 正規化URL -->
@@ -88,7 +88,11 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 
 <!-- 日時を意味する要素 datetime 属性を使うことで機械に正確な時間を伝えることもできる -->
 <time datetime="2019-01-01"> ○○○ </time>
+```
+<br>
 
+**INPUT**
+```html
 <!-- 検索用テキストエリア -->
 <input type="search" name="">
 
