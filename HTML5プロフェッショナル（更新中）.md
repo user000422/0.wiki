@@ -26,3 +26,16 @@ IE（最新バージョンも含む）に対応させるには `<main role="main
 
 HTML5では、width属性とheight属性の値を「%」で指定することはできない<br>
 
+`<img>` … 奥が深すぎるため割愛<br>
+
+`<picture>` … 画像の条件による候補指定特化要素<br>
+`<img>`要素は最下部に記述すること（sourceが効かなくなるため）<br>
+CSSでメディアクエリを使うレスポンシブ対応より表示速度が早い<br>
+```html
+<picture>
+  <source media="(min-width: 50em)" srcset=".jpg"> <!-- デバイス幅が50em以下の場合この画像を表示 -->
+  <img src="" alt=""> <!-- 基本はこの画像を表示 -->
+</picture>
+```
+<br>
+
