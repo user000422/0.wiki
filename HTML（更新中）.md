@@ -123,10 +123,14 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 ```
 <br>
 
-**INPUT**
+**input** … typeが数種類存在する<br>
+入力フィールド幅は `size="幅数値"` で変更可（要考察）<br>
 ```html
-<!-- 検索用テキストエリア -->
-<input type="search" name="">
+<input type="text"> <!-- 1行のテキスト入力フィールド -->
+
+<input type="password"> <!-- パスワード用入力フィールド -->
+
+<input type="search" name=""> <!-- 検索用入力フィールド -->
 
 <!-- 日付選択（ブラウザ対策に難有り） -->
 <!-- value … 入力欄の既定値 書式（ yyyy-mm-dd ） -->
