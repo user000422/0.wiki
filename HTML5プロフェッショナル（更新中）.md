@@ -27,3 +27,15 @@ CSSでメディアクエリを使うレスポンシブ対応より表示速度�
 ```
 <br>
 
+**label** … 要素と一体化
+```html
+<!-- 1パターン目 label要素で囲む -->
+<label><input type="checkbox"> ラベルテキスト</label>
+
+<!-- 2パターン目 label要素とidで関連付ける -->
+<input type="checkbox" id="1">
+<label for="1"> ラベルテキスト </label>
+```
+<br>
+
+
