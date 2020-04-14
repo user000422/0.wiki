@@ -21,7 +21,7 @@ html { font-size: 62.5%; }
 body { font-size: 1.6em; line-height: 1; font-family: 'Noto Sans JP', 'Roboto', sans-serif; }
 a { vertical-align: baseline; background: transparent; text-decoration: none; color: inherit; }
 ol , ul { list-style: none; }
-table { border-collapse: collapse; border-spacing: 0; }
+table { border-collapse: collapse; }
 button { border: none; }
 ```
 <br>
@@ -29,17 +29,14 @@ button { border: none; }
 **インデントはスペース2つ（タブは禁止）**<br>
 
 要素名にスタイルを指定しない（ h1等にスタイルを指定する場合はクラスを付けて指定する ）<br>
-
+ID名とクラス名はハイフンで区切ること（ #h1-red ）<br>
 0 の後の単位は省略すること（ 誤0px 正0 ）<br>
-
 可能な限り**ショートハンドプロパティ**を使用すること<br>
 
-<b>CSSスプライト</b> … 複数の画像を結合して1つにし、ずらして使い回すことでサーバへのリクエスト負担を減らす<br>
+**CSSスプライト** … 複数の画像を結合して1つにし、ずらして使い回すことでサーバへのリクエスト負担を減らす<br>
 
 **画像には（画像のクラスには）あらかじめ高さを指定しておくことで読み込み遅延ズレを解消できる**<br>
 ※あらかじめボックスモデルで画像のサイズが決まっている場合のみ<br>
-
-ID名とクラス名はハイフンで区切ること（ #h1-red ）<br>
 
 **繰り返しで表現できる背景画像の場合、画像が小さいほどデータを小さくできる**<br>
 
