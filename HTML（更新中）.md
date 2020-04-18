@@ -137,6 +137,17 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 ```
 <br>
 
+**label** … 要素と一体化
+```html
+<!-- 1パターン目 label要素で囲む -->
+<label><input type="checkbox"> ラベルテキスト </label>
+
+<!-- 2パターン目 label要素とidで関連付ける -->
+<input type="checkbox" id="1">
+<label for="1"> ラベルテキスト </label>
+```
+<br>
+
 aタグは `disabled` 属性を使えない<br>
 `tabindex`属性を使い、値に負の整数を指定することで`TABキー`でフォーカスが当たるのを防ぐ<br>
 ```html
