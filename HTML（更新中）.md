@@ -31,10 +31,19 @@ HTML内に直接JavaScriptを記述する場合はtype属性を省略可能<br>
 ```
 <br>
 
-**クエリストリング**
+**head関係**<br>
+**クエリストリング** … css更新の際に強制的にキャッシュを更新させるため( ? の後ろ自由 )<br>
+**リダイレクト** … 他ページへ転送、移動<br>
+**URL正規化** … SEO対策<br>
 ```html
-<!-- css更新の際に強制的にキャッシュを更新させるため( ? の後ろ自由 ) -->
+<!-- クエリストリング -->
 <link rel="stylesheet" href=" パス及びファイル名.css?ver=1.00 ">
+
+<!-- リダイレクト（3 秒後に index.jsp へ遷移） -->
+<meta http-equiv="refresh" content="3;URL=index.jsp">
+
+<!-- URL正規化（必ずフルパスで記述） -->
+<link rel="canonical" href=" https://www.○○○.○○/ " />
 ```
 <br>
 
@@ -44,20 +53,6 @@ IE10以上でしか対応していないので、対策が必須（スクリプ�
 <input type="text" placeholder="表示したいテキスト">
 
 <!-- /body 直前に ブラウザ対策 --><script src="lib/placeholders.min.js"></script>
-```
-<br>
-
-**リダイレクト（他ページへ転送、移動）**<br>
-`<head>` 内に記述
-```html
-<meta http-equiv="refresh" content="3;URL=index.jsp"> <!-- 3 秒後に index.jsp へ遷移 -->
-```
-<br>
-
-**URL正規化（SEO対策）**<br>
-`<head>`内に必ずフルパスで記述<br>
-```html
-<link rel="canonical" href=" https://www.○○○.○○/ " /> <!-- 正規化URL -->
 ```
 <br>
 
