@@ -8,7 +8,6 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>ここにタイトル</title>
   <link rel="stylesheet" href="○○○/○○○.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
 </head>
 ```
 <br>
@@ -21,13 +20,10 @@
 
 a要素の親要素がdivを囲める要素なら、a要素はdivを囲めるようになる(HTML5からの仕様)<br>
 
-HTML5でwidth属性とheight属性が禁止になった要素が存在する<br>
-`<table>` `<th>` `<td>` `<col>` `<colgroup>` `<hr>` `<pre>` <br>
-
 `<caption>`要素は `<table>`要素の開始タグ直後に記述しなければならない<br>
 
-<b>JavaScriptファイルは `</body>` 直前に指定すること</b><br>
-<b>HTML内に直接JavaScriptを記述する場合はtype属性を省略可能</b><br>
+JavaScriptファイルは `</body>` 直前に指定すること<br>
+HTML内に直接JavaScriptを記述する場合はtype属性を省略可能<br>
 ```html
 <body>
 <script> xxx </script> <!-- type属性省略可 -->
@@ -47,7 +43,6 @@ HTML5でwidth属性とheight属性が禁止になった要素が存在する<br>
 **placeholder**<br>
 IE10以上でしか対応していないので、対策が必須（スクリプト埋め込む）
 ```html
-<!-- HTML -->
 <input type="text" placeholder="表示したいテキスト">
 
 <!-- /body 直前に ブラウザ対策 --><script src="lib/placeholders.min.js"></script>
