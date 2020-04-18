@@ -104,25 +104,19 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 ```
 <br>
 
-**強調要素**
-```html
-<h1>ページ内の見出し文字</h1> <!-- 見出し -->
-<em>強調文字</em> <!-- 強調（斜体になったり） -->
-<strong>重要文字</strong> <!-- 重要（emより上位） -->
-<mark>目立たせる文字</mark> <!-- 目立たせる -->
-<b>その他強調文字</b> <!-- 上記条件以外で強調したい文字 -->
-```
-<br>
+**強調要素**<br>
+`<h1>` … ページ内の見出し文字<br>
+`<em>` … 強調文字（斜体になったり）<br>
+`<strong>` … 重要文字（emより上位）<br>
+`<mark>` … 目立たせる文字<br>
+`<b>` … 上記条件以外で強調したい文字<br>
 
 **input** … typeが数種類存在する<br>
-入力フィールド幅は `size="幅数値"` で変更可（要考察）<br>
+size属性 … 入力フィールド幅（未検証要考察）<br>
+`<input type="text">` … 1行のテキスト入力フィールド<br>
+`<input type="password">` … パスワード用入力フィールド<br>
+`<input type="search">` … 検索用入力フィールド<br>
 ```html
-<input type="text"> <!-- 1行のテキスト入力フィールド -->
-
-<input type="password"> <!-- パスワード用入力フィールド -->
-
-<input type="search" name=""> <!-- 検索用入力フィールド -->
-
 <!-- 日付選択（ブラウザ対策に難有り） -->
 <!-- value … 入力欄の既定値 書式（ yyyy-mm-dd ） -->
 <input type="date" value="2020-01-01">
@@ -150,16 +144,6 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 `border="1"` で枠線表示、`border=""` で枠線非表示（1か空の二択）<br>
 `<th>`要素に`rowspan="0"`を指定すると、そのセル以降のセルが1つのセルとしてまとまる<br>
 `<caption>`要素は `<table>`要素の開始タグ直後に記述しなければならない<br>
-```html
-<table>
-  <caption> テーブル見出し </caption>
-  <tr>
-    <th></th>
-    <td></td>
-  </tr>
-</table>
-```
-<br>
 
 aタグは `disabled` 属性を使えない<br>
 `tabindex`属性を使い、値に負の整数を指定することで`TABキー`でフォーカスが当たるのを防ぐ<br>
