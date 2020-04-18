@@ -1,5 +1,4 @@
 
-
 `<main>` … メインコンテンツ（他ページで共有するコンテンツは入れないこと）<br>
 IE（最新バージョンも含む）に対応させるには `<main role="main">` と記述する必要がある<br>
 
@@ -24,17 +23,6 @@ CSSでメディアクエリを使うレスポンシブ対応より表示速度�
   <source media="(min-width: 50em)" srcset=".jpg"> <!-- デバイス幅が50em以下の場合この画像を表示 -->
   <img src="" alt=""> <!-- 基本はこの画像を表示 -->
 </picture>
-```
-<br>
-
-**label** … 要素と一体化
-```html
-<!-- 1パターン目 label要素で囲む -->
-<label><input type="checkbox"> ラベルテキスト</label>
-
-<!-- 2パターン目 label要素とidで関連付ける -->
-<input type="checkbox" id="1">
-<label for="1"> ラベルテキスト </label>
 ```
 <br>
 
