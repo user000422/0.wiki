@@ -184,11 +184,20 @@ https://material.io/tools/icons/?style=baseline
 ```
 <br>
 
+**コピーライト（雛形）**<br>
+3つ必須記述 … `コピーライトマーク` 、 `日付`  、 `著作者名`
+```html
+<footer>
+  <small> &copy; 2020 html </small>
+</footer>
+```
+<br>
+
 **アイコンフォント** … Webページ中で表示するアイコン<br>
 ベクターファイルなのでジャギーが出ない<br>
 画像ではなくフォントなので、細かい変更点に簡単に対応できる（CSSで編集可）<br>
 サーバへのリクエスト負担が少ない<br>
 
-<b>ダミーテキスト</b> … 文章が未決定の箇所に挿入するテキスト<br>
+**ダミーテキスト** … 文章が未決定の箇所に挿入するテキスト<br>
 Lorem ipsum dolor sit amer, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. <br>
 
