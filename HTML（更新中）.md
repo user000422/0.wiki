@@ -20,8 +20,6 @@
 
 a要素の親要素がdivを囲める要素なら、a要素はdivを囲めるようになる(HTML5からの仕様)<br>
 
-`<caption>`要素は `<table>`要素の開始タグ直後に記述しなければならない<br>
-
 JavaScriptファイルは `</body>` 直前に指定すること<br>
 HTML内に直接JavaScriptを記述する場合はtype属性を省略可能<br>
 ```html
@@ -145,6 +143,21 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 <!-- 2パターン目 label要素とidで関連付ける -->
 <input type="checkbox" id="1">
 <label for="1"> ラベルテキスト </label>
+```
+<br>
+
+**table**<br>
+`border="1"` で枠線表示、`border=""` で枠線非表示（1か空の二択）<br>
+`<th>`要素に`rowspan="0"`を指定すると、そのセル以降のセルが1つのセルとしてまとまる<br>
+`<caption>`要素は `<table>`要素の開始タグ直後に記述しなければならない<br>
+```html
+<table>
+  <caption> テーブル見出し </caption>
+  <tr>
+    <th></th>
+    <td></td>
+  </tr>
+</table>
 ```
 <br>
 
