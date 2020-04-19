@@ -4,7 +4,7 @@
 
 **単位**<br>
 `em` … 要素のフォントサイズを`1`とする単位<br>
-`` … xxx<br>
+`rem` … html要素のフォントサイズを`1`とする単位（root em）<br>
 `` … xxx<br>
 `` … xxx<br>
 `` … xxx<br>
