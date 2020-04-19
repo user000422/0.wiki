@@ -35,17 +35,5 @@ CSSでメディアクエリを使うレスポンシブ対応より表示速度�
 ```
 <br>
 
-**iframe** … 外部ページのコンテンツを埋め込む<br>
-iframe要素のwidth属性には `px` しか使えないので `%` を使う場合はcss等で<br>
-src … 埋め込みたいコンテンツのURL<br>
-sandbox … 項目の制限を制御する（セキュリティ対策<br>
-sandboxを空で記述すると全ての項目を制限する ` <iframe src="x" sandbox></iframe> `<br>
-sandboxの値は半角スペースを挟むことで複数指定<br>
-```html
-<iframe
-  src="https://xxx"
-  sandbox="allow-forms allow-scripts">
-</iframe>
-```
-<br>
+
 
