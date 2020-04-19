@@ -26,7 +26,7 @@ button { border: none; }
 ```
 <br>
 
-**インデントはスペース2つ（タブは禁止）**<br>
+**インデントはスペース2つ（Tabキーによるインデントは禁止）**<br>
 
 要素名にスタイルを指定しない（ h1等にスタイルを指定する場合はクラスを付けて指定する ）<br>
 ID名とクラス名はハイフンで区切ること（ #h1-red ）<br>
@@ -46,17 +46,17 @@ Android 4.3以前が対応してないため個別で記述する必要がある
 <b>em ( Em )</b> … 親要素基準<br>
 <b>rem ( Root Em )</b> … ルート要素(html要素)基準<br>
 
-<b>CSSセレクタにクラスを推奨する理由</b><br>
+**CSSセレクタにクラスを推奨する理由**<br>
 IDの成約 … 同じページ内では1つのIDを複数使えない<br>
 詳細度の関係でIDをクラスで上書き出来ない<br>
 IDをHTMLやJs用にしておくと管理が楽で保守性が上がる<br>
 
 line-height を height と同じ値にすることでテキストがその要素内で縦中央揃いされる<br>
 
-<b>ol</b>… 順序に意味がある<br>
-<b>ul</b>… 順序に意味がない<br>
+**ol**… 順序に意味がある<br>
+**ul**… 順序に意味がない<br>
 
-<b>font-family</b>
+**font-family**
 ```css
 .body {
   /* HTML5/CSS3 モダンコーディング SHOEISHA式 */
@@ -65,7 +65,7 @@ line-height を height と同じ値にすることでテキストがその要素
 ```
 <br>
 
-<b>ベンダープレフィックス http://caniuse.com (黄色いマーク)</b>
+**ベンダープレフィックス http://caniuse.com (黄色いマーク)**
 ```css
 .benderprefix {
   -webkit-color: #fff; /* Google Chrome , Safari */
@@ -84,16 +84,15 @@ line-height を height と同じ値にすることでテキストがその要素
 ```
 <br>
 
-<b>HTML属性を指定</b><br>
-適用されなければ「" "」入れて試す input[type="○○○"]
+**属性セレクタ** … HTML属性を指定<br>
 ```css
 input { … } /* input全般 */
-input[type=text] { … } /* text入力欄 */
-input[type=password] { … } /* password入力欄 */
-input[type=checkbox] { … } /* checkbox */
-input[type=submit] { … } /* submitボタン */
-button[type=button] { … } /* buttonボタン */
-input[type=○○○][value="○○○"] { … } /* value指定 */
+input[type="text"] { … } /* text入力欄 */
+input[type="password"] { … } /* password入力欄 */
+input[type="checkbox"] { … } /* checkbox */
+input[type="submit"] { … } /* submitボタン */
+button[type="button"] { … } /* buttonボタン */
+input[type="○○○"][value="○○○"] { … } /* value指定 */
 ::placeholder { … } /* placeholder */
 input:focus { … } /* focus */
 ```
