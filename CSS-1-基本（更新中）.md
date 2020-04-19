@@ -96,6 +96,22 @@ input[type="○○○"][value="○○○"] { … } /* value指定 */
 ```
 <br>
 
+**擬似クラス** … 特定状態の要素が対象（23種類）<br>
+```css
+a:link { … } /* リンク先閲覧前状態 */
+a:visited { … } /* リンク先閲覧後状態 */
+a:hover { … } /* カーソルが要素の上にある状態 */
+a:active { … } /* マウスのボタン等が押されている状態 */
+a:focus { … } /* フォーカス（選択）された状態 */
+
+li:nth-child(3) { … } /* 先頭からn番目の */
+li:nth-child(odd) { … } /* 奇数個目を対象 */
+li:nth-child(even) { … } /* 偶数個目を対象 */
+li:last-child { … } /* 最後 */
+li:nth-child(n+4) { … } /* 4番目以降全てに適応 */
+```
+<br>
+
 <b>指定</b>
 ```css
 /* 複数に付与 */
@@ -107,15 +123,6 @@ input[type="○○○"][value="○○○"] { … } /* value指定 */
 .A > li + li { … } /* 直下の子要素の、直下の要素のみ */
 
 ::placeholder { … } /* placeholder */
-input:focus { … } /* focus */
-
-/* 番数指定 (要復習) */
-/* nth-of-type … 同じ階層の要素ごと , nth-child … 同じ階層のすべて */
-li:nth-child(3) { … } /* 3番目 */
-li:last-child { … } /* 最後 */
-li:nth-child(n+4) { … } /* 4番目以降全てに適応 */
-li:nth-child(odd) { … } /* 奇数 */
-li:nth-child(even) { … } /* 偶数 */
 ```
 <br>
 
