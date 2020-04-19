@@ -143,6 +143,20 @@ size属性 … 入力フィールド幅（未検証要考察）<br>
 `<th>`要素に`rowspan="0"`を指定すると、そのセル以降のセルが1つのセルとしてまとまる<br>
 `<caption>`要素は `<table>`要素の開始タグ直後に記述しなければならない<br>
 
+**iframe** … 外部ページのコンテンツを埋め込む<br>
+iframe要素のwidth属性には `px` しか使えないので `%` を使う場合はcss等で<br>
+src … 埋め込みたいコンテンツのURL<br>
+sandbox … 項目の制限を制御する（セキュリティ対策<br>
+sandboxを空で記述すると全ての項目を制限する ` <iframe src="x" sandbox></iframe> `<br>
+sandboxの値は半角スペースを挟むことで複数指定<br>
+```html
+<iframe
+  src="https://xxx"
+  sandbox="allow-forms allow-scripts">
+</iframe>
+```
+<br>
+
 aタグは `disabled` 属性を使えない<br>
 `tabindex`属性を使い、値に負の整数を指定することで`TABキー`でフォーカスが当たるのを防ぐ<br>
 ```html
