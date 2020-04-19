@@ -11,6 +11,7 @@ CSS セレクタ{プロパティ:値;}<br>
 /* a に color: inherit; で colorを解除 */
 /* a に display: block; やはり欲しい */
 /* body を rem にするとChromeブラウザでバグが起きるので em に */
+/* 2020 全体に border:0 かけたい */
 
 /* 完成予定 */
 @charset "UTF-8";
