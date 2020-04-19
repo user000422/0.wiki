@@ -104,11 +104,11 @@ a:hover { … } /* カーソルが要素の上にある状態 */
 a:active { … } /* マウスのボタン等が押されている状態 */
 a:focus { … } /* フォーカス（選択）された状態 */
 
-li:nth-child(3) { … } /* 先頭からn番目の */
-li:nth-child(odd) { … } /* 奇数個目を対象 */
-li:nth-child(even) { … } /* 偶数個目を対象 */
-li:last-child { … } /* 最後 */
-li:nth-child(n+4) { … } /* 4番目以降全てに適応 */
+tr:nth-child(3) { … } /* 先頭からn番目の */
+tr:nth-child(odd) { … } /* 奇数個目を対象 */
+tr:nth-child(even) { … } /* 偶数個目を対象 */
+tr:last-child { … } /* 最後 */
+tr:nth-child(n+4) { … } /* 4番目以降全てに適応 */
 ```
 <br>
 
