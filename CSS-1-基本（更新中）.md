@@ -85,16 +85,10 @@ line-height を height と同じ値にすることでテキストがその要素
 <br>
 
 **属性セレクタ** … HTML属性を指定<br>
+`要素名[属性名="属性値"] { … }` … 基本型<br>
 ```css
-input { … } /* input全般 */
 input[type="text"] { … } /* text入力欄 */
-input[type="password"] { … } /* password入力欄 */
-input[type="checkbox"] { … } /* checkbox */
-input[type="submit"] { … } /* submitボタン */
-button[type="button"] { … } /* buttonボタン */
 input[type="○○○"][value="○○○"] { … } /* value指定 */
-::placeholder { … } /* placeholder */
-input:focus { … } /* focus */
 ```
 <br>
 
@@ -107,6 +101,9 @@ input:focus { … } /* focus */
 .A li { … } /* 子孫の指定要素すべて */
 .A > li { … } /* 直下の子要素のみ */
 .A > li + li { … } /* 直下の子要素の、直下の要素のみ */
+
+::placeholder { … } /* placeholder */
+input:focus { … } /* focus */
 
 /* 番数指定 (要復習) */
 /* nth-of-type … 同じ階層の要素ごと , nth-child … 同じ階層のすべて */
