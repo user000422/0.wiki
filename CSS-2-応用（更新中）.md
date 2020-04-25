@@ -54,16 +54,25 @@ input[type="text"]:disabled { /* 擬似クラス :disabled */
 ```
 <br>
 
-<b>固定ヘッダー</b>
+**固定ヘッダ**
 ```css
-/* css */
 header {
-	position: fixed;
-	top: 0;
-	left: 0;
-	z-index: 2;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2;
 }
 ○○○ { padding-top: ○○px; }
+```
+<br>
+
+**領域からはみ出したテキストを「…」にし省略(3種セットで運用)**
+```css
+.text-overflow {
+  white-space: nowrap; /*  */
+  over-flow: hidden; /* 親要素範囲をはみ出したテキストを非表示に */
+  text-overflow: ellipsis; /* 領域外で非表示になる手前で「…」に変換 */
+}
 ```
 <br>
 
