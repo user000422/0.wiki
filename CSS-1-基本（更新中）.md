@@ -60,11 +60,16 @@ line-height を height と同じ値にすることでテキストがその要素
 **ol**… 順序に意味がある<br>
 **ul**… 順序に意味がない<br>
 
-**font-family**
+**font-family**<br>
+左側のフォントが優先<br>
+sand-serif … ゴシック系フォント（おおまかな分類指定記述）<br>
 ```css
 .body {
   /* HTML5/CSS3 モダンコーディング SHOEISHA式 */
   font-family: "Hiragino Kaku Gothic ProN",  Meiryo,  sans-serif;
+
+  /* HTML5プロフェッショナル認定試験 レベル1 ver2.0式 */
+  font-family: "メイリオ", "ヒラギノ角ゴ Pro W3", Helvetica, sans-serif;
 }
 ```
 <br>
