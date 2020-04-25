@@ -168,6 +168,10 @@ tr:nth-child(n+4) { … } /* 4番目以降全てに適応 */
   cursor: pointer; /*--- 手 ---*/
   cursor: default; /*--- 矢印 ---*/
 
+  /* word-break 行の折り返し */
+  word-break: normal; /* 初期値 既定の改行規則（日本語は折り返す、英語は折り返さない） */
+  word-break: break-all; /* 全ての言語で折り返す */
+  word-break: keep-all; /* 全ての言語で折返さない */
 }
 ```
 <br>
