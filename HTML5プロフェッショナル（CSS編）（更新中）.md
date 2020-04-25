@@ -10,7 +10,7 @@
   visibility: visible; /* 見える状態（初期値） */
   visibility: hidden; /* 透明（ボックス自体は存在） */
 
-  /* overflow */
+  /* overflow ボックスに収まらない要素の扱い */
   overflow: auto; /* 必要に応じてスクロール可能に（初期値） */
   overflow: visible; /* ボックスからはみ出したまま表示 */
   overflow: hidden; /* ボックスからはみ出した部分は非表示 */
