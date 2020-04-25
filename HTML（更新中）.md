@@ -109,6 +109,9 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 `<mark>` … 目立たせる文字<br>
 `<b>` … 上記条件以外で強調したい文字<br>
 
+`<sup>` … 上付き文字（べき乗など）<br>
+`<sub>` … 下付き文字（化学式記号など）<br>
+
 **input** … typeが数種類存在する<br>
 size属性 … 入力フィールド幅（未検証要考察）<br>
 `<input type="text">` … 1行のテキスト入力フィールド<br>
