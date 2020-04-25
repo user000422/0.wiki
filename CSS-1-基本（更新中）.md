@@ -181,27 +181,39 @@ tr:nth-child(n+4) { … } /* 4番目以降全てに適応 */
 画像の透明度を変更するのに適しているのは 「 opacity 」<br>
 <br>
 
-<b>transition</b>
+**BOX（ボックス要素関係）**
 ```css
-.transition {
-  transition: 0.2s; /* 時間操作 */
-  transition: opacity 0.2s; /* 透明度変化のみ時間操作 */
-  transition: color 0.15s; /* 文字色変化のみ時間操作 */
-  transition: transform 0.3s; /* transformプロパティの時間操作 */
-  transition: width 0.3s ease-in-out; /* xxx */
+.box {
+
+  /* visibility */
+  visibility: visible; /* 見える状態（初期値） */
+  visibility: hidden; /* 透明（ボックス自体は存在） */
+
+  /* overflow ボックスに収まらない要素の扱い */
+  overflow: auto; /* 必要に応じてスクロール可能に（初期値） */
+  overflow: visible; /* ボックスからはみ出したまま表示 */
+  overflow: hidden; /* ボックスからはみ出した部分は非表示 */
+  overflow: scroll; /* ボックスからはみ出した部分をスクロールで表示 */
 }
 ```
 <br>
 
-<b>transform</b>
+**アニメーション**<br>
 ```css
-.transform {
+.trans {
+
   /* 半角スペース区切りで複数繋げることも可 */
   transform: scale(20, 10); /* 拡大・縮小（カンマで区切る場合 最初が横・最後が縦） */
   transform: skewX(10deg); /* 傾斜（skewX … 左右傾斜 , skewY … 上下傾斜） */
   transform: translate(20px, 10px); /* 移動（カンマで区切る場合 最初が右移動・最後が下移動） */
   transform: translateX(10px); /* 移動（X … 横方向指定 , Y … 縦方向指定） */
   transform: rotate(45deg); /* 角度指定回転（n度回転） */
+
+  transition: 0.2s; /* 時間操作 */
+  transition: opacity 0.2s; /* 透明度変化のみ時間操作 */
+  transition: color 0.15s; /* 文字色変化のみ時間操作 */
+  transition: transform 0.3s; /* transformプロパティの時間操作 */
+  transition: width 0.3s ease-in-out; /* xxx */
 }
 ```
 <br>
