@@ -5,13 +5,11 @@ CSS セレクタ{プロパティ:値;}<br>
 ```css
 /* img に 全てのリセットかける 最低限 border:0; は必須 */
 /* ↑意味ないような気がするので一旦なしで */
-/* table,thead,tbody,tr,th,td
-{margin:0; padding:0; border:0; font:inherit; vertical-align:baseline; font-size:100%; outline:0; box-sizing:border-box; } */
 /* font:inherit; デフォルトのフォント成形を解除 */
 /* a に color: inherit; で colorを解除 */
 /* a に display: block; やはり欲しい */
 /* body を rem にするとChromeブラウザでバグが起きるので em に */
-/* 2020 全体に border:0 かけたい */
+/* 2020_04 全体に border:0 かけたい */
 
 /* 完成予定 */
 @charset "UTF-8";
@@ -28,7 +26,6 @@ button { border: none; }
 <br>
 
 **インデントはスペース2つ（Tabキーによるインデントは禁止）**<br>
-
 要素名にスタイルを指定しない（ h1等にスタイルを指定する場合はクラスを付けて指定する ）<br>
 ID名とクラス名はハイフンで区切ること（ #h1-red ）<br>
 0 の後の単位は省略すること（ 誤0px 正0 ）<br>
@@ -145,7 +142,6 @@ tr:nth-child(n+4) { … } /* 4番目以降全てに適応 */
 ```css
 .property {
 
-  height: 100vh; /* 縦幅100% */
   letter-spacing: 0.1em ; /* 文字幅（ em ･･･ 相対比率（ おすすめ 0.05 - 0.1 ））*/
   position: fixed; top: 0; left: 0; /*  */
   text-indent: -9999px; /* input, submit 等の value文字を消去する */
@@ -184,6 +180,8 @@ tr:nth-child(n+4) { … } /* 4番目以降全てに適応 */
 **BOX（ボックス要素関係）**
 ```css
 .box {
+
+  height: 100vh; /* 縦幅100% */
 
   /* visibility */
   visibility: visible; /* 見える状態（初期値） */
