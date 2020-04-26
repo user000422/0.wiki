@@ -196,7 +196,7 @@ tr:nth-child(n+4) { … } /* 4番目以降全てに適応 */
 ```
 <br>
 
-**アニメーション**<br>
+**アニメーション** ※keyframes animation は割愛<br>
 ```css
 .trans {
 
