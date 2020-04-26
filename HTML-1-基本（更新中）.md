@@ -59,17 +59,6 @@ IE10以上でしか対応していないので、対策が必須（スクリプ�
 ```
 <br>
 
-<b>アイコン設定</b><br>
-`<head>`内に記述します<br>
-icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
-`favicon.ico` , `apple-touch-icon.png`この2種類の画像を使います<br>
-```html
-<!-- 正規化URL -->
-<link rel="icon" href="./favicon.ico" type="image/x-icon">
-<link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180">　
-```
-<br>
-
 `<main>` … メインコンテンツ（他ページで共有するコンテンツは入れないこと）<br>
 最も重要な文書コンテンツ（ページ内で1つのみ使用可）<br>
 IE（最新バージョンも含む）に対応させるには `<main role="main">` と記述する必要がある<br>
