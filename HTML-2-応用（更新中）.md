@@ -21,5 +21,13 @@ icoはコチラで制作 https://ao-system.net/favicongenerator/<br>
 ```
 <br>
 
+**コピーライト（雛形）** … `コピーライトマーク` 、 `日付`  、 `著作者名` の3つ推奨
+```html
+<footer>
+  <small> &copy; 2020 html </small>
+</footer>
+```
+<br>
+
 **ダミーテキスト** … 文章が未決定の箇所に挿入するテキスト<br>
 Lorem ipsum dolor sit amer, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. <br>
