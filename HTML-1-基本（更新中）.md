@@ -151,6 +151,33 @@ sandboxの値は半角スペースを挟むことで複数指定<br>
 </iframe>
 ```
 <br>
+`<a>`<br>
+`<a href="/">` … リンク<br>
+`<a href="/" target="_blank">` … リンク先表示方法を指定（"_blank"は別タブで表示）<br>
+
+`<picture>` … 画像の条件による候補指定特化要素<br>
+`<img>`要素は最下部に記述すること（sourceが効かなくなるため）<br>
+CSSでメディアクエリを使うレスポンシブ対応より表示速度が早い<br>
+```html
+<picture>
+  <source media="(min-width: 50em)" srcset=".jpg"> <!-- デバイス幅が50em以下の場合この画像を表示 -->
+  <img src="" alt=""> <!-- 基本はこの画像を表示 -->
+</picture>
+```
+<br>
+
+**figure** … 図、図表、挿絵などのコンテンツを囲む<br>
+`<figcaption>` … figure要素で示すキャプション<br>
+
+**details** … 詳細情報を開いたり閉じたりする要素<br>
+`open`属性を指定すると最初から詳細情報が開いた状態になる<br>
+```html
+<details open>
+  <summary> 詳細情報の見出し </summary> <!-- summary属性は先頭にしか配置できない -->
+  <p> 詳細情報A </p>
+</details>
+```
+<br>
 
 <b>Google icon</b><br>
 https://material.io/tools/icons/?style=baseline
