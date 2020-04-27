@@ -168,11 +168,4 @@ https://material.io/tools/icons/?style=baseline
 ```
 <br>
 
-**コピーライト（雛形）** … `コピーライトマーク` 、 `日付`  、 `著作者名` の3つ推奨
-```html
-<footer>
-  <small> &copy; 2020 html </small>
-</footer>
-```
-<br>
 
