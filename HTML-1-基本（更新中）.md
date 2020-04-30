@@ -74,6 +74,7 @@ IE（最新バージョンも含む）に対応させるには `<main role="main
 
 **セクショニングコンテンツ** … `<article>` `<section>` `<aside>` `<nav>`<br>
 セクショニングコンテンツ要素と見出し要素はセットで使用することが推奨されている<br>
+**セクショニングルート** … `<body>` `<blockquote>` `<fieldset>` `<figure>` `<td>` `<details>`<br>
 ```html
 <nav> <!-- nav要素 リンクを含むナビゲーション（複数使用は非推奨） -->
   <ul>
