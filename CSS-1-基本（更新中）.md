@@ -220,9 +220,11 @@ tr:nth-child(n+4) { … } /* 4番目以降全てに適応 */
   transform: translateX(10px); /* 移動（X … 横方向指定 , Y … 縦方向指定） */
   transform: rotate(45deg); /* 角度指定回転（n度回転） */
 
+  transition-duration: 5s; /* 変化にどれだけの時間をかけるか設定 */
+  transition-timing-function: ease-in; /* 変化速度を操作（初期値:ease） */
+  transition-delay: 5s; /* 変化開始時間を遅らせる */
   transition: 0.2s; /* 時間操作 */
   transition: opacity 0.2s; /* 透明度変化のみ時間操作 */
-  transition: color 0.15s; /* 文字色変化のみ時間操作 */
   transition: transform 0.3s; /* transformプロパティの時間操作 */
   transition: width 0.3s ease-in-out; /* xxx */
 }
