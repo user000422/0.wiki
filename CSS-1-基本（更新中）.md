@@ -100,7 +100,7 @@ input[type="○○○"][value="○○○"] { … } /* value指定 */
 ```
 <br>
 
-**擬似クラス** … 特定状態の要素が対象（23種類）<br>
+**擬似クラス** … ユーザのアクションによる特定状態の要素が対象（23種類）<br>
 ```css
 a:link { … } /* リンク先閲覧前状態 */
 a:visited { … } /* リンク先閲覧後状態 */
@@ -130,7 +130,7 @@ tr:nth-child(n+4) { … } /* 4番目以降全てに適応 */
 ```
 <br>
 
-<b>before after</b> … HTML上は存在しない擬似要素
+**before after** … HTML上は存在しない擬似要素
 ```css
 /* beforeは要素内の最初 , afterは要素内の最後 に位置する */
 .test::before, .test::after {
@@ -147,6 +147,9 @@ tr:nth-child(n+4) { … } /* 4番目以降全てに適応 */
   letter-spacing: 0.1em ; /* 文字幅（ em ･･･ 相対比率（ おすすめ 0.05 - 0.1 ））*/
   position: fixed; top: 0; left: 0; /*  */
   text-indent: -9999px; /* input, submit 等の value文字を消去する */
+
+  text-decoration: line-through; /* 取り消し線 */
+
   caret-color: #fff; /* 入力欄の縦棒（キャレット）の色設定 */
 
   line-height: 1.5; /* 行の高さを設定 , 値が数値のみの場合その数値をfont-sizeに掛けた高さになる */
