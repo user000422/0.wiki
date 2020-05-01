@@ -14,28 +14,10 @@ console.log(endTime - startTime);
 ```
 <br>
 
-**全選択するチェックボックス**<br>
-nameに同じ名前が…おかしいような？
-```html
-<!-- html -->
-<input type="checkbox" id="all-check"> <!-- 全選択用チェックボックス -->
-<input type="checkbox" name="chk"> <!-- 1つ目のチェックボックス -->
-<input type="checkbox" name="chk"> <!-- 2つ目のチェックボックス -->
-```
-```javascript
-// Javascript
-// 改良の余地有 for of に
-const ALL_CHECK_BOX = document.getElementById('all-check');
+**Ajax** … ブラウザとWebサーバ間で非同期通信を行う技術<br>
+`XMLHttpRequest`というAPIを使い実現する<br>
+処理結果は `Json` もしくは `xml` で応答<br>
 
-ALL_CHECK_BOX.onclick = function() {
-  let all_check_flag = this.checked;
-  let xxx = document.getElementsByName('chk');
-  for(let i = 0; i < xxx.length; i++) {
-      xxx[i].checked = allcheckflag;
-  }
-};
-```
-<br>
 
 **HTMLタグの「デフォルト動作」をキャンセルさせる**<br>
 aタグ … クリックされたら href で指定されているページへ遷移<br>
