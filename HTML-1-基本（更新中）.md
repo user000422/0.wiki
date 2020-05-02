@@ -113,6 +113,7 @@ size属性 … 入力フィールド幅（未検証要考察）<br>
 `<input type="text">` … 1行のテキスト入力フィールド<br>
 `<input type="password">` … パスワード用入力フィールド<br>
 `<input type="search">` … 検索用入力フィールド<br>
+`<input type="checkbox">` … チェックボックス（checked属性記述で選択済みに）<br>
 `<input type="date" value="2020-01-01">` … 日付選択（入力欄の既定値 : yyyy-mm-dd）<br>
 ```html
 <!-- 指定先へ遷移（ form のあるページとは相性悪い ） -->
