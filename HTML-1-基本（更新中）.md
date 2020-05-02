@@ -113,11 +113,8 @@ size属性 … 入力フィールド幅（未検証要考察）<br>
 `<input type="text">` … 1行のテキスト入力フィールド<br>
 `<input type="password">` … パスワード用入力フィールド<br>
 `<input type="search">` … 検索用入力フィールド<br>
+`<input type="date" value="2020-01-01">` … 日付選択（入力欄の既定値 : yyyy-mm-dd）<br>
 ```html
-<!-- 日付選択（ブラウザ対策に難有り） -->
-<!-- value … 入力欄の既定値 書式（ yyyy-mm-dd ） -->
-<input type="date" value="2020-01-01">
-
 <!-- 指定先へ遷移（ form のあるページとは相性悪い ） -->
 <button onclick="location.href='./○○.html'"> ○○○ </button>
 
