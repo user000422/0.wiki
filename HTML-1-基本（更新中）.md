@@ -46,6 +46,8 @@ title要素は1つのhtmlに1つしか指定してはいけない<br>
 <!-- リダイレクト（3 秒後に index.jsp へ遷移） -->
 <meta http-equiv="refresh" content="3;URL=index.jsp">
 
+<meta name="viewport" content="user-scalable=no"> <!-- ズーム（拡大縮小）操作拒否 -->
+
 <!-- URL正規化（必ずフルパスで記述） -->
 <link rel="canonical" href=" https://www.○○○.○○/ " />
 ```
