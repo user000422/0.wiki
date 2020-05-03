@@ -128,6 +128,18 @@ size属性 … 入力フィールド幅（未検証要考察）<br>
 ```
 <br>
 
+**datalist** … input要素にサジェスト機能（入力候補）を与える<br>
+関連付けるには、input要素の`list属性`の値をdatalist要素の`id属性`と合わせる<br>
+datalist要素に入れた`option要素`が選択肢になる<br>
+```html
+<input type="text" list="certifications">
+<datalist id="certifications">
+  <option value="選択肢A">
+  <option value="選択肢B">
+</datalist>
+```
+<br>
+
 **placeholder**<br>
 IE10以上でしか対応していないので、対策が必須（スクリプト埋め込む）
 ```html
