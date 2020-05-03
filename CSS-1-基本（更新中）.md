@@ -268,11 +268,3 @@ filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 ```
 <br>
 
-<b>はみ出した要素をスクロールにする</b>
-```css
-.scroll {
-  max-height: ○○○px; /* height か max-height で高さを固定 */
-  overflow-y: auto; /* 高さをはみ出した領域をスクロールに */
-}
-```
-<br>
