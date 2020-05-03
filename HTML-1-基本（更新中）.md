@@ -53,15 +53,6 @@ title要素は1つのhtmlに1つしか指定してはいけない<br>
 ```
 <br>
 
-**placeholder**<br>
-IE10以上でしか対応していないので、対策が必須（スクリプト埋め込む）
-```html
-<input type="text" placeholder="表示したいテキスト">
-
-<!-- /body 直前に ブラウザ対策 --><script src="lib/placeholders.min.js"></script>
-```
-<br>
-
 `<main>` … メインコンテンツ（他ページで共有するコンテンツは入れないこと）<br>
 最も重要な文書コンテンツ（ページ内で1つのみ使用可）<br>
 IE（最新バージョンも含む）に対応させるには `<main role="main">` と記述する必要がある<br>
@@ -134,6 +125,15 @@ size属性 … 入力フィールド幅（未検証要考察）<br>
 <!-- 2パターン目 label要素とidで関連付ける -->
 <input type="checkbox" id="1">
 <label for="1"> ラベルテキスト </label>
+```
+<br>
+
+**placeholder**<br>
+IE10以上でしか対応していないので、対策が必須（スクリプト埋め込む）
+```html
+<input type="text" placeholder="表示したいテキスト">
+
+<!-- /body 直前に ブラウザ対策 --><script src="lib/placeholders.min.js"></script>
 ```
 <br>
 
