@@ -14,7 +14,7 @@ console.log(endTime - startTime);
 ```
 <br>
 
-**Ajax** … ブラウザとWebサーバ間で非同期通信を行う技術<br>
+**Ajax（Asynchronous JavaScript XML）** … ブラウザとWebサーバ間で非同期通信を行う技術<br>
 `XMLHttpRequest`というAPIを使い実現する<br>
 処理結果は `Json` もしくは `xml` で応答<br>
 
