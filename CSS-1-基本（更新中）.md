@@ -144,24 +144,13 @@ tr:nth-child(n+4) { … } /* 4番目以降全てに適応 */
 ```css
 .property {
 
-  letter-spacing: 0.1em ; /* 文字幅（ em ･･･ 相対比率（ おすすめ 0.05 - 0.1 ））*/
   position: fixed; top: 0; left: 0; /*  */
-  text-indent: -9999px; /* input, submit 等の value文字を消去する */
-
-  text-decoration: line-through; /* 取り消し線 */
 
   caret-color: #fff; /* 入力欄の縦棒（キャレット）の色設定 */
-
-  line-height: 1.5; /* 行の高さを設定 , 値が数値のみの場合その数値をfont-sizeに掛けた高さになる */
 
   /*--- ポインター ---*/
   cursor: pointer; /*--- 手 ---*/
   cursor: default; /*--- 矢印 ---*/
-
-  /* word-break 行の折り返し */
-  word-break: normal; /* 初期値 既定の改行規則（日本語は折り返す、英語は折り返さない） */
-  word-break: break-all; /* 全ての言語で折り返す */
-  word-break: keep-all; /* 全ての言語で折返さない */
 }
 ```
 <br>
@@ -181,6 +170,32 @@ tr:nth-child(n+4) { … } /* 4番目以降全てに適応 */
   /*--- グラデーション（ 方向, 色A, 色B ） ---*/
   /*--- 0deg（ 下から上 ）, 90deg（ 左から右 ）, 180deg（ 上から下 ）---*/
   background: linear-gradient(225deg, #fff, #eee);
+}
+```
+<br>
+
+**TEXT（テキスト関係）**
+```css
+.text {
+
+  text-decoration: line-through; /* 取り消し線 */
+
+  /* word-break 行の折り返し */
+  word-break: normal; /* 初期値 既定の改行規則（日本語は折り返す、英語は折り返さない） */
+  word-break: break-all; /* 全ての言語で折り返す */
+  word-break: keep-all; /* 全ての言語で折返さない */
+
+  /* white-space 連続する空白文字の制御、自動的な行折返しの制御 */
+  white-space: normal; /* 初期値 半角スペース、改行、タブは半角スペースに変換 幅がいっぱいの場合行自動折返し */
+  white-space: nowrap; /* 半角スペース、改行、タブを半角スペースに変換 行自動折返し無し */
+  white-space: pre; /* 半角スペース、改行、タブはそのまま 行自動折返し無し */
+  white-space: pre-wrap; /* 半角スペース、改行、タブはそのまま 幅いっぱいの場合行自動折返し */
+
+  line-height: 1.5; /* 行の高さを設定 , 値が数値のみの場合その数値をfont-sizeに掛けた高さになる */
+
+  text-indent: -9999px; /* input, submit 等の value文字を消去する（応用テクニック） */
+
+  letter-spacing: 0.1em ; /* 文字幅（ em ･･･ 相対比率（ おすすめ 0.05 - 0.1 ））*/
 }
 ```
 <br>
