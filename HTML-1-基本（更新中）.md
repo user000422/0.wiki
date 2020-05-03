@@ -18,9 +18,6 @@
 
 HTML5上でディレクトリ指定をする場合は必ず最後に " / " をつけること（考察中）<br>
 
-**トランスペアレント** … その要素のコンテンツモデルが透過される（9種類）<br>
-`<a>` `<ins>` `<del>` `<object>` `<audio>` `<video>` `<canvas>` `<map>` `<noscript>`<br>
-
 `<img>` … 奥が深すぎるため割愛<br>
 
 JavaScriptファイルは `</body>` 直前に指定すること<br>
@@ -67,6 +64,9 @@ datetime属性を使うことで機械に正確な時間を伝えることもで
 <time datetime="23:59:59"> 24時前 </time>
 ```
 <br>
+
+**トランスペアレント** … その要素のコンテンツモデルが透過される（9種類）<br>
+`<a>` `<ins>` `<del>` `<object>` `<audio>` `<video>` `<canvas>` `<map>` `<noscript>`<br>
 
 **セクショニングコンテンツ** … `<article>` `<section>` `<aside>` `<nav>`<br>
 セクショニングコンテンツ要素と見出し要素はセットで使用することが推奨されている<br>
@@ -181,6 +181,15 @@ CSSでメディアクエリを使うレスポンシブ対応より表示速度�
   <summary> 詳細情報の見出し </summary> <!-- summary属性は先頭にしか配置できない -->
   <p> 詳細情報A </p>
 </details>
+```
+<br>
+
+**video** … 動画再生<br>
+**audio** … 音楽再生<br>
+`width` `height` `poster` の3種属性以外の属性は共通<br>
+```html
+<video src="movie.mp4" controls></video> <!-- controls コントローラを表示 -->
+<video src="movie.mp4" muted></video> <!-- muted デフォルトで音量0 -->
 ```
 <br>
 
