@@ -36,6 +36,7 @@ HTML内に直接JavaScriptを記述する場合はtype属性を省略可能<br>
 **リダイレクト** … 他ページへ転送、移動<br>
 **URL正規化** … SEO対策<br>
 title要素は1つのhtmlに1つしか指定してはいけない<br>
+title要素は必須ではない（HTML4.01までは必須）<br>
 ```html
 <!-- クエリストリング -->
 <link rel="stylesheet" href=" パス及びファイル名.css?ver=1.00 ">
