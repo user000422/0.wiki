@@ -189,6 +189,7 @@ CSSでメディアクエリを使うレスポンシブ対応より表示速度�
 `width` `height` `poster` の3種属性以外の属性は共通<br>
 ```html
 <video src="movie.mp4" controls></video> <!-- controls コントローラを表示 -->
+<video src="movie.mp4" autoplay></video> <!-- autoplay ページ読み込み後自動再生 -->
 <video src="movie.mp4" muted></video> <!-- muted デフォルトで音量0 -->
 ```
 <br>
