@@ -1,4 +1,13 @@
-**placeholder の縦中央揃え**<br>
+**はみ出した要素をスクロールにする**
+```css
+.scroll {
+  max-height: ○○○px; /* height か max-height で高さを固定 */
+  overflow-y: auto; /* 高さをはみ出した領域をスクロールに */
+}
+```
+<br>
+
+**placeholder の縦中央揃え**
 ```css
 ○○○::placeholder{
   position: relative;
