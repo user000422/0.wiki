@@ -38,16 +38,13 @@ HTML内に直接JavaScriptを記述する場合はtype属性を省略可能<br>
 title要素は1つのhtmlに1つしか指定してはいけない<br>
 title要素は必須ではない（HTML4.01までは必須）<br>
 ```html
-<!-- クエリストリング -->
-<link rel="stylesheet" href=" パス及びファイル名.css?ver=1.00 ">
+<link rel="stylesheet" href="パス及びファイル名.css?ver=1.00"> <!-- クエリストリング -->
 
-<!-- リダイレクト（3 秒後に index.jsp へ遷移） -->
-<meta http-equiv="refresh" content="3;URL=index.jsp">
+<meta http-equiv="refresh" content="3;URL=index.jsp"> <!-- リダイレクト（3 秒後に index.jsp へ遷移） -->
 
 <meta name="viewport" content="user-scalable=no"> <!-- ズーム（拡大縮小）操作拒否 -->
 
-<!-- URL正規化（必ずフルパスで記述） -->
-<link rel="canonical" href=" https://www.○○○.○○/ " />
+<link rel="canonical" href="https://www.○○○.○○/" /> <!-- URL正規化（必ずフルパスで記述） -->
 ```
 <br>
 
