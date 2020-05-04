@@ -205,8 +205,10 @@ CSSでメディアクエリを使うレスポンシブ対応より表示速度�
 <br>
 
 **文字実体参照** … xxx<br>
-`` … <br>
-`` … <br>
+`「 < 」` … `「 &lt; 」`<br>
+`「 > 」` … `「 &gt; 」`<br>
+`「 円マーク 」` … `「 &yen; 」`<br>
+`「 & 」` … `「 &amp; 」`<br>
 
 <b>Google icon</b><br>
 https://material.io/tools/icons/?style=baseline
