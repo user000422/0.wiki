@@ -27,18 +27,8 @@ URL `http://localhost/phpmyadmin/index.php`<br>
 <input name="この要素の名前自由指定" type="タイプ指定">
 ```
 
-| type名 | 説明 |
-----|----
-| text | 1行のテキストボックス 基本型 |
-| password | 入力するテキストが「*」に置き換えて表示される |
-| checkbox | 複数選択可能なチェックボックス checked属性でデフォチェック指定も可 |
-| radio | 1つのみ選択可能なラジオボタン checked属性でデフォチェック指定も可 |
-| submit | 送信ボタン |
-| file | ファイル送信ボタン CGIの設定が必要 |
-
 
 <b>応用：戻るボタン（入力情報をリセットせず）</b><br>
-
 ```php
 // PHP
 echo '<form>';
