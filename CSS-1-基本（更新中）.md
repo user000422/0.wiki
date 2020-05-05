@@ -189,6 +189,10 @@ tr:only-child { … } /* 唯一の子要素である場合 */
 **TEXT（テキスト関係）**
 ```css
 .text {
+  /* text-shadow 数値は2~3つ必須 色指定は前でも後でも可（指定省略可） */
+  /* 数値1「右にずらす影の距離」、数値2「下にずらす影の距離」、数値3「影をぼかす範囲、強さ」 */
+  text-shadow: 2px 2px #000;
+  text-shadow: 2px 2px 4px #000;
 
   text-decoration: line-through; /* 取り消し線 */
 
