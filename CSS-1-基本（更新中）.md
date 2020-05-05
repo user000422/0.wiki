@@ -162,6 +162,7 @@ tr:only-child { … } /* 唯一の子要素である場合 */
 ```css
 .back {
 
+  background-color: #000000; /* 基本形 */
   background-color: transparent; /* 背景透明（初期値） */
 
   /* 背景画像設定 url()での値はクォーテーションで囲う必要はない（どちらでも可） */
