@@ -262,7 +262,8 @@ tr:only-child { … } /* 唯一の子要素である場合 */
 ```
 <br>
 
-<b>flex & grid</b>
+**flex & grid**<br>
+`order: 1;` … 子要素に記述し、flex子要素の並び順を変更（初期値は0、数字の大きいものが右に並ぶ）<br>
 ```css
 .flex .grid {
   display: flex;
