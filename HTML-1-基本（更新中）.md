@@ -127,6 +127,18 @@ size属性 … 入力フィールド幅（未検証要考察）<br>
 ```
 <br>
 
+**select**<br>
+option value属性 … 値がサーバに送信される（value属性を省略する場合は内容が送信される）<br>
+option selected属性 … 既定で選択状態にする<br>
+option disabled属性 … 選択不可状態にする<br>
+```html
+<select>
+  <option value="dog" selected>犬</option>
+  <option value="wolf" disabled>狼</option>
+</select>
+```
+<br>
+
 **datalist** … input要素にサジェスト機能（入力候補）を与える<br>
 関連付けるには、input要素の`list属性`の値をdatalist要素の`id属性`と合わせる<br>
 datalist要素に入れた`option要素`が選択肢になる<br>
