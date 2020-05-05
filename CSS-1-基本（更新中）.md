@@ -162,13 +162,22 @@ tr:only-child { … } /* 唯一の子要素である場合 */
 ```css
 .back {
 
-  background-color: transparent; /* 背景透明 */
-  background: rgba(255,0,0,0); /* 背景色透明 */
+  background-color: transparent; /* 背景透明（初期値） */
+
+  /* 背景画像設定 url()での値はクォーテーションで囲う必要はない（どちらでも可） */
+  background-image: url(img/dog.png); /* 背景画像設定 */
+
+  /* repeat 背景画像の繰り返し表示設定 ※背景画像設定前提 */
+  background-repeat: repeat; /* 縦横にタイル状に繰り返し表示（初期値） */
+  background-repeat: round; /* 縦横にタイル状に繰り返し表示（画像が見切れないように自動で拡大縮小） */
+  background-repeat: no-repeat; /* 繰り返し無し（1枚だけ表示） */
+
+  /* size 背景画像の表示サイズ設定 ※背景画像設定前提 */
+  background-size: contain; /* 比率を保ったまま、画像の全体が表示される最大サイズに設定 */
+  background-size: cover; /* 比率を保ったまま、画像で要素を隙間なく覆う */
 
   /* 背景画像指定 背景色 横 縦 繰り返し無し */
   background: url('../img/○○○.png') #FFF center center no-repeat;
-
-  background-size: cover; /* 比率を保ったまま、画像で要素を覆う（画像指定前提） */
 
   /*--- グラデーション（ 方向, 色A, 色B ） ---*/
   /*--- 0deg（ 下から上 ）, 90deg（ 左から右 ）, 180deg（ 上から下 ）---*/
