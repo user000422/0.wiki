@@ -187,22 +187,22 @@ for(let ○○○ of xxx){
 }
 ```
 
-<b>function</b> … 呼び出されたら処理して値を返す
+**function** … 呼び出されたら処理して値を返す
 ```javascript
 // 基本構文 パラメータや, return を書かない記述方法もある
-function ○○○(パラメータ){
+function functionName(パラメータ) {
 	return 処理内容と返す値;
 }
 
 ○○○(渡す値) // function 呼び出し
 
 // function宣言と同時に変数に代入 定義前にこの変数が呼び出されるとエラー
-const ○○○ = function(パラメータ){
+const ○○○ = function(パラメータ) {
 	return 処理内容と返す値;
 }
 
 // function定義内で if文を使える
-const ○○○ = function(パラメータ){
+const ○○○ = function(パラメータ) {
 	if(条件){
 		return 処理内容と返す値;
 	}else{
