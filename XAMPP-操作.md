@@ -7,9 +7,14 @@ A.すでに起動していると失敗するので`MySQL`を停止する<br>
 `[mysqldump]` 最後の行に `default-character-set=utf8`追加<br>
 `[mysql]` 最後の行に `default-character-set=utf8`追加<br>
 
-<b>パスワードの設定</b><br>
+<b>（旧書き込みうまく行かなかった）パスワードの設定</b><br>
 `mysql -u root` もしくは `mysql -u root -p` -> `mysql` で入る<br>
 `set password=password('ここに新しいパスワード記述');` で完了<br>
+
+**MariaDB 管理者パスワード設定**<br>
+コマンドプロンプトで C:\xampp\mysql\bin に移動<br>
+`mysqladmin -u root password` 入力<br>
+パスワード設定<br>
 
 <b>phpMyAdminの設定</b><br>
 phpMyAdminへのアクセス方法<br>
