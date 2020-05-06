@@ -5,6 +5,8 @@ mysql -- パスワード入力
 show databases; -- データベース一覧を表示
 drop database データベース名; -- データベース削除
 use データベース名; -- 使用するデータベースを決定
+
+show variables like 'char%'; -- 文字コード確認
 ```
 <br>
 
