@@ -10,17 +10,14 @@
   <link rel="stylesheet" href="○○○/○○○.css">
 </head>
 ```
-<br>
 
 **<要素名 属性="値">○○○</要素名>**<br>
 
 インデントはスペース2つ（タブは禁止）<br>
-
 HTML5上でURL指定をする場合は必ず最後に " / " をつけること（考察中）<br>
 HTML5で開始タグ終了タグを省略できる要素 … `<html>` `<head>` `<body>` `<colgroup>` `<tbody>`<br>
 
-`<img>` … 奥が深すぎるため割愛<br>
-
+**script**<br>
 JavaScriptファイルは `</body>` 直前に指定すること<br>
 HTML内に直接JavaScriptを記述する場合はtype属性を省略可能<br>
 ```html
@@ -30,7 +27,6 @@ HTML内に直接JavaScriptを記述する場合はtype属性を省略可能<br>
 <script src="○○○.js"></script> <!-- Jsファイル読み込み body直前に指定 -->
 </body>
 ```
-<br>
 
 **head関係**<br>
 **クエリストリング** … css更新の際に強制的にキャッシュを更新させるため( ? の後ろ自由 )<br>
@@ -49,6 +45,8 @@ title要素は必須ではない（HTML4.01までは必須）<br>
 <link rel="canonical" href="https://www.○○○.○○/" /> <!-- URL正規化（必ずフルパスで記述） -->
 ```
 <br>
+
+`<img>` … 奥が深すぎるため割愛<br>
 
 `<main>` … メインコンテンツ（他ページで共有するコンテンツは入れないこと）<br>
 最も重要な文書コンテンツ（ページ内で1つのみ使用可）<br>
@@ -102,7 +100,8 @@ datetime属性を使うことで機械に正確な時間を伝えることもで
 `<sub>` … 下付き文字（化学式記号など）<br>
 
 **input** … typeが数種類存在する<br>
-size属性 … 入力フィールド幅（未検証要考察）<br>
+size属性 … 入力フィールド幅<br>
+form属性 … 関連付けさせたい`form要素`の`id属性`と同じ値にすることで関連付けする<br>
 `<input type="text">` … 1行のテキスト入力フィールド<br>
 `<input type="password">` … パスワード用入力フィールド<br>
 `<input type="search">` … 検索用入力フィールド<br>
