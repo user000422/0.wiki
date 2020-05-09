@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="○○○/○○○.css">
 </head>
 ```
+<br>
 
 **<要素名 属性="値">○○○</要素名>**<br>
 
@@ -27,6 +28,7 @@ HTML内に直接JavaScriptを記述する場合はtype属性を省略可能<br>
 <script src="○○○.js"></script> <!-- Jsファイル読み込み body直前に指定 -->
 </body>
 ```
+<br>
 
 **head関係**<br>
 **クエリストリング** … css更新の際に強制的にキャッシュを更新させるため( ? の後ろ自由 )<br>
