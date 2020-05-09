@@ -247,6 +247,7 @@ https://material.io/tools/icons/?style=baseline
 <i class="material-icons">settings</i> <!-- 設定 -->
 <i class="material-icons">create</i> <!-- えんぴつ -->
 <i class="material-icons">arrow_back_ios</i> <!-- 矢（左向き） -->
+<i class="material-icons">arrow_forward_ios</i> <!-- 矢（右向き） -->
 ```
 <br>
 
