@@ -246,7 +246,9 @@ backgroung-sizeプロパティはbackgroungプロパティ中で指定できる�
 ```
 <br>
 
-**アニメーション** ※keyframes animation は割愛<br>
+**アニメーション**<br>
+keyframesでanimationを設定する<br>
+keyframesの`0%`は`from`、`100%`は`to`と書くこともできる<br>
 ```css
 .trans {
 
@@ -264,6 +266,20 @@ backgroung-sizeプロパティはbackgroungプロパティ中で指定できる�
   transition: opacity 0.2s; /* 透明度変化のみ時間操作 */
   transition: transform 0.3s; /* transformプロパティの時間操作 */
   transition: width 0.3s ease-in-out; /* xxx */
+
+  /* animation-name keframesを呼び出す */
+  animation-name: animation-move;
+  animation-duration: 3s; /* animation開始から終了までの時間設定 */
+}
+
+/* animation 開始から終了まで詳細に設定 */
+@keyframes animation-move {
+  0% {
+    top: 0;
+  }
+  100% {
+    top: 100px;
+  }
 }
 ```
 <br>
