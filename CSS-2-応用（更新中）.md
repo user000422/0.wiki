@@ -41,20 +41,6 @@ input[type="text"]:disabled { /* 擬似クラス :disabled */
 ```
 <br>
 
-<b>横並び（ display:table 式 ）</b>
-```css
-/* css */
-.wrapper /* 親要素 */ {
-  display: table;
-  table-layout: fixed; /* 子要素幅均等 */
-  width: 100%;
-}
-.box /* 子要素 */ {
-  display: table-cell;
-}
-```
-<br>
-
 <b>1行内での要素2つの左寄せ右寄せ分離</b><br>
 旧式はtable-cellでした<br>
 ```html
