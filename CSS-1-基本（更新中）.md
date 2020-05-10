@@ -40,9 +40,6 @@ ID名とクラス名はハイフンで区切ること（ #h1-red ）<br>
 
 **繰り返しで表現できる背景画像の場合、画像が小さいほどデータを小さくできる**<br>
 
-backgroung-sizeプロパティはbackgroungプロパティ中で指定できるが、<br>
-Android 4.3以前が対応してないため個別で記述する必要がある<br>
-
 **単位** … 下記以外にも複数存在する<br>
 `em` … 親要素のフォントサイズを`1`とする単位<br>
 `rem` … html要素のフォントサイズを`1`とする単位（root em）<br>
@@ -120,7 +117,6 @@ tr:only-child { … } /* 唯一の子要素である場合 */
 
 **指定**
 ```css
-/* 複数に付与 */
 .test1, .test2, .test3 { … } /* 複数指定 */
 .test1.test2 { … } /* 半角で複数指定している class を 指定 */
 
@@ -158,9 +154,10 @@ tr:only-child { … } /* 唯一の子要素である場合 */
 ```
 <br>
 
-**background**
+**background**<br>
+backgroung-sizeプロパティはbackgroungプロパティ中で指定できるが、Android 4.3以前が対応してないため個別で記述する必要がある<br>
 ```css
-.back {
+.background {
 
   background-color: #000000; /* 基本形 */
   background-color: transparent; /* 背景透明（初期値） */
