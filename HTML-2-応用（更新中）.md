@@ -5,6 +5,23 @@ aタグは `disabled` 属性を使えない<br>
 ```
 <br>
 
+**Google icon**<br>
+https://material.io/tools/icons/?style=baseline
+```html
+<!--- head に 記述 --->
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+<!-- 各種アイコン body に 記述 -->
+<i class="material-icons">menu</i> <!-- ハンバーガー -->
+<i class="material-icons">search</i> <!-- 虫眼鏡 -->
+<i class="material-icons">clear</i> <!-- ばつ印 -->
+<i class="material-icons">settings</i> <!-- 設定 -->
+<i class="material-icons">create</i> <!-- えんぴつ -->
+<i class="material-icons">arrow_back_ios</i> <!-- 矢（左向き） -->
+<i class="material-icons">arrow_forward_ios</i> <!-- 矢（右向き） -->
+```
+<br>
+
 **アイコンフォント** … Webページ中で表示するアイコン<br>
 ベクターファイルなのでジャギーが出ない<br>
 画像ではなくフォントなので、細かい変更点に簡単に対応できる（CSSで編集可）<br>
