@@ -34,6 +34,7 @@ HTML内に直接JavaScriptを記述する場合はtype属性を省略可能<br>
 **クエリストリング** … css更新の際に強制的にキャッシュを更新させるため( ? の後ろ自由 )<br>
 **リダイレクト** … 他ページへ転送、移動<br>
 **URL正規化** … SEO対策<br>
+**Webページリンク（ホーム画面アイコン）** … OSに関係なく`apple-touch-icon`もしくは下記参照<br>
 meta要素のcharset属性はtitle要素にも影響するのでtitle要素より前に記述しなければならない<br>
 title要素は1つのhtmlに1つしか指定してはいけない<br>
 title要素は必須ではない（HTML4.01までは必須）<br>
@@ -45,6 +46,10 @@ title要素は必須ではない（HTML4.01までは必須）<br>
 <meta name="viewport" content="user-scalable=no"> <!-- ズーム（拡大縮小）操作拒否 -->
 
 <link rel="canonical" href="https://www.○○○.○○/" /> <!-- URL正規化（必ずフルパスで記述） -->
+
+<!-- Webページリンク（ホーム画面アイコン） -->
+<link rel="apple-touch-icon" href="パス/ファイル名"> <!-- 端末によるデザイン補正受容 -->
+<link rel="apple-touch-icon-precomposed" href="パス/ファイル名"> <!-- 端末によるデザイン補正拒否 -->
 ```
 <br>
 
