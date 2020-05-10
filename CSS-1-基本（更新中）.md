@@ -83,7 +83,8 @@ sand-serif … ゴシック系フォント（おおまかな分類指定記述�
 ```
 <br>
 
-<b>メディアクエリ</b>
+**メディアクエリ**<br>
+`media screen` … ビューポート（ブラウザ表示領域）<br>
 ```css
 @media screen and (min-width: 480px) { … } /*--- スマホ縦 ---*/
 @media screen and (min-width: 896px) { … } /*--- スマホ横 ---*/
