@@ -286,16 +286,3 @@ box-shadow: 10px 10px 10px 10px rgba(0,0,0,0.5);
 filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.1));
 ```
 <br>
-
-<b>clearfix … float解除用テクニック</b>
-```css
-/* 専用の clearfix というセレクタを作る */
-/* float解除したい親要素HTMLタグにクラスを追加してあげる */
-.clearfix::after {
-  content: '';
-  display: block;
-  clear: both;
-}
-```
-<br>
-
