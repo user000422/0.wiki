@@ -86,10 +86,13 @@ sand-serif … ゴシック系フォント（おおまかな分類指定記述�
 
 **メディアクエリ**<br>
 `media screen` … ビューポート（ブラウザ表示領域）<br>
+`orientation`に指定できる値は`portrait`と`landscape`のみ<br>
 ```css
 @media screen and (min-width: 480px) { … } /*--- スマホ縦 ---*/
 @media screen and (min-width: 896px) { … } /*--- スマホ横 ---*/
 @media screen and (min-width: 1024px) { … } /*--- タブレット縦 ---*/
+@media screen and (orientation:portrait) { … } /* 縦長のデバイス */
+@media screen and (orientation:landscape) { … } /* 横長のデバイス */
 ```
 <br>
 
