@@ -21,11 +21,14 @@ HTML5で開始タグ終了タグを省略できる要素 … `<html>` `<head>` `
 **script**<br>
 JavaScriptファイルは `</body>` 直前に指定すること<br>
 HTML内に直接JavaScriptを記述する場合はtype属性を省略可能<br>
+速度差 … 速 defer > async > デフォルト 遅<br>
 ```html
 <body>
 <script> xxx </script> <!-- type属性省略可 -->
  <!-- 省略 -->
-<script src="○○○.js"></script> <!-- Jsファイル読み込み body直前に指定 -->
+<script src="script.js"></script> <!-- Jsファイル読み込み body直前に指定 -->
+<script src="async.js" async></script> <!-- async 非同期（HTML読み込み後実行）-->
+<script src="defer.js" defer></script> <!-- defer 非同期（ページ全体解析完了後実行）-->
 </body>
 ```
 <br>
