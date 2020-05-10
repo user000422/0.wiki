@@ -49,6 +49,8 @@ title要素は必須ではない（HTML4.01までは必須）<br>
 <meta name="viewport" content="width=device-width"> <!-- デバイスの画面幅に合わせて表示領域を設定 -->
 <meta name="viewport" content="user-scalable=no"> <!-- ズーム（拡大縮小）操作拒否 -->
 
+<meta name="format-detection" content="telephone=no"> <!-- ブラウザ上の数字が勝手に電話番号として認識されるのを禁止 -->
+
 <link rel="canonical" href="https://www.○○○.○○/" /> <!-- URL正規化（必ずフルパスで記述） -->
 
 <!-- Webページリンク（ホーム画面アイコン） -->
