@@ -54,6 +54,8 @@ title要素は必須ではない（HTML4.01までは必須）<br>
 <!-- Webページリンク（ホーム画面アイコン） -->
 <link rel="apple-touch-icon" href="パス/ファイル名"> <!-- 端末によるデザイン補正受容 -->
 <link rel="apple-touch-icon-precomposed" href="パス/ファイル名"> <!-- 端末によるデザイン補正拒否 -->
+
+<link rel="icon" href="img/favicon.png"> <!-- ブラウザのブックマークやタブに表示するアイコン -->
 ```
 <br>
 
