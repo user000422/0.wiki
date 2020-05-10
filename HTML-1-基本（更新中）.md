@@ -134,6 +134,18 @@ form属性 … 関連付けさせたい`form要素`の`id属性`と同じ値に�
 ```
 <br>
 
+**textarea**<br>
+要素内にかかれたテキストは最初から入力されているテキストになる<br>
+`cols` … 1行に入力可能な文字数（初期値:20）<br>
+`rows` … 入力エリアの行数（初期値:2）<br>
+大きさを変更する右下のハンドルは、CSSの`resize`プロパティで無効にできる<br>
+```html
+<textarea cols="40" rows="4">
+最初から入力されているテキスト
+</textarea>
+```
+<br>
+
 **select**<br>
 option value属性 … 値がサーバに送信される（value属性を省略する場合は内容が送信される）<br>
 option selected属性 … 既定で選択状態にする<br>
@@ -217,8 +229,7 @@ summary属性 … 省略すると「詳細」というテキスト等になる�
 ```
 <br>
 
-**video** … 動画再生<br>
-**audio** … 音楽再生<br>
+**video** … 動画再生、**audio** … 音楽再生<br>
 `width` `height` `poster` の3種属性以外の属性は共通<br>
 ```html
 <video src="movie.mp4" controls></video> <!-- controls コントローラを表示 -->
