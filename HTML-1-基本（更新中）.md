@@ -43,6 +43,7 @@ title要素は必須ではない（HTML4.01までは必須）<br>
 
 <meta http-equiv="refresh" content="3;URL=index.jsp"> <!-- リダイレクト（3 秒後に index.jsp へ遷移） -->
 
+<meta name="viewport" content="width=device-width"> <!-- デバイスの画面幅に合わせて表示領域を設定 -->
 <meta name="viewport" content="user-scalable=no"> <!-- ズーム（拡大縮小）操作拒否 -->
 
 <link rel="canonical" href="https://www.○○○.○○/" /> <!-- URL正規化（必ずフルパスで記述） -->
