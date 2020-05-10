@@ -16,6 +16,18 @@
 ```
 <br>
 
+**clearfix** … float解除用テクニック
+```css
+/* 専用の clearfix というセレクタを作る */
+/* float解除したい親要素HTMLタグにクラスを追加してあげる */
+.clearfix::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+```
+<br>
+
 **非活性要素にCSSを指定（検証はまだしていない）**
 ```html
 <!-- html -->
