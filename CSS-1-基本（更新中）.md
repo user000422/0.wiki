@@ -130,27 +130,26 @@ tr:only-child { … } /* 唯一の子要素である場合 */
 ```
 <br>
 
-**指定**
+**結合子** … 複数のセレクタを組み合わせる
 ```css
-.test1, .test2, .test3 { … } /* 複数指定 */
-.test1.test2 { … } /* 半角で複数指定している class を 指定 */
-
-.A li { … } /* 子孫の指定要素すべて */
-.A > li { … } /* 直下の子要素のみ */
-.A + li { … } /* 隣接セレクタ 直後にあらわれる要素のみ */
-.A ~ li { … } /* 間接セレクタ 後にあらわれる対象要素すべて */
-
-::placeholder { … } /* placeholder */
+div, section, article { … } /* 複数指定 */
+div.wrapper { … } /* 半角で複数指定している class を 指定 */
+div p { … } /* 子孫の指定要素すべて */
+div > p { … } /* 直下の子要素のみ */
+div + p { … } /* 隣接セレクタ 直後にあらわれる要素のみ */
+div ~ p { … } /* 間接セレクタ 後にあらわれる対象要素すべて */
 ```
 <br>
 
-**before after** … HTML上は存在しない擬似要素
+**擬似要素** … HTML上は存在しない要素<br>
 ```css
 /* beforeは要素内の最初 , afterは要素内の最後 に位置する */
 .test::before, .test::after {
   content: ''; /* 空の擬似要素を配置したい場合でもこれが必須 */
   content: url(/xxx/aaa/zzz.jpg); /* 擬似要素内に画像を配置 */
 }
+
+::placeholder { … } /* placeholder */
 ```
 <br>
 
