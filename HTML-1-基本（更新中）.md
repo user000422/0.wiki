@@ -45,7 +45,7 @@ title要素は必須ではない（HTML4.01までは必須）<br>
 ```html
 <link rel="stylesheet" href="パス及びファイル名.css?ver=1.00"> <!-- クエリストリング -->
 
-<meta http-equiv="refresh" content="3;URL=index.jsp"> <!-- リダイレクト（3 秒後に index.jsp へ遷移） -->
+<meta http-equiv="refresh" content="3; url=index.jsp"> <!-- リダイレクト（3 秒後に index.jsp へ遷移） -->
 
 <meta name="viewport" content="width=device-width"> <!-- デバイスの画面幅に合わせて表示領域を設定 -->
 <meta name="viewport" content="user-scalable=no"> <!-- ズーム（拡大縮小）操作拒否 -->
