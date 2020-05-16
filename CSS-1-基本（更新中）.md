@@ -106,6 +106,8 @@ input[type="○○○"][value="○○○"] { … } /* value指定 */
 <br>
 
 **擬似クラス** … ユーザのアクションによる特定状態の要素が対象（23種類）<br>
+`nth-child` … 要素の種類に関係なく、親要素から見て何番目の要素か<br>
+`nth-of-type` … 同種類の子要素を対象とし、親要素から見て何番目の要素か<br>
 ```css
 a:link { … } /* リンク先閲覧前状態 */
 a:visited { … } /* リンク先閲覧後状態 */
@@ -113,12 +115,17 @@ a:hover { … } /* カーソルが要素の上にある状態 */
 a:active { … } /* マウスのボタン等が押されている状態 */
 a:focus { … } /* フォーカス（選択）された状態 */
 
-tr:nth-child(3) { … } /* 先頭からn番目の */
+tr:nth-child(n) { … } /* 先頭からn番目の */
+tr:nth-of-type(n) { … } /* 先頭からn番目の */
 tr:nth-child(n+4) { … } /* 4番目以降全てに適応 */
 tr:nth-child(odd) { … } /* 奇数個目を対象 */
 tr:nth-child(even) { … } /* 偶数個目を対象 */
+
 tr:first-child { … } /* 最初の要素 */
+tr:first-of-type { … } /* 最初の要素 */
 tr:last-child { … } /* 最後の要素 */
+tr:last-of-type { … } /* 最後の要素 */
+
 tr:only-child { … } /* 唯一の子要素である場合 */
 ```
 <br>
