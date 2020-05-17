@@ -9,8 +9,17 @@
 
 **図形**<br>
 ```css
-.xxx {
-  /**/
+/* 右向き矢印 */
+.arrow-forward {
+  position: relative;
+}
+.arrow-forward::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 5px;
+  height: 5px;
 }
 ```
 <br>
