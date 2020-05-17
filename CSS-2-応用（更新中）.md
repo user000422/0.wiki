@@ -7,6 +7,14 @@
 ```
 <br>
 
+**図形**<br>
+```css
+.xxx {
+  /**/
+}
+```
+<br>
+
 **placeholder の縦中央揃え**
 ```css
 ○○○::placeholder{
