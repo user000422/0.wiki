@@ -271,11 +271,11 @@ keyframesの`0%`は`from`、`100%`は`to`と書くこともできる<br>
   transition: 0.2s; /* 時間操作 */
   transition: opacity 0.2s; /* 透明度変化のみ時間操作 */
   transition: transform 0.3s; /* transformプロパティの時間操作 */
-  transition: width 0.3s ease-in-out; /* xxx */
 
-  /* animation-name keframesを呼び出す */
-  animation-name: animation-move;
-  animation-duration: 3s; /* animation開始から終了までの時間設定 */
+  /* animation */
+  animation-name: animation-move; /* キーフレーム名（keframes）を指定 */
+  animation-duration: 3s; /* 開始から終了までの時間設定 */
+  animation-iteration-count: infinite; /* アニメーションを無限に繰り返す */
 }
 
 /* animation 開始から終了まで詳細に設定 */
