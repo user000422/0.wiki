@@ -16,10 +16,13 @@
 .arrow-forward::before {
   content: '';
   position: absolute;
-  top: 50%;
-  left: 0;
-  width: 5px;
-  height: 5px;
+  top: 35%;
+  left: 30%;
+  width: 10px;
+  height: 10px;
+  border-top: 3px solid #FFF;
+  border-right: 3px solid #FFF;
+  transform: rotate(45deg);
 }
 ```
 <br>
