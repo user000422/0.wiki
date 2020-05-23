@@ -232,8 +232,8 @@ sandboxの値は半角スペースを挟むことで複数指定<br>
 CSSでメディアクエリを使うレスポンシブ対応より表示速度が早い<br>
 ```html
 <picture>
-  <source media="(min-width: 50em)" srcset=".jpg"> <!-- デバイス幅が50em以下の場合この画像を表示 -->
-  <img src="" alt=""> <!-- 基本はこの画像を表示 -->
+  <source srcset="sample_500.png" media="(min-width: 500px)"> <!-- media属性の条件の場合この画像を表示 -->
+  <img src="sample.png" alt=""> <!-- 基本はこの画像を表示 -->
 </picture>
 ```
 <br>
