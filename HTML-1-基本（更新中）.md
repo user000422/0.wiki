@@ -67,10 +67,13 @@ title要素は必須ではない（HTML4.01までは必須）<br>
 IE（最新バージョンも含む）に対応させるには `<main role="main">` と記述する必要がある<br>
 
 **time** … 日時を意味する要素（IE使用不可）<br>
-datetime属性を使うことで機械に正確な時間を伝えることもできる（必須ではない）
+time要素内には機会が識別可能な文字列を入れること<br>
+datetime属性を使うことで機械に正確な時間を伝えることもできる（必須ではない）<br>
 ```html
-<time datetime="2019-01-01"> 1月 </time>
-<time datetime="23:59:59"> 24時前 </time>
+<time>2020-01-01</time>
+<time>2020-01-01T23:59:59</time>
+<time datetime="2019-01-01">1月</time>
+<time datetime="23:59:59">24時前</time>
 ```
 <br>
 
