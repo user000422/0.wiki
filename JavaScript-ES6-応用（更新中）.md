@@ -1,6 +1,12 @@
-**confirm** … 確認ダイアログ<br>
-```javascript
-// xxx
+**JSON（JavaScript Object Notation）**<br>
+文字コードは`UTF-8`固定<br>
+`XML`と比較しデータ量が少ない（軽い）<br>
+文字列はダブルクォーテーション<br>
+```json
+{
+  "id": 1,
+  "name": "Taro"
+}
 ```
 <br>
 
