@@ -4,15 +4,11 @@
 ```
 <br>
 
-**実行速度比較**<br>
-```javascript
-const startTime = performance.now(); // 開始時間
-yourFunction(); // 計測する処理
-const endTime = performance.now(); // 終了時間
-
-console.log(endTime - startTime);
-```
-<br>
+**開発中でのクロスドメイン制約回避**<br>
+`chromeのショートカット作成` -> `ショートカットを右クリック` -> `プロパティ`<br>
+下記をリンク先に入力（自分の環境に合わせたパス）<br>
+`chrome.exe --allow-file-access-from-files --allow-file-access --allow-cross-origin-auth-prompt --disable-web-security --user-data-dir="C:\Users\xxxxx\AppData\Local\Google\Chrome\User Data"`<br>
+このショートカットは開発中でのクロスドメイン制約回避用として使えるようになる<br>
 
 **Ajax（Asynchronous JavaScript XML）** … ブラウザとWebサーバ間で非同期通信を行う技術<br>
 `XMLHttpRequest`というAPIを使い実現する<br>
