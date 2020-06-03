@@ -1,0 +1,1 @@
+Visual Basic Editor起動 … `Alt` + `F11`<br>
