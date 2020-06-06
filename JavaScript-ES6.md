@@ -17,33 +17,28 @@ document.getElementById('○○○'); // ID属性の要素を取得
 document.getElementsByClassName('○○○'); // CSS属性の要素を取得
 document.querySelectorAll('[id^=○○○]'); // 正規表現 id名が○○○と完全一致
 
-document.getElementById('○○○').textContent = '○○○'; // 指定ID属性のテキストを書き換える
-document.getElementById('○○○').xxx.value // name属性（xxx）のvalueを取得
+sample.textContent = '○○○'; // テキストを書き換える
+sample.xxx.value // name属性（xxx）のvalueを取得
 
 // xxx = HTML出力用のテンプレート変数名 , HTML 出力
-document.getElementById('○○○').innerHTML = xxx;
+sample.innerHTML = xxx;
 
 // イベント
-document.getElementById('○○○').onclick = function(){ … }; // ID属性がクリックされた場合
-document.getElementById('○○○').onsubmit = function(){ … } // form内submitのID属性がクリックされた場合
+sample.onclick = function(){ … }; // クリックされた場合
+sample.onsubmit = function(){ … } // form内submitがクリックされた場合
 
 // EventListener ES6
-document.getElementById('○○○').addEventListener('click', () => {
-  // 処理内容
-},);
-// チェックボックスの値が変更されたら
-document.getElementById('○○○').addEventListener('change', () => {
-  // 処理内容
-},);
+sample.addEventListener('click', () => { … },);
+sample.addEventListener('change', () => { … },); // チェックボックスの値が変更されたら
 
 // classListプロパティ
-document.getElementById('○○○').classList.add('クラス名'); // 取得要素にクラス名を追加
-document.getElementById('○○○').classList.remove('クラス名'); // 取得要素からクラス名を削除
-document.getElementById('○○○').classList.toggle('クラス名'); // 取得要素にクラス名があれば削除, なければ追加
-document.getElementById('○○○').classList.containes('クラス名'); // 取得要素にクラス名があればtrue, なければfalse
+sample.classList.add('クラス名'); // 取得要素にクラス名を追加
+sample.classList.remove('クラス名'); // 取得要素からクラス名を削除
+sample.classList.toggle('クラス名'); // 取得要素にクラス名があれば削除, なければ追加
+sample.classList.containes('クラス名'); // 取得要素にクラス名があればtrue, なければfalse
 
 // event.currentTarget イベント要素を取得
-document.getElementById('○○○').onclick = function(event){
+sample.onclick = function(event){
 	event.currentTarget.classList.toggle('クラス名'); // 例で toggle 使用
 };
 ```
