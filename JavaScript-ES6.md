@@ -30,7 +30,11 @@ document.getElementById('○○○').onsubmit = function(){ … } // form内subm
 // EventListener ES6
 document.getElementById('○○○').addEventListener('click', () => {
   // 処理内容
-}, false);
+},);
+// チェックボックスの値が変更されたら
+document.getElementById('○○○').addEventListener('change', () => {
+  // 処理内容
+},);
 
 // classListプロパティ
 document.getElementById('○○○').classList.add('クラス名'); // 取得要素にクラス名を追加
