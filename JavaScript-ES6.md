@@ -35,11 +35,11 @@ sample.classList.containes('クラス名'); // 取得要素にクラス名があ
 ```
 <br>
 
-**値加工<**br>
+**値加工**<br>
 ```javascript
-// substr 値分割抽出
-let result = sample.substr(2); // 引数（開始文字位置）から末尾までの値
-let result = sample.substr(0, 3); // 引数(開始文字位置, 終了文字位置)の値
+// substring 値分割抽出
+let result = sample.substring(2); // 引数（開始文字位置）から末尾までの値
+let result = sample.substring(0, 3); // 引数(開始文字位置, 終了文字位置)の値
 ```
 <br>
 
