@@ -20,6 +20,21 @@
 ```
 <br>
 
+**AjaxでJSON取得処理**<br>
+```javascript
+function getJson() {
+  const XHR = new XMLHttpRequest();
+  XHR.responseType = 'json';
+  XHR.open('get', './json/sample.json');
+  XHR.send();
+
+  XHR.onload = function() {
+    const JSONDATA = XHR.response;
+  }
+}
+```
+<br>
+
 **開発中でのクロスドメイン制約回避**<br>
 `chromeのショートカット作成` -> `ショートカットを右クリック` -> `プロパティ`<br>
 下記をリンク先に入力（自分の環境に合わせたパス）<br>
