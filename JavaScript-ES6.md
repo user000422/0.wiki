@@ -23,10 +23,6 @@ sample.xxx.value // name属性（xxx）のvalueを取得
 // xxx = HTML出力用のテンプレート変数名 , HTML 出力
 sample.innerHTML = xxx;
 
-// イベント
-sample.onclick = function(){ … }; // クリックされた場合
-sample.onsubmit = function(){ … } // form内submitがクリックされた場合
-
 // EventListener ES6
 sample.addEventListener('click', () => { … },);
 sample.addEventListener('change', () => { … },); // チェックボックスの値が変更されたら
@@ -36,15 +32,16 @@ sample.classList.add('クラス名'); // 取得要素にクラス名を追加
 sample.classList.remove('クラス名'); // 取得要素からクラス名を削除
 sample.classList.toggle('クラス名'); // 取得要素にクラス名があれば削除, なければ追加
 sample.classList.containes('クラス名'); // 取得要素にクラス名があればtrue, なければfalse
-
-// event.currentTarget イベント要素を取得
-sample.onclick = function(event){
-	event.currentTarget.classList.toggle('クラス名'); // 例で toggle 使用
-};
 ```
 <br>
 
-<b>オブジェクト</b> … 1つの変数で複数のデータを扱う
+値加工<br>
+```javascript
+let sub = sample.substr(0, 3); // 分割抽出 引数(開始文字位置, 終了文字位置)の値
+```
+<br>
+
+**オブジェクト** … 1つの変数で複数のデータを扱う
 ```javascript
 var ○○○ = {}; // オブジェクト宣言
 var ○○○ = {プロパティ名:'値', プロパティ名:'値'}; // 宣言と同時にプロパティ定義
@@ -63,7 +60,10 @@ var ○○○ = {
 
 ○○○.新プロパティ名 = '値'; // プロパティ新規追加 A
 ○○○['新プロパティ名'] = '値'; // プロパティ新規追加 B
+```
+<br>
 
+```javascript
 // Date オブジェクト 時間操作
 var ○○○ = new Date(); // 現在日時取得 変数に代入
 var ○○○ = new Date(年, 月, 日, 時, 分, 秒, ミリ秒); // 取得日時指定（年と月のみ指定必須）
