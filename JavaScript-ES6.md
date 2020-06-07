@@ -155,15 +155,15 @@ const xxx = ○○○.shift(); // 先頭の値を削除し、その値を変数�
 ```
 <br>
 
-<b>if</b>
+**if**
 ```javascript
 confirm('ダイアログに表示させたい文字列'); // confirm メソッド
 var ○○○ = confirm('xxx'); // 返り値用変数宣言 "OK"が押されると"true" , "キャンセル"が押されると"false"
 
 // if（ falseの場合何もしなくてもよければ else以下は省略可 ）
-if( 返り値用変数 ){
+if( 返り値用変数 ) {
 	// true の場合実行される処理
-}else{
+} else {
 	// false の場合実行される処理
 }
 
