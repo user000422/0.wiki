@@ -62,6 +62,10 @@ var ○○○ = {
 
 ○○○.新プロパティ名 = '値'; // プロパティ新規追加 A
 ○○○['新プロパティ名'] = '値'; // プロパティ新規追加 B
+
+// objectメソッド
+Object.keys(obj); // kye取得
+Object.values(obj); // value取得
 ```
 <br>
 
