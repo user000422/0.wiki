@@ -167,9 +167,6 @@ if(sample === 10) { … } // 数値比較
 if(sample != '') { … } // 存在しない場合
 if(sample >= 1 && sample < 10) { … } // 論理演算 AND
 if(sample >= 1 || sample < 10) { … } // 論理演算 OR
-
-confirm('ダイアログに表示させたい文字列'); // confirm メソッド
-var ○○○ = confirm('xxx'); // 返り値用変数宣言 "OK"が押されると"true" , "キャンセル"が押されると"false"
 ```
 <br>
 
