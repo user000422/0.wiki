@@ -22,10 +22,12 @@
 
 **AjaxでJSON取得処理**<br>
 ```javascript
+let url_json = './json/sample.json';
+
 function getJson(url_json) {
   const XHR = new XMLHttpRequest();
   XHR.responseType = 'json';
-  XHR.open('get', './json/sample.json');
+  XHR.open('get', url_json);
   XHR.send();
 
   XHR.onload = function() {
