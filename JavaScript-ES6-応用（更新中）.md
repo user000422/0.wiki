@@ -22,7 +22,7 @@
 
 **AjaxでJSON取得処理**<br>
 ```javascript
-let url_json = './json/sample.json';
+const url_json = './json/sample.json';
 
 function getJson(url_json) {
   const XHR = new XMLHttpRequest();
