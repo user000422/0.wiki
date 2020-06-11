@@ -1,6 +1,6 @@
 **ショートカット**<br>
 `F3` ･･･ メソッドや宣言部分までジャンプ<br>
-`Ctrl` + `Alt` + `R` ･･･ リソース検索<br>
+`Ctrl` + `Shift` + `R` ･･･ リソース検索<br>
 `Alt` + `Shift` + `J` ･･･ Javadocをつける<br>
 `Alt` + `Shift` + `S` ･･･ getter, setter 自動生成<br>
 
