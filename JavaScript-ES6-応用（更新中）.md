@@ -21,6 +21,7 @@
 <br>
 
 **AjaxでJSON取得処理** ※IE10以降<br>
+非同期処理は処理順序に保証がないので、コールバック関数を使わなければならない<br>
 ```javascript
 const url_json = './json/sample.json';
 
