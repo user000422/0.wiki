@@ -20,7 +20,7 @@
 ```
 <br>
 
-**AjaxでJSON取得処理**<br>
+**AjaxでJSON取得処理** ※IE10以降<br>
 ```javascript
 const url_json = './json/sample.json';
 
