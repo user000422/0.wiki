@@ -21,20 +21,22 @@
 <br>
 
 **AjaxでJSON取得処理** ※IE10以降<br>
-非同期処理は処理順序に保証がないので、コールバック関数を使わなければならない<br>
-promiseはIEに対応していない<br>
+非同期処理は処理順序に保証がないので、returnは頭を抱える<br>
+`promise`と`fetch`はIEに対応していない<br>
 ```javascript
 const url_json = './json/sample.json';
 
 function getJson(url_json) {
   const XHR = new XMLHttpRequest();
-  XHR.responseType = 'json';
+
   XHR.open('get', url_json);
+  XHR.responseType = 'json';
   XHR.send();
 
-  XHR.onload = function() {
-    const JSONDATA = XHR.response;
-  }
+  XHR.addEventListener('readystatechange', function() {
+    if(XHR.readyState === 4 && XHR.status == 200) {
+      let result = XHR.response;
+  },);
 }
 ```
 <br>
