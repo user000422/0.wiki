@@ -5,6 +5,8 @@ ES6ブラウザ対応 … https://kangax.github.io/compat-table/es6/<br>
 
 **値** … 文字列はシングルクォーテーションが必要, 数字は不必要<br>
 
+アロー演算子は`IE`非対応なので使わないこと<br>
+
 **DOM操作** … HTMLを書き換える<br>
 DOM操作では、id属性を指定推奨（classより速いため）<br>
 ページ遷移時に動作させるwindowオブジェクトはES6から省略可<br>
@@ -24,8 +26,8 @@ sample.xxx.value // name属性（xxx）のvalueを取得
 sample.innerHTML = xxx;
 
 // EventListener ES6
-sample.addEventListener('click', () => { … },);
-sample.addEventListener('change', () => { … },); // チェックボックスの値が変更されたら
+sample.addEventListener('click', function() { … },);
+sample.addEventListener('change', function() { … },); // チェックボックスの値が変更されたら
 
 // classListプロパティ
 sample.classList.add('クラス名'); // 取得要素にクラス名を追加
