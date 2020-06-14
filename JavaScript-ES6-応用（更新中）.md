@@ -1,3 +1,12 @@
+**子要素を全て削除**<br>
+```javascript
+// 変数"parent"は親要素
+while(parent.lastChild) {
+  parent.removeChild(parent.lastChild);
+}
+```
+<br>
+
 **JSON（JavaScript Object Notation）**<br>
 文字コードは`UTF-8`固定<br>
 `XML`と比較しデータ量が少ない（軽い）<br>
