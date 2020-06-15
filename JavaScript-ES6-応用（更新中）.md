@@ -1,6 +1,5 @@
 **子要素を全て削除**<br>
 ```javascript
-// 変数"parent"は親要素
 while(parent.lastChild) {
   parent.removeChild(parent.lastChild);
 }
