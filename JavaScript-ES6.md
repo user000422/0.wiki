@@ -47,7 +47,7 @@ let result = sample.substring(0, 3); // 引数(開始文字位置, 終了文字�
 
 **オブジェクト** … 1つの変数で複数のデータを扱う
 ```javascript
-var ○○○ = {}; // オブジェクト宣言
+let obj = {}; // オブジェクト宣言（値を全て初期化する処理もこれ）
 var ○○○ = {プロパティ名:'値', プロパティ名:'値'}; // 宣言と同時にプロパティ定義
 // 改行も可
 var ○○○ = {
@@ -67,7 +67,7 @@ var ○○○ = {
 
 // objectメソッド
 Object.keys(obj); // key取得
-Object.values(obj); // value取得
+Object.values(obj); // value取得 IE対応していない
 Object.keys(obj).length; // length取得 lengthプロパティがないためkeyで計算
 ```
 <br>
