@@ -6,9 +6,10 @@
 
 **Enterキーで自動整形されることを意識しておく**<br>
 **自動整形を利用することを前提とし、入力は全て小文字で行うこと**<br>
-**プロシージャ作成** … `sub プロシージャ名` を入力し`Enter`（プロシージャ名は任意の名前で）<br>
+**プロシージャ作成** … `Sub プロシージャ名` を入力し`Enter`（プロシージャ名は任意の名前で）<br>
 
 **オブジェクト.プロパティ = 値**<br>
+**変数** … `Dim 変数名 As データ型`<br>
 
 **コメントアウト** … シングルクォーテーションの後ろの文字列<br>
 
@@ -20,6 +21,18 @@ Sub Sample()
   Range("A:A") ' 列全体指定
   Range("A:C") ' 列全体複数指定
 
+End Sub
+```
+<br>
+
+**オートシェイプ**<br>
+基本型 … `ActiveSheet.Shapes.AddShape(シェイプ種類, 左端を基準にした位置, 上端を基準にした位置, シェイプ幅, シェイプ高さ)`<br>
+シェイプ種類「四角形」… ` msoShapeRectangle `<br>
+シェイプ種類「円/楕円」… ` msoShapeOval `<br>
+```vba
+Sub SampleShape()
+  Dim sample As Shape ' データ型「シェイプ」の変数
+  Set sample = ActiveSheet.Shapes.AddShape(msoShapeRectangle, 0, 0, 100, 100)
 End Sub
 ```
 <br>
