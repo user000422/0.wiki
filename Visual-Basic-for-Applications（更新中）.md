@@ -26,7 +26,7 @@ End Sub
 
 **選択したセルに図形を挿入**<br>
 ```vba
-Sub Function()
+Sub AddShape()
   Dim Sample As Range
   Set Sample = Selection
   With ActiveSheet.Shapes.AddShape(msoShapeRectangle, Sample.Left, Sample.Top, 50, 50)
