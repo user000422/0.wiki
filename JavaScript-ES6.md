@@ -45,15 +45,11 @@ let result = sample.substring(0, 3); // 引数(開始文字位置, 終了文字�
 ```
 <br>
 
-**オブジェクト** … 1つの変数で複数のデータを扱う
+**オブジェクト（連想配列）** … 1つの変数で複数のデータを扱う<br>
+カンマごとに改行も可能<br>
 ```javascript
 let obj = {}; // オブジェクト宣言（値を全て初期化する処理もこれ）
-var ○○○ = {プロパティ名:'値', プロパティ名:'値'}; // 宣言と同時にプロパティ定義
-// 改行も可
-var ○○○ = {
-	プロパティ名:'値',
-	プロパティ名:'値'
-};
+let obj = {プロパティ名:'値', プロパティ名:'値'}; // 宣言と同時に定義
 
 // A B どちらの記述方法でも可
 ○○○.プロパティ名 // オブジェクト読み出し A
@@ -68,6 +64,8 @@ var ○○○ = {
 // objectメソッド
 Object.keys(obj); // key取得
 Object.values(obj); // value取得 IE対応していない
+obj[Object.keys('id')]; // value取得 プロパティを参照し値を取得 IE対応用
+obj[Object.keys(obj)[0]]; // value取得 for等用 IE対応用
 Object.keys(obj).length; // length取得 lengthプロパティがないためkeyで計算
 ```
 <br>
