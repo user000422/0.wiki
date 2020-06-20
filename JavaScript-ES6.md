@@ -68,27 +68,28 @@ Object.keys(obj).length; // length取得 lengthプロパティがないためkey
 ```
 <br>
 
-**Date**<br>
+**Date** … 時刻操作<br>
 ```javascript
 // Date オブジェクト 時間操作
-var ○○○ = new Date(); // 現在日時取得 変数に代入
-var ○○○ = new Date(年, 月, 日, 時, 分, 秒, ミリ秒); // 取得日時指定（年と月のみ指定必須）
+let sample = new Date(); // 現在日時取得 変数に代入
+let sample = new Date(年, 月, 日, 時, 分, 秒, ミリ秒); // 取得日時指定（年と月のみ指定必須）
 
 // Date メソッド
-○○○.getFullYear(); // 年 を 取得
-○○○.getMonth(); // 月 を 取得（1月 … 0）
-○○○.getDate(); // 日 を 取得
-○○○.getHours(); // 時 を 取得
-○○○.getMinutes(); // 分 を 取得
-○○○.getSeconds(); // 秒 を 取得
-○○○.getMiliseconds(); // ミリ秒 を 取得
-○○○.getDay(); // 曜日 を 取得（日曜日 … 0）
-○○○.setFullYear(); // 年 を 書き換え
-○○○.setMonth(); // 月 を 書き換え
-○○○.setDate(); // 日 を 書き換え
-○○○.setHours(); // 時 を 書き換え
-○○○.setMinutes(); // 分 を 書き換え
-○○○.setSeconds(); // 秒 を 書き換え
+sample.getFullYear(); // 年 を 取得
+sample.getMonth(); // 月 を 取得（1月 … 0）
+sample.getDate(); // 日 を 取得
+sample.getHours(); // 時 を 取得
+sample.getMinutes(); // 分 を 取得
+sample.getSeconds(); // 秒 を 取得
+sample.getMiliseconds(); // ミリ秒 を 取得
+sample.getDay(); // 曜日 を 取得（日曜日 … 0）
+
+sample.setFullYear(); // 年 を 書き換え
+sample.setMonth(); // 月 を 書き換え
+sample.setDate(); // 日 を 書き換え
+sample.setHours(); // 時 を 書き換え
+sample.setMinutes(); // 分 を 書き換え
+sample.setSeconds(); // 秒 を 書き換え
 ```
 <br>
 
