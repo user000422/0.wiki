@@ -15,8 +15,8 @@ alert('○○○'); // アラート表示
 
 console.log('○○○'); // コンソールに出力
 
-document.getElementById('○○○'); // ID属性の要素を取得
-document.getElementsByClassName('○○○'); // CSS属性の要素を取得
+document.getElementById('id-name'); // ID属性の要素を取得
+document.getElementsByClassName('class-name'); // CSS属性の要素を取得
 document.querySelectorAll('[id^=○○○]'); // 正規表現 id名が○○○と完全一致
 
 sample.textContent = '○○○'; // テキストを書き換える
@@ -30,10 +30,10 @@ sample.addEventListener('click', function() { … },);
 sample.addEventListener('change', function() { … },); // チェックボックスの値が変更されたら
 
 // classListプロパティ
-sample.classList.add('class_name'); // classを追加
-sample.classList.remove('クラス名'); // classを削除
-sample.classList.toggle('クラス名'); // classがあれば削除, なければ追加
-sample.classList.containes('クラス名'); // classがあればtrue, なければfalse
+sample.classList.add('class-name'); // classを追加
+sample.classList.remove('class-name'); // classを削除
+sample.classList.toggle('class-name'); // classがあれば削除, なければ追加
+sample.classList.containes('class-name'); // classがあればtrue, なければfalse
 ```
 <br>
 
