@@ -27,6 +27,7 @@ button { border: none; }
 ID名とクラス名はハイフンで区切ること（ #h1-red ）<br>
 0 の後の単位は省略すること（ 誤0px 正0 ）<br>
 可能な限り**ショートハンドプロパティ**を使用すること<br>
+重いプロパティ … `border-radius` `box-shadow` `position: fixed` `:nth-child`<br>
 
 ` @import "style.css"; ` … CSSの中で外部のスタイルシートを読み込む<br>
 
