@@ -13,7 +13,7 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 *:focus { outline: none; } /* アスタリスク消してもいけるか試したい（:focus{}） */
 html { font-size: 10px; }
-body { line-height: 1; font-family: "メイリオ", "ヒラギノ角ゴ Pro W3", Helvetica, sans-serif; }
+body { font-size: 1.4rem; line-height: 1; font-family: "メイリオ", "ヒラギノ角ゴ Pro W3", Helvetica, sans-serif; }
 a { vertical-align: baseline; background: transparent; text-decoration: none; color: inherit; }
 ol , ul { list-style: none; }
 table { border-collapse: collapse; }
