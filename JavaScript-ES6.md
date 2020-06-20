@@ -30,10 +30,10 @@ sample.addEventListener('click', function() { … },);
 sample.addEventListener('change', function() { … },); // チェックボックスの値が変更されたら
 
 // classListプロパティ
-sample.classList.add('クラス名'); // 取得要素にクラス名を追加
-sample.classList.remove('クラス名'); // 取得要素からクラス名を削除
-sample.classList.toggle('クラス名'); // 取得要素にクラス名があれば削除, なければ追加
-sample.classList.containes('クラス名'); // 取得要素にクラス名があればtrue, なければfalse
+sample.classList.add('class_name'); // classを追加
+sample.classList.remove('クラス名'); // classを削除
+sample.classList.toggle('クラス名'); // classがあれば削除, なければ追加
+sample.classList.containes('クラス名'); // classがあればtrue, なければfalse
 ```
 <br>
 
