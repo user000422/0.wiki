@@ -38,10 +38,14 @@ sample.classList.containes('class-name'); // classがあればtrue, なければ
 <br>
 
 **値加工**<br>
+`substring` と `substr` どちらを使用すべきか（考察中）<br>
 ```javascript
 // substring 値分割抽出
 let result = sample.substring(2); // 引数（開始文字位置）から末尾までの値
 let result = sample.substring(0, 3); // 引数(開始文字位置, 終了文字位置)の値
+
+// substrメソッド … 文字列指定部分取り出し
+○○○.substr(取り出す最初の文字のインデックス番号, 取り出す文字数)
 ```
 <br>
 
@@ -64,10 +68,12 @@ Object.keys(obj).length; // length取得 lengthプロパティがないためkey
 ```
 <br>
 
+**Date**<br>
 ```javascript
 // Date オブジェクト 時間操作
 var ○○○ = new Date(); // 現在日時取得 変数に代入
 var ○○○ = new Date(年, 月, 日, 時, 分, 秒, ミリ秒); // 取得日時指定（年と月のみ指定必須）
+
 // Date メソッド
 ○○○.getFullYear(); // 年 を 取得
 ○○○.getMonth(); // 月 を 取得（1月 … 0）
@@ -83,10 +89,11 @@ var ○○○ = new Date(年, 月, 日, 時, 分, 秒, ミリ秒); // 取得日�
 ○○○.setHours(); // 時 を 書き換え
 ○○○.setMinutes(); // 分 を 書き換え
 ○○○.setSeconds(); // 秒 を 書き換え
+```
+<br>
 
-// substrメソッド … 文字列指定部分取り出し
-○○○.substr(取り出す最初の文字のインデックス番号, 取り出す文字数)
-
+xxx<br>
+```javascript
 // Math オブジェクト
 // Math メソッド
 Math.abs(数値); // 絶対値 を 計算
@@ -110,6 +117,7 @@ const ○○○ = setInterval(function(){
 
 clearInterval(○○○); // タイマー機能（setInterval）を 止める
 ```
+<br>
 
 **変数**<br>
 **let** … if文 , while文 処理（スコープ）内{ … }のみ有効な変数<br>
