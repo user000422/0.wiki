@@ -5,7 +5,7 @@
 ```css
 /* font:inherit; デフォルトのフォント成形を解除 */
 /* a に color: inherit; で colorを解除 */
-/* body を rem にするとChromeブラウザでバグが起きるので em に */
+/* 2020_06 font-size:62.5%系統の話は保守性最悪なので論外 */
 /* 2020_04 全体に border:0 かけたい */
 
 /* 完成予定 */
