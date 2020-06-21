@@ -27,9 +27,9 @@ sample.parentNode; // 対象の親要素を取得
 // xxx = HTML出力用のテンプレート変数名 , HTML 出力
 sample.innerHTML = xxx;
 
-// EventListener ES6
-sample.addEventListener('click', function() { … },);
-sample.addEventListener('change', function() { … },); // チェックボックスの値が変更されたら
+// EventListener ES6 ※IE11は第3引数のfalseの省略を許さない
+sample.addEventListener('click', function() { … }, false);
+sample.addEventListener('change', function() { … }, false); // チェックボックスの値が変更されたら
 
 // classListプロパティ
 sample.classList.add('class-name'); // classを追加
