@@ -31,6 +31,7 @@ while(parent.lastChild) {
 **AjaxでJSON取得処理** ※IE10以降<br>
 非同期処理は処理順序に保証がないので、returnは頭を抱える<br>
 `promise`と`fetch`はIEに対応していない<br>
+`responseTypeプロパティ`の`json`はIEに対応していないので`responseTypeプロパティ`は使わないことに…<br>
 ```javascript
 const url_json = './json/sample.json';
 
