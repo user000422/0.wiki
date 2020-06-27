@@ -39,13 +39,12 @@ function getJson(url_json) {
   const XHR = new XMLHttpRequest();
 
   XHR.open('get', url_json);
-  XHR.responseType = 'json';
   XHR.send();
 
   XHR.addEventListener('readystatechange', function() {
     if(XHR.readyState === 4 && XHR.status == 200) {
-      let result = XHR.response;
-  },);
+      const result = JSON.parse(XHR.response);
+  }, false);
 }
 ```
 <br>
