@@ -22,7 +22,7 @@ document.querySelectorAll('[id^=○○○]'); // 正規表現 id名が○○○�
 sample.textContent = '○○○'; // テキストを書き換える
 sample.xxx.value // name属性（xxx）のvalueを取得
 
-sample.createElement('div');
+sample = document.createElement('div');
 sample.parentNode; // 対象の親要素を取得
 
 // xxx = HTML出力用のテンプレート変数名 , HTML 出力
