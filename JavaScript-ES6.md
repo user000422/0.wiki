@@ -129,30 +129,29 @@ clearInterval(○○○); // タイマー機能（setInterval）を 止める
 **const** … 定数（書き換え不可）<br>
 1文字目に数字は不可 , @ は不可<br>
 ```javascript
-let ○○○; // 変数宣言
-let ○○○ = 値; // 変数宣言と代入同時処理
+let sample; // 変数宣言
+let sample = 値; // 変数宣言と代入同時処理
 
-let ○○○ = 10 + '%'; // 数値と文字列を連結し変数に代入（ 10% ）
+let sample = 10 + '%'; // 数値と文字列を連結し変数に代入（ 10% ）
 ```
 <br>
 
-<b>配列</b>
+**配列**
 ```javascript
 let array = []; // 配列宣言
 let array = ['○○○', '○○○', '○○○']; // 配列宣言と同時に値を代入
 let array = ['文字列', 10]; // 文字列と数値が混合してても問題なし
-
 array[0] = 'blue'; // 値を書き換える
 
 // 配列メソッド
-○○○.push('○○○'); // 末尾に値を追加
-○○○.pop(); // 末尾の値を削除
-const xxx = ○○○.pop(); // 末尾の値を削除し、その値を変数へ代入
-○○○.unshift(); // 先頭に値を追加
-○○○.shift(); // 先頭の値を削除
-const xxx = ○○○.shift(); // 先頭の値を削除し、その値を変数へ代入
-○○○.concat(配列1, 配列2, …); // 引数で指定した配列を結合し 新しい配列を作成
-○○○.toString(); // 配列のデータ全てを文字列にする
+array.push('○○○'); // 末尾に値を追加
+array.pop(); // 末尾の値を削除
+const xxx = array.pop(); // 末尾の値を削除し、その値を変数へ代入
+array.unshift(); // 先頭に値を追加
+array.shift(); // 先頭の値を削除
+const xxx = array.shift(); // 先頭の値を削除し、その値を変数へ代入
+array.concat(配列1, 配列2, …); // 引数で指定した配列を結合し 新しい配列を作成
+array.toString(); // 配列のデータ全てを文字列にする
 
 // forEach 基本構文 処理繰り返し
 // date … 配列の値, index … index番号
@@ -164,7 +163,7 @@ const xxx = ○○○.shift(); // 先頭の値を削除し、その値を変数�
 
 **if**
 ```javascript
-if( 条件 ) {
+if( sample === 1 ) {
 	// true の場合実行される処理
 } else {
 	// false の場合実行される処理
@@ -199,7 +198,7 @@ for(let ○○○ of xxx) { /* 処理内容 */ }
 ```javascript
 // 基本構文 パラメータや, return を書かない記述方法もある
 function functionName(パラメータ) {
-	return 処理内容と返す値;
+	return result; // 返す値
 }
 
 ○○○(渡す値) // function 呼び出し
@@ -211,7 +210,7 @@ const ○○○ = function(パラメータ) {
 
 // function定義内で if文を使える
 const ○○○ = function(パラメータ) {
-	if(条件){
+	if(sample === 1){
 		return 処理内容と返す値;
 	}else{
 		return 処理内容と返す値;
@@ -220,7 +219,8 @@ const ○○○ = function(パラメータ) {
 ```
 <br>
 
-<b>アロー式</b> … function 省略記述 ES6から
+**アロー式** … function 省略記述 ES6から<br>
+IEはアローに対応していない（IE11も）<br>
 ```javascript
 // 基本構文 function を 省略可
 const ○○○ = (パラメータ) => {
