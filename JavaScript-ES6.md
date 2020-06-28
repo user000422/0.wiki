@@ -50,6 +50,9 @@ let result = sample.substring(0, 3); // 引数(開始文字位置, 終了文字�
 
 // substrメソッド … 文字列指定部分取り出し
 ○○○.substr(取り出す最初の文字のインデックス番号, 取り出す文字数)
+
+// 型変換
+result = String(sample); // 文字列型に変換
 ```
 <br>
 
