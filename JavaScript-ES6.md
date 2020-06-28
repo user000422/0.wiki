@@ -15,6 +15,8 @@ alert('○○○'); // アラート表示
 
 console.log('○○○'); // コンソールに出力
 
+sample.id = 'id-name'; // id属性追加
+
 document.getElementById('id-name'); // ID属性の要素を取得
 document.getElementsByClassName('class-name'); // CSS属性の要素を取得
 document.querySelectorAll('[id^=○○○]'); // 正規表現 id名が○○○と完全一致
