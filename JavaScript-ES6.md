@@ -27,6 +27,7 @@ sample.xxx.value // name属性（xxx）のvalueを取得
 element = document.createElement('div'); // 要素作成
 sample.appendChild(element); // 対象の要素の最後に追加
 sample.parentNode; // 対象の親要素を取得
+sample.children; // 対象の子要素全て取得（配列で）
 
 // xxx = HTML出力用のテンプレート変数名 , HTML 出力
 sample.innerHTML = xxx;
