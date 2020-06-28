@@ -16,6 +16,7 @@ alert('○○○'); // アラート表示
 console.log('○○○'); // コンソールに出力
 
 sample.id = 'id-name'; // id属性追加
+sample.tagName; // 要素名取得
 
 document.getElementById('id-name'); // ID属性の要素を取得
 document.getElementsByClassName('class-name'); // CSS属性の要素を取得
@@ -133,6 +134,7 @@ clearInterval(○○○); // タイマー機能（setInterval）を 止める
 **変数**<br>
 **let** … if文 , while文 処理（スコープ）内{ … }のみ有効な変数<br>
 **const** … 定数（書き換え不可）<br>
+`const`配列の値は書き換え自由<br>
 1文字目に数字は不可 , @ は不可<br>
 ```javascript
 let sample; // 変数宣言
