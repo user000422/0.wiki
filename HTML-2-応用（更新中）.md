@@ -5,6 +5,12 @@ aタグは `disabled` 属性を使えない<br>
 ```
 <br>
 
+誤植修正<br>
+```html
+東日本大震災は<del>2010</del><ins>2011</ins>年に発生した。
+```
+<br>
+
 **Google icon**<br>
 https://material.io/tools/icons/?style=baseline
 ```html
