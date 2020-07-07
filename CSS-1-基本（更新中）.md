@@ -247,6 +247,9 @@ backgroung-sizeプロパティはbackgroungプロパティ中で指定できる�
   overflow: visible; /* ボックスからはみ出したまま表示 */
   overflow: hidden; /* ボックスからはみ出した部分は非表示 */
   overflow: scroll; /* ボックスからはみ出した部分をスクロールで表示 */
+
+  overflow-x: visible; /* overflow 左右用 */
+  overflow-y: visible; /* overflow 上下用 */
 }
 ```
 <br>
