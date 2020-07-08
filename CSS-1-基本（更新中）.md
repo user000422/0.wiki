@@ -17,7 +17,6 @@ body { font-size: 1.4rem; line-height: 1; font-family: "メイリオ", "ヒラ�
 a { vertical-align: baseline; background: transparent; text-decoration: none; color: inherit; }
 ol , ul { list-style: none; }
 table { border-collapse: collapse; }
-button { border: none; }
 ```
 <br>
 
