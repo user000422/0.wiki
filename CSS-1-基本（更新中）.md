@@ -174,6 +174,7 @@ backgroung-sizeプロパティはbackgroungプロパティ中で指定できる�
 
   /* 背景画像設定 url()での値はクォーテーションで囲う必要はない（どちらでも可） */
   background-image: url(img/dog.png); /* 背景画像設定 */
+  background-image: url(img/dog.png), url(img/park.jpg); /* 背景画像複数設定（左が最前面に配置） */
 
   /* repeat 背景画像の繰り返し表示設定 ※背景画像設定前提 */
   background-repeat: repeat; /* 縦横にタイル状に繰り返し表示（初期値） */
