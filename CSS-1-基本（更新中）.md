@@ -153,12 +153,10 @@ div ~ p { … } /* 間接セレクタ 後にあらわれる対象要素すべて
 ```css
 .property {
 
-  position: fixed; top: 0; left: 0; /*  */
-
   caret-color: #fff; /* 入力欄の縦棒（キャレット）の色設定 */
 
   /*--- ポインター ---*/
-  cursor: pointer; /*--- 手 ---*/
+  cursor: pointer; /*--- 指差す手 ---*/
   cursor: default; /*--- 矢印 ---*/
 }
 ```
