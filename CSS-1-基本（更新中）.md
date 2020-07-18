@@ -95,6 +95,12 @@ sand-serif … ゴシック系フォント（おおまかな分類指定記述�
 **属性セレクタ** … HTML属性を指定<br>
 `要素名[属性名="属性値"] { … }` … 基本型<br>
 ```css
+img[src] { … } /* xxx */
+img[src="sample.jpg"] { … } /* 属性値直接指定 */
+img[src*=".jpg"] { … } /* 属性値の一部が一致 */
+img[src^="sample"] { … } /* 属性値の始まりが一致 */
+img[src$="sample"] { … } /* 属性値の終わりが一致 */
+
 input[type="text"] { … } /* text入力欄 */
 input[type="○○○"][value="○○○"] { … } /* value指定 */
 ```
