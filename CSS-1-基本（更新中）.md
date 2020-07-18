@@ -183,7 +183,9 @@ backgroung-sizeプロパティはbackgroungプロパティ中で指定できる�
   /* repeat 背景画像の繰り返し表示設定 ※背景画像設定前提 */
   background-repeat: repeat; /* 縦横にタイル状に繰り返し表示（初期値） */
   background-repeat: round; /* 縦横にタイル状に繰り返し表示（画像が見切れないように自動で拡大縮小） */
+  background-repeat: space; /* 背景画像が範囲に収まらない場合、画像と画像の間に隙間を表示 */
   background-repeat: no-repeat; /* 繰り返し無し（1枚だけ表示） */
+  background-repeat: repeat space; /* 値2つ指定 1つ目が横方向、2つ目が縦方向 */
 
   /* size 背景画像の表示サイズ設定 ※背景画像設定前提 */
   background-size: contain; /* 比率を保ったまま、画像の全体が表示される最大サイズに設定 */
