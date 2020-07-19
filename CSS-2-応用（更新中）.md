@@ -27,6 +27,12 @@
 ```
 <br>
 
+可変するwidthに対しheightをwidthと同じ値に可変させる（アスペクト固定）<br>
+```css
+/* 編集中 */
+```
+<br>
+
 **placeholder の縦中央揃え**
 ```css
 ○○○::placeholder{
