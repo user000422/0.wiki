@@ -53,8 +53,14 @@ APIの使用にはユーザの許可が必要<br>
 GPSのついていないPC等の端末でも、Wi-FiアクセスポイントやIPアドレスから位置情報の取得が可能<br>
 **Device Orientation Event** … デバイスの方角や傾きが変化した時に発生するイベント<br>
 
+**オフラインストレージAPI**<br>
+Web Storage … xxx<br>
+Indexed Database API … xxx<br>
+Application cache … xxx<br>
+Web Workers … ブラウザでのスクリプト処理をバックグラウンドで実行する仕組み<br>
+Service Workers … Webページとは別にバックグラウンドでスクリプトを実行できる環境<br>
+
 **通信系API**<br>
 **XMLHttpRequest** … JavaScriptでHTTP通信を実現するAPI Ajaxで使われる 画面遷移を伴わずHTTP通信を行う<br>
 **WebSocket API** … JavaScriptでWebSocketプロトコル通信を実現するAPI 双方向通信を実現（ブラウザとサーバ間）<br>
-**WebRTC** … カメラ機能<br>
-**Service Worker** … オフライン、バックグラウンド<br>
+**WebRTC** … リアルタイムコミュニケーションを実現する仕組み。ビデオチャット。カメラ、マイク機能<br>
