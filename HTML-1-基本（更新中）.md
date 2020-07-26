@@ -125,7 +125,6 @@ co<sub>2</sub> <!-- sub 下付き文字（化学式記号など） -->
 type属性 … 初期値は `text`<br>
 size属性 … 入力フィールド幅<br>
 form属性 … 関連付けさせたい`form要素`の`id属性`と同じ値にすることで関連付けする<br>
-`<input type="date" value="2020-01-01">` … 日付選択（入力欄の既定値 : yyyy-mm-dd）<br>
 ```html
 <input type="text"> <!-- 1行のテキスト入力フィールド -->
 
@@ -139,10 +138,40 @@ form属性 … 関連付けさせたい`form要素`の`id属性`と同じ値に�
 
 <input type="search" name="q"> <!-- 1行の検索用テキスト入力フィールド（name属性に値がないと送信されない） -->
 
-<input type=""> <!-- xxx -->
-<input type=""> <!-- xxx -->
-<input type=""> <!-- xxx -->
-<input type=""> <!-- xxx -->
+<input type="email"> <!-- xxx -->
+
+<input type="url"> <!-- xxx -->
+
+<input type="tel"> <!-- xxx -->
+
+<input type="number"> <!-- xxx -->
+
+<input type="range"> <!-- xxx -->
+
+<input type="submit"> <!-- xxx -->
+
+<input type="reset"> <!-- xxx -->
+
+<input type="button"> <!-- xxx -->
+
+<input type="image"> <!-- xxx -->
+
+<input type="file"> <!-- xxx -->
+
+<input type="color"> <!-- xxx -->
+
+<input type="date"> <!-- xxx -->
+<input type="date" value="2020-01-01"> <!-- 日付選択（入力欄の既定値 : yyyy-mm-dd） -->
+
+<input type="month"> <!-- xxx -->
+
+<input type="week"> <!-- xxx -->
+
+<input type="time"> <!-- xxx -->
+
+<input type="datetime-local"> <!-- xxx -->
+
+<input type="hidden"> <!-- xxx -->
 
 <!-- 直前のページへ戻る（ form のあるページとは相性悪い ） -->
 <input type="button" onclick="history.back()" value="">
