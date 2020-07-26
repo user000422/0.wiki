@@ -125,6 +125,7 @@ co<sub>2</sub> <!-- sub 下付き文字（化学式記号など） -->
 type属性 … 初期値は `text`<br>
 size属性 … 入力フィールド幅<br>
 form属性 … 関連付けさせたい`form要素`の`id属性`と同じ値にすることで関連付けする<br>
+IE11に対応していないtype属性の値 … `date` `month` `week` `datetime-local` `time` `color`<br>
 ```html
 <input type="text"> <!-- 1行のテキスト入力フィールド -->
 
@@ -158,13 +159,12 @@ form属性 … 関連付けさせたい`form要素`の`id属性`と同じ値に�
 
 <input type="file"> <!-- xxx -->
 
-<input type="color"> <!-- xxx -->
+<input type="color" value="#ff0000"> <!-- 色指定（value属性の値に既定色を設定 初期値は#000000） -->
 
 <input type="date"> <!-- xxx -->
 <input type="date" value="2020-01-01"> <!-- 日付選択（入力欄の既定値 : yyyy-mm-dd） -->
 
 <input type="month"> <!-- xxx -->
-
 <input type="week"> <!-- xxx -->
 
 <input type="time"> <!-- xxx -->
@@ -172,9 +172,6 @@ form属性 … 関連付けさせたい`form要素`の`id属性`と同じ値に�
 <input type="datetime-local"> <!-- xxx -->
 
 <input type="hidden"> <!-- xxx -->
-
-<!-- 直前のページへ戻る（ form のあるページとは相性悪い ） -->
-<input type="button" onclick="history.back()" value="">
 ```
 <br>
 
