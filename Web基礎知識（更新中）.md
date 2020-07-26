@@ -37,7 +37,7 @@ Base64 … バイナリデータを印字可能文字に置き換える仕組み
 500（Internal Server Error）… サーバ側で何らかのエラーが発生したことを示す<br>
 503（Service Unavailable）… サーバがリクエストを処理をする準備ができていないことを示す<br>
 
-**HTTPcoocie**<br>
+**HTTP cookie**<br>
 サイズ … 1つ4KB<br>
 有効期限の設定必須（設定されていない場合はブラウザを閉じるタイミングで削除される？）<br>
 JavaScriptで設定可<br>
@@ -54,13 +54,13 @@ GPSのついていないPC等の端末でも、Wi-FiアクセスポイントやI
 **Device Orientation Event** … デバイスの方角や傾きが変化した時に発生するイベント<br>
 
 **オフラインストレージAPI**<br>
-Web Storage … xxx<br>
-Indexed Database API … xxx<br>
-Application cache … xxx<br>
-Web Workers … ブラウザでのスクリプト処理をバックグラウンドで実行する仕組み<br>
-Service Workers … Webページとは別にバックグラウンドでスクリプトを実行できる環境<br>
+**Web Storage** … `キー`と`値`の組み合わせでブラウザにデータを保存する仕組み。HTTPcookieより大きな容量のデータを保存できる。<br>
+**Indexed Database API** … `キー`と`値`の組み合わせでブラウザにてデータベースとして利用可能にする仕組み。インデックス作成、トランザクション処理も可能。<br>
+**Application cache** … マニフェストファイルをブラウザにキャッシュさせることでオフラインでのWebページ閲覧を可能にする仕組み。<br>
+**Web Workers** … ブラウザでのスクリプト処理をバックグラウンドで実行する仕組み<br>
+**Service Workers** … Webページとは別にバックグラウンドでスクリプトを実行できる環境<br>
 
 **通信系API**<br>
 **XMLHttpRequest** … JavaScriptでHTTP通信を実現するAPI Ajaxで使われる 画面遷移を伴わずHTTP通信を行う<br>
 **WebSocket API** … JavaScriptでWebSocketプロトコル通信を実現するAPI 双方向通信を実現（ブラウザとサーバ間）<br>
-**WebRTC** … リアルタイムコミュニケーションを実現する仕組み。ビデオチャット。カメラ、マイク機能<br>
+**WebRTC** … リアルタイムコミュニケーションを実現する仕組み。ビデオチャット。カメラ、マイク機能。<br>
