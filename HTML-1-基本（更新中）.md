@@ -125,7 +125,6 @@ co<sub>2</sub> <!-- sub 下付き文字（化学式記号など） -->
 type属性 … 初期値は `text`<br>
 size属性 … 入力フィールド幅<br>
 form属性 … 関連付けさせたい`form要素`の`id属性`と同じ値にすることで関連付けする<br>
-`<input type="search">` … 検索用入力フィールド<br>
 `<input type="date" value="2020-01-01">` … 日付選択（入力欄の既定値 : yyyy-mm-dd）<br>
 ```html
 <input type="text"> <!-- 1行のテキスト入力フィールド -->
@@ -138,6 +137,9 @@ form属性 … 関連付けさせたい`form要素`の`id属性`と同じ値に�
 <input type="radio" name="animal"> <!-- ラジオボタン（name属性の値が同じものでラジオグループ化） -->
 <input type="radio" name="animal" value="lion"> <!-- ラジオボタン（value属性に値が記述されている場合、値が送信される、初期値は"on"） -->
 
+<input type="search" name="q"> <!-- 1行の検索用テキスト入力フィールド（name属性に値がないと送信されない） -->
+
+<input type=""> <!-- xxx -->
 <input type=""> <!-- xxx -->
 <input type=""> <!-- xxx -->
 <input type=""> <!-- xxx -->
