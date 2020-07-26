@@ -121,24 +121,39 @@ co<sub>2</sub> <!-- sub 下付き文字（化学式記号など） -->
 ```
 <br>
 
-**input** … typeが数種類存在する<br>
+**input**<br>
+type属性 … 初期値は `text`<br>
 size属性 … 入力フィールド幅<br>
 form属性 … 関連付けさせたい`form要素`の`id属性`と同じ値にすることで関連付けする<br>
-`<input type="text">` … 1行のテキスト入力フィールド<br>
-`<input type="password">` … パスワード用入力フィールド<br>
 `<input type="search">` … 検索用入力フィールド<br>
-`<input type="checkbox">` … チェックボックス（checked属性記述で選択済みに）<br>
 `<input type="date" value="2020-01-01">` … 日付選択（入力欄の既定値 : yyyy-mm-dd）<br>
 ```html
-<!-- 指定先へ遷移（ form のあるページとは相性悪い ） -->
-<button onclick="location.href='./○○.html'"> ○○○ </button>
+<input type="text"> <!-- 1行のテキスト入力フィールド -->
+
+<input type="password"> <!-- 1行のパスワード用テキスト入力フィールド（入力したテキストは * で表示される） -->
+
+<input type="checkbox" value="red"> <!-- チェックボックス（value属性に値が記述されている場合、値が送信される） -->
+<input type="checkbox" checked> <!-- チェックボックス（checked属性記述で選択済みに） -->
+
+<input type="radio" name="animal"> <!-- ラジオボタン（name属性の値が同じものでラジオグループ化） -->
+<input type="radio" name="animal" value="lion"> <!-- ラジオボタン（value属性に値が記述されている場合、値が送信される、初期値は"on"） -->
+
+<input type=""> <!-- xxx -->
+<input type=""> <!-- xxx -->
+<input type=""> <!-- xxx -->
 
 <!-- 直前のページへ戻る（ form のあるページとは相性悪い ） -->
 <input type="button" onclick="history.back()" value="">
 ```
 <br>
 
-**label** … 要素と一体化
+```html
+<!-- 指定先へ遷移（ form のあるページとは相性悪い ） -->
+<button onclick="location.href='./○○.html'"> ○○○ </button>
+```
+<br>
+
+**label** … 要素と一体化<br>
 ```html
 <!-- 1パターン目 label要素で囲む -->
 <label><input type="checkbox"> ラベルテキスト </label>
