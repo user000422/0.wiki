@@ -171,7 +171,7 @@ IE11に対応していないtype属性の値 … `date` `month` `week` `datetime
 
 <input type="datetime-local"> <!-- xxx -->
 
-<input type="hidden"> <!-- xxx -->
+<input type="hidden"> <!-- 送信用隠しデータ（ページ上では非表示） -->
 ```
 <br>
 
