@@ -129,17 +129,17 @@ IE11に対応していないtype属性の値 … `date` `month` `week` `datetime
 ```html
 <input type="text"> <!-- 1行のテキスト入力フィールド -->
 
-<input type="password"> <!-- 1行のパスワード用テキスト入力フィールド（入力したテキストは * で表示される） -->
+<input type="password"> <!-- パスワード用テキスト入力フィールド（入力したテキストは * で表示される） -->
 
 <input type="checkbox" value="red"> <!-- チェックボックス（value属性に値が記述されている場合、値が送信される） -->
-<input type="checkbox" checked> <!-- チェックボックス（checked属性記述で選択済みに） -->
+<input type="checkbox" checked> <!-- checked属性で選択済みに -->
 
 <input type="radio" name="animal"> <!-- ラジオボタン（name属性の値が同じものでラジオグループ化） -->
-<input type="radio" name="animal" value="lion"> <!-- ラジオボタン（value属性に値が記述されている場合、値が送信される、初期値は"on"） -->
+<input type="radio" name="animal" value="lion"> <!-- value属性に値が記述されている場合、値が送信される、初期値は"on" -->
 
-<input type="search" name="q"> <!-- 1行の検索用テキスト入力フィールド（name属性に値がないと送信されない） -->
+<input type="search" name="q"> <!-- 検索用テキスト入力フィールド（name属性に値がないと送信されない） -->
 
-<input type="email"> <!-- xxx -->
+<input type="email"> <!-- メールアドレス用テキスト入力フィールド -->
 
 <input type="url"> <!-- xxx -->
 
@@ -157,7 +157,7 @@ IE11に対応していないtype属性の値 … `date` `month` `week` `datetime
 
 <input type="image"> <!-- xxx -->
 
-<input type="file"> <!-- xxx -->
+<input type="file"> <!-- 端末のストレージからファイルを選択（属性で各種設定が可能だが、結局サーバでの設定が必須なため割愛） -->
 
 <input type="color" value="#ff0000"> <!-- 色指定（value属性の値に既定色を設定 初期値は#000000） -->
 
