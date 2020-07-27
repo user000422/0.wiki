@@ -141,9 +141,9 @@ IE11に対応していないtype属性の値 … `date` `month` `week` `datetime
 
 <input type="email"> <!-- メールアドレス用テキスト入力フィールド -->
 
-<input type="url"> <!-- xxx -->
+<input type="url"> <!-- URL用テキスト入力フィールド（サーバ側で値の検証が必須） -->
 
-<input type="tel"> <!-- xxx -->
+<input type="tel"> <!-- 電話番号用入力フィールド（モバイルブラウザでは専用の入力パッドが表示される） -->
 
 <input type="number"> <!-- xxx -->
 
