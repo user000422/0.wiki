@@ -145,7 +145,7 @@ IE11に対応していないtype属性の値 … `date` `month` `week` `datetime
 
 <input type="tel"> <!-- 電話番号用入力フィールド（モバイルブラウザでは専用の入力パッドが表示される） -->
 
-<input type="number"> <!-- xxx -->
+<input type="number" min="0" max="99"> <!-- 数値入力フィールド（min属性とmax属性で上限下限を設定可能、value属性の値は既定値として表示される） -->
 
 <input type="range"> <!-- xxx -->
 
