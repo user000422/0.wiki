@@ -147,7 +147,8 @@ IE11に対応していないtype属性の値 … `date` `month` `week` `datetime
 
 <input type="number" min="0" max="99"> <!-- 数値入力フィールド（min属性とmax属性で上限下限を設定可能、value属性の値は既定値として表示される） -->
 
-<input type="range"> <!-- xxx -->
+<input type="range" min="0" max="10"> <!-- 一定の範囲から値をスライダー等で選択（min属性とmax属性で上限下限を設定可能 ※初期値はmin属性は0、max属性は100） -->
+<input type="range" min="0" max="100" step="10"> <!-- step属性でスライダーで値が吸着する刻み値を設定（初期値は1） -->
 
 <input type="submit"> <!-- xxx -->
 
