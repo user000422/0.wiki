@@ -50,11 +50,10 @@ charset属性はtitle要素にも影響するのでtitle要素より前に記述
 <br>
 
 **link**<br>
+`rel属性`と`href属性`は必須<br>
 **クエリストリング** … css更新の際に強制的にキャッシュを更新させるため( ? の後ろ自由 )<br>
 **URL正規化** … SEO対策<br>
 **Webページリンク（ホーム画面アイコン）** … OSに関係なく`apple-touch-icon`もしくは下記参照<br>
-title要素は1つのhtmlに1つしか指定してはいけない<br>
-title要素は必須ではない（HTML4.01までは必須）<br>
 ```html
 <link rel="stylesheet" href="パス及びファイル名.css?ver=1.00"> <!-- クエリストリング -->
 
@@ -67,6 +66,9 @@ title要素は必須ではない（HTML4.01までは必須）<br>
 <link rel="icon" href="img/favicon.png"> <!-- ブラウザのブックマークやタブに表示するアイコン -->
 ```
 <br>
+
+title要素は1つのhtmlに1つしか指定してはいけない<br>
+title要素は必須ではない（HTML4.01までは必須）<br>
 
 `<main>` … メインコンテンツ（他ページで共有するコンテンツは入れないこと）<br>
 最も重要な文書コンテンツ（HTML5.2からページ内で複数使用可）<br>
