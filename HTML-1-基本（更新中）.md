@@ -150,13 +150,13 @@ IE11に対応していないtype属性の値 … `date` `month` `week` `datetime
 <input type="range" min="0" max="10"> <!-- 一定の範囲から値をスライダー等で選択（min属性とmax属性で上限下限を設定可能 ※初期値はmin属性は0、max属性は100） -->
 <input type="range" min="0" max="100" step="10"> <!-- step属性でスライダーで値が吸着する刻み値を設定（初期値は1） -->
 
-<input type="submit"> <!-- xxx -->
+<input type="submit" value="送信ボタン"> <!-- フォーム送信ボタン（value属性で表示テキストを設定） -->
 
-<input type="reset"> <!-- xxx -->
+<input type="reset"> <!-- フォーム初期化ボタン ※非推奨 -->
 
-<input type="button"> <!-- xxx -->
+<input type="button"> <!-- 単純なボタン（value属性で表示テキストを設定） -->
 
-<input type="image"> <!-- xxx -->
+<input type="image" src="img/button.png" alt="画像ボタン"> <!-- フォーム送信ボタン デザインが画像（src属性で画像を設定） -->
 
 <input type="file"> <!-- 端末のストレージからファイルを選択（属性で各種設定が可能だが、結局サーバでの設定が必須なため割愛） -->
 
@@ -165,12 +165,10 @@ IE11に対応していないtype属性の値 … `date` `month` `week` `datetime
 <input type="date"> <!-- xxx -->
 <input type="date" value="2020-01-01"> <!-- 日付選択（入力欄の既定値 : yyyy-mm-dd） -->
 
-<input type="month"> <!-- xxx -->
-<input type="week"> <!-- xxx -->
-
-<input type="time"> <!-- xxx -->
-
-<input type="datetime-local"> <!-- xxx -->
+<input type="time"> <!-- 時分秒入力フォーム（value属性で表示既定値を設定） -->
+<input type="month"> <!-- 年月入力フォーム -->
+<input type="week"> <!-- 年と何周目かのフォーム -->
+<input type="datetime-local"> <!-- 年月日入力フォーム（value属性で表示既定値を設定） -->
 
 <input type="hidden"> <!-- 送信用隠しデータ（ページ上では非表示） -->
 ```
