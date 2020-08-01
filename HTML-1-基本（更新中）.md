@@ -34,16 +34,11 @@ HTML内に直接JavaScriptを記述する場合はtype属性を省略可能<br>
 ```
 <br>
 
-**head関係**<br>
-**クエリストリング** … css更新の際に強制的にキャッシュを更新させるため( ? の後ろ自由 )<br>
-**リダイレクト** … 他ページへ転送、移動<br>
-**URL正規化** … SEO対策<br>
-**Webページリンク（ホーム画面アイコン）** … OSに関係なく`apple-touch-icon`もしくは下記参照<br>
-meta要素のcharset属性はtitle要素にも影響するのでtitle要素より前に記述しなければならない<br>
-title要素は1つのhtmlに1つしか指定してはいけない<br>
-title要素は必須ではない（HTML4.01までは必須）<br>
+**meta** … 他のメタデータ以外のメタデータ<br>
+「name属性」と「http-equiv属性」は「content属性」とセットで使用する必要がある<br>
+charset属性はtitle要素にも影響するのでtitle要素より前に記述しなければならない<br>
 ```html
-<link rel="stylesheet" href="パス及びファイル名.css?ver=1.00"> <!-- クエリストリング -->
+<meta charset="utf-8"> <!-- 文字コード指定 -->
 
 <meta http-equiv="refresh" content="3; url=index.jsp"> <!-- リダイレクト（3 秒後に index.jsp へ遷移） -->
 
@@ -51,6 +46,17 @@ title要素は必須ではない（HTML4.01までは必須）<br>
 <meta name="viewport" content="user-scalable=no"> <!-- ズーム（拡大縮小）操作拒否 -->
 
 <meta name="format-detection" content="telephone=no"> <!-- ブラウザ上の数字が勝手に電話番号として認識されるのを禁止 -->
+```
+<br>
+
+**link**<br>
+**クエリストリング** … css更新の際に強制的にキャッシュを更新させるため( ? の後ろ自由 )<br>
+**URL正規化** … SEO対策<br>
+**Webページリンク（ホーム画面アイコン）** … OSに関係なく`apple-touch-icon`もしくは下記参照<br>
+title要素は1つのhtmlに1つしか指定してはいけない<br>
+title要素は必須ではない（HTML4.01までは必須）<br>
+```html
+<link rel="stylesheet" href="パス及びファイル名.css?ver=1.00"> <!-- クエリストリング -->
 
 <link rel="canonical" href="https://www.○○○.○○/" /> <!-- URL正規化（必ずフルパスで記述） -->
 
