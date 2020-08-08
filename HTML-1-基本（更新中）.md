@@ -64,6 +64,9 @@ charset属性はtitle要素にも影響するのでtitle要素より前に記述
 <link rel="apple-touch-icon-precomposed" href="パス/ファイル名"> <!-- 端末によるデザイン補正拒否 -->
 
 <link rel="icon" href="img/favicon.png"> <!-- ブラウザのブックマークやタブに表示するアイコン -->
+
+<!-- media属性でメディアクエリ指定 -->
+<link rel="stylesheet" href="css/sample.css" media="screen and (max-width: 500px)">
 ```
 <br>
 
