@@ -83,6 +83,7 @@ sand-serif … ゴシック系フォント（おおまかな分類指定記述�
 `media screen` … ビューポート（ブラウザ表示領域）<br>
 `orientation`に指定できる値は`portrait`と`landscape`のみ<br>
 メディアタイプ（allやscreen）は省略可能（省略した場合は`all`として扱う）<br>
+メディアクエリ4から非推奨のメディアタイプ … `tv` `handheld` `projection` 等<br>
 ```css
 @media screen and (min-width: 480px) { … } /*--- スマホ縦 ---*/
 @media screen and (min-width: 896px) { … } /*--- スマホ横 ---*/
