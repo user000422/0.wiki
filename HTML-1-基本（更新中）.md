@@ -315,6 +315,12 @@ summary属性 … 省略すると「詳細」というテキスト等になる�
 <video src="movie.mp4" muted></video> <!-- muted デフォルトで音量0 -->
 <video src="movie.mp4" loop></video> <!-- loop 繰り返し再生 -->
 <video src="movie.mp4" poster="load.png"></video> <!-- poster 再生準備中画像 ※audio要素では禁止 -->
+
+<video controls>
+  <!-- source要素で複数形式のソースを提供 ブラウザーは理解できる最初のものを使用する -->
+  <source src="movie/sample.mp4" type="video/mp4">
+  <source src="movie/sample.webm" type="video/webm">
+</video>
 ```
 <br>
 
