@@ -265,6 +265,7 @@ backgroung-sizeプロパティはbackgroungプロパティ中で指定できる�
 transformプロパティを複数記述すると最後のみ反映されるので1つのプロパティで複数の値を記述すること ※要確認<br>
 keyframesでanimationを設定する<br>
 keyframesの`0%`は`from`、`100%`は`to`と書くこともできる<br>
+'skew()'関数は削除予定なので'skewX'や'skewY'を使用すること ※2016年時点でskew()非推奨勧告<br>
 ```css
 .trans {
 
