@@ -262,6 +262,7 @@ backgroung-sizeプロパティはbackgroungプロパティ中で指定できる�
 <br>
 
 **アニメーション**<br>
+transformプロパティを複数記述すると最後のみ反映されるので1つのプロパティで複数の値を記述すること ※要確認<br>
 keyframesでanimationを設定する<br>
 keyframesの`0%`は`from`、`100%`は`to`と書くこともできる<br>
 ```css
