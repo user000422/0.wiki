@@ -2,7 +2,7 @@
 列挙子は慣習として大文字<br>
 ```java
 enum Color {
-	RED, BLUE, GREEN; // 列挙子（値）
+	RED, BLUE, GREEN; // 列挙子（値）（enum定数）
 }
 ```
 <br>
