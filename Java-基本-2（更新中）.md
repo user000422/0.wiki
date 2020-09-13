@@ -3,5 +3,12 @@
 **非実行時例外（チェック例外）** … FileNotFoundException等<br>
 例外処理が必須の例外は、非実行時例外（チェック例外）<br>
 ```java
+try {
+  //
+} catch (xxx) { // catchは複数定義可
+  //
+} finally {
+  //
+}
 ```
 <br>
