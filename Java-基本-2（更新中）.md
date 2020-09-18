@@ -7,9 +7,12 @@
 **finally** … 例外発生の有無に関わらず実行する処理（内部で例外処理も可）<br>
 
 **ラッパークラス**<br>
-プリミティブ型（基本データ型）を文字列に変換したり値に変換したりできる<br>
+プリミティブ型（基本データ型）を文字列に変換したりその逆もできる<br>
 ```java
 int number = 100;
 String text = Integer.toString(number); // IntegerのtoStringメソッドで文字列に変換
+
+String text = "100";
+int number = Integer.parsInt(word); // IntegerのparsIntメソッドで数値に変換
 ```
 <br>
