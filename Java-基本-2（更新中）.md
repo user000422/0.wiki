@@ -16,3 +16,14 @@ String text = "100";
 int number = Integer.parsInt(word); // IntegerのparsIntメソッドで数値に変換
 ```
 <br>
+
+Math … 算術関数クラス<br>
+```java
+int number1 = 10;
+int number2 = 11;
+int maxNumber = Math.max(number1, number2); // maxメソッド 引数の値を比較し大きい方を返す
+int minNumber = Math.min(number1, number2); // minメソッド 引数の値を比較し小さい方を返す
+```
+<br>
+
+
