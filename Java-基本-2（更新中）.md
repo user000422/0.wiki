@@ -17,7 +17,7 @@ int number = Integer.parsInt(word); // IntegerのparsIntメソッドで数値に
 ```
 <br>
 
-Math … 算術関数クラス<br>
+**Math … 算術関数クラス**<br>
 ```java
 int number1 = 10;
 int number2 = 11;
