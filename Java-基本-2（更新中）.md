@@ -43,11 +43,12 @@ char sample = Character.toLowerCase(ch.charValue()); // 値を小文字に変換
 
 **String … 文字列クラス**<br>
 ```java
-String str = "text"; // new演算子を使わずにインスタンス生成が可能
+String str1 = "text"; // new演算子を使わずにインスタンス生成が可能
+String str2 = "word";
 
 boolean result;
-result = str.equals("text"); // equalsメソッド 文字列比較
-
+result = str.equals(str2); // 文字列比較
+result = str.equalsIgnoreCase(str2); // 文字列比較（大文字と小文字を区別しない）
 ```
 <br>
 
