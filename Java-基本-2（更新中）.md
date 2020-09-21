@@ -44,6 +44,10 @@ char sample = Character.toLowerCase(ch.charValue()); // 値を小文字に変換
 **String … 文字列クラス**<br>
 ```java
 String str = "text"; // new演算子を使わずにインスタンス生成が可能
+
+boolean result;
+result = str.equals("text"); // equalsメソッド 文字列比較
+
 ```
 <br>
 
