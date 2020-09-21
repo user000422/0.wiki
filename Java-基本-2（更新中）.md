@@ -49,6 +49,8 @@ String str2 = "word";
 boolean result;
 result = str.equals(str2); // 文字列比較
 result = str.equalsIgnoreCase(str2); // 文字列比較（大文字と小文字を区別しない）
+
+char ch = str1.charAt(0); // 引数のインデックス位置にある文字を返す
 ```
 <br>
 
