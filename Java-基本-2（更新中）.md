@@ -26,4 +26,19 @@ int minNumber = Math.min(number1, number2); // minメソッド 引数の値を�
 ```
 <br>
 
+**Character …char型のラッパークラス**<br>
+```java
+Character ch = new Character('A'); // インスタンス生成
+ch.charValue(); // 値を返すインスタンスメソッド
+
+boolean result;
+result = Character.isDigit(ch.charValue()); // 値が数字か判定
+result = Character.isLetter(ch.charValue()); // 値が英文字か判定
+result = Character.isLetterOrDigit(ch.charValue()); // 値が英文字もしくは数字か判定
+result = Character.isSpaceChar(ch.charValue()); // 値が空白スペースか判定
+
+char sample = Character.toLowerCase(ch.charValue()); // 値を小文字に変換
+```
+<br>
+
 
