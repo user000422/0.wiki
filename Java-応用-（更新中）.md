@@ -1,24 +1,9 @@
 **AutoBoxing AutoUnboxing（ Java5 ）**<br>
 ラッパー型とデータ型の型変換の際に変換用メソッドを使わなくても自動で変換してくれる仕様<br>
 
-**Integer（ int型変換 ）**<br>
-```java
-int n = Integer.parseInt(a); // 変数aに代入されている文字列型の文字列をint型に変換
-String s = Integer.toString(n); // 変数nに代入されているint型の数字を文字列型に変換
-```
-<br>
-
 **日時（ java.util.Date ）**<br>
 ```java
 Date d = new Date(); // インスタンス 現在日時取得
-```
-<br>
-
-**Math**<br>
-```java
-// 引数の2つの値を比較 ifの代わりにもなる
-int max_num = Math.max(a, b); // 変数a、bに代入されている値のうち小さい方を返す
-int min_num = Math.min(a, b); // 変数a、bに代入されている値のうち大きい方を返す
 ```
 <br>
 
