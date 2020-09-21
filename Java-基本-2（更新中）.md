@@ -41,4 +41,10 @@ char sample = Character.toLowerCase(ch.charValue()); // 値を小文字に変換
 ```
 <br>
 
+**String … 文字列クラス**<br>
+```java
+String str = "text"; // new演算子を使わずにインスタンス生成が可能
+```
+<br>
+
 
