@@ -51,6 +51,8 @@ result = str.equals(str2); // 文字列比較
 result = str.equalsIgnoreCase(str2); // 文字列比較（大文字と小文字を区別しない）
 
 char ch = str1.charAt(0); // 引数のインデックス位置にある文字を返す
+int number = str1.indexOf("e"); // 引数の文字が最初に現れるインデックス位置を返す
+number = str1.indexOf("t", 1); // 第二引数のインデックス位置以降で、第一引数の文字が最初に現れるインデックス位置を返す
 ```
 <br>
 
