@@ -45,20 +45,16 @@ char sample = Character.toLowerCase(ch.charValue()); // 値を小文字に変換
 ```java
 String str1 = "text"; // new演算子を使わずにインスタンス生成が可能
 String str2 = "word";
-String str3;
-boolean result;
-char ch;
-int number;
 
-result = str.equals(str2); // 文字列比較
-result = str.equalsIgnoreCase(str2); // 文字列比較（大文字と小文字を区別しない）
+boolean bool1 = str.equals(str2); // 文字列比較
+boolean bool2 = str.equalsIgnoreCase(str2); // 文字列比較（大文字と小文字を区別しない）
 
-ch = str1.charAt(0); // 引数のインデックス位置にある文字を返す
-number = str1.indexOf("e"); // 引数の文字が最初に現れるインデックス位置を返す
-number = str1.indexOf("t", 1); // 第二引数のインデックス位置以降で、第一引数の文字が最初に現れるインデックス位置を返す
+char ch1 = str1.charAt(0); // 引数のインデックス位置にある文字を返す
+int number1 = str1.indexOf("e"); // 引数の文字が最初に現れるインデックス位置を返す
+int number2 = str1.indexOf("t", 1); // 第二引数のインデックス位置以降で、第一引数の文字が最初に現れるインデックス位置を返す
 
-str3 = str1.substring(1); // 引数のインデックス位置から最後までの文字列を返す
-str3 = str1.substring(0, 2); // 第一引数のインデックス位置から、第二引数のインデックス位置までの文字列を返す
+String str3 = str1.substring(1); // 引数のインデックス位置から最後までの文字列を返す
+String str4 = str1.substring(0, 2); // 第一引数のインデックス位置から、第二引数のインデックス位置までの文字列を返す
 ```
 <br>
 
