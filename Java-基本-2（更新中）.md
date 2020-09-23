@@ -63,4 +63,9 @@ String str8 = str1.trim(); // 先頭と末尾の空白を削除
 ```
 <br>
 
+StringBuffer … 文字列バッファ<br>
+```java
+```
+<br>
+
 
