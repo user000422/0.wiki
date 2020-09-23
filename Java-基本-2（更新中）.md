@@ -49,12 +49,17 @@ String str2 = "word";
 boolean bool1 = str.equals(str2); // 文字列比較
 boolean bool2 = str.equalsIgnoreCase(str2); // 文字列比較（大文字と小文字を区別しない）
 
-char ch1 = str1.charAt(0); // 引数のインデックス位置にある文字を返す
-int number1 = str1.indexOf("e"); // 引数の文字が最初に現れるインデックス位置を返す
-int number2 = str1.indexOf("t", 1); // 第二引数のインデックス位置以降で、第一引数の文字が最初に現れるインデックス位置を返す
+char ch1 = str1.charAt(0); // 引数のインデックス位置にある文字
+int number1 = str1.indexOf("e"); // 引数の文字が最初に現れるインデックス位置
+int number2 = str1.indexOf("t", 1); // 第二引数のインデックス位置以降で、第一引数の文字が最初に現れるインデックス位置
 
-String str3 = str1.substring(1); // 引数のインデックス位置から最後までの文字列を返す
-String str4 = str1.substring(0, 2); // 第一引数のインデックス位置から、第二引数のインデックス位置までの文字列を返す
+String str3 = str1.substring(1); // 引数のインデックス位置から最後までの文字列
+String str4 = str1.substring(0, 2); // 第一引数のインデックス位置から、第二引数のインデックス位置までの文字列
+
+String str5 = str1.concat(str2); // 引数の文字列を最後尾に連結
+String str6 = str1.replace('t', 'T'); // 第一引数を第二引数に置換
+String str7 = str1.toLowerCase(); // 全て小文字に変換
+String str8 = str1.trim(); // 先頭と末尾の空白を削除
 ```
 <br>
 
