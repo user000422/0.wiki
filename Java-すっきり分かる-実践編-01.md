@@ -29,11 +29,10 @@ StringBuilder ○○○ = new StringBuilder(); // StringBuilderインスタン�
 ○○○.append("文字列"); // StringBuilder変数に文字列追加
 String xxx = ○○○.toString(); // StringBuilder変数をString型に変換し代入
 
-// StringBufferメソッド
+// StringBuffer メソッド
 StringBuffer sb1 = new StringBuffer(); // 16文字分のバッファを生成
 StringBuffer sb2 = new StringBuffer(20); // 引数の文字分のバッファを生成
 StringBuffer sb3 = new StringBuffer("Test"); // 引数の文字列を持つバッファを生成
-
 
 sb3.append(" Word"); // 引数の文字列を最後尾に追加
 sb3.insert(3, " Sample"); // 第一引数のインデックス位置を先頭に、第二引数の文字列を追加
