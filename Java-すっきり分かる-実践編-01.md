@@ -1,22 +1,22 @@
 <b>文字列操作</b>
 ```java
 // String 文字列調査 メソッド
-○○○.equals(xxx) // 内容が等しいか調べる
-○○○.equalsIgnoreCase(xxx) // 内容が等しいか調べる（大文字, 小文字を区別せず）
-○○○.length() // 文字列長を調べる
-○○○.isEmpty() // 空文字か調べる
+○○○.equals(xxx); // 内容が等しいか調べる
+○○○.equalsIgnoreCase(xxx); // 内容が等しいか調べる（大文字, 小文字を区別せず）
+○○○.length(); // 文字列長を調べる
+○○○.isEmpty(); // 空文字か調べる
 
 // String 文字列検索 メソッド
-○○○.contains("文字列") // 指定文字列を含むか調べる
-○○○.startsWith("文字列") // 指定文字列で始まるか調べる
-○○○.endsWith("文字列") // 指定文字列で終わるか調べる
-○○○.indexOf("文字列") // 指定文字列が最初に登場する位置を調べる
-○○○.lastindexOf("文字列") // 指定文字列が後ろから検索して最初に登場する位置を調べる
+○○○.contains("文字列"); // 指定文字列を含むか調べる
+○○○.startsWith("文字列"); // 指定文字列で始まるか調べる
+○○○.endsWith("文字列"); // 指定文字列で終わるか調べる
+○○○.indexOf("文字列"); // 指定文字列が最初に登場する位置を調べる
+○○○.lastindexOf("文字列"); // 指定文字列が後ろから検索して最初に登場する位置を調べる
 
 // String 文字列切り出し メソッド
-○○○.charAt() // 指定位置の1文字を切り出す
-○○○.substring() // 指定位置から始まる文字列を最後まで切り出す
-○○○.substring(a, b) // 指定位置から始まる文字列を指定位置まで切り出す
+○○○.charAt(); // 指定位置の1文字を切り出す
+○○○.substring(); // 指定位置から始まる文字列を最後まで切り出す
+○○○.substring(a, b); // 指定位置から始まる文字列を指定位置まで切り出す
 
 // String 文字列変換 メソッド
 ○○○.toLowerCase() // 大文字を小文字に変換する
@@ -28,6 +28,19 @@
 StringBuilder ○○○ = new StringBuilder(); // StringBuilderインスタンス化
 ○○○.append("文字列"); // StringBuilder変数に文字列追加
 String xxx = ○○○.toString(); // StringBuilder変数をString型に変換し代入
+
+// StringBufferメソッド
+StringBuffer sb1 = new StringBuffer(); // 16文字分のバッファを生成
+StringBuffer sb2 = new StringBuffer(20); // 引数の文字分のバッファを生成
+StringBuffer sb3 = new StringBuffer("Test"); // 引数の文字列を持つバッファを生成
+
+
+sb3.append(" Word"); // 引数の文字列を最後尾に追加
+sb3.insert(3, " Sample"); // 第一引数のインデックス位置を先頭に、第二引数の文字列を追加
+sb3.delete(3, 10); // 第一引数のインデックス位置から、第二引数のインデックス位置1つ前までの文字列を削除
+sb3.deleteCharAt(0); // 引数のインデックス位置にある文字を削除
+sb3.replace(0, 3, "Tes"); // 第一引数のインデックス位置から、第二引数のインデックス位置1つ前までの文字列を、第三引数の文字列に置換
+sb3.setCharAt(1, "E"); // 第一引数のインデックス位置の文字を、第二引数の文字で置換
 ```
 <br>
 
