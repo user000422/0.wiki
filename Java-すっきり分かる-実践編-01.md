@@ -1,4 +1,5 @@
-<b>文字列操作</b>
+**文字列操作**<br>
+sbuffer無理やり追加しただけ、java基本2からstring追加すること<br>
 ```java
 // String 文字列調査 メソッド
 ○○○.equals(xxx); // 内容が等しいか調べる
