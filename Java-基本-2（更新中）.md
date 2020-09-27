@@ -13,7 +13,7 @@ int number = 100;
 String text = Integer.toString(number); // IntegerのtoStringメソッドで文字列に変換
 
 String text = "100";
-int number = Integer.parsInt(text); // IntegerのparsIntメソッドで数値に変換
+int number = Integer.parseInt(text); // IntegerのparsIntメソッドで数値に変換
 ```
 <br>
 
