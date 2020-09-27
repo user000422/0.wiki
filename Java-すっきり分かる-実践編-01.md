@@ -1,18 +1,20 @@
 **文字列操作**<br>
 sbuffer無理やり追加しただけ、java基本2からstring追加すること<br>
 ```java
+String str = "text";
+
 // String 文字列調査 メソッド
-○○○.equals(xxx); // 内容が等しいか調べる
-○○○.equalsIgnoreCase(xxx); // 内容が等しいか調べる（大文字, 小文字を区別せず）
-○○○.length(); // 文字列長を調べる
-○○○.isEmpty(); // 空文字か調べる
+str.equals("text"); // 内容が等しいか調べる
+str.equalsIgnoreCase("TEXT"); // 内容が等しいか調べる（大文字, 小文字を区別せず）
+str.length(); // 文字列長を調べる
+str.isEmpty(); // 空文字か調べる
 
 // String 文字列検索 メソッド
-○○○.contains("文字列"); // 指定文字列を含むか調べる
-○○○.startsWith("文字列"); // 指定文字列で始まるか調べる
-○○○.endsWith("文字列"); // 指定文字列で終わるか調べる
-○○○.indexOf("文字列"); // 指定文字列が最初に登場する位置を調べる
-○○○.lastindexOf("文字列"); // 指定文字列が後ろから検索して最初に登場する位置を調べる
+str.contains("t"); // 指定文字列を含むか調べる
+str.startsWith("t"); // 指定文字列で始まるか調べる
+str.endsWith("t"); // 指定文字列で終わるか調べる
+str.indexOf("e"); // 指定文字列が最初に登場する位置を調べる
+str.lastindexOf("e"); // 指定文字列が後ろから検索して最初に登場する位置を調べる
 
 // String 文字列切り出し メソッド
 ○○○.charAt(); // 指定位置の1文字を切り出す
