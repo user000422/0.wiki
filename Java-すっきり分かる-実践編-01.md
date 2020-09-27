@@ -4,8 +4,8 @@ sbuffer無理やり追加しただけ、java基本2からstring追加するこ�
 String str = "text";
 
 // String 文字列調査 メソッド
-str.equals("text"); // 内容が等しいか調べる
-str.equalsIgnoreCase("TEXT"); // 内容が等しいか調べる（大文字, 小文字を区別せず）
+str.equals("text"); // 文字列比較
+str.equalsIgnoreCase("TEXT"); // 文字列比較（大文字と小文字を区別しない）
 str.length(); // 文字列長を調べる
 str.isEmpty(); // 空文字か調べる
 
@@ -13,19 +13,21 @@ str.isEmpty(); // 空文字か調べる
 str.contains("t"); // 指定文字列を含むか調べる
 str.startsWith("t"); // 指定文字列で始まるか調べる
 str.endsWith("t"); // 指定文字列で終わるか調べる
-str.indexOf("e"); // 指定文字列が最初に登場する位置を調べる
+str.indexOf("e"); // 引数の文字が最初に現れるインデックス位置
+str.indexOf("t", 1); // 第二引数のインデックス位置以降で、第一引数の文字が最初に現れるインデックス位置
 str.lastindexOf("e"); // 指定文字列が後ろから検索して最初に登場する位置を調べる
 
 // String 文字列切り出し メソッド
-○○○.charAt(); // 指定位置の1文字を切り出す
-○○○.substring(); // 指定位置から始まる文字列を最後まで切り出す
-○○○.substring(a, b); // 指定位置から始まる文字列を指定位置まで切り出す
+str.charAt(1); // 引数のインデックス位置にある文字
+str.substring(2); // 引数のインデックス位置から最後までの文字列
+str.substring(0, 2); // 第一引数のインデックス位置から、第二引数のインデックス位置までの文字列
 
 // String 文字列変換 メソッド
-○○○.toLowerCase() // 大文字を小文字に変換する
-○○○.toUpperCase() // 小文字を大文字に変換する
-○○○.trim() // 前後の空白を除去する（全角スペースは除去されない）
-○○○.replace(a, b) // 文字列を置き換える
+str.toLowerCase() // 全ての大文字を小文字に変換する
+str.toUpperCase() // 全ての小文字を大文字に変換する
+str.trim() // 先頭と末尾の空白を削除（全角スペースは除去されない）
+str.replace('t', 'T'); // 第一引数を第二引数に置換
+str.concat(" Word"); // 引数の文字列を最後尾に連結
 
 // StringBuilder 文字列連結
 StringBuilder ○○○ = new StringBuilder(); // StringBuilderインスタンス化
