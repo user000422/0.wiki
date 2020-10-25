@@ -16,6 +16,7 @@ alert('○○○'); // アラート表示
 console.log('○○○'); // コンソールに出力
 
 sample.id = 'id-name'; // id属性追加
+sample.name; // name属性取得
 sample.tagName; // 要素名取得
 
 document.getElementById('id-name'); // ID属性の要素を取得
