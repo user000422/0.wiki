@@ -3,7 +3,7 @@ ES6ブラウザ対応 … https://kangax.github.io/compat-table/es6/<br>
 直接HTMLに書く場合は `</body>` 直前に記述<br>
 `<head>` 内に記述する場合は、CSSの `<link>` より後ろに記述<br>
 
-**値** … 文字列はシングルクォーテーションが必要, 数字は不必要<br>
+**値** … 文字列はシングルクォーテーションが必要、数字は不必要<br>
 
 アロー演算子は`IE`非対応なので使わないこと<br>
 
@@ -21,6 +21,7 @@ sample.tagName; // 要素名取得
 
 document.getElementById('id-name'); // ID属性の要素を取得
 document.getElementsByClassName('class-name'); // CSS属性の要素を取得
+document.getElementsByTagName('input'); // 要素を取得（連想配列として全て格納される）
 document.querySelectorAll('[id^=○○○]'); // 正規表現 id名が○○○と完全一致
 
 sample.textContent = '○○○'; // テキストを書き換える
