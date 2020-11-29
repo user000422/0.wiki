@@ -35,8 +35,11 @@ StringBuilder ○○○ = new StringBuilder(); // StringBuilderインスタン�
 ○○○.append("文字列"); // StringBuilder変数に文字列追加
 String xxx = ○○○.toString(); // StringBuilder変数をString型に変換し代入
 
-// StringBuffer 文字列バッファクラス
-// replaceメソッドは置換前と後の文字列が同じでなくても問題ない
+```
+<br>
+
+**StringBuffer … 文字列バッファクラス**<br>
+```java
 StringBuffer sb1 = new StringBuffer(); // 16文字分のバッファを生成
 StringBuffer sb2 = new StringBuffer(20); // 引数の文字分のバッファを生成
 StringBuffer sb3 = new StringBuffer("Test"); // 引数の文字列を持つバッファを生成
@@ -45,8 +48,11 @@ sb3.append(" Word"); // 引数の文字列を最後尾に追加
 sb3.insert(3, " Sample"); // 第一引数のインデックス位置を先頭に、第二引数の文字列を追加
 sb3.delete(3, 10); // 第一引数のインデックス位置から、第二引数のインデックス位置1つ前までの文字列を削除
 sb3.deleteCharAt(0); // 引数のインデックス位置にある文字を削除
-sb3.replace(0, 3, "Tes"); // 第一引数のインデックス位置から、第二引数のインデックス位置1つ前までの文字列を、第三引数の文字列に置換
 sb3.setCharAt(1, "E"); // 第一引数のインデックス位置の文字を、第二引数の文字で置換
+sb3.toString(); // バッファ内の文字列をStringに変換（処理後に文字列を返したい時に使用）
+
+// replaceメソッドは置換前と後の文字列が同じでなくても問題ない
+sb3.replace(0, 3, "Tes"); // 第一引数のインデックス位置から、第二引数のインデックス位置1つ前までの文字列を、第三引数の文字列に置換
 ```
 <br>
 
