@@ -112,10 +112,11 @@ try(FileWriter ○○○ = new FileWriter();) {
 <br>
 
 **ストリーム**<br>
-バッファリングして処理効率を上げるため、クラスbufferedInputStreamなど必須
+バッファリングして処理効率を上げるため、クラスbufferedInputStreamなど必須<br>
+必ずtry-catch文を使うこと（finallyではストリームを閉じること）
 ```java
-FileInputStream io = new FileInputStream("パスとファイル名"); // ファイル入力ストリーム
-FileOutputStream io = new FileOutputStream("パスとファイル名"); // ファイル出力ストリーム
+FileInputStream fis = new FileInputStream("パスとファイル名"); // ファイル入力ストリーム
+FileOutputStream fos = new FileOutputStream("パスとファイル名"); // ファイル出力ストリーム
 
 // Filter … ストリーム中の変換処理
 // Filter は 複数連結して複数の変換処理も可
@@ -141,6 +142,8 @@ String line = null;
 while((line = xxx.readLine()) != null) {
 	// 処理内容
 }
+
+fis.close(); // ストリームを閉じる
 ```
 <br>
 
