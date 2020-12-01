@@ -111,9 +111,10 @@ try(FileWriter ○○○ = new FileWriter();) {
 ```
 <br>
 
-<b>ストリーム</b>
+**ストリーム**
 ```java
-FileOutputStream ○○○ = new FileOutputStream("パスとファイル名"); // ファイル出力ストリーム
+FileInputStream io = new FileInputStream("パスとファイル名"); // ファイル入力ストリーム
+FileOutputStream io = new FileOutputStream("パスとファイル名"); // ファイル出力ストリーム
 
 // Filter … ストリーム中の変換処理
 // Filter は 複数連結して複数の変換処理も可
