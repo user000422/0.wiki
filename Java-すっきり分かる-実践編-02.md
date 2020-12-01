@@ -69,7 +69,7 @@ public int hashCode() {
 ```
 <br>
 
-<b>ファイル操作</b><br>
+**ファイル操作**<br>
 `throws IOException` 必須<br>
 ディレクトリ（パス）の指定方法は、絶対相対どちらでも可
 ```java
@@ -111,7 +111,8 @@ try(FileWriter ○○○ = new FileWriter();) {
 ```
 <br>
 
-**ストリーム**
+**ストリーム**<br>
+バッファリングして処理効率を上げるため、クラスbufferedInputStreamなど必須
 ```java
 FileInputStream io = new FileInputStream("パスとファイル名"); // ファイル入力ストリーム
 FileOutputStream io = new FileOutputStream("パスとファイル名"); // ファイル出力ストリーム
