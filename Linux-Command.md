@@ -30,3 +30,9 @@ $ find -name "*abc.dat" # ワイルドカードを使用し、ファイル名で
 $ find -name "*.dat" -o -name "*.sh" # or検索
 ```
 <br>
+
+**sh** … シェル
+```bash
+$ sh sample.sh # シェル実行
+```
+<br>
