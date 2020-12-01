@@ -115,8 +115,10 @@ try(FileWriter ○○○ = new FileWriter();) {
 バッファリングして処理効率を上げるため、クラスbufferedInputStreamなど必須<br>
 必ずtry-catch文を使うこと（finallyではストリームを閉じること）
 ```java
-FileInputStream fis = new FileInputStream("パスとファイル名"); // ファイル入力ストリーム
-FileOutputStream fos = new FileOutputStream("パスとファイル名"); // ファイル出力ストリーム
+FileInputStream fis = new FileInputStream("tmp/sample.txt"); // ファイル入力ストリーム
+FileOutputStream fos = new FileOutputStream("tmp/sample.txt"); // ファイル出力ストリーム
+
+fis.read(); // データ読み込み（バイトで）
 
 // Filter … ストリーム中の変換処理
 // Filter は 複数連結して複数の変換処理も可
