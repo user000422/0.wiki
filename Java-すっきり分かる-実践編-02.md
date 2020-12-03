@@ -118,8 +118,8 @@ try(FileWriter ○○○ = new FileWriter();) {
 FileInputStream fis = new FileInputStream("tmp/sample.txt"); // ファイル入力ストリーム
 FileOutputStream fos = new FileOutputStream("tmp/sample.txt"); // ファイル出力ストリーム
 
-fis.read(); // データ読み込み（バイトで）
-fos.write(); // データ書き込み（バイトで）
+int tmp = fis.read(); // データ読み込み（バイトで）
+fos.write(tmp); // データ書き込み（バイトで）
 
 // Filter … ストリーム中の変換処理
 // Filter は 複数連結して複数の変換処理も可
