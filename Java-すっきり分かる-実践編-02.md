@@ -118,6 +118,10 @@ try(FileWriter ○○○ = new FileWriter();) {
 FileInputStream fis = new FileInputStream("tmp/sample.txt"); // ファイル入力ストリーム
 FileOutputStream fos = new FileOutputStream("tmp/sample.txt"); // ファイル出力ストリーム
 
+// 基本は buffered を使う（処理効率向上のため）
+BufferedInputStream bis = new BufferedInputStream(new FileInputStream("tmp/sample.txt"));
+BufferedOutputStream bos = new BufferedOutputStream(new FileOutputStream("tmp/sample.txt"));
+
 int tmp = fis.read(); // データ読み込み（バイトで）
 fos.write(tmp); // データ書き込み（バイトで）
 
