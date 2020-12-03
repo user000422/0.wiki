@@ -113,7 +113,8 @@ try(FileWriter ○○○ = new FileWriter();) {
 
 **ストリーム**<br>
 バッファリングして処理効率を上げるため、クラスbufferedInputStreamなど必須<br>
-必ずtry-catch文を使うこと（finallyではストリームを閉じること）
+必ずtry-catch文を使うこと（finallyではストリームを閉じること）<br>
+必ずcatchで「FileNotFoundException」と「IOException」を使うこと
 ```java
 FileInputStream fis = new FileInputStream("tmp/sample.txt"); // ファイル入力ストリーム
 FileOutputStream fos = new FileOutputStream("tmp/sample.txt"); // ファイル出力ストリーム
