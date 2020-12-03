@@ -122,8 +122,8 @@ FileOutputStream fos = new FileOutputStream("tmp/sample.txt"); // ファイル�
 BufferedInputStream bis = new BufferedInputStream(new FileInputStream("tmp/sample.txt"));
 BufferedOutputStream bos = new BufferedOutputStream(new FileOutputStream("tmp/sample.txt"));
 
-int tmp = fis.read(); // データ読み込み（バイトで）
-fos.write(tmp); // データ書き込み（バイトで）
+int tmp = bis.read(); // データ読み込み（バイトで）
+bos.write(tmp); // データ書き込み（バイトで）
 
 // Filter … ストリーム中の変換処理
 // Filter は 複数連結して複数の変換処理も可
