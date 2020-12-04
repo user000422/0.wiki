@@ -35,10 +35,12 @@ $ find -name "*.dat" -o -name "*.sh" # or検索
 ```
 <br>
 
-vi … Linuxテキストエディタ起動
+**vi** … Linuxテキストエディタ起動
 ```bash
-$ vi sample.txt # xxx
+$ vi sample.txt # 起動
 ```
+
+**i** … 現在のカーソル位置に文字を挿入<br>
 <br>
 
 **sh** … シェル
