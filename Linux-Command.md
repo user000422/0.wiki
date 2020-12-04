@@ -35,6 +35,12 @@ $ find -name "*.dat" -o -name "*.sh" # or検索
 ```
 <br>
 
+vi … Linuxテキストエディタ起動
+```bash
+$ vi sample.txt # xxx
+```
+<br>
+
 **sh** … シェル
 ```bash
 $ sh sample.sh # シェル実行
