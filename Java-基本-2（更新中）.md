@@ -48,6 +48,7 @@ File … ディレクトリ パス クラス<br>
 File f = new File("C:\\sample\\sample.txt"); // インスタンス生成（絶対パスの場合）
 f.getPath(); // パス名取得（返 String）
 f.exists(); // 存在確認（存在していたら true）
+String[] array = f.list(); // ディレクトリ、ファイル名の配列
 ```
 <br>
 
