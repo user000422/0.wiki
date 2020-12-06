@@ -44,7 +44,7 @@ char sample = Character.toLowerCase(ch.charValue()); // 値を小文字に変換
 File … ディレクトリ パス クラス<br>
 絶対パスの先頭の違い : Windows系「C:\sample」（ドライブ名が先頭）、Unix系「/sample」<br>
 ※Windows系は円記号（バックスラッシュ）、Unix系はスラッシュ
-```
+```java
 File fPath = new File("C:\\sample\\sample.txt"); // インスタンス生成（絶対パスの場合）
 ```
 <br>
