@@ -45,7 +45,9 @@ File … ディレクトリ パス クラス<br>
 絶対パスの先頭の違い : Windows系「C:\sample」（ドライブ名が先頭）、Unix系「/sample」<br>
 ※Windows系は円記号（バックスラッシュ）、Unix系はスラッシュ
 ```java
-File fPath = new File("C:\\sample\\sample.txt"); // インスタンス生成（絶対パスの場合）
+File f = new File("C:\\sample\\sample.txt"); // インスタンス生成（絶対パスの場合）
+f.getPath(); // パス名取得（返 String）
+f.exists(); // 存在確認（存在していたら true）
 ```
 <br>
 
