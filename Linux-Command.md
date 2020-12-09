@@ -35,6 +35,13 @@ $ find -name "*.dat" -o -name "*.sh" # or検索
 ```
 <br>
 
+mkdir … ディレクトリ作成<br>
+```bash
+$ mkdir sample # フォルダ作成
+$ mkdir -m 777 sample # パーミッション指定
+```
+<br>
+
 **vi** … Linuxテキストエディタ起動
 ```bash
 $ vi sample.txt # 起動
