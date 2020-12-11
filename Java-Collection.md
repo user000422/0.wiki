@@ -1,47 +1,19 @@
-<b>コレクション</b> ･･･ 複数の要素の集まり<br>
-<b>コレクションフレームワーク</b> ･･･ コレクションを扱う機能<br>
+**コレクション** ･･･ 複数の要素の集まり<br>
+**コレクションフレームワーク** ･･･ コレクションを扱う機能<br>
 
-<h2>List（ java.util.List ）</h2>
-
+**List（ java.util.List ）**<br>
 複数の要素の順番を保持する（ 配列の代わりとしても使用 ）<br>
 配列と違い後から要素数（ 個数 ）を変更することが可能<br>
 
-| クラス | 任意の要素へのアクセス | 要素の途中追加、削除 |
-----|----|----
-| ArrayList | 高速 | 低速 |
-| LinkedList | 低速 | 高速 |
+**ArrayList** … 任意の要素へのアクセスが得意<br>
+**LinkedList** … 要素の途中追加や削除が得意<br>
 
-<b>定義（インスタンス化方法）</b><br>
-　`List< 要素の型 > 変数名 = new ArrayList< 要素の型 >();`<br>
-　`List< 要素の型 > 変数名 = new LinkedList< 要素の型 >();`<br>
-<br>
-<b>addメソッドで値の記憶</b><br>
-　`変数名.add("1");`<br>
-<b>getで要素の取得</b><br>
-　例）`System.out.println(変数名.get(i));`<br>
-　`get(0)` ･･･ 格納されている箇所を指定して取り出せる<br>
+**インスタンス化**<br>
+右側ダイアモンド内の型は省略可<br>
 ```java
-public void static main(String[] args){
-　List<String> list = new ArrayList<String>();
-　list.add("1"); // List [0]番に 1 を格納
-　list.add("2"); // List [1]番に 2 を格納
-　for( int i = 0, i < list.size(); i++){
-　　System.out.println(list.get(i));
-　}
-}
-// 実行結果　縦に1,2
-```
-<b>for 拡張文（List の終わりまでループ）</b><br>
-`for( Listの型 変数名 : ループ処理させたいList変数名 ){ ･･･ }`<br>
-
-
--------------------------------------------------------------無理やり追加<br>
-<b>構文</b><br>
-右側ダイアモンド内の型は省略可（ここでは省略で進めている）
-```java
-List<String> リスト名 = new ArrayList<>(); // String型を使いたい場合
-List<Integer> リスト名 = new ArrayList<>(); // int型を使いたい場合
-List<String> リスト名 = new ArrayList<>(Arrays.asList("a", "b", "c")); // インスタンス化時に値を設定
+List<String> sample = new ArrayList<>(); // String型を使いたい場合
+List<Integer> sample2 = new ArrayList<>(); // int型を使いたい場合
+List<String> sample3 = new ArrayList<>(Arrays.asList("a", "b", "c")); // インスタンス化時に値を設定
 ```
 <br>
 
