@@ -68,17 +68,15 @@ List<String> sample3 = new ArrayList<>(Arrays.asList("a", "b", "c")); // イン�
 
 リスト名.get(2); // 指定位置の要素を取得（ 2番目の要素を指定 ）
 
-リスト名.size() // 要素数を取得
-
 リスト名.contains("abc") // リストに値が含まれているか ※調査中
 
 array.add(); // 要素を末尾に追加
 array.add(int, x); // 要素をint番目に挿入
 array.set(int, x); // int番目の要素を上書き
 array.get(int); // int番目の要素を取り出す
-array.size(); // 格納されている要素数を返す
+array.size(); // 要素数
 array.isEmpty(); // 要素数が0であるか判定
-array.contains(); // 指定要素が含まれているか判定
+array.contains("abc"); // 指定要素が含まれているか判定
 array.indexOf(); // 指定要素が何番目にあるか検索
 array.clear(); // 要素を全て削除
 array.remove(0); // 要素を削除 引数は配列インデックス番号（ 後続の要素は1つ繰り上がる, 複数ある場合は先頭のみ ）
