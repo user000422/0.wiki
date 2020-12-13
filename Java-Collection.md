@@ -1,23 +1,7 @@
 **コレクション** ･･･ 複数の要素の集まり<br>
 **コレクションフレームワーク** ･･･ コレクションを扱う機能<br>
 
-<b>コレクションフレームワーク</b>
 ```java
-// ArrayList（引数, 戻り値, ローカル変数には極力 List 型を使う）
-import java.util.ArrayList;
-ArrayList<String> ○○○ = new ArrayList<>(); // String型のデータを扱う
-ArrayList<Integer> ○○○ = new ArrayList<>(); // int型のデータを扱う
-○○○.add(); // 要素を末尾に追加
-○○○.add(int, x); // 要素をint番目に挿入
-○○○.set(int, x); // int番目の要素を上書き
-○○○.get(int); // int番目の要素を取り出す
-○○○.size(); // 格納されている要素数を返す
-○○○.isEmpty(); // 要素数が0であるか判定
-○○○.contains(); // 指定要素が含まれているか判定
-○○○.indexOf(); // 指定要素が何番目にあるか検索
-○○○.clear(); // 要素を全て削除
-○○○.remove(int); // int番目の要素を削除 
-
 // set … 要素の重複禁止, 順序の概念はない
 import java.util.HashSet; // HashSet … 要素の重複禁止, 順序の概念はない
 Set<String> ○○○ = new HashSet<>(); // String型のデータを扱う
@@ -88,6 +72,21 @@ List<String> sample3 = new ArrayList<>(Arrays.asList("a", "b", "c")); // イン�
 リスト名.contains("abc") // リストに値が含まれているか ※調査中
 
 リスト名.remove(1); // 要素を削除（ 後続の要素は1つ繰り上がる, 複数ある場合は先頭のみ ）
+
+// ArrayList（引数, 戻り値, ローカル変数には極力 List 型を使う）
+import java.util.ArrayList;
+ArrayList<String> ○○○ = new ArrayList<>(); // String型のデータを扱う
+ArrayList<Integer> ○○○ = new ArrayList<>(); // int型のデータを扱う
+○○○.add(); // 要素を末尾に追加
+○○○.add(int, x); // 要素をint番目に挿入
+○○○.set(int, x); // int番目の要素を上書き
+○○○.get(int); // int番目の要素を取り出す
+○○○.size(); // 格納されている要素数を返す
+○○○.isEmpty(); // 要素数が0であるか判定
+○○○.contains(); // 指定要素が含まれているか判定
+○○○.indexOf(); // 指定要素が何番目にあるか検索
+○○○.clear(); // 要素を全て削除
+○○○.remove(int); // int番目の要素を削除 
 ```
 <br>
 
