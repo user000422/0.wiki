@@ -87,58 +87,7 @@ Instant ○○○ = Instant.now(); // 現在日時取得（ナノ秒まで）
 ```
 <br>
 
-<b>コレクションフレームワーク</b>
-```java
-// ArrayList（引数, 戻り値, ローカル変数には極力 List 型を使う）
-import java.util.ArrayList;
-ArrayList<String> ○○○ = new ArrayList<>(); // String型のデータを扱う
-ArrayList<Integer> ○○○ = new ArrayList<>(); // int型のデータを扱う
-○○○.add(); // 要素を末尾に追加
-○○○.add(int, x); // 要素をint番目に挿入
-○○○.set(int, x); // int番目の要素を上書き
-○○○.get(int); // int番目の要素を取り出す
-○○○.size(); // 格納されている要素数を返す
-○○○.isEmpty(); // 要素数が0であるか判定
-○○○.contains(); // 指定要素が含まれているか判定
-○○○.indexOf(); // 指定要素が何番目にあるか検索
-○○○.clear(); // 要素を全て削除
-○○○.remove(int); // int番目の要素を削除 
 
-// set … 要素の重複禁止, 順序の概念はない
-import java.util.HashSet; // HashSet … 要素の重複禁止, 順序の概念はない
-Set<String> ○○○ = new HashSet<>(); // String型のデータを扱う
-
-import java.util.TreeSet; // TreeSet … 要素の重複禁止, 自然順序（String … 辞書順）
-Set<String> ○○○ = new TreeSet<>(); // String型のデータを扱う
-
-○○○.add(); // 要素を追加（重複した要素を追加しようとしても無視される）
-○○○.size(); // 格納されている要素数を返す
-○○○.isEmpty(); // 要素数が0であるか判定
-○○○.contains(); // 指定要素が含まれているか判定
-○○○.clear(); // 要素を全て削除
-○○○.remove(); // 指定要素を削除
-
-// Map … 2つの情報を キー と 値 のペアとして格納するデータ構造
-// キーの重複は禁止
-// HashMap … 順序の概念はない
-// LinkedHashMap … 順序は格納順
-// TreeMap … 順序は自然順序（String … 辞書順）
-Map<キー, 値> ○○○ = new HashMap<キー, 値>(); // HashMap インスタンス化
-
-○○○.put(キー, 値); // 格納（重複するキーが存在してたら上書き）
-○○○.get(キー); // キーに対応する値を取得（なければ null）
-○○○.size(); // 格納されているペア数を数える
-○○○.isEmpty(); // 要素数が0であるか判定
-○○○.containsKey(キー); // 指定データがキーに含まれているか判定
-○○○.containsValue(値); // 指定データが値に含まれているか判定
-○○○.clear(); // 要素を全て削除
-○○○.remove(キー); // 指定要素を削除
-○○○.keySet(); // 格納されているキーの一覧を返す
-
-// コレクションフレームワーク ネスト
-Map<String, List<String>> ○○○ = new HashMap<>(); // Map の中に List
-```
-<br>
 
 <b>equals</b> … 等価判定<br>
 クラスを作ったら必ず equals をオーバーライドする<br>
