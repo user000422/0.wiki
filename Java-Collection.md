@@ -2,6 +2,7 @@
 **コレクションフレームワーク** ･･･ コレクションを扱う機能<br>
 
 ```java
+// 後でこれらは下部にうまく入れ直すこと
 // set … 要素の重複禁止, 順序の概念はない
 import java.util.HashSet; // HashSet … 要素の重複禁止, 順序の概念はない
 Set<String> ○○○ = new HashSet<>(); // String型のデータを扱う
