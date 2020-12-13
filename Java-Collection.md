@@ -49,8 +49,9 @@ Map<String, List<String>> ○○○ = new HashMap<>(); // Map の中に List
 **インスタンス化**<br>
 右側ダイアモンド内の型は省略可<br>
 ```java
-List<String> sample = new ArrayList<>(); // String型を使いたい場合
-List<Integer> sample2 = new ArrayList<>(); // int型を使いたい場合
+// ArrayList（引数, 戻り値, ローカル変数には極力 List 型を使う）
+List<String> sample = new ArrayList<>(); // String型
+List<Integer> sample2 = new ArrayList<>(); // int型
 List<String> sample3 = new ArrayList<>(Arrays.asList("a", "b", "c")); // インスタンス化時に値を設定
 ```
 <br>
@@ -71,22 +72,16 @@ List<String> sample3 = new ArrayList<>(Arrays.asList("a", "b", "c")); // イン�
 
 リスト名.contains("abc") // リストに値が含まれているか ※調査中
 
-リスト名.remove(1); // 要素を削除（ 後続の要素は1つ繰り上がる, 複数ある場合は先頭のみ ）
-
-// ArrayList（引数, 戻り値, ローカル変数には極力 List 型を使う）
-import java.util.ArrayList;
-ArrayList<String> ○○○ = new ArrayList<>(); // String型のデータを扱う
-ArrayList<Integer> ○○○ = new ArrayList<>(); // int型のデータを扱う
-○○○.add(); // 要素を末尾に追加
-○○○.add(int, x); // 要素をint番目に挿入
-○○○.set(int, x); // int番目の要素を上書き
-○○○.get(int); // int番目の要素を取り出す
-○○○.size(); // 格納されている要素数を返す
-○○○.isEmpty(); // 要素数が0であるか判定
-○○○.contains(); // 指定要素が含まれているか判定
-○○○.indexOf(); // 指定要素が何番目にあるか検索
-○○○.clear(); // 要素を全て削除
-○○○.remove(int); // int番目の要素を削除 
+array.add(); // 要素を末尾に追加
+array.add(int, x); // 要素をint番目に挿入
+array.set(int, x); // int番目の要素を上書き
+array.get(int); // int番目の要素を取り出す
+array.size(); // 格納されている要素数を返す
+array.isEmpty(); // 要素数が0であるか判定
+array.contains(); // 指定要素が含まれているか判定
+array.indexOf(); // 指定要素が何番目にあるか検索
+array.clear(); // 要素を全て削除
+array.remove(0); // 要素を削除 引数は配列インデックス番号（ 後続の要素は1つ繰り上がる, 複数ある場合は先頭のみ ）
 ```
 <br>
 
