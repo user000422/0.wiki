@@ -56,30 +56,22 @@ List<String> sample3 = new ArrayList<>(Arrays.asList("a", "b", "c")); // イン�
 ```
 <br>
 
-<b>メソッド</b>
+**メソッド**
 ```java
-// 値の追加
-リスト名.add("水"); // 末尾に追加
-リスト名.add(1, 2); // 挿入場所の指定,追加する値を指定
-リスト名.addAll(他リスト名); // 値を全て追加
-リスト名.addAll(Arrays.asList(5, 6, 7)); // 値を全て追加（他Listに依存せず直接追加する値を入力）
+arrays.add("sample"); // 末尾に追加
+arrays.add(1, "sample"); // 位置指定追加（第1引数は配列インデックス番号）
+arrays.set(0, "sample"); // 値の上書き（第1引数は配列インデックス番号）
+arrays.get(0); // 要素取得（引数は配列インデックス番号）
+arrays.size(); // 要素数
+arrays.isEmpty(); // 要素数が0であるか判定
+arrays.contains("abc"); // 引数の値が含まれているか判定
+arrays.indexOf(); // 指定要素が何番目にあるか検索
+arrays.clear(); // 要素を全て削除
+arrays.remove(0); // 要素を削除（引数は配列インデックス番号）（ 後続の要素は1つ繰り上がる, 複数ある場合は先頭のみ ）
 
-リスト名.set(0, "氷"); // 文字列の上書き（ 0番目の要素を"氷"に上書き ）
-
-リスト名.get(2); // 指定位置の要素を取得（ 2番目の要素を指定 ）
-
-リスト名.contains("abc") // リストに値が含まれているか ※調査中
-
-array.add(); // 要素を末尾に追加
-array.add(int, x); // 要素をint番目に挿入
-array.set(int, x); // int番目の要素を上書き
-array.get(int); // int番目の要素を取り出す
-array.size(); // 要素数
-array.isEmpty(); // 要素数が0であるか判定
-array.contains("abc"); // 指定要素が含まれているか判定
-array.indexOf(); // 指定要素が何番目にあるか検索
-array.clear(); // 要素を全て削除
-array.remove(0); // 要素を削除 引数は配列インデックス番号（ 後続の要素は1つ繰り上がる, 複数ある場合は先頭のみ ）
+// 考察中
+arrays.addAll(他リスト名); // 値を全て追加
+arrays.addAll(Arrays.asList(5, 6, 7)); // 値を全て追加（他Listに依存せず直接追加する値を入力）
 ```
 <br>
 
