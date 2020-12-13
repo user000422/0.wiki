@@ -40,7 +40,7 @@ Map<String, List<String>> ○○○ = new HashMap<>(); // Map の中に List
 <br>
 
 
-**List（ java.util.List ）**<br>
+<h2>List（ java.util.List ）</h2><br>
 複数の要素の順番を保持する（ 配列の代わりとしても使用 ）<br>
 配列と違い後から要素数（ 個数 ）を変更することが可能<br>
 
