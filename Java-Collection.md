@@ -143,7 +143,7 @@ public void static main(String[] args){
 **HashSet** … 順序の概念はない<br>
 **TreeSer** … 自然順序（String … 辞書順）<br>
 
-**インスタンス化**
+**インスタンス化**<br>
 ```java
 Set<String> ○○○ = new HashSet<>(); // String型
 Set<String> ○○○ = new TreeSet<>(); // String型
