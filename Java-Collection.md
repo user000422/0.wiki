@@ -3,20 +3,6 @@
 
 ```java
 // 後でこれらは下部にうまく入れ直すこと
-// set … 要素の重複禁止, 順序の概念はない
-import java.util.HashSet; // HashSet … 要素の重複禁止, 順序の概念はない
-Set<String> ○○○ = new HashSet<>(); // String型のデータを扱う
-
-import java.util.TreeSet; // TreeSet … 要素の重複禁止, 自然順序（String … 辞書順）
-Set<String> ○○○ = new TreeSet<>(); // String型のデータを扱う
-
-○○○.add(); // 要素を追加（重複した要素を追加しようとしても無視される）
-○○○.size(); // 格納されている要素数を返す
-○○○.isEmpty(); // 要素数が0であるか判定
-○○○.contains(); // 指定要素が含まれているか判定
-○○○.clear(); // 要素を全て削除
-○○○.remove(); // 指定要素を削除
-
 // Map … 2つの情報を キー と 値 のペアとして格納するデータ構造
 // キーの重複は禁止
 // HashMap … 順序の概念はない
@@ -152,4 +138,25 @@ public void static main(String[] args){
 <b>for 拡張文処理出力</b><br>
 　`System.out.println(for拡張文変数名.getKey());`<br>
 
-<h2>Set</h2>
+<h2>Set</h2><br>
+要素の重複禁止<br>
+**HashSet** … 順序の概念はない<br>
+**TreeSer** … 自然順序（String … 辞書順）<br>
+
+**インスタンス化**
+```java
+Set<String> ○○○ = new HashSet<>(); // String型
+Set<String> ○○○ = new TreeSet<>(); // String型
+```
+<br>
+
+**メソッド**
+```java
+○○○.add(); // 要素を追加（重複した要素を追加しようとしても無視される）
+○○○.size(); // 格納されている要素数を返す
+○○○.isEmpty(); // 要素数が0であるか判定
+○○○.contains(); // 指定要素が含まれているか判定
+○○○.clear(); // 要素を全て削除
+○○○.remove(); // 指定要素を削除
+```
+<br>
