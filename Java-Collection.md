@@ -63,10 +63,11 @@ arrays.addAll(Arrays.asList(5, 6, 7)); // 値を全て追加（他Listに依存�
 ```
 <br>
 
-<b>for</b>
+**for-each（拡張for文）**
 ```java
-for(型名 変数名 : リスト名) // 拡張for文
-for(String a : list) // 例）拡張for文
+for(String s : arrays) {
+  System.out.println(s);
+}
 ```
 <br>
 
@@ -145,20 +146,17 @@ public void static main(String[] args){
 **HashSet** … 順序の概念はない<br>
 **TreeSer** … 自然順序（String … 辞書順）<br>
 
-**インスタンス化**<br>
 ```java
-Set<String> ○○○ = new HashSet<>(); // String型
-Set<String> ○○○ = new TreeSet<>(); // String型
-```
-<br>
+// インスタンス生成
+Set<String> hs = new HashSet<>(); // String型
+Set<String> ts = new TreeSet<>(); // String型
 
-**メソッド**
-```java
-○○○.add(); // 要素を追加（重複した要素を追加しようとしても無視される）
-○○○.size(); // 格納されている要素数を返す
-○○○.isEmpty(); // 要素数が0であるか判定
-○○○.contains(); // 指定要素が含まれているか判定
-○○○.clear(); // 要素を全て削除
-○○○.remove(); // 指定要素を削除
+// メソッド
+hs.add(); // 要素を追加（重複した要素を追加しようとしても無視される）
+hs.size(); // 格納されている要素数を返す
+hs.isEmpty(); // 要素数が0であるか判定
+hs.contains("sample"); // 値が含まれているか判定
+hs.clear(); // 要素を全て削除
+hs.remove(); // 指定要素を削除
 ```
 <br>
