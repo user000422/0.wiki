@@ -26,7 +26,8 @@ Map<String, List<String>> ○○○ = new HashMap<>(); // Map の中に List
 <br>
 
 
-<h2>List（ java.util.List ）</h2><br>
+<h2>List（ java.util.List ）</h2>
+
 複数の要素の順番を保持する（ 配列の代わりとしても使用 ）<br>
 配列と違い後から要素数（ 個数 ）を変更することが可能<br>
 
@@ -138,7 +139,7 @@ public void static main(String[] args){
 <b>for 拡張文処理出力</b><br>
 　`System.out.println(for拡張文変数名.getKey());`<br>
 
-<h2>Set</h2><br>
+<h2>Set</h2>
 
 要素の重複禁止<br>
 **HashSet** … 順序の概念はない<br>
