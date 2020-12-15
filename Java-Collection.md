@@ -144,3 +144,17 @@ hs.clear(); // 要素を全て削除
 hs.remove(); // 指定要素を削除
 ```
 <br>
+
+<h2>Collections（java.util.Collections）</h2>
+コレクションを活用するためのユーティリティクラス<br>
+
+```java
+// sort 昇順に並び替える
+List<String> list = new ArrayList<>(Arrays.asList("a", "b", "c"));
+Collections.sort(list);
+
+// 
+```
+<br>
+
+
