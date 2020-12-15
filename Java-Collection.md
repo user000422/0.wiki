@@ -82,21 +82,13 @@ for(int i=1 ; i<=5 ; i++){
 
 キーに対してキーに紐づく値を保持する<br>
 Listのようなインデックスの代わりにキーで要素を識別する<br>
-
-| クラス | nullの可否 | 順番 |
-----|----|----
-| HashMap | 可能 | 登録順は意識されずに記憶される |
-| TreeMap | 可能 | 登録したキーが昇順で記憶される |
-| LinkedHashMap | 可能 | 登録した順で記憶される |
+キーの重複は禁止<br>
+**HashMap** … 順序の概念はない<br>
+**TreeMap** … 順序は自然順序（String … 辞書順）<br>
+**LinkedHashMap** … 順序は格納順<br>
 
 ```java
 // インスタンス生成
-
-// Map … 2つの情報を キー と 値 のペアとして格納するデータ構造
-// キーの重複は禁止
-// HashMap … 順序の概念はない
-// LinkedHashMap … 順序は格納順
-// TreeMap … 順序は自然順序（String … 辞書順）
 Map<キー, 値> map = new HashMap<キー, 値>(); // HashMap インスタンス化
 
 // メソッド
