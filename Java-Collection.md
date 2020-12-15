@@ -3,22 +3,7 @@
 
 ```java
 // 後でこれらは下部にうまく入れ直すこと
-// Map … 2つの情報を キー と 値 のペアとして格納するデータ構造
-// キーの重複は禁止
-// HashMap … 順序の概念はない
-// LinkedHashMap … 順序は格納順
-// TreeMap … 順序は自然順序（String … 辞書順）
-Map<キー, 値> ○○○ = new HashMap<キー, 値>(); // HashMap インスタンス化
 
-○○○.put(キー, 値); // 格納（重複するキーが存在してたら上書き）
-○○○.get(キー); // キーに対応する値を取得（なければ null）
-○○○.size(); // 格納されているペア数を数える
-○○○.isEmpty(); // 要素数が0であるか判定
-○○○.containsKey(キー); // 指定データがキーに含まれているか判定
-○○○.containsValue(値); // 指定データが値に含まれているか判定
-○○○.clear(); // 要素を全て削除
-○○○.remove(キー); // 指定要素を削除
-○○○.keySet(); // 格納されているキーの一覧を返す
 
 // コレクションフレームワーク ネスト
 Map<String, List<String>> ○○○ = new HashMap<>(); // Map の中に List
@@ -104,19 +89,28 @@ Listのようなインデックスの代わりにキーで要素を識別する<
 | TreeMap | 可能 | 登録したキーが昇順で記憶される |
 | LinkedHashMap | 可能 | 登録した順で記憶される |
 
-<b>インスタンス化方法</b><br>
-　`Map< キー , 要素の型 > 変数名 = new HashMap< key , 要素の型 >();`<br>
-<b>コンストラクタを要素の型に入れてインスタンス化</b><br>
-　`Map< キー , メソッド名 > 変数名 = new HashMap< key , メソッド名 >();`<br>
+```java
+// インスタンス生成
+
+// Map … 2つの情報を キー と 値 のペアとして格納するデータ構造
+// キーの重複は禁止
+// HashMap … 順序の概念はない
+// LinkedHashMap … 順序は格納順
+// TreeMap … 順序は自然順序（String … 辞書順）
+Map<キー, 値> map = new HashMap<キー, 値>(); // HashMap インスタンス化
+
+// メソッド
+map.put(キー, 値); // 格納（重複するキーが存在してたら上書き）
+map.get(キー); // キーに対応する値を取得（なければ null）
+map.size(); // 格納されているペア数を数える
+map.isEmpty(); // 要素数が0であるか判定
+map.containsKey("key1"); // 引数で指定されたキーが存在するか判定
+map.containsValue(値); // 引数で指定された値が存在するか判定
+map.clear(); // 要素を全て削除
+map.remove(キー); // 指定要素を削除
+map.keySet(); // 格納されているキーの一覧を返す
+```
 <br>
-<b>pudメソッドで値の記憶</b><br>
-　`変数名.put("キー名","値");`<br>
-<b>getで要素の取得</b><br>
-　`型 変数名 = Map変数名.get("キー");`<br>
-　`System.out.println(変数名);`<br>
-<b>該当チェック（引数に指定したキーが存在するか）</b><br>
-　`if(変数名.containsKey("キー")){ ･･･`<br>
-　`if(!変数名.containsKey("キー")){ ･･･`<br>
 
 ```java
 public void static main(String[] args){
