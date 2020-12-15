@@ -25,12 +25,10 @@ Map<String, List<String>> ○○○ = new HashMap<>(); // Map の中に List
 // ArrayList（引数, 戻り値, ローカル変数には極力 List 型を使う）
 List<String> sample = new ArrayList<>(); // String型
 List<Integer> sample2 = new ArrayList<>(); // int型
-List<String> sample3 = new ArrayList<>(Arrays.asList("a", "b", "c")); // インスタンス化時に値を設定
-```
-<br>
 
-**メソッド**
-```java
+List<String> sample3 = new ArrayList<>(Arrays.asList("a", "b", "c")); // インスタンス化時に値を設定
+
+// メソッド
 arrays.add("sample"); // 末尾に追加
 arrays.add(1, "sample"); // 位置指定追加（第1引数は配列インデックス番号）
 arrays.set(0, "sample"); // 値の上書き（第1引数は配列インデックス番号）
