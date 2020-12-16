@@ -126,7 +126,7 @@ public void static main(String[] args){
 
 <h2>Set</h2>
 
-要素の重複禁止<br>
+要素（格納される値）の重複禁止<br>
 **HashSet** … 順序の概念はない<br>
 **TreeSer** … 自然順序（String … 辞書順）<br>
 
