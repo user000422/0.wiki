@@ -87,7 +87,7 @@ Listのようなインデックスの代わりにキーで要素を識別する<
 
 ```java
 // インスタンス生成
-Map<キー, 値> map = new HashMap<キー, 値>(); // HashMap インスタンス化
+Map<String, String> map = new HashMap<String, String>(); // HashMap インスタンス化
 
 // メソッド
 map.put(キー, 値); // 格納（重複するキーが存在してたら上書き）
@@ -99,26 +99,12 @@ map.containsValue(値); // 引数で指定された値が存在するか判定
 map.clear(); // 要素を全て削除
 map.remove(キー); // 指定要素を削除
 map.keySet(); // 格納されているキーの一覧を返す
+
+// メソッド keySet … mapに格納されているキーをセットで取得
+Set<String> keyset = map.keySet();
 ```
 <br>
 
-```java
-public void static main(String[] args){
-　Map< String , String > map = new HashMap< String , String >();
-　map.put("key1","value1");
-　map.put("key2","value2");
-　map.put("key3","value3");
-　String value = map.get("key1"); // map の key1 を取得し代入
-　System.out.println(value); // 実行結果 value1
-
-　if(map.containsKey("key1")){ // Map に キー key1 が存在するか
-　　System.out.println("key1は存在します"); // 実行結果 key1は存在します
-　}
-　for(Map.Entry<String, String> e : map.entrySet()){ // 拡張 for 文
-　　System.out.println(e.getKey() + ":" + e.getValue());
-　}
-}
-```
 <b>for 拡張文（Map の終わりまでループ）</b><br>
 　`for( Map.Entry<キー, 要素の型> 変数名 : 処理対象Map名.entrySet() ){ ･･･ }`<br>
 <b>for 拡張文処理出力</b><br>
