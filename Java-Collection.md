@@ -122,7 +122,7 @@ Set<String> hs = new HashSet<>(); // String型
 Set<String> ts = new TreeSet<>(); // String型
 
 // メソッド
-hs.add(); // 要素を追加（重複した要素を追加しようとしても無視される）
+hs.add("red"); // 要素を追加（重複した要素を追加しようとしても無視される）
 hs.size(); // 格納されている要素数を返す
 hs.isEmpty(); // 要素数が0であるか判定
 hs.contains("sample"); // 値が含まれているか判定
