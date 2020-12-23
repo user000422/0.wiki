@@ -35,10 +35,16 @@ $ find -name "*.dat" -o -name "*.sh" # or検索
 ```
 <br>
 
-mkdir … ディレクトリ作成<br>
+**mkdir** … ディレクトリ作成<br>
 ```bash
 $ mkdir sample # フォルダ作成
 $ mkdir -m 777 sample # パーミッション指定
+```
+<br>
+
+rm … ファイル削除<br>
+```bash
+$ rm -i sample.txt # 確認して削除
 ```
 <br>
 
