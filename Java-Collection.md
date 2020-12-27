@@ -26,8 +26,10 @@ Map<String, List<String>> ○○○ = new HashMap<>(); // Map の中に List
 List<String> sample = new ArrayList<>(); // String型
 List<Integer> sample2 = new ArrayList<>(); // int型
 
-// 引数に配列（配列変数）を指定することも可能
-List<String> sample3 = new ArrayList<>(Arrays.asList("a", "b", "c")); // インスタンス化時に値を設定
+// インスタンス化時に値を設定
+// 引数に配列（配列変数）が使われることが多い
+String[] sample2 = {"いぬ", "ねこ"};
+List<String> list3 = new ArrayList<String>(Arrays.asList(sample2));
 
 // メソッド
 arrays.add("sample"); // 末尾に追加
