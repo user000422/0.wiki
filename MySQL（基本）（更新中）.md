@@ -49,8 +49,11 @@ SELECT * FROM テーブル名 WHERE point >= 80;
 -- 条件つき検索（ point が 60 以上かつ 80 以下 の データ ）
 SELECT * FROM テーブル名 WHERE point between 60 AND 80;
 
--- 条件つき検索（ team が red と green の データ ）
+-- 条件つき検索（ team が red と green 以外の データ ）
 SELECT * FROM テーブル名 WHERE team IN ('red','green');
+
+-- 条件つき検索（ team が red と green の データ ）
+SELECT * FROM テーブル名 WHERE team NOT IN ('red','green');
 
 -- 条件つき検索（ 名前 の 頭文字 が T で 始まる データ ）
 SELECT * FROM テーブル名 WHERE name like 'T%';
