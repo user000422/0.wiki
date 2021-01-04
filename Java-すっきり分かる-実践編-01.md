@@ -31,10 +31,9 @@ str.replace('t', 'T'); // 第一引数を第二引数に置換
 str.concat(" Word"); // 引数の文字列を最後尾に連結
 
 // StringBuilder 文字列連結
-StringBuilder ○○○ = new StringBuilder(); // StringBuilderインスタンス化
-○○○.append("文字列"); // StringBuilder変数に文字列追加
-String xxx = ○○○.toString(); // StringBuilder変数をString型に変換し代入
-
+StringBuilder sb = new StringBuilder(); // インスタンス生成
+sb.append("apple"); // 文字列追加
+String str = sb.toString(); // String型に変換
 ```
 <br>
 
