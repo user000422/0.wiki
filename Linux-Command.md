@@ -61,3 +61,9 @@ $ vi sample.txt # 起動
 $ sh sample.sh # シェル実行
 ```
 <br>
+
+**応用**<br>
+```bash
+$ xxx # サブディレクトリから特定のファイルを検索
+```
+<br>
