@@ -10,7 +10,8 @@ SET PAGESIZE 100 -- 1ページの行数 ※初期値 14
 
 **環境変数** … SQLPLUS起動に使われる変数 ※シェルスクリプト側で記述<br>
 ```sh
-export ORACLE_HOME=xxx # 必須
-export ORACLE_SID=xxx # 必須
+export ORACLE_BASE=xxx #Oracleがインストールされているパス
+export ORACLE_HOME=xxx #xxx ※必須
+export ORACLE_SID=xxx #接続識別子 ※必須
 ```
 <br>
