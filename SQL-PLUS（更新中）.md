@@ -5,6 +5,7 @@ SQL PLUSとは … OracleDBとのSQLのやり取りを行う仕組み<br>
 SET HEADING OFF -- SELECT結果などのヘッダ表示（カラム名など） ※初期値 ON
 SET LINESIZE 100 -- 1行に表示する文字（バイト数） ※初期値 80 ※spool出力にも影響
 SET PAGESIZE 100 -- 1ページの行数 ※初期値 14
+SET NULL @ -- nullデータを別の文字に置換して表示
 ```
 <br>
 
