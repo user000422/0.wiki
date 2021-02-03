@@ -22,7 +22,7 @@ SPOOL OFF
 ```
 <br>
 
-DESCRIBE … テーブル列定義を表示<br>
+**DESCRIBE** … テーブル列定義を表示<br>
 ```sql
 DESCRIBE table_name
 ```
