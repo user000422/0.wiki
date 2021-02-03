@@ -14,6 +14,14 @@ PROMPT Hello
 ```
 <br>
 
+**SPOOL** … ログ出力
+```sql
+SPOOL c:\log.txt --　パスとファイル名
+SELECT * FROM sample;
+SPOOL OFF
+```
+<br>
+
 **環境変数** … SQLPLUS起動に使われる変数 ※シェルスクリプト側で記述<br>
 ```sh
 export ORACLE_SID=xxx #接続識別子 DB名 ※必須
