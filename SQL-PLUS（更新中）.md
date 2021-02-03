@@ -37,3 +37,9 @@ export PATH=${ORACLE_HOME}/bin:${PATH} #Oracleインストールディレクト�
 export NLS_LANG=Japanese_Japan.AL32UTF8 #クライアント表示用文字コード ※LANGと一致させないと文字化けを起こす
 ```
 <br>
+
+**ローカルのSQLファイルを実行**
+```sql
+@c:/sample/sample.sql
+```
+<br>
