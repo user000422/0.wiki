@@ -22,6 +22,12 @@ SPOOL OFF
 ```
 <br>
 
+DESCRIBE … テーブル列定義を表示<br>
+```sql
+DESCRIBE table_name
+```
+<br>
+
 **環境変数** … SQLPLUS起動に使われる変数 ※シェルスクリプト側で記述<br>
 ```sh
 export ORACLE_SID=xxx #接続識別子 DB名 ※必須
