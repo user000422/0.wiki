@@ -49,7 +49,8 @@ $ rm -i sample.txt # 確認して削除
 ```
 <br>
 
-**tar** … アーカイブ
+**tar** … アーカイブ<br>
+`v`オプション（メッセージ表示）は必須
 ```bash
 tar sample # xxx
 ```
