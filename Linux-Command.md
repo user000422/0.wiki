@@ -55,6 +55,9 @@ $ rm -i sample.txt # 確認して削除
 ```bash
 # アーカイブ作成（基本型）
 tar cvf sample.tar sample.txt # 1つ目がtarファイル、2つ目がアーカイブする対象ファイル
+
+# アーカイブ展開（基本型）
+tar xvf sample.tar # xxx
 ```
 <br>
 
