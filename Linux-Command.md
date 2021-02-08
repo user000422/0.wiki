@@ -36,16 +36,22 @@ $ find -name "*.dat" -o -name "*.sh" # or検索
 ```
 <br>
 
-**mkdir** … ディレクトリ作成<br>
+**mkdir** … ディレクトリ作成
 ```bash
 $ mkdir sample # フォルダ作成
 $ mkdir -m 777 sample # パーミッション指定
 ```
 <br>
 
-rm … ファイル削除<br>
+**rm** … ファイル削除
 ```bash
 $ rm -i sample.txt # 確認して削除
+```
+<br>
+
+**tar** … アーカイブ
+```bash
+tar sample # xxx
 ```
 <br>
 
@@ -60,6 +66,7 @@ $ vi sample.txt # 起動
 **sh** … シェル
 ```bash
 $ sh sample.sh # シェル実行
+$ sh sample.sh 2021 # 引数を指定し、シェル実行
 ```
 <br>
 
