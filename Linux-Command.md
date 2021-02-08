@@ -28,6 +28,13 @@ $ pwd
 ```
 <br>
 
+cp … コピー
+```bash
+cp sample.txt newdir #
+cp -p sample/sample.txt newdir # ディレクトリ構造ごとコピー
+```
+<br>
+
 **find** … ファイル検索
 ```bash
 $ find /home/abc.dat # ディレクトリを指定しファイルを検索
