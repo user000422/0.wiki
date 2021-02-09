@@ -39,6 +39,12 @@ export NLS_LANG=Japanese_Japan.AL32UTF8 #クライアント表示用文字コー
 ```
 <br>
 
+**OracleDB 表領域作成**
+```sql
+x
+```
+<br>
+
 **ローカルのSQLファイルを実行**
 ```sql
 @c:/sample/sample.sql
