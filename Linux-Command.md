@@ -28,7 +28,7 @@ $ pwd
 ```
 <br>
 
-cp … コピー
+**cp** … コピー
 ```bash
 cp sample.txt newdir #
 cp -p sample/sample.txt newdir # ディレクトリ構造ごとコピー
@@ -53,6 +53,13 @@ $ mkdir -m 777 sample # パーミッション指定
 **rm** … ファイル削除
 ```bash
 $ rm -i sample.txt # 確認して削除
+```
+<br>
+
+**リダイレクト**
+```bash
+$ ls > sample_log.txt #ファイルに出力
+$ ls >> sample_log.txt #上書きせずに追加
 ```
 <br>
 
