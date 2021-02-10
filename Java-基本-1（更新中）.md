@@ -19,6 +19,7 @@ final int AGE = 20; // 定数（値の上書き不可）宣言（初期化）
 if(sample == true) { … } // 等しい場合
 if(sample != false) { … } // 異なる場合
 if(sample.equals("文字列")) { … } // equalsメソッド String型変数の値（文字列）を比較
+if(!(sample.equals("文字列"))) { … } // equalsメソッド String型変数の値（文字列）を比較 否定
 if(!(age == 18)) { … } // 異なる場合（否定演算子）
 if(age > 18 && gender == 1) { … } // 論理演算子 && 両方の条件が true なら true
 if(age > 18 || gender == 1) { … } // 論理演算子 || どちらかの条件さえ true なら true
