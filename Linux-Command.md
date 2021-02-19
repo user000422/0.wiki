@@ -22,6 +22,13 @@ $ cd .. # 1つ上のディレクトリへ移動
 ```
 <br>
 
+**cat** … xxxxx
+```bash
+$ cat sample.txt # ファイル内容を出力
+$ cat > sample.txt # ファイルを新規作成
+```
+<br>
+
 **pwd** … 今自分がいる階層を表示
 ```bash
 $ pwd
