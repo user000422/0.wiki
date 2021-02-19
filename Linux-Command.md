@@ -29,6 +29,13 @@ $ cat > sample.txt # ファイルを新規作成
 ```
 <br>
 
+**diff** … xxxxx
+```bash
+$ diff sample.txt after.txt # ファイル内容の差分を確認
+$ diff -s sample.txt after.txt # ファイル内容の差分を確認し一致していたら「同一」と表示
+```
+<br>
+
 **pwd** … 今自分がいる階層を表示
 ```bash
 $ pwd
