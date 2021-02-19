@@ -20,6 +20,8 @@ PROMPT Hello
 SPOOL c:\log.txt --　パスとファイル名
 SELECT * FROM sample;
 SPOOL OFF
+
+SPOOL C:\log.txt APPEND -- 上書きせず追記
 ```
 <br>
 
