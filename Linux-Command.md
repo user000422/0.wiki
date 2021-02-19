@@ -46,7 +46,9 @@ $ find -name "*.dat" -o -name "*.sh" # or検索
 **mkdir** … ディレクトリ作成
 ```bash
 $ mkdir sample # フォルダ作成
-$ mkdir -m 777 sample # パーミッション指定
+$ mkdir /tmp/sample # パスを指定
+$ mkdir -m 777 sample # パーミッション指定（基本型）
+$ mkdir -m 777 `date '+%Y%m%d'`sample # dateコマンドで日付利用したディレクトリを作成
 ```
 <br>
 
