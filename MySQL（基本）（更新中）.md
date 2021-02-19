@@ -94,6 +94,9 @@ SELECT MAX(フィールド名) FROM テーブル名;
 
 -- 平均値
 SELECT AVG(フィールド名) FROM テーブル名;
+
+-- 集計名設定（件数）
+SELECT COUNT(*) AS レコード件数 FROM テーブル名;
 ```
 <br>
 
