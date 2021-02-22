@@ -46,6 +46,7 @@ $ pwd
 ```bash
 cp sample.txt newdir #
 cp -p sample/sample.txt newdir # ディレクトリ構造ごとコピー
+cp sample/sample.txt . # 現在位置にコピー
 ```
 <br>
 
