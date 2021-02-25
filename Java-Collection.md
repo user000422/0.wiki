@@ -57,11 +57,12 @@ for(String s : arrays) {
 ```
 <br>
 
-<b>if</b>
+**if**
 ```java
-if(リスト名.size() >= 1) // リストの要素数を比較
+if(リスト名.size() >= 1) { /* … */ } // リストの要素数を比較
 
-if(リスト名.isEmpty()) // リストが空か（ 空の場合 true ）
+if(sampleList.isEmpty()) { /* … */ } // リストが空の場合
+if(!sampleList.isEmpty()) { /* … */ } // リストが空ではない場合
 
 if(リスト名.contains("a")) // リストに指定要素が存在するか
 ```
