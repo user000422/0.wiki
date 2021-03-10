@@ -1,3 +1,5 @@
+**メジャーバージョン（よく使われる指標）** … ver.6 , ver8 , ver11<br>
+
 **クラス名の頭文字は必ず大文字**<br>
 
 **API（Application Programing Interface）**<br>
