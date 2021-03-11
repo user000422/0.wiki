@@ -21,6 +21,7 @@ echo ${sample} #変数参照 ※参照する変数は{}で囲うこと
 _sample="abcdef"
 
 ${_sample} | cut -b 2 #変数から切り出し（ここでは2文字目）
+_result=`echo ${_sample} | cut -b 2` #変数から切り出した文字を変数に代入（※バッククォート）
 ```
 <br>
 
