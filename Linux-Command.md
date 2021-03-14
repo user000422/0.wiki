@@ -87,6 +87,7 @@ $ ls >> sample_log.txt #上書きせずに追加
 ```bash
 # アーカイブ作成（基本型）
 tar cvf sample.tar sample.txt # 1つ目がtarファイル、2つ目がアーカイブする対象ファイル
+tar cvf sample.tar /tmp sample # tmp下のsampleフォルダごとアーカイブ
 
 # アーカイブ展開（基本型）
 tar xvf sample.tar # xxx
