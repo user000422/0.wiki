@@ -62,6 +62,9 @@ SELECT * FROM テーブル名 WHERE team NOT IN ('red','green');
 
 -- 条件つき検索（ 名前 の 頭文字 が T で 始まる データ ）
 SELECT * FROM テーブル名 WHERE name like 'T%';
+
+-- 条件つき検索（ NULL 以外 ）
+SELECT * FROM テーブル名 WHERE name IS NOT NULL;
 ```
 <br>
 
