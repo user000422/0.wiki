@@ -2,17 +2,13 @@ Googleで「 jQuery google API 」と検索<br>
 3.x snippet: `<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>`<br>
 
 <b>疑問コーナー</b><br>
-`$("div#touch")` ･･･ このような使い方を見かけたけどdivそのものという意味なのかな<br>
-<br>
-
-
-<br>
+`$("div#touch")` ･･･ このような使い方<br>
 
 <b>操作</b>
 ```javascript
 $('[name= ○○○ ]'); // name属性を指定（input等の）
 
-$('指定先').text('テキスト名'); // テキストを変える
+$('#sample').text('Hello'); // テキストを変える
 
 $('指定先').fadeOut('時間オプション'); // フェードアウトさせる
 
