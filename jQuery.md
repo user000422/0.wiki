@@ -4,7 +4,9 @@ Googleで「 jQuery google API 」と検索<br>
 <b>疑問コーナー</b><br>
 `$("div#touch")` ･･･ このような使い方<br>
 
-<b>操作</b>
+IDにはクォーテーションが必要、変数には必要ない<br>
+
+**メソッド**
 ```javascript
 $('[name= ○○○ ]'); // name属性を指定（input等の）
 
