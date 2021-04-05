@@ -16,10 +16,6 @@ $('指定先').fadeOut('時間オプション'); // フェードアウトさせ�
 
 $('指定先').css('opacity', '0.5'); // 透明度操作
 
-$('指定先').css('filter', 'drop-shadow( … )'); // shadow 追加
-
-$('指定先').css('cursor', 'pointer'); // カーソルを矢印に変更
-
 // placeholder 消去 & 設定（表示）
 $('指定先').removeAttr('placeholder'); // 消去
 $('指定先').attr('placeholder', 'ここに表示したいテキスト'); // 設定
