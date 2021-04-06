@@ -63,6 +63,7 @@ $('a').click(function(){
 ```javascript
 $('input:disabled'); // 非活性（input要素で非活性なもの）
 $('.sample:disabled'); // 非活性（class属性で非活性なもの）
+$('.sample:not(:disabled)'); // 非活性ではないもの（class属性で非活性なもの）
 
 $('○○○').eq(0) // インデックス指定（  0 … 1番目 ）
 
