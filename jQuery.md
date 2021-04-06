@@ -30,11 +30,7 @@ $('指定先').animate({width:'toggle'}); // display: none; と display: block; 
 **イベント**<br>
 `click`メソッドなどは使わずに、`on`メソッドを使用すること
 ```javascript
-$('#sample-btn').on('click', function(){
-  // 内容
-});
-
-$('#sample-btn').click(function(){ … }); // クリック
+$('#sample-btn').on('click', function(){ /* 内容 */ }); // クリック
 
 $('指定先').hover(function(){ … }); // hover
 
