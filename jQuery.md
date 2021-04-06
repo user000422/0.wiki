@@ -26,9 +26,9 @@ $('指定先').animate({width:'toggle'}); // display: none; と display: block; 
 ```
 <br>
 
-<b>イベント</b>
+**イベント**
 ```javascript
-$('指定先').click(function(){ … }); // 指定先 が クリック されたとき
+$('#sample-btn').click(function(){ … }); // クリック
 
 $('指定先').hover(function(){ … }); // hover
 
