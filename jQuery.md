@@ -5,6 +5,7 @@ Googleで「 jQuery google API 」と検索<br>
 `$("div#touch")` ･･･ このような使い方<br>
 
 IDにはクォーテーションが必要、変数には必要ない<br>
+JavaScript同様、IDへのアクセスが最も速い<br>
 
 **メソッド**
 ```javascript
