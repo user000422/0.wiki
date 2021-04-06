@@ -15,13 +15,13 @@ $('#sample').text('Hello'); // テキストを変える
 
 $('#sample').fadeOut(1000); // フェードアウトさせる（数値指定はミリ秒）（click等と組み合わせる）
 
-$('指定先').css('opacity', '0.5'); // 透明度操作
+$('#sample').css('opacity', '0.5'); // 透明度操作
 
 // placeholder 消去 & 設定（表示）
 $('指定先').removeAttr('placeholder'); // 消去
 $('指定先').attr('placeholder', 'ここに表示したいテキスト'); // 設定
 
-$('指定先').val(''); // 入力欄のテキスト削除（ 文字無しの意 ）
+$('#text-box').val(''); // 入力欄のテキスト削除
 
 $('指定先').animate({width:'toggle'}); // display: none; と display: block; 切り替え & 横からスライド表示
 ```
