@@ -59,8 +59,11 @@ $('a').click(function(){
 ```
 <br>
 
-<b>セレクタ指定（ 指定先名 ）</b>https://webupup.blogspot.com/2018/10/jquery.html 
+**セレクタ指定（ 指定先名 ）**
 ```javascript
+$('input:disabled'); // 非活性（input要素で非活性なもの）
+$('.sample:disabled'); // 非活性（class属性で非活性なもの）
+
 $('○○○').eq(0) // インデックス指定（  0 … 1番目 ）
 
 $('○○○').next() // 指定要素の次の要素を指定（ position干渉悩みで使いました ）
