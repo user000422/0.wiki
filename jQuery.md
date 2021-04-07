@@ -9,6 +9,8 @@ JavaScript同様、IDへのアクセスが最も速い<br>
 
 **メソッド**
 ```javascript
+alert('Hello'); // アラート
+
 $('[name= ○○○ ]'); // name属性を指定（input等の）
 
 $('#sample').text('Hello'); // テキストを変える
