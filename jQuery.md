@@ -33,6 +33,7 @@ $('指定先').animate({width:'toggle'}); // display: none; と display: block; 
 `click`メソッドなどは使わずに、`on`メソッドを使用すること
 ```javascript
 $(document).on('click', '#sample-btn', function(){ /* 内容 */ }); // クリック
+$(document).on('change', '#sample-chk', function(){ /* 内容 */ }); // チェックボックスなど切り替わり時
 
 $('指定先').hover(function(){ … }); // hover
 
