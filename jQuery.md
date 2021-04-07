@@ -11,8 +11,6 @@ JavaScript同様、IDへのアクセスが最も速い<br>
 ```javascript
 alert('Hello'); // アラート
 
-$('[name= ○○○ ]'); // name属性を指定（input等の）
-
 $('#sample').text('Hello'); // テキストを変える
 
 $('#sample').fadeOut(1000); // フェードアウトさせる（数値指定はミリ秒）（click等と組み合わせる）
@@ -64,6 +62,8 @@ $('a').click(function(){
 
 **セレクタ指定（ 指定先名 ）**
 ```javascript
+$('input[name="sample"]'); // name属性を指定
+
 $('input:disabled'); // 非活性（input要素で非活性なもの）
 $('.sample:disabled'); // 非活性（class属性で非活性なもの）
 $('.sample:not(:disabled)'); // 非活性ではないもの（class属性で非活性なもの）
