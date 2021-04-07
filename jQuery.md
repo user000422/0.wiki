@@ -7,6 +7,17 @@ Googleで「 jQuery google API 」と検索<br>
 IDにはクォーテーションが必要、変数には必要ない<br>
 JavaScript同様、IDへのアクセスが最も速い<br>
 
+**HTML内部に直接記述**<br>
+どの位置に記述しても問題ない
+```javascript
+<script>
+  $(document).ready(function() {
+    // 内容
+  });
+</script>
+```
+<br>
+
 **メソッド**
 ```javascript
 alert('Hello'); // アラート
