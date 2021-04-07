@@ -11,9 +11,9 @@ JavaScript同様、IDへのアクセスが最も速い<br>
 どの位置に記述しても問題ない
 ```html
 <script>
-  $(document).ready(function() {
-    // 内容
-  });
+$(document).ready(function() {
+  // 内容
+});
 </script>
 ```
 <br>
