@@ -9,7 +9,7 @@ JavaScript同様、IDへのアクセスが最も速い<br>
 
 **HTML内部に直接記述**<br>
 どの位置に記述しても問題ない
-```javascript
+```html
 <script>
   $(document).ready(function() {
     // 内容
