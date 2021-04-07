@@ -73,10 +73,7 @@ $('.sample').eq(0); // インデックス指定
 $('○○○').next() // 指定要素の次の要素を指定（ position干渉悩みで使いました ）
 
 $('input[type="submit"]') // input タイプ属性submit
-
 $('button[type="button"]') // button タイプ属性button
-
-$('[name="○○○"]') // name属性
 
 var 変数名 = location.pathname
 変数名.match('○○○.jsp') // URL に ○○○.jsp の文字列が含まれているページ
