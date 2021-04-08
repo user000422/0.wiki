@@ -36,6 +36,15 @@ HTMLコメント `<!-- x -->` は、ブラウザから閲覧可能なのでセ�
 **URL** `http://サーバ名/アプリケーション（Webプロジェクト）名/WebContentからのパス` <br>
 例） `http://localhost:8080/example/index.jsp`<br>
 
+**フォーム基本型**
+```jsp
+<%-- action属性で送信先、method属性で「get」か「post」を指定 --%>
+<form action="送信先" method="メソッド">
+  <%-- --%>
+</form>
+```
+<br>_
+
 **Eclipceの文法チェックで、エラーの無い箇所にも関わらず文法エラー扱いされてしまう**<br>
 該当箇所を `切り取り` -> `貼り付け` -> `上書き保存`<br>
 
