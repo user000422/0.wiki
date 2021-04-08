@@ -36,10 +36,11 @@ HTMLコメント `<!-- x -->` は、ブラウザから閲覧可能なのでセ�
 **URL** `http://サーバ名/アプリケーション（Webプロジェクト）名/WebContentからのパス` <br>
 例） `http://localhost:8080/example/index.jsp`<br>
 
-**フォーム基本型**
+**フォーム基本型**<br>
+method … 送信の場合は`post`、情報を取得する場合は`get`
 ```jsp
-<%-- action属性で送信先、method属性で「get」か「post」を指定 --%>
-<form action="送信先" method="メソッド">
+<%-- action属性で送信先 --%>
+<form action="送信先" method="post">
   <%-- --%>
   <input type="submit" value="送信">
 </form>
