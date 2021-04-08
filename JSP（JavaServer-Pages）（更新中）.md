@@ -35,6 +35,7 @@ HTMLコメント `<!-- x -->` は、ブラウザから閲覧可能なのでセ�
 **JSPファイルの実行方法**<br>
 **URL** `http://サーバ名/アプリケーション（Webプロジェクト）名/WebContentからのパス` <br>
 例） `http://localhost:8080/example/index.jsp`<br>
+<br>
 
 **フォーム基本型**<br>
 method … 送信の場合は`post`、情報を取得する場合は`get`<br>
