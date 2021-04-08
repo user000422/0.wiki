@@ -41,6 +41,7 @@ HTMLコメント `<!-- x -->` は、ブラウザから閲覧可能なのでセ�
 <%-- action属性で送信先、method属性で「get」か「post」を指定 --%>
 <form action="送信先" method="メソッド">
   <%-- --%>
+  <input type="submit" value="送信">
 </form>
 ```
 <br>_
