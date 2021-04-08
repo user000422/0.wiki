@@ -37,11 +37,13 @@ HTMLコメント `<!-- x -->` は、ブラウザから閲覧可能なのでセ�
 例） `http://localhost:8080/example/index.jsp`<br>
 
 **フォーム基本型**<br>
-method … 送信の場合は`post`、情報を取得する場合は`get`
+method … 送信の場合は`post`、情報を取得する場合は`get`<br>
+submitボタンで入力値を送信<br>
+入力値は`name=入力値`の形で送信される（これをリクエストパラメータと呼ぶ）
 ```jsp
 <%-- action属性で送信先 --%>
 <form action="送信先" method="post">
-  <%-- --%>
+  <input type="text" name="name">
   <input type="submit" value="送信">
 </form>
 ```
