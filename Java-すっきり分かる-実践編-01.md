@@ -38,6 +38,7 @@ String str = sb.toString(); // String型に変換
 <br>
 
 **StringBuffer … 文字列バッファクラス**<br>
+StringBuilderは速度効率が良い、StringBufferはスレッドセーフ使用可（使う場面は見たことない）
 ```java
 StringBuffer sb1 = new StringBuffer(); // 16文字分のバッファを生成
 StringBuffer sb2 = new StringBuffer(20); // 引数の文字分のバッファを生成
