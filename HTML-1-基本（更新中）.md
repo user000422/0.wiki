@@ -274,10 +274,14 @@ sandboxの値は半角スペースを挟むことで複数指定<br>
 ```
 <br>
 
-**a**<br>
-`<a href="/">` … リンク<br>
-`<a href="/" target="_blank">` … リンク先表示方法を指定（"_blank"は別タブで表示）<br>
-HTML5から`a`要素内に`div`要素を含むことが可能になった<br>
+**a** … リンク<br>
+HTML5から`a`要素内に`div`要素を含むことが可能になった
+```html
+<a href="/"> … <!-- リンク -->
+<a href="/" target="_blank"> <!-- リンク先表示方法を指定（"_blank"は別タブで表示）-->
+<a href="img/sample.jpg" download="test.jpg"> <!-- download属性 保存する際の名前を指定 -->
+```
+<br>
 
 **img** ※深いのでまとまっていません<br>
 `alt属性` … 可能な限り使用推奨（音声読み取りにも使われる）<br>
