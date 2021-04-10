@@ -7,7 +7,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ここにタイトル</title>
-  <link rel="stylesheet" href="○○○/○○○.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 ```
 <br>
@@ -56,7 +56,7 @@ charset属性はtitle要素にも影響するのでtitle要素より前に記述
 **URL正規化** … SEO対策<br>
 **Webページリンク（ホーム画面アイコン）** … OSに関係なく`apple-touch-icon`もしくは下記参照<br>
 ```html
-<link rel="stylesheet" href="パス及びファイル名.css?ver=1.00"> <!-- クエリストリング -->
+<link rel="stylesheet" href="css/style.css?ver=1.00"> <!-- クエリストリング -->
 
 <link rel="canonical" href="https://www.○○○.○○/" /> <!-- URL正規化（必ずフルパスで記述） -->
 
