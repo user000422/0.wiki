@@ -68,6 +68,8 @@ charset属性はtitle要素にも影響するのでtitle要素より前に記述
 
 <!-- media属性でメディアクエリ指定 -->
 <link rel="stylesheet" href="css/sample.css" media="screen and (max-width: 500px)">
+
+<link rel="alternate" href="en.html" hreflang="en-US"> <!-- alternate 代替文書へのリンクなど -->
 ```
 <br>
 
