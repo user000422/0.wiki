@@ -1,9 +1,6 @@
 Googleで「 jQuery google API 」と検索<br>
 3.x snippet: `<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>`<br>
 
-<b>疑問コーナー</b><br>
-`$("div#touch")` ･･･ このような使い方<br>
-
 IDにはクォーテーションが必要、変数には必要ない<br>
 JavaScript同様、IDへのアクセスが最も速い<br>
 
