@@ -101,6 +101,14 @@ var sample = "Hello";
 ```
 <br>
 
+**配列**
+```javascript
+var array = []; // 宣言
+
+array.splice(0, 1); // インデックス指定で要素削除（第一引数でインデックス、第二引数で削除個数）
+```
+<br>
+
 **if**
 ```javascript
 if(true === flg) { /* */ } // イコール3つで型と値をセットで比較（イコール2つの場合は値のみ）
