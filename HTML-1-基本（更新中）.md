@@ -338,6 +338,7 @@ summary属性 … 省略すると「詳細」というテキスト等になる�
 **ルビ**<br>
 `<rt>`（Ruby Text）… ルビのテキストを囲う<br>
 `<rp>`（Ruby Parentheses）… 括弧等を囲う<br>
+`<rp>`（Ruby Base）… ルビを振る対象の感じを囲う ※使用非推奨<br>
 ```html
 <ruby>文字<rt>もじ</rt></ruby> <!-- まとめて設定 -->
 <ruby>文<rt>も</rt>字<rt>じ</rt></ruby> <!-- 文字ごとに設定 -->
