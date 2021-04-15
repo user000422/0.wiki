@@ -98,8 +98,10 @@ var sample = "Hello";
 ```
 <br>
 
-<b>if</b>
+**if**
 ```javascript
+if(true === flg) { /* */ } // イコール3つで型と値をセットで比較（イコール2つの場合は値のみ）
+
 if($('指定先').prop('checked')){ … } // チェックボックスにチェックが入っていた場合
 
 if($('指定先').css('display') == 'none'){ … } // 指定先が display: none; の場合
