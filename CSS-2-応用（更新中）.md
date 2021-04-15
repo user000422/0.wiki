@@ -27,7 +27,7 @@
 ```
 <br>
 
-flex 可変幅と固定幅が存在するリスト<br>
+**flex 可変幅と固定幅が存在するリスト**
 ```html
 <ul>
   <li class="fixed-area">固定エリア</li>
