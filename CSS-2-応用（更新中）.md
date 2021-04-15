@@ -27,9 +27,18 @@
 ```
 <br>
 
-可変するwidthに対しheightをwidthと同じ値に可変させる（アスペクト固定）<br>
+flex 可変幅と固定幅が存在するリスト<br>
+```html
+<ul>
+  <li class="fixed-area">固定エリア</li>
+  <li class="variable-area">可変エリア</li>
+</ul>
+```
 ```css
-/* 編集中 */
+ul { display: flex; }
+.fixed-area { width: 100px; }
+.variable-area { flex: 1; }
+
 ```
 <br>
 
