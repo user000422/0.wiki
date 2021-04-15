@@ -113,6 +113,8 @@ array.splice(0, 1); // インデックス指定で要素削除（第一引数で
 ```javascript
 if(true === flg) { /* */ } // イコール3つで型と値をセットで比較（イコール2つの場合は値のみ）
 
+if($('#sample').length) { /* */ } // 要素の存在判定
+
 if($('指定先').prop('checked')){ … } // チェックボックスにチェックが入っていた場合
 
 if($('指定先').css('display') == 'none'){ … } // 指定先が display: none; の場合
