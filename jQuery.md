@@ -34,7 +34,7 @@ $('#text-box').val(''); // 入力欄のテキスト削除
 
 $('#sample').append('<div> Hello </div>'); // 対象の最後（終了タグの直前）に要素を追加
 
-var result = Math.ceil(99.1); // 小数点切り上げ
+Math.ceil(99.1); // 小数点切り上げ
 
 $('指定先').animate({width:'toggle'}); // display: none; と display: block; 切り替え & 横からスライド表示
 ```
