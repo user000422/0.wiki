@@ -8,9 +8,7 @@ JavaScript同様、IDへのアクセスが最も速い<br>
 どの位置に記述しても問題ない
 ```html
 <script>
-$(document).ready(function() {
-  // 内容
-});
+  $(document).ready(function() { /*  */ });
 </script>
 ```
 <br>
@@ -40,7 +38,7 @@ $('指定先').animate({width:'toggle'}); // display: none; と display: block; 
 ```
 <br>
 
-**イベント**<br>
+**イベント**
 `click`メソッドなどは使わずに、`on`メソッドを使用すること
 ```javascript
 $(document).on('click', '#sample-btn', function(){ /* 内容 */ }); // クリック
@@ -115,9 +113,16 @@ if(true === flg) { /* */ } // イコール3つで型と値をセットで比較�
 
 if($('#sample').length) { /* */ } // 要素の存在判定
 
-if($('指定先').prop('checked')){ … } // チェックボックスにチェックが入っていた場合
+if($('.sample-checkbox').prop('checked')){ … } // チェックボックスにチェックが入っていた場合
 
 if($('指定先').css('display') == 'none'){ … } // 指定先が display: none; の場合
+```
+<br>
+
+**for**
+```javascript
+// 基本型
+for(var i = 0; i < $('#sample').length; i++) { /* */ }
 ```
 <br>
 
