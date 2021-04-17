@@ -119,7 +119,8 @@ if($('指定先').css('display') == 'none'){ … } // 指定先が display: none
 ```
 <br>
 
-**for**
+**for**<br>
+`for` と `each` は、`for`の方が確実に速い
 ```javascript
 // 基本型
 for(var i = 0; i < $('#sample').length; i++) { /* */ }
