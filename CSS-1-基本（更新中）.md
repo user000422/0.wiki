@@ -117,11 +117,12 @@ a:hover { … } /* カーソルが要素の上にある状態 */
 a:active { … } /* マウスのボタン等が押されている状態 */
 a:focus { … } /* フォーカス（選択）された状態 */
 
-tr:nth-child(n) { … } /* 先頭からn番目の */
-tr:nth-of-type(n) { … } /* 先頭からn番目の */
+tr:nth-child(n) { … } /* 先頭からn番目 */
+tr:nth-of-type(n) { … } /* 先頭からn番目 */
 tr:nth-child(n+4) { … } /* 4番目以降全てに適応 */
 tr:nth-child(odd) { … } /* 奇数個目を対象 */
 tr:nth-child(even) { … } /* 偶数個目を対象 */
+tr:nth-last-of-type(n) { … } /* 最後からn番目 */
 
 tr:first-child { … } /* 最初の要素 */
 tr:first-of-type { … } /* 最初の要素 */
