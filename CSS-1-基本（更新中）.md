@@ -286,7 +286,8 @@ keyframesの`0%`は`from`、`100%`は`to`と書くこともできる<br>
   /* animation */
   animation-name: animation-move; /* キーフレーム名（keframes）を指定 */
   animation-duration: 3s; /* 開始から終了までの時間設定 */
-  animation-iteration-count: infinite; /* アニメーションを無限に繰り返す */
+  animation-iteration-count: infinite; /* 再生繰り返し回数 infinite:無限に繰り返す */
+  animation-timing-function: linear; /* 再生速度操作 liner:一定速度 */
 }
 
 /* animation 開始から終了まで詳細に設定 */
