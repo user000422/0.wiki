@@ -39,10 +39,15 @@ $('指定先').animate({width:'toggle'}); // display: none; と display: block; 
 <br>
 
 **イベント**
-`click`メソッドなどは使わずに、`on`メソッドを使用すること
+`click`メソッドなどは使わずに、`on`メソッドを使用すること<br>
+`on`メソッドは同画面で何度も呼び出すと重複処理されてしまうので、その場合は`off`を前に配置する
 ```javascript
 $(document).on('click', '#sample-btn', function(){ /* 内容 */ }); // クリック
 $(document).on('change', '#sample-chk', function(){ /* 内容 */ }); // チェックボックスなど切り替わり時
+
+// onメソッド重複処理対処（offメソッドを前に配置する）
+$(document).off('click', '#sample-btn');
+$(document).on('click', '#sample-btn', function(){ /* 内容 */ });
 
 $('指定先').hover(function(){ … }); // hover
 
