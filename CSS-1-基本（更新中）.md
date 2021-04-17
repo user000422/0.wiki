@@ -214,6 +214,8 @@ backgroung-sizeプロパティはbackgroungプロパティ中で指定できる�
 
   text-decoration: line-through; /* 取り消し線 */
 
+  text-transform: lowercase; /* 大文字小文字変換 lowercase:小文字 */
+
   /* word-break 行の折り返し */
   word-break: normal; /* 初期値 既定の改行規則（日本語は折り返す、英語は折り返さない） */
   word-break: break-all; /* 全ての言語で折り返す */
