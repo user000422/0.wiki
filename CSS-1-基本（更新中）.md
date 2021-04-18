@@ -54,11 +54,16 @@ IDをHTMLやJs用にしておくと管理が楽で保守性が上がる<br>
 **ol**… 順序に意味がある<br>
 **ul**… 順序に意味がない<br>
 
-**font-family**<br>
-左側のフォントが優先<br>
+**font**<br>
+font … 半角で区切る、記述順序が存在する<br>
+`font-weight` `font-style` `font-variant` `line-height` は省略可能<br>
+font-family … 左側のフォントが優先<br>
 sand-serif … ゴシック系フォント（おおまかな分類指定記述）<br>
 ```css
 .body {
+  /* font */
+  font: 10px "メイリオ";
+
   /* HTML5/CSS3 モダンコーディング SHOEISHA式 */
   font-family: "Hiragino Kaku Gothic ProN",  Meiryo,  sans-serif;
 
