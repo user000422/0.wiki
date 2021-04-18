@@ -217,7 +217,11 @@ backgroung-sizeプロパティはbackgroungプロパティ中で指定できる�
   text-shadow: 2px 2px #000;
   text-shadow: 2px 2px 4px #000;
 
-  text-decoration: line-through; /* 取り消し線 */
+  /* text-decoration */
+  text-decoration: wavy line-through #000; /* 3つをまとめる 順不同 */
+  text-decoration-style: wavy; /* 線の種類 wavy:波線 */
+  text-decoration-line: line-through; /* 線の位置 line-through:取り消し線 */
+  text-decoration-color: #000; /* 線の色 */
 
   text-transform: lowercase; /* 大文字小文字変換 lowercase:小文字 */
 
