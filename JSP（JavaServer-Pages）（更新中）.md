@@ -46,6 +46,7 @@ submitボタンで入力値を送信<br>
 <%-- action属性で送信先 --%>
 <form action="送信先" method="post">
   <input type="text" name="name">
+  <input type="hidden" name="sampleHidden" value="apple"> <%-- hidden 画面に表示させずにパラメータを送信 --%>
   <input type="submit" value="送信">
 </form>
 ```
@@ -54,11 +55,7 @@ submitボタンで入力値を送信<br>
 **Eclipceの文法チェックで、エラーの無い箇所にも関わらず文法エラー扱いされてしまう**<br>
 該当箇所を `切り取り` -> `貼り付け` -> `上書き保存`<br>
 
-
-`<s:form> </s:form>` ･･･ <b>フォーム宣言</b>（action ･･･ 送信先のアクションクラスを指定）</b><br>
-`<s:submit />` ･･･ <b>送信ボタン</b>（value ･･･ ボタン内に表示する文字）</b><br>
-`<s:textfield />` ･･･ <b>文字入力フィールド</b>（name･･･要素に名前指定）（value･･･フィールド内に表示する文字）（label･･･フィールド外側左に表示する文字）</b><br>
-`<s:password />` ･･･ <b>パスワード入力フィールド</b>（name･･･要素に名前指定）（label･･･フィールド外側左に表示する文字）</b><br>
+**???**
 ```jsp
 <s:form action="LoginAction"> <!-- LoginAction へフォーム送信 -->
 	<s:textfield name="loginUserId" />
