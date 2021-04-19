@@ -132,6 +132,16 @@ for(var i = 0; i < $('#sample').length; i++) { /* */ }
 ```
 <br>
 
+**その他**
+```javascript
+// 要素追加（要素、属性を同時に指定可）
+$('<input>', {
+  type: hidden,
+  id: sample
+}).appendTo('body');
+```
+<br>
+
 <b>animate</b><br>
 animate関数は数値しか扱えない<br>
 プラグインを使うことで数値以外も扱えるようになる
