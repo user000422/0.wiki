@@ -4,7 +4,6 @@
 1つのJSP内で分けて記述することができ、変数は複数のスクリプトレット内で使用可<br>
 ```jsp
 <% int x = 10, y = 20; %>
-…
 <% int z = x + y; %> <%-- 前述の変数の値を保持している --%>
 ```
 <br>
@@ -52,12 +51,11 @@ submitボタンで入力値を送信<br>
 ```
 <br>
 
-**暗黙オブジェクト** … 宣言せずに利用できるオブジェクト
+**暗黙オブジェクト** … 宣言せずに利用できるオブジェクト（JSPでも使用可能）<br>
+`request`、`session`など
 ```java
-public class Sample extends HttpServlet {
-  request.setCharacterEncoding("UTF-8"); // エンコード（お約束）
-  String name = request.getParameter("name"); // 
-}
+request.setCharacterEncoding("UTF-8"); // エンコード（お約束）
+String name = request.getParameter("name"); // request.getParameter フォーム送信したパラメータを取得
 ```
 <br>
 
