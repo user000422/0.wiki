@@ -10,5 +10,7 @@ if(String.IsNullOrEmpty(sample)) { /* */}
 ```c#
 var list = new List<string>();
 var arrayList = new ArrayList();
+
+list.Count(); // 格納された要素数
 ```
 <br>
