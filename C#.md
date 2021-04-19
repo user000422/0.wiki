@@ -6,7 +6,7 @@ if(String.IsNullOrEmpty(sample)) { /* */}
 <br>
 
 **List**<br>
-`ArrayList`は格納可能な型の制限がない
+`ArrayList`はどんな型でも格納可能
 ```c#
 var list = new List<string>();
 var arrayList = new ArrayList();
