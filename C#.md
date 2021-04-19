@@ -8,7 +8,7 @@ if(String.IsNullOrEmpty(sample)) { /* */}
 **List**<br>
 `ArrayList`は格納可能な型の制限がない
 ```c#
-var arrayList = new List<string>();
-var list = new ArrayList();
+var list = new List<string>();
+var arrayList = new ArrayList();
 ```
 <br>
