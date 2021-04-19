@@ -50,7 +50,16 @@ submitボタンで入力値を送信<br>
   <input type="submit" value="送信">
 </form>
 ```
-<br>_
+<br>
+
+**暗黙オブジェクト** … 宣言せずに利用できるオブジェクト
+```java
+public class Sample extends HttpServlet {
+  request.setCharacterEncoding("UTF-8"); // エンコード（お約束）
+  String name = request.getParameter("name"); // 
+}
+```
+<br>
 
 **Eclipceの文法チェックで、エラーの無い箇所にも関わらず文法エラー扱いされてしまう**<br>
 該当箇所を `切り取り` -> `貼り付け` -> `上書き保存`<br>
