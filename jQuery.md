@@ -4,8 +4,7 @@ Googleで「 jQuery google API 」と検索<br>
 IDにはクォーテーションが必要、変数には必要ない<br>
 JavaScript同様、IDへのアクセスが最も速い<br>
 
-**HTML内部に直接記述**<br>
-どの位置に記述しても問題ない
+**HTML内部に直接記述** … どの位置に記述しても問題ない
 ```html
 <script>
   $(document).ready(function() { /*  */ });
@@ -129,6 +128,22 @@ if($('指定先').css('display') == 'none'){ … } // 指定先が display: none
 ```javascript
 // 基本型
 for(var i = 0; i < $('#sample').length; i++) { /* */ }
+```
+<br>
+
+**ajax**<br>
+`return`しないとコールバック地獄になる
+```javascript
+// formを利用しajax通信
+$('#sample-form').ajaxForm();
+$('#sample-form').submit();
+return false;
+
+// submitを利用しajax通信
+$('#sample-form').submit(function() {
+  $(this).ajaxSubmit();
+  return false;
+});
 ```
 <br>
 
