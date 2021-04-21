@@ -6,6 +6,14 @@
 **catch** … 例外に対する処理（引数に例外クラスを記述）（複数定義可）（最初に見つかった例外クラスの処理のみ実行）<br>
 **finally** … 例外発生の有無に関わらず実行する処理（内部で例外処理も可）<br>
 
+**型変換**
+```java
+// 数値型を文字列型に変換（valueOfはnullでもNullPointerExceptionが発生しない）
+String str1 = number.toString();
+String str2 = String.valueOf(number);
+```
+<br>
+
 **ラッパークラス**<br>
 プリミティブ型（基本データ型）を文字列に変換したりその逆もできる<br>
 ```java
