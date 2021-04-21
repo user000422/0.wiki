@@ -51,8 +51,7 @@ $(document).on('change', '#sample-chk', function(){ /* 内容 */ }); // チェ�
 $(document).off('click', '#sample-btn');
 $(document).on('click', '#sample-btn', function(){ /* 内容 */ });
 
-// マウスオーバーイベント
-// mouseover/mouseout はバブリングが発生するので非推奨
+// マウスオーバーイベント（mouseover/mouseout はバブリングが発生するので非推奨）
 $(document).on('mouseenter', '#sample-btn', function(){ /* 内容 */ });
 $(document).on('mouseleave', '#sample-btn', function(){ /* 内容 */ });
 
