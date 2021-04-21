@@ -23,6 +23,9 @@ $('#sample').fadeOut(1000); // フェードアウトさせる（数値指定は�
 
 $('#sample').css('opacity', '0.5'); // 透明度操作
 
+$('#sample').addClass('sample-color'); // クラス追加
+$('#sample').removeClass('sample-color'); // クラス削除
+
 // placeholder 消去 & 設定（表示）
 $('指定先').removeAttr('placeholder'); // 消去
 $('指定先').attr('placeholder', 'ここに表示したいテキスト'); // 設定
