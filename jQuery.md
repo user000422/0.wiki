@@ -132,17 +132,15 @@ for(var i = 0; i < $('#sample').length; i++) { /* */ }
 <br>
 
 **ajax**<br>
-`return`しないとコールバック地獄になる
+処理終了後に`return`などしないとコールバック地獄になる
 ```javascript
 // formを利用しajax通信
 $('#sample-form').ajaxForm();
 $('#sample-form').submit();
-return false;
 
 // submitを利用しajax通信
 $('#sample-form').submit(function() {
   $(this).ajaxSubmit();
-  return false;
 });
 ```
 <br>
