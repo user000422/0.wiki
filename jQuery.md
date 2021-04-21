@@ -51,7 +51,10 @@ $(document).on('change', '#sample-chk', function(){ /* 内容 */ }); // チェ�
 $(document).off('click', '#sample-btn');
 $(document).on('click', '#sample-btn', function(){ /* 内容 */ });
 
-$('指定先').hover(function(){ … }); // hover
+// マウスオーバーイベント
+// mouseover/mouseout はバブリングが発生するので非推奨
+$(document).on('mouseenter', '#sample-btn', function(){ /* 内容 */ });
+$(document).on('mouseleave', '#sample-btn', function(){ /* 内容 */ });
 
 $('指定先').focus(function(){ … }); // input に focus したとき
 
@@ -60,10 +63,6 @@ $('指定先').blur(function(){ … }); // input の focus が外れたとき
 setTimeout(function(){ … },指定秒数); // 指定秒数後 に 実行
 
 $(document).ready(function(){ … }); // ページ遷移後
-
-// マウスオーバー
-$('指定先').mouseover(function(){ … }); // マウスが乗ると
-$('指定先').mouseout(function(){ … }); // マウスが離れると
 
 // checkbox を クリックしたとき チェックされてるか
 $('input[type="checkbox"]').click(function() {
