@@ -1,7 +1,9 @@
 **フォームからPOSTされたデータの処理**
 ```java
 public class SamplePost extends HttpServlet {
-  String name = request.getParameter("name");
+  public void Sample01() {
+    String name = request.getParameter("name");
+  }
 }
 ```
 <br>
