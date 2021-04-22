@@ -137,9 +137,9 @@ for(var i = 0; i < $('#sample').length; i++) { /* */ }
 ```javascript
 // 基本型
 $.ajax({
-  url: xxx
-  ,type: 'POST'
-  ,data: xxx
+  url: xxx // 送信先（Javaの場合はアクションクラスなど）
+  ,type: 'POST' // メソッド
+  ,data: xxx // 送信するデータ
 });
 
 // formを利用しajax通信
