@@ -135,6 +135,13 @@ for(var i = 0; i < $('#sample').length; i++) { /* */ }
 **ajax**<br>
 処理終了後に`return`などしないとコールバック地獄になる
 ```javascript
+// 基本型
+$.ajax({
+  url: xxx
+  ,type: 'POST'
+  ,data: xxx
+});
+
 // formを利用しajax通信
 $('#sample-form').ajaxForm();
 $('#sample-form').submit();
