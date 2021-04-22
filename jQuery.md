@@ -18,6 +18,7 @@ alert('Hello'); // アラート
 console.log('Hello'); // コンソール
 
 $('#sample').text('Hello'); // テキストを変える
+$('#text-box').val(''); // 入力欄のテキスト削除
 
 $('#sample').fadeOut(1000); // フェードアウトさせる（数値指定はミリ秒）（click等と組み合わせる）
 
@@ -29,8 +30,6 @@ $('#sample').removeClass('sample-color'); // クラス削除
 // placeholder 消去 & 設定（表示）
 $('指定先').removeAttr('placeholder'); // 消去
 $('指定先').attr('placeholder', 'ここに表示したいテキスト'); // 設定
-
-$('#text-box').val(''); // 入力欄のテキスト削除
 
 $('#sample').append('<div> Hello </div>'); // 対象の最後（終了タグの直前）に要素を追加
 
