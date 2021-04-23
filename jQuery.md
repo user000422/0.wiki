@@ -141,7 +141,7 @@ $.ajax({
   url: xxx // 送信先（Javaの場合はアクションクラスなど）
   ,type: 'POST' // メソッド
   ,data: xxx // 送信するデータ
-  ,contentType: xxx // xxx
+  ,contentType: false // リクエスト時に使用するContent-Typeヘッダー（基本は何もしなくていい）
 });
 ```
 <br>
