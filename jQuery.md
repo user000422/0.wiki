@@ -132,22 +132,16 @@ for(var i = 0; i < $('#sample').length; i++) { /* */ }
 <br>
 
 **ajax**<br>
-処理終了後に`return`などしないとコールバック地獄になる
+処理終了後に`return`などしないとコールバック地獄になる<br>
+`.ajaxForm();`や`.ajaxSubmit();`などの既存フォームを利用するメソッドも存在する<br>
+ファイルアップロードなどで、バイナリ形式で送信したい場合は`FormData`メソッド、`contentType:application/octet-stream`などを利用する
 ```javascript
 // 基本型
 $.ajax({
   url: xxx // 送信先（Javaの場合はアクションクラスなど）
   ,type: 'POST' // メソッド
   ,data: xxx // 送信するデータ
-});
-
-// formを利用しajax通信
-$('#sample-form').ajaxForm();
-$('#sample-form').submit();
-
-// submitを利用しajax通信
-$('#sample-form').submit(function() {
-  $(this).ajaxSubmit();
+  ,contentType: xxx // xxx
 });
 ```
 <br>
