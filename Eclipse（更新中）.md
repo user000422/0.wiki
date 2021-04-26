@@ -8,7 +8,7 @@
 `ファイル` -> `新規` -> `その他` -> `Web` -> `動的Webプロジェクト`<br>
 
 **HTMLの配置場所**<br>
-WebContent直下<br>
+Web-Info下（WebContent直下説もある）<br>
 
 **サーバ起動後画面確認**<br>
 `http://localhost/プロジェクト名`をURLに指定<br>
