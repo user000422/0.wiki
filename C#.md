@@ -1,3 +1,11 @@
+変数
+```c#
+var sample = "hello";
+int number = 10;
+string text = "hello";
+```
+<br>
+
 **if**
 ```c#
 if(sample == false) { /* */}
