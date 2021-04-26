@@ -1,5 +1,7 @@
 **if**
 ```c#
+if(sample == false) { /* */}
+
 // IsNullOrEmpty nullもしくは空の場合true
 if(String.IsNullOrEmpty(sample)) { /* */}
 ```
