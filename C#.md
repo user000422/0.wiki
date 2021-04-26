@@ -1,4 +1,6 @@
-**変数**
+**変数**<br>
+変数名に「ハイフン」「アンダーバー」を使わないこと（MS社より）<br>
+変数名にパラメータはCamel形式、その他はPascal形式（MS社より）
 ```c#
 var sample = "hello"; // 型推論（値がfalseならbool判定など）
 int number = 10;
