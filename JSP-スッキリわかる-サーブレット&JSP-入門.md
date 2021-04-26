@@ -55,3 +55,10 @@ JSPファイルはHTMLの中でJavaのコードを埋め込んで作成する<br
 `デフォルトエンコード`を UTF-8 に<br>
 `ウインドウ` -> `設定` -> `Web` -> `JSPファイル`<br>
 `エンコード`を UTF-8 に<br>
+
+**forward** … サーブレットからJSPを呼ぶ（処理を移す）<br>
+```java
+RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/jsp/sample.jsp");
+dispatcher.foward(request, response);
+```
+<br>
