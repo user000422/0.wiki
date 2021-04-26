@@ -1,6 +1,6 @@
-変数
+**変数**
 ```c#
-var sample = "hello";
+var sample = "hello"; // 型推論（値がfalseならbool判定など）
 int number = 10;
 string text = "hello";
 ```
