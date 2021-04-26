@@ -51,7 +51,7 @@ JSPファイルはHTMLの中でJavaのコードを埋め込んで作成する<br
 
 
 
-**forward** … サーブレットからJSPを呼ぶ（処理を移す）<br>
+**forward** … サーブレットからJSPや別のサーブレットを呼ぶ（処理を移す）<br>
 ```java
 RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/jsp/sample.jsp");
 dispatcher.foward(request, response);
