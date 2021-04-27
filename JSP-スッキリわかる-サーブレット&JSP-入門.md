@@ -52,7 +52,8 @@ JSPファイルはHTMLの中でJavaのコードを埋め込んで作成する<br
 
 
 **forward（フォワード）** … サーブレットからJSPや別のサーブレットを呼ぶ（処理を移す）<br>
-**Redirect（リダイレクト）** … 別のサーブレットに処理を任せる
+**Redirect（リダイレクト）** … 別のサーブレットに処理を任せる<br>
+基本はフォワードを使う、別のアプリケーションへ処理を転送する場合のみリダイレクトを使う
 ```java
 // forward
 RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/jsp/sample.jsp");
