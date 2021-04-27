@@ -24,7 +24,4 @@ VScode<br>
 **リモート先のリモート先でwindowsパスワードを変える方法**<br>
 最終リモート先の画面を最小化し、手前のリモート環境でスクリーンボードを起動し「ctrl」+「alt」+「end」<br>
 
-**2020.04**<br>
-getParametrは`key1=value&key2=…`形式のみ対応<br>
-クラス上に`@MultipartConfig`をつける<br>
 
