@@ -64,5 +64,5 @@ response.sendRedirect("/sample/SampleServlet");
 ```
 <br>
 
-**スコープ** … インスタンス保存領域（サーブレットクラスやJSPで共有）<br>
+**スコープ** … インスタンス（基本JavaBeans）の保存領域（サーブレットクラスやJSPで共有）<br>
 xxxx<br>
