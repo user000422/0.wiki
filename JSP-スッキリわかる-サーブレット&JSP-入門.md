@@ -63,3 +63,6 @@ dispatcher.foward(request, response);
 response.sendRedirect("/sample/SampleServlet");
 ```
 <br>
+
+**スコープ** … インスタンス保存領域（サーブレットクラスやJSPで共有）<br>
+xxxx<br>
