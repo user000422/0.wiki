@@ -65,4 +65,18 @@ response.sendRedirect("/sample/SampleServlet");
 <br>
 
 **スコープ** … インスタンス（基本JavaBeans）の保存領域（サーブレットクラスやJSPで共有）<br>
-xxxx<br>
+```java
+// JavaBeans
+public class Sample implements Serializable {
+  private String name; // フィールドは必ずカプセル化（private）
+
+  // getter/setter を用意する
+  public String getName() {
+    return name;
+  }
+  public void setName(String name) {
+    this.name = name;
+  }
+}
+```
+<br>
