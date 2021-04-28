@@ -7,7 +7,6 @@ ES6ブラウザ対応 … https://kangax.github.io/compat-table/es6/<br>
 
 アロー演算子は`IE`非対応なので使わないこと<br>
 
-**DOM操作** … HTMLを書き換える<br>
 DOM操作では、id属性を指定推奨（classより速いため）<br>
 ページ遷移時に動作させるwindowオブジェクトはES6から省略可<br>
 ```javascript
