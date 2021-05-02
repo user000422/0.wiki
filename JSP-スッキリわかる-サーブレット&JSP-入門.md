@@ -88,5 +88,8 @@ Monster monster = new Monster("キラーマシン", 10);
 
 // リクエストスコープにインスタンスを保存 ※既に同じ属性名のインスタンスが保存されていたら上書き
 request.setAttribute("monster", monster);
+
+// リクエストスコープからインスタンスを取得 
+request.getAttribute("monster");
 ```
 <br>
