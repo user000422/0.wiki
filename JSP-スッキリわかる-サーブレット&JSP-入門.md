@@ -65,8 +65,7 @@ response.sendRedirect("/sample/SampleServlet");
 <br>
 
 **スコープ** … インスタンス（基本JavaBeans）の保存領域（サーブレットクラスやJSPで共有）<br>
-**JavaBeans** … 複数の情報をひとつにまとめて保持、JavaやJSPから情報のsetやgetが行われる<br>
-**リクエストスコープ** … リクエストにより生成されレスポンスを返すまで利用できる
+**JavaBeans** … 複数の情報をひとつにまとめて保持、JavaやJSPから情報のsetやgetが行われる
 ```java
 // JavaBeans
 public class Sample implements Serializable {
@@ -80,5 +79,14 @@ public class Sample implements Serializable {
     this.name = name;
   }
 }
+```
+<br>
+
+**リクエストスコープ** … リクエストにより生成されレスポンスを返すまで利用できるスコープ
+```java
+Monster monster = new Monster("キラーマシン", 10);
+
+// リクエストスコープにインスタンスを保存 ※既に同じ属性名のインスタンスが保存されていたら上書き
+request.setAttribute("monster", monster);
 ```
 <br>
