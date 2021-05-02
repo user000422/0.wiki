@@ -65,6 +65,7 @@ response.sendRedirect("/sample/SampleServlet");
 <br>
 
 **スコープ** … インスタンス（基本JavaBeans）の保存領域（サーブレットクラスやJSPで共有）<br>
+**JavaBeans** … 複数の情報をひとつにまとめて保持、JavaやJSPから情報のsetやgetが行われる
 ```java
 // JavaBeans
 public class Sample implements Serializable {
