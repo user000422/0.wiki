@@ -125,9 +125,11 @@ session.removeAttribute("monster"); // セッションスコープからイン�
 <%@ page import="samplePackage.Monster" %> <%-- 取得するインスタンスのクラスをインポート --%>
 <%
   Monster m = (Monster) request.getAttribute("monster"); // リクエストスコープからインスタンス取得
+
+  Monster sm = (Monster) session.getAttribute("monster"); // セッションスコープからインスタンス取得
 %>
 <!DOCTYPE html>
-モンスター名は<%= m.getName() %>です。
+モンスター名は<%= m.getName() %>です。 <!-- リクエストスコープのデータを使用 -->
 ```
 <br>
 
