@@ -103,7 +103,8 @@ public class Monster implements Serializable {
 ```
 <br>
 
-**リクエストスコープ** … リクエストにより生成されレスポンスを返すまで利用できるスコープ
+**リクエストスコープ** … リクエストにより生成されレスポンスを返すまで利用できるスコープ<br>
+**セッションスコープ** … レスポンス後もデータを保持できる
 ```java
 Monster monster = new Monster("キラーマシン", 10);
 
@@ -112,21 +113,29 @@ request.setAttribute("monster", monster);
 
 // リクエストスコープからインスタンスを取得 ※取得する際はキャストなどを利用し型変換する必要がある
 Monster m = (Monster) request.getAttribute("monster");
+
+// セッションスコープを取得
+HttpSession session = request.getSession();
+
+// セッションスコープにインスタンスを保存
+session.setAttribute("monster", monster);
+
+// セッションスコープからインスタンスを取得
+Monster m = (Monster) session.getAttribute("monster");
+
+session.removeAttribute("monster"); // セッションスコープからインスタンスを削除
 ```
 <br>
 
 ```jsp
-<%-- JSPでリクエストスコープを使用 --%>
+<%-- JSP --%>
 <%@ page import="samplePackage.Monster" %> <%-- 取得するインスタンスのクラスをインポート --%>
 <%
-  Monster m = (Monster) request.getAttribute("monster"); // インスタンス取得
+  Monster m = (Monster) request.getAttribute("monster"); // リクエストスコープからインスタンス取得
 %>
 <!DOCTYPE html>
 モンスター名は<%= m.getName() %>です。
 ```
 <br>
 
-**セッションスコープ** … xxx
-```java
-```
-<br>
+
