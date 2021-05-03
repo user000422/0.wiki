@@ -125,3 +125,8 @@ Monster m = (Monster) request.getAttribute("monster");
 モンスター名は<%= m.getName() %>です。
 ```
 <br>
+
+**セッションスコープ** … xxx
+```java
+```
+<br>
