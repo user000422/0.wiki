@@ -49,7 +49,28 @@ Eclipseで実行したいサーブレットクラスを右クリック -> `実�
 動的Webプロジェクトを右クリック -> `新規` -> `JSPファイル`<br>
 JSPファイルはHTMLの中でJavaのコードを埋め込んで作成する<br>
 
+**フォーム基本型**<br>
+method … 登録機能などの送信をする場合は`post`、検索機能などの情報を取得する場合は`get`<br>
+URLからのデータ漏洩を防ぎたい場合`post`<br>
+submitボタンで入力値を送信<br>
+入力値は`name=入力値`の形で送信される（これをリクエストパラメータと呼ぶ）
+```jsp
+<%-- action属性で送信先 --%>
+<form action="送信先" method="post">
+  <input type="text" name="name">
+  <input type="hidden" name="sampleHidden" value="apple"> <%-- hidden 画面に表示させずにパラメータを送信 --%>
+  <input type="submit" value="送信">
+</form>
+```
+<br>
 
+**暗黙オブジェクト** … 宣言せずに利用できるオブジェクト（JSPでも使用可能）<br>
+`request`、`session`など
+```java
+request.setCharacterEncoding("UTF-8"); // エンコード（お約束）
+String name = request.getParameter("name"); // request.getParameter フォーム送信したパラメータを取得
+```
+<br>
 
 **forward（フォワード）** … 別のJSPまたはサーブレットに処理を任せる<br>
 **Redirect（リダイレクト）** … 別のJSPやサーブレットやHTMLに処理を任せる（外部アプリケーションも可）<br>
