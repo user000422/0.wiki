@@ -104,24 +104,21 @@ public class Monster implements Serializable {
 <br>
 
 **リクエストスコープ** … リクエストにより生成されレスポンスを返すまで利用できるスコープ<br>
-**セッションスコープ** … レスポンス後もデータを保持できる
+**セッションスコープ** … レスポンス後もデータを保持できる<br>
+`setAttribute`で同じ属性名が既に存在する場合、上書きする<br>
+`getAttribute`でスコープからインスタンスを取得する場合、キャストで型変換する必要がある
 ```java
 Monster monster = new Monster("キラーマシン", 10);
 
-// リクエストスコープにインスタンスを保存 ※既に同じ属性名のインスタンスが保存されていたら上書き
-request.setAttribute("monster", monster);
+request.setAttribute("monster", monster); // リクエストスコープにインスタンスを保存
 
-// リクエストスコープからインスタンスを取得 ※取得する際はキャストなどを利用し型変換する必要がある
-Monster m = (Monster) request.getAttribute("monster");
+Monster m = (Monster) request.getAttribute("monster"); // リクエストスコープからインスタンスを取得
 
-// セッションスコープを取得
-HttpSession session = request.getSession();
+HttpSession session = request.getSession(); // セッションスコープを取得
 
-// セッションスコープにインスタンスを保存
-session.setAttribute("monster", monster);
+session.setAttribute("monster", monster); // セッションスコープにインスタンスを保存
 
-// セッションスコープからインスタンスを取得
-Monster m = (Monster) session.getAttribute("monster");
+Monster m = (Monster) session.getAttribute("monster"); // セッションスコープからインスタンスを取得
 
 session.removeAttribute("monster"); // セッションスコープからインスタンスを削除
 ```
