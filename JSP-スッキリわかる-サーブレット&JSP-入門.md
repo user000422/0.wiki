@@ -68,7 +68,7 @@ response.sendRedirect("/sample/SampleServlet");
 **JavaBeans** … 複数の情報をひとつにまとめて保持、JavaやJSPから情報のsetやgetが行われる
 ```java
 // JavaBeans
-public class Sample implements Serializable {
+public class Monster implements Serializable {
   private String name; // フィールドは必ずカプセル化（private）
 
   // getter/setter を用意する
@@ -90,6 +90,17 @@ Monster monster = new Monster("キラーマシン", 10);
 request.setAttribute("monster", monster);
 
 // リクエストスコープからインスタンスを取得 ※取得する際はキャストなどを利用し型変換する必要がある
-Monster m = (Monster)request.getAttribute("monster");
+Monster m = (Monster) request.getAttribute("monster");
+```
+<br>
+
+```jsp
+<%-- JSPでリクエストスコープを使用 --%>
+<%@ page import="samplePackage.Monster" %> <%-- 取得するインスタンスのクラスをインポート --%>
+<%
+  Monster m = (Monster) request.getAttribute("monster"); // インスタンス取得
+%>
+<!DOCTYPE html>
+モンスター名は<%= m.getName() %>です。
 ```
 <br>
