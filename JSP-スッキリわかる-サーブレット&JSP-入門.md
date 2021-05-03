@@ -111,15 +111,11 @@ public class Monster implements Serializable {
 Monster monster = new Monster("キラーマシン", 10);
 
 request.setAttribute("monster", monster); // リクエストスコープにインスタンスを保存
-
 Monster m = (Monster) request.getAttribute("monster"); // リクエストスコープからインスタンスを取得
 
 HttpSession session = request.getSession(); // セッションスコープを取得
-
 session.setAttribute("monster", monster); // セッションスコープにインスタンスを保存
-
 Monster m = (Monster) session.getAttribute("monster"); // セッションスコープからインスタンスを取得
-
 session.removeAttribute("monster"); // セッションスコープからインスタンスを削除
 ```
 <br>
