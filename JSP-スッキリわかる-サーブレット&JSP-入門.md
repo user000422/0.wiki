@@ -121,6 +121,11 @@ session.setAttribute("monster", monster); // セッションスコープにイ�
 Monster m = (Monster) session.getAttribute("monster"); // セッションスコープからインスタンスを取得
 session.removeAttribute("monster"); // セッションスコープからインスタンスを削除
 session.invalidate(); // セッションスコープを破棄（ログアウト後処理などで使用）
+
+ServletContext application = this.getServleteContext(); // アプリケーションスコープを取得
+application.setAttribute("monster", monster); // アプリケーションスコープにインスタンスを保存
+Monster m = (Monster) application.getAttribute("monster"); // アプリケーションスコープからインスタンスを取得
+application.removeAttribute("monster"); // アプリケーションスコープからインスタンスを削除
 ```
 <br>
 
