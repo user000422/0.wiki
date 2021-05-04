@@ -103,10 +103,11 @@ public class Monster implements Serializable {
 <br>
 
 **リクエストスコープ** … リクエストにより生成されレスポンスを返すまで利用できるスコープ<br>
-**セッションスコープ** … レスポンス後もデータを保持できる<br>
+**セッションスコープ** … レスポンス後も（リクエストをまたいで）データを保持できるスコープ<br>
 `setAttribute`で同じ属性名が既に存在する場合、上書きする<br>
 `getAttribute`でスコープからインスタンスを取得する場合、キャストで型変換する必要がある<br>
-セッションの有効期限は基本的にブラウザが閉じられるまで（Cookieを利用しブラウザが閉じられても有効にすることもできる）
+セッションの有効期限は基本的にブラウザが閉じられるまで（Cookieを利用しブラウザが閉じられても有効にすることもできる）<br>
+セッションスコープ（HttpSessionインスタンス）はブラウザを閉じてすぐは破棄されないため、メモリ不足問題が起きる可能性がある
 ```java
 Monster monster = new Monster("キラーマシン", 10);
 
@@ -117,6 +118,7 @@ HttpSession session = request.getSession(); // セッションスコープを取
 session.setAttribute("monster", monster); // セッションスコープにインスタンスを保存
 Monster m = (Monster) session.getAttribute("monster"); // セッションスコープからインスタンスを取得
 session.removeAttribute("monster"); // セッションスコープからインスタンスを削除
+session.invalidate(); // セッションスコープを破棄（ログアウト後処理などで使用）
 ```
 <br>
 
