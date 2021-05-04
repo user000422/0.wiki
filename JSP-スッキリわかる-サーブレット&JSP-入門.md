@@ -105,27 +105,28 @@ public class Monster implements Serializable {
 **リクエストスコープ** … リクエストにより生成されレスポンスを返すまで利用できるスコープ<br>
 **セッションスコープ** … レスポンス後も（リクエストをまたいで）データを保持できるスコープ<br>
 **アプリケーションスコープ** … Webアプリケーションが終了するまで全ユーザが使用できるスコープ<br>
-`setAttribute`で同じ属性名が既に存在する場合、上書きする<br>
-`getAttribute`でスコープからインスタンスを取得する場合、キャストで型変換する必要がある<br>
+`setAttribute` … スコープにインスタンスを保存（同じ属性名が既に存在する場合、上書きする）<br>
+`getAttribute` … スコープからインスタンスを取得（キャストで型変換する必要がある）<br>
 セッションの有効期限は基本的にブラウザが閉じられるまで（Cookieを利用しブラウザが閉じられても有効にすることもできる）<br>
 セッションスコープ（HttpSessionインスタンス）はブラウザを閉じてすぐは破棄されないため、メモリ不足問題が起きる可能性がある<br>
 リクエスト間のみデータを保持したい場合はリクエスト、ブラウザを閉じるまでデータ保持したい場合はセッション<br>
 ```java
 Monster monster = new Monster("キラーマシン", 10);
 
-request.setAttribute("monster", monster); // リクエストスコープにインスタンスを保存
-Monster m = (Monster) request.getAttribute("monster"); // リクエストスコープからインスタンスを取得
-
 HttpSession session = request.getSession(); // セッションスコープを取得
-session.setAttribute("monster", monster); // セッションスコープにインスタンスを保存
-Monster m = (Monster) session.getAttribute("monster"); // セッションスコープからインスタンスを取得
-session.removeAttribute("monster"); // セッションスコープからインスタンスを削除
-session.invalidate(); // セッションスコープを破棄（ログアウト後処理などで使用）
-
 ServletContext application = this.getServleteContext(); // アプリケーションスコープを取得
-application.setAttribute("monster", monster); // アプリケーションスコープにインスタンスを保存
-Monster m = (Monster) application.getAttribute("monster"); // アプリケーションスコープからインスタンスを取得
-application.removeAttribute("monster"); // アプリケーションスコープからインスタンスを削除
+
+// setAttribute スコープにインスタンスを保存（3種スコープ同様）
+request.setAttribute("monster", monster);
+
+// getAttribute スコープからインスタンスを取得（3種スコープ同様）
+Monster m = (Monster) request.getAttribute("monster");
+
+// removeAttribute スコープからインスタンスを削除（セッションとアプリケーションで使用）
+session.removeAttribute("monster"); // セッションスコープからインスタンスを削除
+
+// invalidate スコープを破棄（ログアウト後処理などで使用）
+session.invalidate(); // セッションスコープを破棄（ログアウト後処理などで使用）
 ```
 <br>
 
