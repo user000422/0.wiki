@@ -133,12 +133,12 @@ application.removeAttribute("monster"); // アプリケーションスコープ�
 <%-- JSP --%>
 <%@ page import="samplePackage.Monster" %> <%-- 取得するインスタンスのクラスをインポート --%>
 <%
-  Monster m = (Monster) request.getAttribute("monster"); // リクエストスコープからインスタンス取得
-
+  Monster rm = (Monster) request.getAttribute("monster"); // リクエストスコープからインスタンス取得
   Monster sm = (Monster) session.getAttribute("monster"); // セッションスコープからインスタンス取得
+  Monster am = (Monster) application.getAttribute("monster"); // アプリケーションスコープからインスタンス取得
 %>
 <!DOCTYPE html>
-モンスター名は<%= m.getName() %>です。 <!-- リクエストスコープのデータを使用 -->
+モンスター名は<%= rm.getName() %>です。 <!-- リクエストスコープのデータを使用 -->
 ```
 <br>
 
