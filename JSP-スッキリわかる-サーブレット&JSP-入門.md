@@ -2,9 +2,8 @@
 
 **サーブレットコンテナ** … サーブレットクラスを実行する機能<br>
 <b>Apach Tomcat</b> … アプリケーションサーバソフトウェア<br>
-<b>動的Webプロジェクト</b> … Webアプリケーション<br>
-
-**サーブレットクラス** … ブラウザからのリクエストによって実行され、HTMLで出力する<br>
+**動的Webプロジェクト** … Webアプリケーション<br>
+**サーブレットクラス** … ブラウザからのリクエストによって実行されるクラス<br>
 **サーブレットクラスの作成**<br>
 `動的Webプロジェクトを右クリック` -> `新規` -> `サーブレット`<br>
 Javaパッケージ「servlet」※何でもいいはず<br>
@@ -88,7 +87,7 @@ response.sendRedirect("/sample/SampleServlet");
 **スコープ** … サーブレットクラスやJSPで共有するインスタンス（基本JavaBeans）の保存領域<br>
 **JavaBeans** … 複数の情報をひとつにまとめて保持、JavaやJSPから情報のsetやgetが行われる
 ```java
-// JavaBeans
+// JavaBeans（Serializableを実装する）
 public class Monster implements Serializable {
   private String name; // フィールドは必ずカプセル化（private）
 
