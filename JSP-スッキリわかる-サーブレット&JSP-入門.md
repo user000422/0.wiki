@@ -73,7 +73,8 @@ String name = request.getParameter("name"); // request.getParameter フォーム
 
 **forward（フォワード）** … 別のJSPまたはサーブレットに処理を任せる<br>
 **Redirect（リダイレクト）** … 別のJSPやサーブレットやHTMLに処理を任せる（外部アプリケーションも可）<br>
-基本はフォワードを使う、別のアプリケーションへ処理を転送する場合のみリダイレクトを使う
+基本はフォワードを使う、別のアプリケーションへ処理を転送する場合のみリダイレクトを使う<br>
+ログイン処理でログイン失敗画面遷移のようにURLは元画面から変更したくない場合もリダイレクトを使用
 ```java
 // forward
 RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/jsp/sample.jsp");
