@@ -47,6 +47,7 @@ HTMLコメント `<!-- x -->` は、ブラウザから閲覧可能なのでセ�
 <br>
 
 **JSTL**… JSPでよく使われる標準的なカスタムタグをまとめたライブラリ<br>
+Webサイトよりダウンロードしたライブラリは `WEB-INF\lib` に格納する
 ```jsp
 <%-- coreタグ定義（プレフィックスは慣習的に「 c 」が使われる）--%>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
