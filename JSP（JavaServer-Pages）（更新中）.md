@@ -48,8 +48,12 @@ HTMLコメント `<!-- x -->` は、ブラウザから閲覧可能なのでセ�
 
 **JSTL**… JSPでよく使われる標準的なカスタムタグをまとめたライブラリ<br>
 ```jsp
-// coreタグ定義（プレフィックスは慣習的に「 c 」が使われる）
+<%-- coreタグ定義（プレフィックスは慣習的に「 c 」が使われる）--%>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
+<!DOCTYPE html>
+
+<c:set var="color" value="red" /> <%-- set 変数宣言（変数名をvarに、値をvalueに） --%>
+<c:set var="food" value="<% sample.getFood(); %>" /> <%-- javaのコードも利用可能 --%>
 ```
 <br>
 
