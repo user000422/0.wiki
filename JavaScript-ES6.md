@@ -214,7 +214,7 @@ function functionName(sample) {
 
 functionName(); // function 呼び出し
 
-const result = function(); // functionの戻り値を変数に代入
+const result = functionName(); // functionの戻り値を変数に代入
 ```
 <br>
 
