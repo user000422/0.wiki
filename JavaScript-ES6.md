@@ -207,26 +207,14 @@ for(let ○○○ of xxx) { /* 処理内容 */ }
 **function**<br>
 呼び出し元と関数自体の引数に同じ名称を使うと、関数内でその名称の変数名に代入する処理などで競合する
 ```javascript
-// 基本構文 パラメータや, return を書かない記述方法もある
-function functionName(パラメータ) {
+// 基本構文 引数や, returnは必須ではない
+function functionName(sample) {
 	return result; // 返す値
 }
 
-○○○(渡す値) // function 呼び出し
+functionName(); // function 呼び出し
 
-// function宣言と同時に変数に代入 定義前にこの変数が呼び出されるとエラー
-const ○○○ = function(パラメータ) {
-	return 処理内容と返す値;
-}
-
-// function定義内で if文を使える
-const ○○○ = function(パラメータ) {
-	if(sample === 1){
-		return 処理内容と返す値;
-	}else{
-		return 処理内容と返す値;
-	}
-}
+const result = function(); // functionの戻り値を変数に代入
 ```
 <br>
 
