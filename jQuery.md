@@ -12,7 +12,8 @@ JavaScript同様、IDへのアクセスが最も速い<br>
 ```
 <br>
 
-**メソッド**
+**メソッド**<br>
+`.css()`より`.addClass()`のほうが速い
 ```javascript
 alert('Hello'); // アラート
 console.log('Hello'); // コンソール
@@ -22,7 +23,7 @@ $('#text-box').val(''); // 入力欄のテキスト削除
 
 $('#sample').fadeOut(1000); // フェードアウトさせる（数値指定はミリ秒）（click等と組み合わせる）
 
-$('#sample').css('opacity', '0.5'); // 透明度操作
+$('#sample').css('opacity', '0.5'); // インラインスタイル設定
 
 $('#sample').addClass('sample-color'); // クラス追加
 $('#sample').removeClass('sample-color'); // クラス削除
