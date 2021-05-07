@@ -28,6 +28,9 @@ $('#sample').css('opacity', '0.5'); // インラインスタイル設定
 $('#sample').addClass('sample-color'); // クラス追加
 $('#sample').removeClass('sample-color'); // クラス削除
 
+$('#sample').show(); // 表示（ display:block と同等 ）
+$('#sample').hide(); // 非表示（ display:none と同等 ）
+
 // placeholder 消去 & 設定（表示）
 $('指定先').removeAttr('placeholder'); // 消去
 $('指定先').attr('placeholder', 'ここに表示したいテキスト'); // 設定
