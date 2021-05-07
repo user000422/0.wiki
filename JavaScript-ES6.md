@@ -185,7 +185,7 @@ if(sample >= 1 || sample < 10) { … } // 論理演算 OR
 ```
 <br>
 
-<b>while</b> … 条件が true になる限り繰り返し続ける
+**while** … 条件が true になる限り繰り返し続ける
 ```javascript
 // 基本構文
 while(条件){
@@ -196,14 +196,16 @@ while(○○○ <= xxx.length){ … } // ○○○の文字数 が xxxの文字�
 ```
 <br>
 
-<b>for of</b> … 配列データ繰り返し特化記述 ES6 から<br>
+**for of** … 配列データ繰り返し特化記述 ES6 から<br>
 ※連想配列（オブジェクト）は`for in`を使うこと<br>
 ```javascript
 // 基本構文 ○○○ … データが保存される変数 , xxx … 対象配列変数
 for(let ○○○ of xxx) { /* 処理内容 */ }
 ```
+<br>
 
-**function** … 呼び出されたら処理して値を返す
+**function**<br>
+呼び出し元と関数自体の引数に同じ名称を使うと、関数内でその名称の変数名に代入する処理などで競合する
 ```javascript
 // 基本構文 パラメータや, return を書かない記述方法もある
 function functionName(パラメータ) {
