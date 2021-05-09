@@ -61,7 +61,7 @@ Webサイトよりダウンロードしたライブラリを `WEB-INF\lib` に�
 **include** … 共通で使い回せるjspファイルなどを呼び出す<br>
 動的includeタグは、終了タグの省略ができないため ` /> ` で終わらせる必要がある
 ```jsp
-<%-- 静的includeタグ インクルード先の内容を利用できる --%>
+<%-- 静的includeタグ インクルード先の内容（Java変数など）を利用できる --%>
 <%@ include file="/common.jsp" %>
 
 <!DOCTYPE html>
