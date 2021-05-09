@@ -71,6 +71,22 @@ Webサイトよりダウンロードしたライブラリを `WEB-INF\lib` に�
 ```
 <br>
 
+**EL式** … スコープに保存されたインスタンスを簡潔な記述で利用<br>
+仕組みはgetterが自動的に実行され、値を取得<br>
+スコープを指定しない場合の探査の順番 … 「Page」->「Request」->「Session」->「App」<br>
+EL式の暗黙のオブジェクトを利用しスコープを指定することができる<br>
+```jsp
+<%-- スコープを指定せず属性名とプロパティで指定 --%>
+${monster.name}
+
+<%-- sessionScope セッションスコープから取得 --%>
+${sessionScope.id}
+
+<%-- requestScope リクエストコープから取得 --%>
+${requestScope.name}
+```
+<br>
+
 **%{ ･･･ }（OGNL式）**　`value="%{ ･･･ }"`<br>
 %{ ･･･ }をつけないとvalue内の文字列がそのまま表示される<br>
 submit クリック後に error で入力欄の入力文字が消えるのを阻止
