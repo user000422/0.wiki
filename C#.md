@@ -34,7 +34,7 @@ list.Count(); // 格納された要素数
 **IO.Path**
 ```c#
 // ファイル名やパスから拡張子取得
-string ext = System.Io.Path.GetExtension(samplePath);
+string ext = System.IO.Path.GetExtension(samplePath);
 ```
 <br>
 
