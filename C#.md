@@ -21,6 +21,16 @@ if(String.IsNullOrEmpty(sample)) { /* */}
 ```
 <br>
 
+**配列**
+```c#
+// 宣言と同時に代入
+string[] sampleArray = {"red", "blue"};
+
+// 要素数取得
+int arrayLength = sampleArray.Length;
+```
+<br>
+
 **List**<br>
 `ArrayList`はどんな型でも格納可能
 ```c#
