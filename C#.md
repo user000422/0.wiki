@@ -10,7 +10,11 @@ string text = "hello";
 
 **if**
 ```c#
-if(sample == false) { /* */}
+if(sample == 0) {
+ /* */
+} else if(sample == 1) {
+ /* */
+}
 
 // IsNullOrEmpty nullもしくは空の場合true
 if(String.IsNullOrEmpty(sample)) { /* */}
