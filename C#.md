@@ -40,10 +40,15 @@ list.Count(); // 格納された要素数
 ```
 <br>
 
-**IO.Path**
+**System.IO**
 ```c#
+using System.IO;
+
+// ファイル存在チェック
+if(File.Exists(sampleFile)) { … }
+
 // ファイル名やパスから拡張子取得
-string ext = System.IO.Path.GetExtension(samplePath);
+string ext = Path.GetExtension(samplePath);
 ```
 <br>
 
