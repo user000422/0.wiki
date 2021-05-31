@@ -8,6 +8,9 @@ string text = "hello";
 ```
 <br>
 
+**this** … そのクラスのメンバにアクセス<br>
+<br>
+
 **if**
 ```c#
 if(sample == 0) {
