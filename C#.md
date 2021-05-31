@@ -47,6 +47,9 @@ using System.IO;
 // ファイル存在チェック
 if(File.Exists(sampleFile)) { … }
 
+// ディレクトリ存在チェック
+if(Directory.Exists("samplePath/subSamplePath")) { … }
+
 // ファイル名やパスから拡張子取得
 string ext = Path.GetExtension(samplePath);
 ```
