@@ -26,8 +26,7 @@ if(String.IsNullOrEmpty(sample)) { /* */}
 // 宣言と同時に代入
 string[] sampleArray = {"red", "blue"};
 
-// 要素数取得
-int arrayLength = sampleArray.Length;
+sampleArray.Length; // 格納された要素数
 ```
 <br>
 
