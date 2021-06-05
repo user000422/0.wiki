@@ -44,12 +44,17 @@ sampleArray.Length; // 格納された要素数
 <br>
 
 **List**<br>
-`ArrayList`はどんな型でも格納可能
+`ArrayList`はどんな型でも格納可能<br>
+`ArrayList`は値を取得する際に、キャスト必須なのが面倒
 ```c#
-var list = new List<string>();
+var list = new List<string>(); // List宣言1
+List<string> sampleList = new List<string>(); // List宣言2
 var arrayList = new ArrayList();
 
 list.Count(); // 格納された要素数
+list.Add("red"); // 要素を末尾に追加 
+list.RemoveAt(0); // 要素の削除（インデックス指定）
+var result = list.Contains("red"); // 要素をチェック
 ```
 <br>
 
