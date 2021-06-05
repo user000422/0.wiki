@@ -43,6 +43,14 @@ list.Count(); // 格納された要素数
 ```
 <br>
 
+**型変換**
+```c#
+string str = "100"
+int num = int.Parse(str); // 文字列を数値に
+str = num.ToSTring(); // 数値を文字列に
+```
+<br>
+
 **System**
 ```c#
 using System;
