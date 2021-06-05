@@ -43,6 +43,15 @@ list.Count(); // 格納された要素数
 ```
 <br>
 
+**System**
+```c#
+using System;
+
+// 比較（戻り値 : 左の値 - 右の値）
+var result = text1.CompareTo(text2);
+```
+<br>
+
 **System.IO**
 ```c#
 using System.IO;
