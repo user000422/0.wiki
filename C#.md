@@ -48,8 +48,8 @@ list.Count(); // 格納された要素数
 using System;
 
 // 比較（戻り値 : 左の値 - 右の値）（文字列比較の場合は辞書順）
-var result = num1.CompareTo(10);
-var result = text1.CompareTo(text2);
+var numResult = num1.CompareTo(10);
+var textResult = text1.CompareTo(text2);
 ```
 <br>
 
