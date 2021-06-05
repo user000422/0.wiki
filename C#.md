@@ -24,6 +24,16 @@ if(String.IsNullOrEmpty(sample)) { /* */}
 ```
 <br>
 
+**for**
+```c#
+// 基本型
+for(int i = 0; i < array.Count; i++) { … }
+
+// foreach
+foreach(var item in array) { … }
+```
+<br>
+
 **配列**
 ```c#
 // 宣言と同時に代入
