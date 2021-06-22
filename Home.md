@@ -24,7 +24,7 @@ VScode<br>
 **リモート先のリモート先でwindowsパスワードを変える方法**<br>
 最終リモート先の画面を最小化し、手前のリモート環境でスクリーンボードを起動し「ctrl」+「alt」+「end」<br>
 
-
+```html
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -62,3 +62,4 @@ VScode<br>
 
 </body>
 </html>
+```
