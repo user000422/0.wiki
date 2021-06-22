@@ -25,3 +25,40 @@ VScode<br>
 最終リモート先の画面を最小化し、手前のリモート環境でスクリーンボードを起動し「ctrl」+「alt」+「end」<br>
 
 
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>ここにタイトル</title>
+  <style>
+    h2 {
+      border-left: 6px solid gray;
+      padding-left: 6px;
+    }
+  </style>
+</head>
+<body>
+
+<a href="#case-1">テストケース1</a><br>
+<a href="#case-2">テストケース2</a><br>
+
+
+<h2 id="case-1">テストケース1</h2>
+
+<p>
+テーブル<br>
+<a href="test.txt">詳細</a><br>
+</p>
+
+<p>
+ログ<br>
+<a href="test.txt">稼動ログ</a><br>
+<a href="test.txt">イベントログ</a><br>
+</p>
+
+<hr>
+
+<h2 id="case-2">テストケース2</h2>
+
+</body>
+</html>
