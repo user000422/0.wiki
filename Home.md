@@ -24,8 +24,3 @@ VScode<br>
 
 **リモート先のリモート先でwindowsパスワードを変える方法**<br>
 最終リモート先の画面を最小化し、手前のリモート環境でスクリーンボードを起動し「ctrl」+「alt」+「end」<br>
-
-※怖いから対象フォルダのみ退避で実行<br>
-for /r %%i in (*.log) do del %%i<br>
-for /r %%i in (event*.png) do del %%i<br>
-for /r %%i in (ale*.png) do del %%i<br>
