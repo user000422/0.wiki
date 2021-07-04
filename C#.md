@@ -60,7 +60,7 @@ var result = list.Contains("red"); // 要素をチェック
 
 **型変換**
 ```c#
-string str = "100"
+string str = "100";
 int num = int.Parse(str); // 文字列を数値に
 str = num.ToSTring(); // 数値を文字列に
 ```
