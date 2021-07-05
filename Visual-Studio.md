@@ -1,5 +1,9 @@
 **Visual Studio Community** … 無償（個人開発者向け）<br>
 
+**Visual Studio**<br>
+`.NETデスクトップ開発` と `ユニバーサルWind…プラットフォーム開発` をチェック<br>
+Webアプリは`Windowsフォームアプリケーション`プロジェクト<br>
+
 **gitプロジェクトの取り込み方法**<br>
 プロジェクトを開く -> 「対象プロジェクトフォルダのXXX.sln」ファイル<br>
 
