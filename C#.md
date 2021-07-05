@@ -70,9 +70,14 @@ str = num.ToSTring(); // 数値を文字列に
 ```
 <br>
 
+
+
 **System**
 ```c#
 using System;
+
+// コンソール標準出力
+Console.WriteLine("Hello");
 
 // 比較（戻り値 : 左の値 - 右の値）（文字列比較の場合は辞書順）
 var numResult = num1.CompareTo(10);
