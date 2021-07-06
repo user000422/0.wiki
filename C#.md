@@ -17,11 +17,15 @@ const int money = 100;
 **this** … そのクラスのメンバにアクセス<br>
 <br>
 
-**if**
+**if**<br>
+`{}`の位置に決まりはないがプロジェクトごとに統一すべき
 ```c#
-if(sample == 0) {
+if(sample == 0)
+{
  /* */
-} else if(sample == 1) {
+}
+else if(sample == 1)
+{
  /* */
 }
 
