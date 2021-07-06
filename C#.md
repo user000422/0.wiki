@@ -44,7 +44,7 @@ for (int i = 0; i < array.Count; i++) { /* */ }
 foreach (var item in array) { /* */ }
 
 // while 基本型
-while () { /* */ }
+while (life > 0) { life-- }
 ```
 <br>
 
