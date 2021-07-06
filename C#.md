@@ -34,15 +34,20 @@ if(String.IsNullOrEmpty(sample)) { /* */}
 ```
 <br>
 
-**for**
+**ループ**<br>
+基本は`for`、繰り返す回数が分かっていないなど複雑な処理の場合は`while`
 ```c#
-// 基本型
-for(int i = 0; i < array.Count; i++) { … }
+// for 基本型
+for (int i = 0; i < array.Count; i++) { /* */ }
 
 // foreach
-foreach(var item in array) { … }
+foreach (var item in array) { /* */ }
+
+// while 基本型
+while () { /* */ }
 ```
 <br>
+
 
 **配列**
 ```c#
