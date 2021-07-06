@@ -46,6 +46,16 @@ foreach (var item in array) { /* */ }
 // while 基本型
 int life = 10;
 while (life > 0) { life--; }
+
+// while break ループを抜ける（whileが二重の場合1つのみ抜ける）
+while (true)
+{
+  if (life < 3)
+  {
+    break;
+  }
+  life--;
+}
 ```
 <br>
 
