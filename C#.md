@@ -62,6 +62,9 @@ while (true)
 
 **配列**
 ```c#
+// 宣言と同時に要素数指定
+int[] xxx = new int[10];
+
 // 宣言と同時に代入
 string[] sampleArray = {"red", "blue"};
 
