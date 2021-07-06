@@ -8,6 +8,9 @@
 var sample = "hello"; // 型推論（値がfalseならbool判定など）
 int number = 10;
 string text = "hello";
+
+// 定数（値の書き換え不可 ※エラー）
+const int money = 100;
 ```
 <br>
 
