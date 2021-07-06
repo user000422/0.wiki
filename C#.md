@@ -45,7 +45,7 @@ foreach (var item in array) { /* */ }
 
 // while 基本型
 int life = 10;
-while (life > 0) { life-- }
+while (life > 0) { life--; }
 ```
 <br>
 
