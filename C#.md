@@ -90,8 +90,14 @@ var result = list.Contains("red"); // 要素をチェック
 
 **メソッド**
 ```c#
+// 基本型
+int SampleA(int money)
+{
+  return money;
+}
+
 // 戻り値なし
-void SampleA() { /* */ }
+void SampleV() { /* */ }
 ```
 <br>
 
