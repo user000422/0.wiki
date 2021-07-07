@@ -62,16 +62,14 @@ while (true)
 
 **配列**
 ```c#
-// 宣言と同時に要素数指定
-int[] xxx = new int[10];
-
-// 宣言と同時に代入
-string[] sampleArray = {"red", "blue"};
+int[] xxx = new int[10]; // 宣言と同時に要素数指定
+string[] sampleArray = {"red", "blue"}; // 宣言と同時に代入
 
 sampleArray.Length; // 格納された要素数
 
 // 多次元配列
-string[,] colors = {{red, blue}, {black, white}};
+string[,] monsters = new string[2, 2]; // 宣言と同時に要素数指定
+string[,] colors = {{"red", "blue"}, {"black", "white"}}; // 宣言と同時に代入
 ```
 <br>
 
