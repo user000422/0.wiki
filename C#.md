@@ -104,6 +104,12 @@ void SampleV() { /* */ }
 ```
 <br>
 
+**カプセル化**
+```c#
+public string name;
+```
+<br>
+
 **型変換**
 ```c#
 string str = "100";
