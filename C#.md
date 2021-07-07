@@ -88,6 +88,13 @@ var result = list.Contains("red"); // 要素をチェック
 ```
 <br>
 
+**メソッド**
+```c#
+// 戻り値なし
+void SampleA() { /* */ }
+```
+<br>
+
 **型変換**
 ```c#
 string str = "100";
@@ -95,8 +102,6 @@ int num = int.Parse(str); // 文字列を数値に
 str = num.ToSTring(); // 数値を文字列に
 ```
 <br>
-
-
 
 **System**
 ```c#
