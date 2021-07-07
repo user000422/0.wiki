@@ -91,9 +91,12 @@ var result = list.Contains("red"); // 要素をチェック
 **メソッド**
 ```c#
 // 基本型
-int SampleA(int money)
+int SampleA(string Name)
 {
-  return money;
+  if(Name == "Dragon")
+  {
+    return 10; // 戻り値
+  }
 }
 
 // 戻り値なし
