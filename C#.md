@@ -69,6 +69,9 @@ int[] xxx = new int[10];
 string[] sampleArray = {"red", "blue"};
 
 sampleArray.Length; // 格納された要素数
+
+// 多次元配列
+string[,] colors = {{red, blue}, {black, white}};
 ```
 <br>
 
