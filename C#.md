@@ -14,7 +14,7 @@ const int money = 100;
 ```
 <br>
 
-**this** … そのクラスのメンバにアクセス<br>
+**this** … ` this.変数名 `でそのクラスのメンバにアクセス<br>
 <br>
 
 **if**<br>
