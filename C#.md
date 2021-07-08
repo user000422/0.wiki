@@ -88,9 +88,9 @@ var result = list.Contains("red"); // 要素をチェック
 ```
 <br>
 
-**メソッド**
+**その他**
 ```c#
-// 基本型
+// メソッド 基本型
 int SampleA(string Name)
 {
   if(Name == "Dragon")
@@ -99,8 +99,12 @@ int SampleA(string Name)
   }
 }
 
-// 戻り値なし
+// メソッド 戻り値なし
 void SampleV() { /* */ }
+
+// インスタンス作成（作成元のクラスの変数やメソッドを使用できる）
+Monster dragon = new Monster();
+dragon.name = "緑龍";
 ```
 <br>
 
