@@ -106,7 +106,8 @@ void SampleV() { /* */ }
 Monster dragon = new Monster();
 dragon.name = "緑龍";
 
-// コンストラクタ 必ずpublic修飾子を使う 戻り値は禁止（インスタンスされた時に自動で行う処理、デフォルト値設定など）
+// コンストラクタ（インスタンスされた時に自動で行う処理、デフォルト値設定など）
+// 必ずpublic修飾子を使う 戻り値の定義は禁止 オーバーロード可
 public Monster() { this.hp = 10; }
 // コンストラクタ 引数あり
 public Monster(string name) { this.name = name; this.hp = 10; }
