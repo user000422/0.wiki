@@ -107,6 +107,7 @@ Monster dragon = new Monster();
 dragon.name = "緑龍";
 
 // コンストラクタ（インスタンスされた時に自動で行う処理、デフォルト値設定など）
+// 必ずpublic修飾子を使う 戻り値は禁止 引数を設定しても問題ない
 public Monster() { this.hp = 10; }
 ```
 <br>
