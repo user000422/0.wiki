@@ -105,6 +105,9 @@ void SampleV() { /* */ }
 // インスタンス作成（作成元のクラスの変数やメソッドを使用できる）
 Monster dragon = new Monster();
 dragon.name = "緑龍";
+
+// コンストラクタ（インスタンスされた時に自動で行う処理、デフォルト値設定など）
+public Monster { this.hp = 10; }
 ```
 <br>
 
