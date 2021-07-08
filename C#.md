@@ -111,6 +111,8 @@ dragon.name = "緑龍";
 public Monster() { this.hp = 10; }
 // コンストラクタ 引数あり
 public Monster(string name) { this.name = name; this.hp = 10; }
+// コンストラクタ 引数なしのコンストラクタで引数ありのコンストラクタを実行（よく使われる）
+public Monster() : this("スライム") { /* */ }
 
 ```
 <br>
