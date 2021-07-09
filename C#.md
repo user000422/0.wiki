@@ -117,13 +117,27 @@ public Monster() : this("スライム") { /* */ }
 ```
 <br>
 
-**カプセル化**
+**カプセル化 アクセス修飾子**<br>
+アクセス修飾子を省略すると `private` として扱われる<br>
+メンバは基本的に `private` を使用すること
 ```c#
-public string name; // public 全てのクラスからアクセス可
-private string address; // private 自身のクラス以外からはアクセス不可
+public string address; // public 全てのクラスからアクセス可
+private string name; // private 自身のクラス以外からはアクセス不可
 protected int money; // protected 自身のクラスと派生クラス以外からはアクセス不可
 
 public void View() { /* */ } // メソッドにもアクセス修飾子を使用可
+
+// set
+public void SetName()
+{
+  this.hp = hp;
+}
+
+// get
+public string GetName()
+{
+  return this.name;
+}
 ```
 <br>
 
