@@ -119,7 +119,8 @@ public Monster() : this("スライム") { /* */ }
 
 **カプセル化 アクセス修飾子**<br>
 アクセス修飾子を省略すると `private` として扱われる<br>
-メンバは基本的に `private` を使用し、意図しない値が設定されることを防ぐ
+メンバは基本的に `private` を使用し、意図しない値が設定されることを防ぐ<br>
+c#3以降は、`プロパティ` を使用し、冗長的なsetやgetの記述を簡潔にすることができる
 ```c#
 public string address; // public 全てのクラスからアクセス可
 private string name; // private 自身のクラス以外からはアクセス不可
@@ -127,16 +128,21 @@ protected int money; // protected 自身のクラスと派生クラス以外か�
 
 public void View() { /* */ } // メソッドにもアクセス修飾子を使用可
 
-// set
-public void SetName()
-{
-  this.hp = hp;
-}
+// set get プロパティを使わない記述
+public void SetName() { this.hp = hp; }
+public string GetName() { return this.name; }
 
-// get
-public string GetName()
+// set get プロパティ使用
+public string Name
 {
-  return this.name;
+  set
+  {
+    this.name = value;
+  }
+  get
+  {
+    return this.name;
+  }
 }
 ```
 <br>
