@@ -144,6 +144,12 @@ public string Name
     return this.name;
   }
 }
+
+// 外部クラスからプロパティへのアクセス
+Monster monster = new Monster(); // インスタンス化
+monster.Name = "スライムナイト"; // set
+Console.WriteLine(monster.Name); // get
+
 ```
 <br>
 
