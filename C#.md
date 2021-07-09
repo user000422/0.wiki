@@ -119,7 +119,9 @@ public Monster() : this("スライム") { /* */ }
 
 **カプセル化**
 ```c#
-public string name;
+public string name; // public 全てのクラスからアクセス可
+private string address; // private 自身のクラス以外からはアクセス不可
+protected int money; // protected 自身のクラスと派生クラス以外からはアクセス不可
 ```
 <br>
 
