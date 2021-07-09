@@ -119,7 +119,7 @@ public Monster() : this("スライム") { /* */ }
 
 **カプセル化 アクセス修飾子**<br>
 アクセス修飾子を省略すると `private` として扱われる<br>
-メンバは基本的に `private` を使用すること
+メンバは基本的に `private` を使用し、意図しない値が設定されることを防ぐ
 ```c#
 public string address; // public 全てのクラスからアクセス可
 private string name; // private 自身のクラス以外からはアクセス不可
