@@ -114,6 +114,11 @@ public Monster(string name) { this.name = name; this.hp = 10; }
 // コンストラクタ 引数なしのコンストラクタで引数ありのコンストラクタを実行（よく使われる）
 public Monster() : this("スライム") { /* */ }
 
+// 継承（継承したクラスのメソッドを使用可能）
+class Dragon : Monster
+{
+  // 継承したMonsterクラスのメソッドを使用できる
+}
 ```
 <br>
 
