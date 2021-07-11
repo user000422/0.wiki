@@ -122,7 +122,7 @@ class Dragon : Monster
 }
 
 // メソッドオーバーライド 継承したメソッドの中身を書き換える
-public virtua void SampleC) { /* */ } // オーバーライドされるメソッドには「virtual」
+public virtual void SampleC) { /* */ } // オーバーライドされるメソッドには「virtual」
 public override void SampleC() { /* */ } // オーバーライドするメソッドには「override」
 ```
 <br>
