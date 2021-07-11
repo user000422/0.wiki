@@ -130,7 +130,7 @@ c#3以降は、`プロパティ` を使用し、冗長的なsetやgetの記述�
 ```c#
 public string address; // public 全てのクラスからアクセス可
 private string name; // private 自身のクラス以外からはアクセス不可
-protected int money; // protected 自身のクラスと派生クラス以外からはアクセス不可
+protected int money; // protected 自身のクラスと派生クラス（継承クラス）以外からはアクセス不可
 
 public void View() { /* */ } // メソッドにもアクセス修飾子を使用可
 
