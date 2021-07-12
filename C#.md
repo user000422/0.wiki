@@ -205,7 +205,9 @@ MS社より、「System.Collections」は非推奨、「System.Collections.Gener
 using System.Collections.Generic;
 
 // Dictionary キーと値のペア
-Dictionary<string, int> d = new Dictionary<string, int>(); // 宣言
-var d = new Dictionary<string, int>(); // 宣言（varにより左辺短縮形）
+Dictionary<string, int> dictionary = new Dictionary<string, int>(); // 宣言
+var dictionary = new Dictionary<string, int>(); // 宣言（varにより左辺短縮形）
+dictionary.Add("key1", 10); // 追加
+int result = dictionary.Keys; // キー数（要素数）
 ```
 <br>
