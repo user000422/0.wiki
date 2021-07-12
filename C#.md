@@ -199,3 +199,13 @@ string ext = Path.GetExtension(samplePath);
 ```
 <br>
 
+**System.Collections.Generic**<br>
+MS社より、「System.Collections」は非推奨、「System.Collections.Generic」を推奨
+```c#
+using System.Collections.Generic;
+
+// Dictionary キーと値のペア
+Dictionary<string, int> d = new Dictionary<string, int>(); // 宣言
+var d = new Dictionary<string, int>(); // 宣言（varにより左辺短縮形）
+```
+<br>
