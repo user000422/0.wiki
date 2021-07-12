@@ -81,10 +81,12 @@ MS社より、「System.Collections」は非推奨、「System.Collections.Gener
 var list = new List<string>(); // List宣言1
 List<string> sampleList = new List<string>(); // List宣言2
 
-list.Count(); // 格納された要素数
+list.Count(); // 格納された要素数（forなどで使用）
 list.Add("red"); // 要素を末尾に追加 
 list.RemoveAt(0); // 要素の削除（インデックス指定）
 var result = list.Contains("red"); // 要素をチェック
+
+list.Sort(); // 要素を小さい順に並び替え
 
 // ArrayList どんな型でも格納可能、値を取得する際にキャスト必須
 var arrayList = new ArrayList();
@@ -92,6 +94,7 @@ var arrayList = new ArrayList();
 /*--- Dictionary（キーと値のペア） ---*/
 Dictionary<string, int> dictionary = new Dictionary<string, int>(); // 宣言
 var dictionary = new Dictionary<string, int>(); // 宣言（varにより左辺短縮形）
+
 dictionary.Add("key1", 10); // 追加
 int result = dictionary.Keys; // キー数（要素数）
 bool result = dictionary.ContainsKey("key1"); // キー存在確認
