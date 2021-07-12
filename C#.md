@@ -94,6 +94,7 @@ Dictionary<string, int> dictionary = new Dictionary<string, int>(); // 宣言
 var dictionary = new Dictionary<string, int>(); // 宣言（varにより左辺短縮形）
 dictionary.Add("key1", 10); // 追加
 int result = dictionary.Keys; // キー数（要素数）
+bool result = dictionary.ContainsKey("key1"); // キー存在確認
 ```
 <br>
 
