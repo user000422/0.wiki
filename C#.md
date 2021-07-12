@@ -74,7 +74,7 @@ string[,] colors = {{"red", "blue"}, {"black", "white"}}; // 宣言と同時に�
 ```
 <br>
 
-**System.Collections.Generic**<br>
+**System.Collections.Generic（コレクション）**<br>
 MS社より、「System.Collections」は非推奨、「System.Collections.Generic」を推奨
 ```c#
 /*--- List ---*/
