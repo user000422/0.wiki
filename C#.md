@@ -74,20 +74,35 @@ string[,] colors = {{"red", "blue"}, {"black", "white"}}; // 宣言と同時に�
 ```
 <br>
 
-**List**<br>
-`ArrayList`はどんな型でも格納可能<br>
-`ArrayList`は値を取得する際に、キャスト必須なのが面倒
+**System.Collections.Generic**<br>
+MS社より、「System.Collections」は非推奨、「System.Collections.Generic」を推奨
 ```c#
+// List
+
 var list = new List<string>(); // List宣言1
 List<string> sampleList = new List<string>(); // List宣言2
-var arrayList = new ArrayList();
 
 list.Count(); // 格納された要素数
 list.Add("red"); // 要素を末尾に追加 
 list.RemoveAt(0); // 要素の削除（インデックス指定）
 var result = list.Contains("red"); // 要素をチェック
+
+// ArrayList どんな型でも格納可能、値を取得する際にキャスト必須
+var arrayList = new ArrayList();
 ```
 <br>
+
+```c#
+// Dictionary
+
+// Dictionary キーと値のペア
+Dictionary<string, int> dictionary = new Dictionary<string, int>(); // 宣言
+var dictionary = new Dictionary<string, int>(); // 宣言（varにより左辺短縮形）
+dictionary.Add("key1", 10); // 追加
+int result = dictionary.Keys; // キー数（要素数）
+```
+<br>
+
 
 **その他**
 ```c#
@@ -199,15 +214,3 @@ string ext = Path.GetExtension(samplePath);
 ```
 <br>
 
-**System.Collections.Generic**<br>
-MS社より、「System.Collections」は非推奨、「System.Collections.Generic」を推奨
-```c#
-using System.Collections.Generic;
-
-// Dictionary キーと値のペア
-Dictionary<string, int> dictionary = new Dictionary<string, int>(); // 宣言
-var dictionary = new Dictionary<string, int>(); // 宣言（varにより左辺短縮形）
-dictionary.Add("key1", 10); // 追加
-int result = dictionary.Keys; // キー数（要素数）
-```
-<br>
