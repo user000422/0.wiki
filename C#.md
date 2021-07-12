@@ -77,7 +77,7 @@ string[,] colors = {{"red", "blue"}, {"black", "white"}}; // 宣言と同時に�
 **System.Collections.Generic**<br>
 MS社より、「System.Collections」は非推奨、「System.Collections.Generic」を推奨
 ```c#
-// List
+/*--- List ---*/
 
 var list = new List<string>(); // List宣言1
 List<string> sampleList = new List<string>(); // List宣言2
@@ -89,11 +89,8 @@ var result = list.Contains("red"); // 要素をチェック
 
 // ArrayList どんな型でも格納可能、値を取得する際にキャスト必須
 var arrayList = new ArrayList();
-```
-<br>
 
-```c#
-// Dictionary
+/*--- Dictionary ---*/
 
 // Dictionary キーと値のペア
 Dictionary<string, int> dictionary = new Dictionary<string, int>(); // 宣言
