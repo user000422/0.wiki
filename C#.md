@@ -86,7 +86,7 @@ list.Add("red"); // 要素を末尾に追加
 list.RemoveAt(0); // 要素の削除（インデックス指定）
 var result = list.Contains("red"); // 要素をチェック
 
-list.Sort(); // 要素を小さい順に並び替え
+list.Sort(); // 要素を小さい順に並び替え（string型などの場合abc順）
 
 // ArrayList どんな型でも格納可能、値を取得する際にキャスト必須
 var arrayList = new ArrayList();
