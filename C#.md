@@ -212,3 +212,13 @@ string ext = Path.GetExtension(samplePath);
 ```
 <br>
 
+**ref修飾子 out修飾子**<br>
+メソッドに引数を渡す際に、値型を渡すと呼び出し元の変数の値は変わらない（メソッド内でしか変わらない）<br>
+そこで値型の引数を`ref修飾子`を利用し渡すことで呼び出し元の変数の値も変わる
+```c#
+int num = 1; // 値型の変数
+void Sample(ref int num) { num = 100; } // 引数 ref修飾子
+Sample(ref num); // メソッドを呼び出す際にも ref 必須
+```
+<br>
+
