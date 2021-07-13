@@ -223,7 +223,7 @@ SampleR(ref num); // メソッドを呼び出す際にも ref 必須
 
 int hp; // 値型の変数（代入無し）
 void SampleO(out int hp) { hp = 100; } // 引数 out修飾子
-SampleO(out hp); メソッドを呼び出す際にも out 必須
+SampleO(out hp); // メソッドを呼び出す際にも out 必須
 ```
 <br>
 
