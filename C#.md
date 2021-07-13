@@ -214,11 +214,16 @@ string ext = Path.GetExtension(samplePath);
 
 **ref修飾子 out修飾子**<br>
 メソッドに引数を渡す際に、値型を渡すと呼び出し元の変数の値は変わらない（メソッド内でしか変わらない）<br>
-そこで値型の引数を`ref修飾子`を利用し渡すことで呼び出し元の変数の値も変わる
+そこで値型の引数を `ref 修飾子` を利用し渡すことで呼び出し元の変数の値も変わる<br>
+値を代入していない変数を使用する場合は `out 修飾子` を使う
 ```c#
 int num = 1; // 値型の変数
 void Sample(ref int num) { num = 100; } // 引数 ref修飾子
-Sample(ref num); // メソッドを呼び出す際にも ref 必須
+SampleR(ref num); // メソッドを呼び出す際にも ref 必須
+
+int hp; // 値型の変数（代入無し）
+void SampleO(out int hp) { hp = 100; } // 引数 out修飾子
+SampleO(out hp); メソッドを呼び出す際にも out 必須
 ```
 <br>
 
