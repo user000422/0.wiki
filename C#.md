@@ -181,7 +181,7 @@ Console.WriteLine(monster.Name); // get
 string str = "100";
 int num = 100;
 
-str = num.ToSTring(); // 数値を文字列に変換
+str = num.ToString(); // 数値を文字列に変換
 
 int num = int.Parse(str); // 文字列を数値に変換
 
