@@ -22,3 +22,10 @@
 **コントロール**<br>
 Button … xxx<br>
 Label … xxx<br>
+
+xxx<br>
+```c#
+// イベントハンドラ 文字表示を書き換える
+this.SampleLabel.Text = "イベントで書き換えられました";
+```
+<br>
