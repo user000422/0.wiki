@@ -185,8 +185,8 @@ str = num.ToSTring(); // 数値を文字列に変換
 
 int num = int.Parse(str); // 文字列を数値に変換
 
-// int型に変換できない文字列を数値にする定石処理
-if(int.TryParse(str, out num)) { /* 成功 */ }
+// int型に変換できない文字列を数値にする定石処理（ifで使用することも多い）
+bool result = int.TryParse(str, out num);
 ```
 <br>
 
