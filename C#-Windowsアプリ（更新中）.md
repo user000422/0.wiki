@@ -24,8 +24,9 @@
 対象のコントロールを選択 > `プロパティウインドウ` > `イベント` > `アクション` > イベント選択<br>
 
 **コントロール**<br>
-Button … xxx<br>
-Label … xxx<br>
+Button … ボタン<br>
+Label … 文字表示<br>
+ComboBox … ドロップダウンメニュー<br>
 
 xxx<br>
 ```c#
