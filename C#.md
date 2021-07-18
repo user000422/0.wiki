@@ -179,12 +179,14 @@ Console.WriteLine(monster.Name); // get
 **型変換**
 ```c#
 string str = "100";
-int num;
+int num = 100;
 
+str = num.ToSTring(); // 数値を文字列に変換
 
-int num = int.Parse(str); // 文字列を数値に
+int num = int.Parse(str); // 文字列を数値に変換
 
-
+// int型に変換できない文字列を数値にする定石処理
+if(int.TryParse(str, out num)) { /* 成功 */ }
 ```
 <br>
 
