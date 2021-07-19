@@ -33,9 +33,13 @@ ComboBox … ドロップダウンメニュー<br>
 ListBox … リストから項目選択<br>
 TextBox … 文字入力<br>
 
+**イベントハンドラ**<br>
+**SelectedIndexChanged（ListBox）**… 項目を選択した際に実行<br>
+
 xxx<br>
 ```c#
 // イベントハンドラ 文字表示を書き換える
 this.SampleLabel.Text = "イベントで書き換えられました";
 ```
 <br>
+
