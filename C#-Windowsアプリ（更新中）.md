@@ -30,6 +30,8 @@
 Button … ボタン<br>
 Label … 文字表示<br>
 ComboBox … ドロップダウンメニュー<br>
+ListBox … リストから項目選択<br>
+TextBox … 文字入力<br>
 
 xxx<br>
 ```c#
