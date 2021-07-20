@@ -102,8 +102,8 @@ bool result = dictionary.ContainsKey("key1"); // キー存在確認
 // foreachでDictionaryを扱う場合は、KeyValuePairを使うと便利
 foreach (KeyValuePair<string, string> data in dictionary)
 {
-  string resultK = data.key; // keyを取得
-  string resultV = data.value; // valueを取得
+  string resultK = data.Key; // keyを取得
+  string resultV = data.Value; // valueを取得
 }
 ```
 <br>
