@@ -98,6 +98,13 @@ var dictionary = new Dictionary<string, int>(); // 宣言（varにより左辺�
 dictionary.Add("key1", 10); // 追加
 int result = dictionary.Keys; // キー数（要素数）
 bool result = dictionary.ContainsKey("key1"); // キー存在確認
+
+// foreachでDictionaryを扱う場合は、KeyValuePairを使うと便利
+foreach (KeyValuePair<string, string> data in dictionary)
+{
+  string resultK = data.key; // keyを取得
+  string resultV = data.value; // valueを取得
+}
 ```
 <br>
 
