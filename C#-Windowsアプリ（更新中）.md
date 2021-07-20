@@ -40,6 +40,9 @@ xxx<br>
 ```c#
 // イベントハンドラ 文字表示を書き換える
 this.SampleLabel.Text = "イベントで書き換えられました";
+
+// イベントハンドラ ListBoxに項目を表示
+this.SampleListBox.Items.Add("項目1");
 ```
 <br>
 
