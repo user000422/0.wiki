@@ -11,7 +11,8 @@ while (!reader.EndOfStream)
 }
 
 // ファイルを閉じる（finallyを使うのが基本）
-reader.Close();
+reader.Close(); // 閉じる
+reader.Dispose(); // メモリ解放
 ```
 <br>
 
