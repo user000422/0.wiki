@@ -37,6 +37,8 @@ TextBox … 文字入力<br>
 MenuStrip … 上部メニューバー（プルダウンの項目も設定可能）<br>
 <h2>メニューとツールバー</h2>
 
+<h2>データ</h2>
+
 **データ**<br>
 DataGridView … xxxxx<br>
 
