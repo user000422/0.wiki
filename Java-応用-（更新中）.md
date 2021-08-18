@@ -1,3 +1,6 @@
+**バージョンで使用できるメソッド**<br>
+**strip（文字列前後のスペース除去）** … Java11（以前は「StringUtils.strip();」で代替していた）<br>
+
 **AutoBoxing AutoUnboxing（ Java5 ）**<br>
 ラッパー型とデータ型の型変換の際に変換用メソッドを使わなくても自動で変換してくれる仕様<br>
 
