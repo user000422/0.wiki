@@ -1,5 +1,9 @@
-**jquery.layout.js（jQuery UI Layout Plug-in）**<br>
+**jquery-ui.js（jQuery UI）… UIウィジェット作成支援**<br>
+`$("#sample").resizable();` … 対象要素をリサイズ（縁をドラッグで）可能な要素にする<br>
+
+**jquery.layout.js（jQuery UI Layout Plug-in）… ページを分割しアプリケーション風に表示**<br>
 画面を5分割にレイアウトするプラグイン（上、右、下、左、中）<br>
+`class="ui-layout-center"` は必須<br>
 
 ```html
 <!-- 基本型 -->
@@ -14,4 +18,3 @@
 ```
 <br>
 
-` class="ui-layout-center" ` は必須<br>
