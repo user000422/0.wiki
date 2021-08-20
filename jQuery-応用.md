@@ -2,7 +2,7 @@
 画面を5分割にレイアウトするプラグイン（上、右、下、左、中）<br>
 
 ```html
-// 基本型
+<!-- 基本型 -->
 <script>
   var sampleLayout;
   $(document).ready(function() {
