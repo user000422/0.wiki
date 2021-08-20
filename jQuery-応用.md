@@ -13,3 +13,5 @@
 </script>
 ```
 <br>
+
+` class="ui-layout-center" ` は必須<br>
