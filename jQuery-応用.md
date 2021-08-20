@@ -3,7 +3,7 @@
 ```html
 <!-- 基本型 -->
 <script>
-$(function () {
+$(function() {
   $("#sample").resizable();
 }
 </script>
