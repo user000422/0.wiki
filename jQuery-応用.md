@@ -21,7 +21,7 @@ $(function() {
   var sampleLayout;
   $(document).ready(function() {
     sampleLayout = $('body').layout({
-      // 内容
+      applyDefaultStyles: true // 分割基本型
     }
   }
 </script>
