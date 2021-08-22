@@ -23,6 +23,7 @@ $(function() {
     sampleLayout = $('body').layout({
       applyDefaultStyles: true, // 分割基本型
       north__size: 100, // 北要素の高さ変更
+      spacing_open: 10, // 要素ごとの隙間の幅を変更
     }
   }
 </script>
