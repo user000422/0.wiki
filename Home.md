@@ -27,3 +27,4 @@ VScode<br>
 
 `).layout(`で検索<br>
 普通は`window.open()`のはずなのに<br>
+どうやってopenさせてるか探すのが優先？<br>
