@@ -21,7 +21,8 @@ $(function() {
   var sampleLayout;
   $(document).ready(function() {
     sampleLayout = $('body').layout({
-      applyDefaultStyles: true // 分割基本型
+      applyDefaultStyles: true, // 分割基本型
+      north__size: 100, // 北要素の高さ変更
     }
   }
 </script>
