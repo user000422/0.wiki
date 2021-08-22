@@ -11,6 +11,7 @@ $(function() {
 <br>
 
 **jquery.layout.js（jQuery UI Layout Plug-in）… ページを分割しアプリケーション風に表示**<br>
+`jquery.js`を読み込ませる必要がある（ZIPでダウンロードしたら入ってる）<br>
 画面を5分割にレイアウトするプラグイン（上、右、下、左、中）<br>
 `class="ui-layout-center"` は必須<br>
 
