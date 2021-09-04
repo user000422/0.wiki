@@ -25,7 +25,4 @@ VScode<br>
 **リモート先のリモート先でwindowsパスワードを変える方法**<br>
 最終リモート先の画面を最小化し、手前のリモート環境でスクリーンボードを起動し「ctrl」+「alt」+「end」<br>
 
-`).layout(`で検索<br>
-普通は`window.open()`のはずなのに<br>
-どうやってopenさせてるか探すのが優先？<br>
-!!!対応ブラウザ!!! 前回はIE11のみ対応だった旨も<br>
+https://yuki.world/dto-into-arraylist/<br>
