@@ -63,12 +63,16 @@ git remote set-url origin http://アカウント名:パスワード@github.com/�
 # チーム開発でcloneするときの
 git clone https://github.com/ユーザー名/リポジトリ名
 ```
+<br>
 
-**ローカルでブランチを作成し、リモートへ登録する方法**<br>
+**ローカルでブランチを作成し、リモートへ登録する方法（途中）**<br>
 ```shell
 cd フォルダ位置パス
 git init
 git add .
 git commit -m "コミットメッセージ"
+
+git remote -xxx https://github.com/ユーザー名/リポジトリ名.git
+
 ```
 <br>
