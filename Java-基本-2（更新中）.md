@@ -1,3 +1,12 @@
+**基本構成**<br>
+**Controller（Action）**… 遷移制御、Serviceの呼び出し<br>
+**Service** … 処理、トランザクション境界<br>
+**Repository（DAO）**… データ操作（SQL操作）<br>
+**DTO** … アプリ内処理用のデータを格納、getter、setter<br>
+**Entity** … テーブル単位、カラムを格納<br>
+**Form** … webからの入力値を格納<br>
+**Logic** … xxx<br>
+
 **Exception** … 例外処理<br>
 **実行時例外** … NullPointerException等<br>
 **非実行時例外（チェック例外）** … FileNotFoundException等<br>
