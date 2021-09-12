@@ -58,7 +58,7 @@ char sample = Character.toLowerCase(ch.charValue()); // 値を小文字に変換
 ```
 <br>
 
-**File** … ディレクトリ パス クラス<br>
+**java.io.File** … ディレクトリ パス クラス<br>
 絶対パスの先頭の違い : Windows系「C:\sample」（ドライブ名が先頭）、Unix系「/sample」<br>
 ※Windows系は円記号（バックスラッシュ）、Unix系はスラッシュ
 ```java
@@ -67,6 +67,10 @@ sampleFile.getPath(); // パス名取得（返 String）
 sampleFile.exists(); // 存在確認（存在していたら true）
 sampleFile.length(); // ファイルサイズ取得
 String[] array = sampleFile.list(); // ディレクトリ、ファイル名の配列
+
+// ディレクトリ関連
+File sampleDir = new File("C:\\sampleFolder"); // インスタンス生成（ディレクトリ）
+bool mkdirResult = sampleDir.mkdir(); // ディレクトリ生成
 ```
 <br>
 
