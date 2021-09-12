@@ -70,7 +70,7 @@ String[] array = sampleFile.list(); // ディレクトリ、ファイル名の�
 
 // ディレクトリ関連
 File sampleDir = new File("C:\\sampleFolder"); // インスタンス生成（ディレクトリ）
-bool mkdirResult = sampleDir.mkdir(); // ディレクトリ生成
+sampleDir.mkdir(); // ディレクトリ生成
 ```
 <br>
 
