@@ -37,6 +37,7 @@ for(int i = 0; sample.length; i++) {
 <br>
 
 **配列**<br>
+宣言時に要素内の値を指定しない場合は ` null ` が格納される
 ```java
 int[] score = new int[5]; // 配列変数宣言と代入を同時に
 int[] score = new int[] {10, 15, 20}; // 配列変数宣言と配列要素初期値代入を同時に
