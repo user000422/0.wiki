@@ -14,6 +14,7 @@ catch(Exception e) {
 
 ## throws
 例外エラーをメソッド呼び出し元へ渡す<br>
+例外クラスは`Exception`より詳細にすること（IOExceptionなど）<br>
 ```java
 public void sampleMethod() throws Exception {
   // 例外エラーが発生すると呼び出し元へ渡す
