@@ -12,5 +12,14 @@ catch(Exception e) {
 ```
 <br>
 
+## throws
+例外エラーをメソッド呼び出し元へ渡す<br>
+```java
+public void sampleMethod() throws Exception {
+  // 例外エラーが発生すると呼び出し元へ渡す
+}
+```
+<br>
+
 ## 例外処理すべき処理
 x
