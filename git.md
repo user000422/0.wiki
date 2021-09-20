@@ -1,9 +1,6 @@
 **GUI を使う** 起動 `git gui`
 <br>
 
-**ディレクトリ操作** <br>
-ディレクトリ移動 `cd ディレクトリ名` <br>
-ディレクトリ作成 `mkdir プロジェクト名`
 
 リポジトリにファイルを追加 `git add ファイル名` <br>
 
@@ -19,7 +16,6 @@ git config user.name                        #ユーザーネーム表示
 **コミット**
 ```shell
 git commit -m "メッセージ"                   #コミットメッセージ
-git commit -m "メッセージA" -m "メッセージB"  #コミットメッセージ2つ
 git commit --amend -m "メッセージ"           #コミットコメントを修正（直前の）
 ```
 <br>
@@ -69,10 +65,14 @@ git clone https://github.com/ユーザー名/リポジトリ名
 ```shell
 cd フォルダ位置パス
 git init
+# ここでソースを配置
 git add .
 git commit -m "コミットメッセージ"
 
 git remote -xxx https://github.com/ユーザー名/リポジトリ名.git
+git add .
+git commit -m "コミットメッセージ"
+git push
 
 ```
 <br>
