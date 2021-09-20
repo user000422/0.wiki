@@ -40,13 +40,11 @@ VALUES(フィールド1のデータ, フィールド2のデータ);
 **SELECT（ 選択、検索 ）**
 ```sql
 -- 基本型
-SELECT * FROM テーブル名;
+SELECT * FROM sample_table;
 
 -- カラムを指定して検索 複数条件指定はカンマで区切る
 SELECT id FROM sample_table;
-
--- 条件つき検索
-SELECT フィールド名 FROM テーブル名 WHERE 条件;
+SELECT id, password FROM sample_table;
 
 -- 条件つき検索（ point が 80 以上 の データ ）
 SELECT * FROM テーブル名 WHERE point >= 80;
@@ -65,6 +63,9 @@ SELECT * FROM テーブル名 WHERE name like 'T%';
 
 -- 条件つき検索（ NULL 以外 ）
 SELECT * FROM テーブル名 WHERE name IS NOT NULL;
+
+-- LIMIT 検索結果取得件数の上限を設定（1件でもヒットすればよいという場合に使う）
+SELECT * FROM sample_table WHERE color='red' LIMIT 1;
 ```
 <br>
 
