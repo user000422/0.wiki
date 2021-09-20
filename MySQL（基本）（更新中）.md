@@ -37,13 +37,13 @@ VALUES(フィールド1のデータ, フィールド2のデータ);
 ```
 <br>
 
-<b>SELECT（ 選択 ）</b>
+**SELECT（ 選択、検索 ）**
 ```sql
--- テーブルのデータを検索
+-- 基本型
 SELECT * FROM テーブル名;
 
--- フィールド指定して検索 複数条件指定はカンマで区切る
-SELECT フィールド名 FROM テーブル名;
+-- カラムを指定して検索 複数条件指定はカンマで区切る
+SELECT id FROM sample_table;
 
 -- 条件つき検索
 SELECT フィールド名 FROM テーブル名 WHERE 条件;
