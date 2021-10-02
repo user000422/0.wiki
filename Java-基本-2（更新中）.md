@@ -7,8 +7,8 @@
 **Form** … webからの入力値を格納<br>
 **Logic** … xxx<br>
 
-**classpath（xxx）** … xxx ※削除厳禁<br>
-**build.xml（xxx）** … xxx ※お客様提供のものをカスタムして使う<br>
+**classpath** … 実行環境がクラスおよび他のソースファイルを検索するパス ※削除厳禁<br>
+**build.xml** … xxx ※お客様提供のものをカスタムして使う<br>
 
 **Exception** … 例外処理<br>
 **実行時例外** … NullPointerException等<br>
