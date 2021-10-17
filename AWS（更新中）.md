@@ -31,4 +31,4 @@ IAMロール … リソースに権限を付与<br>
 ## AWS Shield（DDos攻撃に対する保護サービス）
 オンプレでは対策機器を別途購入していた<br>
 Standard（無償）<br>
-Advanced（有償）… WAFを利用可能<br>
+Advanced（有償）… WAFを無制限に利用可能<br>
