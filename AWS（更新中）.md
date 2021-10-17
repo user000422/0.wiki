@@ -26,5 +26,5 @@ APIキー … アクセスキーとシークレットキーのペアで管理<br
 ## IAM（AWS Identity and Access Management）
 ユーザのAWSクラウドリソースへのアクセス管理サービス<br>
 IAMユーザ … IAMで作成したユーザ、権限を付与できる<br>
-
+IAMロール … リソースに権限を付与<br>
 
