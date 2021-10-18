@@ -33,6 +33,13 @@ git init             # .git サブディレクトリ作成
 ```
 <br>
 
+**ブランチ操作**
+```shell
+git branch # ブランチ名一覧表示
+git branch -r # リモートブランチ一覧表示
+```
+<br>
+
 githubで使っていたコマンド<br>
 ```shell
 # git clone
