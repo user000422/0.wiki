@@ -74,6 +74,9 @@ String[] array = sampleFile.list(); // ディレクトリ、ファイル名の�
 // ディレクトリ関連
 File sampleDir = new File("C:\\sampleFolder"); // インスタンス生成（ディレクトリ）
 sampleDir.mkdir(); // ディレクトリ生成
+
+// nullチェック
+if(sampleFile == null) {  }
 ```
 <br>
 
