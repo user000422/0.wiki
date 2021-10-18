@@ -30,6 +30,7 @@ Standard（無償）<br>
 Advanced（有償）… WAFを無制限に利用可能<br>
 
 **■Amazon Inspector … 脆弱性診断サービス**<br>
+セキュリティ上の脆弱性評価を自動化できる<br>
 
 ## IAM（AWS Identity and Access Management）
 ユーザのAWSクラウドリソースへのアクセス管理サービス<br>
