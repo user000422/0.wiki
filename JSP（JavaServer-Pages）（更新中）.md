@@ -84,6 +84,9 @@ ${sessionScope.id}
 
 <%-- requestScope リクエストコープから取得 --%>
 ${requestScope.name}
+
+<%-- requestScope リクエストパラメータから取得 --%>
+${param.userId}
 ```
 <br>
 
