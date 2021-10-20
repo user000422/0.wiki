@@ -2,6 +2,7 @@
 
 ## EC2（Amazon Elastic Compute Cloud）
 仮想サーバ構築、必要に応じて柔軟にスペックを変更できる<br>
+必要なときに必要なだけのインスタンス（サーバ）を稼働できる<br>
 
 ## Sample
 
