@@ -8,6 +8,17 @@
 必要なときに必要なだけのインスタンス（サーバ）を稼働できる<br>
 料金は3体系（稼働料金、データ転送料金、ストレージ料金）<br>
 
+## IAM（AWS Identity and Access Management）
+ユーザのAWSクラウドリソースへのアクセス管理サービス<br>
+**IAMユーザ** … IAMで作成したユーザ、権限を付与できる<br>
+**IAMロール** … リソースに権限を付与<br>
+
+## AMI（Amazon Machine Image）
+EC2インスタンスを起動する<br>
+1つのAMIから複数のEC2インスタンスを起動することができる<br>
+クイックスタートAMI … AWSが予め用意しているAMI、合致するものがあればこれでもよい<br>
+マイAMI … 個人で作成するAMI、起動しているEC2から作成できる<br>
+
 ## Sample
 
 **■AWSのメリット**<br>
@@ -42,9 +53,6 @@ Advanced（有償）… WAFを無制限に利用可能<br>
 **■Amazon Inspector … 脆弱性診断サービス**<br>
 セキュリティ上の脆弱性評価を自動化できる<br>
 
-## IAM（AWS Identity and Access Management）
-ユーザのAWSクラウドリソースへのアクセス管理サービス<br>
-**IAMユーザ** … IAMで作成したユーザ、権限を付与できる<br>
-**IAMロール** … リソースに権限を付与<br>
+
 
 
