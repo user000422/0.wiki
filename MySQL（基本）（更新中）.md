@@ -15,6 +15,9 @@ drop database データベース名; -- データベース削除
 use データベース名; -- 使用するデータベースを決定
 
 show variables like 'char%'; -- 文字コード確認
+
+[binまでのパス]/mysqld; -- MySQL開始
+[binまでのパス]/mysqld stop; -- MySQL停止
 ```
 <br>
 
