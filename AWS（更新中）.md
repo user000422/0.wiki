@@ -19,13 +19,13 @@
 **IAMユーザ** … IAMで作成したユーザ、権限を付与できる<br>
 **IAMロール** … リソースに権限を付与<br>
 
-## AMI（Amazon Machine Image）
+**AMI（Amazon Machine Image）**<br>
 EC2インスタンスを起動する<br>
 1つのAMIから複数のEC2インスタンスを起動することができる<br>
 クイックスタートAMI … AWSが予め用意しているAMI、合致するものがあればこれでもよい<br>
 マイAMI … 個人で作成するAMI、起動しているEC2から作成できる<br>
 
-## ELB（Elastic Load Balancing）
+**ELB（Elastic Load Balancing）**<br>
 EC2を同じ構成で複数のアベイラビリティゾーンに配置できる<br>
 ロードバランサーの選び方 … http/httpsは「Application Load Balancer」、それ以外は「Network Load Balancer」<br>
 
