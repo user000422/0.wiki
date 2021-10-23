@@ -61,6 +61,15 @@ char sample = Character.toLowerCase(ch.charValue()); // 値を小文字に変換
 ```
 <br>
 
+java7以降は`java.nio.File`を推奨（java7以前の開発や改修では`java.io.File`も使われる）<br>
+`java.io.File`では「Fileクラス」で管理していたが、`java.nio.File`では「Pathクラス」で管理するのが望ましい<br>
+**java.nio.File** … IOクラス<br>
+```java
+// Pathオブジェクト
+Path samplePath = Paths.get("sampleDir/sample.txt");
+```
+<br>
+
 **java.io.File** … ディレクトリ パス クラス<br>
 絶対パスの先頭の違い : Windows系「C:\sample」（ドライブ名が先頭）、Unix系「/sample」<br>
 ※Windows系は円記号（バックスラッシュ）、Unix系はスラッシュ
