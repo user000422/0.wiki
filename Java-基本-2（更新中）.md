@@ -66,7 +66,8 @@ java7以降は`java.nio.File`を推奨（java7以前の開発や改修では`jav
 **java.nio.File** … IOクラス<br>
 ```java
 // Pathオブジェクト
-Path samplePath = Paths.get("sampleDir/sample.txt");
+Path path1 = Paths.get("sampleDir/sample.txt");
+Path path2 = Paths.get("sampleDir", "sample.txt"); // 第一引数:ディレクトリ、第二引数:ファイル名
 ```
 <br>
 
