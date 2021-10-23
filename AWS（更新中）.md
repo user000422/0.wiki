@@ -25,6 +25,10 @@ EC2インスタンスを起動する<br>
 クイックスタートAMI … AWSが予め用意しているAMI、合致するものがあればこれでもよい<br>
 マイAMI … 個人で作成するAMI、起動しているEC2から作成できる<br>
 
+## ELB（Elastic Load Balancing）
+EC2を同じ構成で複数のアベイラビリティゾーンに配置できる<br>
+ロードバランサーの選び方 … http/httpsは「Application Load Balancer」、それ以外は「Network Load Balancer」<br>
+
 ## Sample
 
 **■AWSのメリット**<br>
