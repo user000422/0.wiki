@@ -24,7 +24,7 @@ show variables like 'char%'; -- 文字コード確認
 <br>
 
 **■zip版導入手順**<br>
-解答したファイルを「C直下」に配置<br>
+解凍したファイルを「C直下」に配置<br>
 rootユーザーにpasswordを設定する必要がある<br>
 ```sql
 mysql -u root
