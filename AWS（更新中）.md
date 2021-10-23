@@ -14,10 +14,11 @@
 必要なときに必要なだけのインスタンス（サーバ）を稼働できる<br>
 料金は3体系（稼働料金、データ転送料金、ストレージ料金）<br>
 
-## IAM（AWS Identity and Access Management）
+## サービス
+**IAM（AWS Identity and Access Management）**<br>
 ユーザのAWSクラウドリソースへのアクセス管理サービス<br>
-**IAMユーザ** … IAMで作成したユーザ、権限を付与できる<br>
-**IAMロール** … リソースに権限を付与<br>
+IAMユーザ … IAMで作成したユーザ、権限を付与できる<br>
+IAMロール … リソースに権限を付与<br>
 
 **AMI（Amazon Machine Image）**<br>
 EC2インスタンスを起動する<br>
