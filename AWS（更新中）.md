@@ -30,6 +30,9 @@ EC2インスタンスを起動する<br>
 EC2を同じ構成で複数のアベイラビリティゾーンに配置できる<br>
 ロードバランサーの選び方 … http/httpsは「Application Load Balancer」、それ以外は「Network Load Balancer」<br>
 
+**Auto Scaling**<br>
+EC2インスタンスを必要な必要なだ稼働できる<br>
+
 ## Sample
 
 **■AWSのメリット**<br>
