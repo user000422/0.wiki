@@ -42,7 +42,8 @@ EC2インスタンスのボリュームとして使用<br>
 ボリュームタイプの変更が可能（SSD、IOPS SSD、Cloud HDDなど）<br>
 ボリューム容量の変更が可能<br>
 
-**■S3（Amazon Simple Storage Service）**<br>
+**■S3（Amazon Simple Storage Service）… 完全マネージド型オブジェクトストレージ**<br>
+無制限のストレージ容量（1ファイル5TB上限だが実質無制限）<br>
 
 ## Sample
 
