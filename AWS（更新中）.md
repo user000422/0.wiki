@@ -42,6 +42,8 @@ EC2インスタンスのボリュームとして使用<br>
 ボリュームタイプの変更が可能（SSD、IOPS SSD、Cloud HDDなど）<br>
 ボリューム容量の変更が可能<br>
 
+**■S3（Amazon Simple Storage Service）**<br>
+
 ## Sample
 
 **■AWSのメリット**<br>
