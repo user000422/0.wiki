@@ -15,26 +15,29 @@
 料金は3体系（稼働料金、データ転送料金、ストレージ料金）<br>
 
 ## サービス
-**IAM（AWS Identity and Access Management）**<br>
+**■IAM（AWS Identity and Access Management）**<br>
 ユーザのAWSクラウドリソースへのアクセス管理サービス<br>
 IAMユーザ … IAMで作成したユーザ、権限を付与できる<br>
 IAMロール … リソースに権限を付与<br>
 
-**AMI（Amazon Machine Image）**<br>
+**■AMI（Amazon Machine Image）**<br>
 EC2インスタンスを起動する<br>
 1つのAMIから複数のEC2インスタンスを起動することができる<br>
 クイックスタートAMI … AWSが予め用意しているAMI、合致するものがあればこれでもよい<br>
 マイAMI … 個人で作成するAMI、起動しているEC2から作成できる<br>
 
-**ELB（Elastic Load Balancing）**<br>
+**■ELB（Elastic Load Balancing）**<br>
 EC2を同じ構成で複数のアベイラビリティゾーンに配置できる<br>
 ロードバランサーの選び方 … http/httpsは「Application Load Balancer」、それ以外は「Network Load Balancer」<br>
 
-**Auto Scaling**<br>
+**■Auto Scaling**<br>
 EC2インスタンスを必要な必要なだ稼働できる<br>
 
-**AWS Lambda**<br>
-ソースを用意するだけで構築を行ってくれる<br>
+**■AWS Lambda**<br>
+ソースを用意するだけで構築（運用、管理）を行ってくれる<br>
+
+## サービス（ストレージ）
+**■xxx**<br>
 
 ## Sample
 
