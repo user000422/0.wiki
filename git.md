@@ -65,18 +65,17 @@ git clone https://github.com/ユーザー名/リポジトリ名
 ```
 <br>
 
-**ローカルでリポジトリを作成し、リモートへ登録する方法（途中）**<br>
+**ローカルリポジトリを作成し、リモートへ登録する方法（途中）**<br>
 ```shell
 cd フォルダ位置パス
 git init
 # ここでソースを配置
 git add .
 git commit -m "コミットメッセージ"
-
-git remote -xxx https://github.com/ユーザー名/リポジトリ名.git
+git checkout --orphan "ブランチ名"
 git add .
 git commit -m "コミットメッセージ"
-git push
-
+git remote add origin https://github.com/ユーザー名/リポジトリ名.git
+git push -u origin "ブランチ名"
 ```
 <br>
