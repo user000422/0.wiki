@@ -38,8 +38,9 @@ EC2インスタンスを必要な必要なだ稼働できる<br>
 
 ## サービス（ストレージ）
 **■EBS（Amazon Elastic Block Store）**<br>
-EC2のボリュームとして使用<br>
+EC2インスタンスのボリュームとして使用<br>
 必要なときに必要な量だけ<br>
+ボリュームタイプの変更が可能（SSD、IOPS SSD、Cloud HDDなど）<br>
 
 ## Sample
 
