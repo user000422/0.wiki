@@ -52,6 +52,7 @@ EC2インスタンスのボリュームとして使用<br>
 Amazon Glacier … アクセスはしないが保存しておかなくてはならないデータを格納するアーカイブサービス<br>
 
 ## サービス（ネットワーク）
+**VPC（Amazon Virtual Private Cloud）**… AWSにプライベートなネットワーク環境を構築<br>
 
 ## Sample
 
