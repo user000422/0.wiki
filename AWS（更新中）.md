@@ -53,6 +53,7 @@ Amazon Glacier … アクセスはしないが保存しておかなくてはな�
 
 ## サービス（ネットワーク）
 **VPC（Amazon Virtual Private Cloud）**… AWSにプライベートなネットワーク環境を構築<br>
+リージョンを選択して作成<br>
 
 ## Sample
 
