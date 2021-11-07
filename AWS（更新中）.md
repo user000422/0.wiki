@@ -52,22 +52,28 @@ EC2インスタンスのボリュームとして使用<br>
 Amazon Glacier … アクセスはしないが保存しておかなくてはならないデータを格納するアーカイブサービス<br>
 
 ## サービス（ネットワーク）
-**VPC（Amazon Virtual Private Cloud）**… AWSにプライベートなネットワーク環境を構築<br>
+**■VPC（Amazon Virtual Private Cloud）**… AWSにプライベートなネットワーク環境を構築<br>
 リージョンを選択して作成<br>
 
-**Amazon CloudFront** … コンテンツ配信ネットワークサービス<br>
+**■Amazon CloudFront** … コンテンツ配信ネットワークサービス<br>
 エッジロケーションにキャッシュをもつことで低レイテンシー配信を実現<br>
 
-**Route 53** … エッジロケーションで使用されるDNSサービス<br>
+**■Route 53** … エッジロケーションで使用されるDNSサービス<br>
 
 ## サービス（データベース）
-**RDS（Relational Database Service）** … AWSのリレーショナルデータベース<br>
+**■RDS（Relational Database Service）** … AWSのリレーショナルデータベース<br>
 メジャーなデータベースは全て使える<br>
 EC2でデータベースを運用するよりRDSで運用するほうがものすごく楽、アプリの最適化しかしなくていい<br>
 厳密なトランザクションを必要とする場合はRDSが最適<br>
 
-**DynamoDB** … NoSQL型、フルマネージド型のデータベース<br>
+**■DynamoDB** … NoSQL型、フルマネージド型のデータベース<br>
 大規模なアクセスに最適<br>
+
+## サービス（管理）
+**■Cloud Watch** … インスタンスの現在状態・情報をモニタリングする<br>
+追加設定などなしで自動収集される<br>
+ClowdWatchLogs … ログを収集<br>
+アラームの設定も可能<br>
 
 ## Sample
 
