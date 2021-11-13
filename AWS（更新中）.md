@@ -59,6 +59,8 @@ EC2インスタンスのボリュームとして使用<br>
 Amazon Glacier … アクセスはしないが保存しておかなくてはならないデータを格納するアーカイブサービス<br>
 静的WEBサイトホスティング機能 … 静的なWebコンテンツを簡単に配信できる<br>
 
+**■EFS（Elastic File System）** … 共有ファイルストレージサービス<br>
+
 ## サービス（ネットワーク）
 **■VPC（Amazon Virtual Private Cloud）**… AWSにプライベートなネットワーク環境を構築<br>
 リージョンを選択して作成<br>
