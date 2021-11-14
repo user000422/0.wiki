@@ -70,6 +70,8 @@ Amazon Glacier … アクセスはしないが保存しておかなくてはな�
 
 **■EFS（Elastic File System）** … 共有ファイルストレージサービス<br>
 
+**インスタンスストア** … EC2の一時データを保存<br>
+
 ## サービス（ネットワーク）
 **■VPC（Amazon Virtual Private Cloud）**… AWSにプライベートなネットワーク環境を構築<br>
 リージョンを選択して作成<br>
