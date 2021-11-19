@@ -39,6 +39,13 @@ git branch -r # リモートブランチ一覧表示
 ```
 <br>
 
+**コミットせずに変更を退避**
+```shell
+git stash # 変更を退避
+git stash apply # 直近で退避していた変更をブランチに適用
+```
+<br>
+
 githubで使っていたコマンド<br>
 ```shell
 # git clone
