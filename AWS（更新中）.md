@@ -83,6 +83,7 @@ Amazon Glacier … アクセスはしないが保存しておかなくてはな�
 動画コンテンツの配信に最適<br>
 
 **■Route 53** … エッジロケーションで使用されるDNSサービス<br>
+DNSヘルスチェック機能 … リソースの正常性を確認<br>
 
 ## サービス（データベース）
 **■RDS（Relational Database Service）** … AWSのリレーショナルデータベース<br>
