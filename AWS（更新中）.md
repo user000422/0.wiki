@@ -54,6 +54,10 @@ EC2インスタンスを必要な必要なだ稼働できる<br>
 **■AWS Fargate**<br>
 コンテナ向けのサーバーレスコンピューティング<br>
 
+**Elastic Beanstalk**<br>
+ウェブアプリケーションをデプロイおよび、スケーリングする<br>
+頻繁なリソースの更新にも対応<br>
+
 ## サービス（ストレージ）
 **■EBS（Amazon Elastic Block Store）**<br>
 EC2インスタンスにアタッチして使用<br>
