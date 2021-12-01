@@ -59,6 +59,9 @@ EC2インスタンスを必要な必要なだ稼働できる<br>
 ウェブアプリケーションをデプロイおよび、スケーリングする<br>
 頻繁なリソースの更新にも対応<br>
 
+**SNS（Simple Notification Service）**<br>
+フルマネージド型メッセージングサービス<br>
+
 ## サービス（ストレージ）
 **■EBS（Amazon Elastic Block Store）**<br>
 EC2インスタンスにアタッチして使用<br>
