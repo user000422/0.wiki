@@ -59,6 +59,8 @@ DataGridView … xxxxx<br>
 **イベントハンドラ**<br>
 **SelectedIndexChanged（ListBox）**… 項目を選択した際に実行<br>
 
+**Load** … フォームが表示される直前（記述中<br>
+
 xxx<br>
 ```c#
 // 文字表示を書き換える
