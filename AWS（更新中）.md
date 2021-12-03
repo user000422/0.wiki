@@ -7,7 +7,7 @@
 **PaaS** … ハードウェアとミドルウェアとOSを借りる<br>
 **IaaS（Infrastructure）** … ハードウェアのみ借りる、自由に環境を選べるが知識が必要<br>
 
-**インスタンス基本構成（Udemyより）** … `ELB` `AutoScaling` `CloudFront`<br>
+**インスタンス基本構成（Udemyより）** … `ELB` `Route53` `AutoScaling` `CloudFront`<br>
 
 **ユーザ作成手順（ルートユーザのみは危険なため）**<br>
 `IAM` > `ユーザー` > `ユーザーを追加`<br>
