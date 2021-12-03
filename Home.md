@@ -1,5 +1,5 @@
-JavaScript, Java, C#, PHP, Shell
-JavaScript ( Node.js ・ React ・ Vue.js )<br>
+Java, C#<br>
+JavaScript ( Node.js ・ React)<br>
 Javascriptに関しては、フロントエンド用と割り切って勉強するのがいい<br>
 Node.js（バックエンド）用としての勉強の優先度は落とす<br>
 
