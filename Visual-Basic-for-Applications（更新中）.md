@@ -17,6 +17,8 @@
 Sub Sample()
 
   Range("A1") = "いぬ" ' セルに文字入力
+  Worksheets("Sheet1").Range("A1") = "ねこ" ' シートを指定し、セルに文字入力
+
   Range("A1:B2") ' セル範囲指定
   Range("A:A") ' 列全体指定
   Range("A:C") ' 列全体複数指定
