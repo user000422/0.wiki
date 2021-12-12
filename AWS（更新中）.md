@@ -66,10 +66,9 @@ EC2インスタンスを必要な必要なだ稼働できる<br>
 フルマネージド型メッセージングサービス<br>
 
 ## サービス（ストレージ）
-**■EBS（Amazon Elastic Block Store）**<br>
+**■EBS（Amazon Elastic Block Store）**ブロックストレージ<br>
 EC2インスタンスにアタッチして使用<br>
-ボリュームタイプの変更が可能（SSD、IOPS SSD、Cloud HDDなど）<br>
-ボリューム容量の変更が可能<br>
+ボリュームタイプ（SSD、IOPS SSD、Cloud HDDなど）、ボリューム容量の変更が可能<br>
 アベイラビリティゾーン内で自動的にレプリケートされる<br>
 スナップショット … S3へ保存する、最初はフルバックアップでその後増分バックアップ<br>
 
