@@ -82,7 +82,7 @@ git commit -m "コミットメッセージ"
 git checkout --orphan "ブランチ名"
 git add .
 git commit -m "コミットメッセージ"
-git remote add origin https://github.com/ユーザー名/リポジトリ名.git
+git remote add origin https://sample.com/userName/repositorieName.git
 git push -u origin "ブランチ名"
 ```
 <br>
