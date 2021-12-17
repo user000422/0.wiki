@@ -53,33 +53,31 @@ URL` http://localhost/htdocs以降のパス及びファイル名`<br>
 右部のパスはそれぞれの環境に合わせて。この一文を記述すると直る。<br>
 `"php":{"executablePath":"C:/xampp/php/php.exe"}`<br>
 
+
+## フォーム
+
+**FORM**<br>
+受け取り方指定（ GET , POST ）　･･･　一旦基本 POST で…<br>
+```html
+<!--- HTML --->
+<form method="post" action="result.php"> <!-- sample --> </form>
+```
 <br>
-<h2>フォーム</h2>
 
-<b>FORM</b>　受け取り方指定（ GET , POST ）　･･･　一旦基本 POST で…<br>
-```html
-<!--- HTML --->
-<form method="受け取り方指定" action="データの行き先.php">　</form>
+入力値（リクエストパラメータ）取得
+```php
+$result = $_REQUEST["sample_data"];
+
+// 基本型 xss対応（htmlspecialchars）
+$result = htmlspecialchars($_REQUEST["sample_data"], ENT_QUOTES);
 ```
+<br>
 
-<b>INPUT</b>
-```html
-<!--- HTML --->
-<input name="この要素の名前自由指定" type="タイプ指定">
-```
-
-
-<b>応用：戻るボタン（入力情報をリセットせず）</b><br>
+**応用：戻るボタン（入力情報をリセットせず）**
 ```php
 // PHP
 echo '<form>';
 echo '<input type="button" onclick="history.back()" value="戻る">';
 echo '</form>';
 ```
-
-<b>TEXTAREA</b>　複数行入力可能なテキストボックスエリア。rowsとcolsは必須。<br>
-
-```html
-<!--- HTML --->
-<textarea name="この要素の名前自由指定" rows="高さ数値指定" cols="横幅数値指定"> </textarea>
-```
+<br>
