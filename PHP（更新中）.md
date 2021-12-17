@@ -40,7 +40,8 @@ if (isset($data)) { return true; }
 ```
 <br>
 
-**function**
+**function**<br>
+メソッド名はスネークケースをよくみかける（sample_sample）
 ```php
 function sample_method($sample_text, $sample_num) {
   return true;
