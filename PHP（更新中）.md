@@ -31,6 +31,12 @@ if (1 < $data) {
 
 // 真偽逆転
 if (!$data == 100) { return true; }
+
+// 空、未入力チェック
+if (empty($data)) { return true; }
+
+// nullチェック
+if (isset($data)) { return true; }
 ```
 <br>
 
