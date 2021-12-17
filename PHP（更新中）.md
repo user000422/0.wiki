@@ -29,6 +29,15 @@ if (1 < $data) {
 ```
 <br>
 
+**文字列操作**
+```php
+// 文字列比較 ※「==」で比較はしないこと
+// 「第一引数 < 第二引数と一致」の場合は「負の整数」、「第一引数 > 第二引数と一致」の場合は「正の整数」、等しければ「0」
+$result = strcmp("こんにちは", $sample_text); // 大文字と小文字を区別する
+$result = strcasecmp("HELLO", $sample_text); // 大文字と小文字を区別しない
+```
+<br>
+
 <b>製作中に検証するページ</b><br>
 URL` http://localhost/htdocs以降のパス及びファイル名`<br>
 例）`http://localhost/test/index.html`<br>
