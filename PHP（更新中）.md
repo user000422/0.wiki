@@ -6,6 +6,19 @@ $sample_num = 100; // 数値
 ```
 <br>
 
+**配列**
+```php
+// 配列
+$sample_array = array("スライム", "ドラキー"); // 宣言と同時に値を設定
+
+// 連想配列
+$sample_array = array(
+  "スライム" => "red",
+  "ドラキー" => "brack"
+);
+```
+<br>
+
 <b>製作中に検証するページ</b><br>
 URL` http://localhost/htdocs以降のパス及びファイル名`<br>
 例）`http://localhost/test/index.html`<br>
