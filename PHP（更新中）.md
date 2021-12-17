@@ -40,6 +40,14 @@ if (isset($data)) { return true; }
 ```
 <br>
 
+**function**
+```php
+function sample_method($sample_text, $sample_num) {
+  return true;
+}
+```
+<br>
+
 **文字列操作**
 ```php
 // 文字列比較 ※「==」で比較はしないこと
@@ -74,7 +82,7 @@ URL` http://localhost/htdocs以降のパス及びファイル名`<br>
 ```
 <br>
 
-入力値（リクエストパラメータ）取得
+**入力値（リクエストパラメータ）取得**
 ```php
 $result = $_REQUEST["sample_data"];
 
