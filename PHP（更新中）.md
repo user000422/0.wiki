@@ -62,6 +62,12 @@ $result = $sample_text."です。"; // 変数と文字列の連結も可能
 ```
 <br>
 
+**外部ファイル読み込み**
+```php
+require_once("sample.php");
+```
+<br>
+
 <b>製作中に検証するページ</b><br>
 URL` http://localhost/htdocs以降のパス及びファイル名`<br>
 例）`http://localhost/test/index.html`<br>
@@ -71,7 +77,6 @@ URL` http://localhost/htdocs以降のパス及びファイル名`<br>
 <b>brackets.json</b><br>
 右部のパスはそれぞれの環境に合わせて。この一文を記述すると直る。<br>
 `"php":{"executablePath":"C:/xampp/php/php.exe"}`<br>
-
 
 ## フォーム
 
