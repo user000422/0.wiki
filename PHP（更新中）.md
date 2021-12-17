@@ -1,3 +1,5 @@
+**myadminへアクセス** … URL ` http://localhost/phpmyadmin/index.php `<br>
+
 ## 基本
 **変数**
 ```php
@@ -41,10 +43,6 @@ $result = strcasecmp("HELLO", $sample_text); // 大文字と小文字を区別�
 <b>製作中に検証するページ</b><br>
 URL` http://localhost/htdocs以降のパス及びファイル名`<br>
 例）`http://localhost/test/index.html`<br>
-<br>
-
-<b>myadminへアクセス</b><br>
-URL `http://localhost/phpmyadmin/index.php`<br>
 <br>
 
 <b>（エラー）PHPランタイムが見つかりません</b><br>
