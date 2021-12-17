@@ -1,3 +1,11 @@
+## 基本
+**変数**
+```php
+$sample_text = "こんにちは"; // 文字列
+$sample_num = 100; // 数値
+```
+<br>
+
 <b>製作中に検証するページ</b><br>
 URL` http://localhost/htdocs以降のパス及びファイル名`<br>
 例）`http://localhost/test/index.html`<br>
