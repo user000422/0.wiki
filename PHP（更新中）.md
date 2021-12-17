@@ -19,6 +19,16 @@ $sample_array = array(
 ```
 <br>
 
+**if**
+```php
+if (1 < $data) {
+  return true;
+} elseif (1 == $data) {
+ return false;
+}
+```
+<br>
+
 <b>製作中に検証するページ</b><br>
 URL` http://localhost/htdocs以降のパス及びファイル名`<br>
 例）`http://localhost/test/index.html`<br>
