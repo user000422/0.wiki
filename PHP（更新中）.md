@@ -28,6 +28,9 @@ if (1 < $data) {
 } elseif (1 == $data) {
  return false;
 }
+
+// 真偽逆転
+if (!$data == 100) { return true; }
 ```
 <br>
 
