@@ -43,3 +43,9 @@ Alias / "/xampp/htdocs/laravelapp/public"
 **ルーティング** … アクセス割当<br>
 routesフォルダパス ` laravelプロジェクト\routes `<br>
 web.php … 一般的なルーティング<br>
+
+**【MVC】コントローラー** … モデルとビューを制御<br>
+**コマンドプロンプトでコントローラを作成**<br>
+移動 ` cd プロジェクト配置場所\プロジェクト名 `<br>
+作成 ` php artisan make:controller SampleController `<br>
+
