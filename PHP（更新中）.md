@@ -1,7 +1,7 @@
 **myadminへアクセス** … URL ` http://localhost/phpmyadmin/index.php `<br>
 
 ## XAMPP
-管理者として起動する必要がある<br>
+管理者として起動する必要がある（毎回の管理者起動が面倒な場合は下記）<br>
 
 **iniファイルで管理者設定をする手順**<br>
 パス ` xampp\xampp-control.ini ` > プロパティ > セキュリティ > Everyone フルコントロール設定<br>
