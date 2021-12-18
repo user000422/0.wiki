@@ -44,9 +44,18 @@ Alias / "/xampp/htdocs/laravelapp/public"
 routesフォルダパス ` laravelプロジェクト\routes `<br>
 web.php … 一般的なルーティング<br>
 
-**【MVC】コントローラー** … モデルとビューを制御<br>
+## 【MVC】コントローラー  … モデルとビューを制御
 **コマンドプロンプトでコントローラ（スクリプトファイル）を作成**<br>
 移動 ` cd プロジェクト配置場所\プロジェクト名 `<br>
 作成 ` php artisan make:controller SampleController `<br>
 作成場所 ` プロジェクト配置場所\プロジェクト名\app\http\Controllers `<br>
+
+```php
+// Controllerクラスを継承すること
+class Sample extends Controller
+{
+  //
+}
+```
+<br>
 
