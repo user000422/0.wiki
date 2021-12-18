@@ -15,3 +15,7 @@
 
 **Laravelプロジェクト作成**<br>
 コマンドプロンプト > コマンド ` cd プロジェクト配置場所 ` > ` laravel new laravelapp `<br>
+※laravelappはプロジェクト名
+
+**Laravelプロジェクト起動**<br>
+コマンドプロンプト > コマンド ` cd プロジェクト配置場所\laravelapp ` > ` php artisan serve `<br>
