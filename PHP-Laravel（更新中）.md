@@ -32,7 +32,7 @@ Laravelプロジェクトを配置 ` C:\xampp\htdocs `<br>
 Alias / "/xampp/htdocs/laravelapp/public"
 
 <Directory "/xampp/htdocs/laravelapp/public/">
-  options Indexes FollowSymLinks MultiViews
+  Options Indexes FollowSymLinks MultiViews
   AllowOverride all
   Order allow,deny
   Allow from all
