@@ -42,14 +42,11 @@ if (1 < $data) {
  return false;
 }
 
-// 真偽逆転
-if (!$data == 100) { return true; }
+if (!$data == 100) { return true; }　// 真偽逆転
 
-// 空、未入力チェック
-if (empty($data)) { return true; }
+if (empty($data)) { return true; }　// 空、未入力チェック
 
-// nullチェック
-if (isset($data)) { return true; }
+if (isset($data)) { return true; }　// nullチェック
 ```
 <br>
 
@@ -59,6 +56,13 @@ if (isset($data)) { return true; }
 function sample_method($sample_text, $sample_num) {
   return true;
 }
+```
+<br>
+
+**class**<br>
+```php
+class Sample { /* innner */ } // 基本型
+class Sample extends Master { /* innner */ } // extends（継承）
 ```
 <br>
 
