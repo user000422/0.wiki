@@ -104,11 +104,14 @@ $result = htmlspecialchars($_REQUEST["sample_data"], ENT_QUOTES);
 ```
 <br>
 
-**応用：戻るボタン（入力情報をリセットせず）**
+## ファイル
+
+**書き込み**
 ```php
-// PHP
-echo '<form>';
-echo '<input type="button" onclick="history.back()" value="戻る">';
-echo '</form>';
+// 書き込み上書き : 第一引数 ファイルパス、第二引数 書き込み内容
+file_put_contents("./sample.txt", $data);
+
+// 書き込み追記 : 第三引数に「FILE_APPEND」
+file_put_contents("./sample.txt", $data, FILE_APPEND);
 ```
 <br>
