@@ -27,3 +27,16 @@
 **XAMPPにデプロイ**<br>
 Laravelプロジェクトを配置 ` C:\xampp\htdocs `<br>
 アドレス変更のため設定 ` C:\xampp\apache\conf\httpd.conf `<br>
+下記を末尾に記述
+```
+Alias / "/xampp/htdocs/laravelapp/public"
+
+<directory "/xampp/htdocs/laravelapp/public/">
+  options Indexes FollowSymLinks MultiViews
+  AllowOverride all
+  Order allow,deny
+  Allow from all
+</directory>
+```
+<br>
+
