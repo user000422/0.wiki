@@ -7,7 +7,6 @@
 ## 導入
 **Composer（PHPパッケージ管理プログラム）を利用する必要がある**<br>
 ` https://getcomposer.org/ ` > ` Download ` > WindowsInstaller > ` Composer-Setup.exe `<br>
-` Composer-Setup.exe ` > Developer Mode チェックなし<br>
 
 **Laravelインストール**<br>
 コマンドプロンプト > コマンド ` composer global require laravel/installer `<br>
@@ -24,3 +23,7 @@
 
 **接続確認**<br>
 ここにアクセス ` http://localhost:8000/ `<br>
+
+**XAMPPにデプロイ**<br>
+Laravelプロジェクトを配置 ` C:\xampp\htdocs `<br>
+アドレス変更のため設定 ` C:\xampp\apache\conf\httpd.conf `<br>
