@@ -12,3 +12,6 @@
 **Laravelインストール**<br>
 コマンドプロンプト > コマンド ` composer global require laravel/installer `<br>
 環境変数 > ` C:\Users\[ユーザ名]\AppData\Roaming\Composer\vendor\bin `<br>
+
+**Laravelプロジェクト作成**<br>
+コマンドプロンプト > コマンド ` cd プロジェクト配置場所 ` > ` laravel new laravelapp `<br>
