@@ -31,12 +31,12 @@ Laravelプロジェクトを配置 ` C:\xampp\htdocs `<br>
 ```
 Alias / "/xampp/htdocs/laravelapp/public"
 
-<directory "/xampp/htdocs/laravelapp/public/">
+<Directory "/xampp/htdocs/laravelapp/public/">
   options Indexes FollowSymLinks MultiViews
   AllowOverride all
   Order allow,deny
   Allow from all
-</directory>
+</Directory>
 ```
 <br>
 
