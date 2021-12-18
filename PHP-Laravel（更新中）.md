@@ -40,3 +40,7 @@ Alias / "/xampp/htdocs/laravelapp/public"
 ```
 <br>
 
+## 基本
+**ルーティング** … アクセス割当<br>
+routesフォルダパス ` laravelプロジェクト\routes `<br>
+web.php … 一般的なルーティング<br>
