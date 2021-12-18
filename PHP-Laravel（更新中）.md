@@ -52,7 +52,8 @@ web.php … 一般的なルーティング<br>
 
 ```php
 // Controllerクラスを継承すること
-class Sample extends Controller
+// クラス名は「xxxController」のように命名すること
+class SampleController extends Controller
 {
   //
 }
