@@ -68,6 +68,13 @@ require_once("sample.php");
 ```
 <br>
 
+**パターンマッチ**
+```php
+// 第一引数 正規表現、第二引数 対象文字列
+if(preg_match("/Hello/", "Hello World")) { return true; }
+```
+<br>
+
 <b>製作中に検証するページ</b><br>
 URL` http://localhost/htdocs以降のパス及びファイル名`<br>
 例）`http://localhost/test/index.html`<br>
