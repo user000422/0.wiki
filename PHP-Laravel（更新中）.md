@@ -21,8 +21,7 @@
 次に暗号化キーを設定 > コマンドプロンプト > コマンド ` cd プロジェクト配置場所\laravelapp ` > ` php artisan key:generate `<br>
 コマンドプロンプト > コマンド ` cd プロジェクト配置場所\laravelapp ` > ` php artisan serve `<br>
 
-**接続確認**<br>
-ここにアクセス ` http://localhost:8000/ `<br>
+**接続確認** … ` http://localhost:8000/ `<br>
 
 **XAMPPにデプロイ**<br>
 Laravelプロジェクトを配置 ` C:\xampp\htdocs `<br>
