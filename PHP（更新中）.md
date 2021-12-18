@@ -68,13 +68,15 @@ class Sample extends Master { /* innner */ } // extends（継承）
 
 **ヒアドキュメント** … 複数行の文章を出力する場合に用いる<br>
 コメントアウトを含めることはできない（記号がそのまま出力されるため）<br>
-EOM（End Of Message）… xxx<br>
+IDの前後に空白や文字列が記述されているとエラー<br>
+EOM（End Of Message）、EOF（End Of File）<br>
 ```php
-//ヒアドキュメント開始
+// 開始ID ヒアドキュメント開始
 $result = <<< EOM
 我が生涯に
 一片の悔い無し
-EOM; // ヒアドキュメント終了
+EOM;
+// 終端ID ヒアドキュメント終了
 ```
 <br>
 
