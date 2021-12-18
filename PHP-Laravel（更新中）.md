@@ -48,5 +48,5 @@ web.php … 一般的なルーティング<br>
 **コマンドプロンプトでコントローラ（スクリプトファイル）を作成**<br>
 移動 ` cd プロジェクト配置場所\プロジェクト名 `<br>
 作成 ` php artisan make:controller SampleController `<br>
-作成場所 ` プロジェクト配置場所\プロジェクト名\app\http `<br>
+作成場所 ` プロジェクト配置場所\プロジェクト名\app\http\Controllers `<br>
 
