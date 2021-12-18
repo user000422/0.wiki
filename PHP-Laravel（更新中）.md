@@ -18,4 +18,5 @@
 ※laravelappはプロジェクト名
 
 **Laravelプロジェクト起動**<br>
+まずcomposerのアップデート > コマンドプロンプト > コマンド ` composer update `<br>
 コマンドプロンプト > コマンド ` cd プロジェクト配置場所\laravelapp ` > ` php artisan serve `<br>
