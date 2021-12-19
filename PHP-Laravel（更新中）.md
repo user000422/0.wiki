@@ -65,8 +65,11 @@ Route::get('/', [SampleController::class, 'index']);
 // クラス名は「xxxController」のように命名すること
 class SampleController extends Controller
 {
-  // ルーティングで呼び出されるアクション
+  // アクションメソッド（ルーティングで呼び出されるアクション）
   public function index() { /* return */ };
+
+  // 引数に「Request $request」、「Response $response」を指定するだけでインスタンスが利用できる
+  public function index(Request $request, Response $response) { /* return */ };
 }
 ```
 <br>
