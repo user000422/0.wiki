@@ -126,7 +126,8 @@ URL` http://localhost/htdocs以降のパス及びファイル名`<br>
 ```
 <br>
 
-**入力値（リクエストパラメータ）取得**
+**入力値（リクエストパラメータ）取得**<br>
+` $_REQUEST ` … リクエスト情報取得（グローバル変数）<br>
 ```php
 $result = $_REQUEST["sample_data"];
 
