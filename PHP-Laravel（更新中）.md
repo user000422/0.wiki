@@ -48,6 +48,7 @@ laravelのバージョンによりルーティングの記述が異なる<br>
 Route::get( '/', 'SampleController@index');
 
 // Laravel 8
+use App\Http\Controllers\SampleController; // useも指定しなければならない
 Route::get( '/', [SampleController::class, 'show']);
 ```
 <br>
