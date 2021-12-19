@@ -57,8 +57,6 @@ Route::get('sample/{sample_data?}', [SampleController::class, 'index']);
 ```
 <br>
 
-リクエスト（クエリー）URL例 ` http://localhost:8000/sample?id=hoge `<br>
-
 ## 【MVC】MVC
 `ルーティング` > `コントローラー` > `テンプレート`<br>
 
@@ -67,6 +65,8 @@ Route::get('sample/{sample_data?}', [SampleController::class, 'index']);
 移動 ` cd プロジェクト配置場所\プロジェクト名 `<br>
 作成 ` php artisan make:controller SampleController `<br>
 作成場所 ` プロジェクト配置場所\プロジェクト名\app\http\Controllers `<br>
+
+リクエストはクエリーから取得 URL例）` http://localhost:8000/sample?id=hoge `<br>
 
 ```php
 // Controllerクラスを継承すること
