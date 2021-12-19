@@ -74,3 +74,9 @@ class SampleController extends Controller
 ```
 <br>
 
+## 【MVC】ビュー  … 画面表示
+**Laravelのビュー基本** … `テンプレート` > `レンダリング` > `表示（クライアント）`<br>
+
+**テンプレートファイルを作成**<br>
+テンプレートフォルダパス … ` resources\views `<br>
+テンプレートは、コントロールフォルダを作成し、コントロールごとに分けるのが一般的<br>
