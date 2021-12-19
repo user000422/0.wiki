@@ -85,7 +85,7 @@ class SampleController extends Controller
 // 第一引数（テンプレート名 + ファイル名）
 return view('sample.index');
 
-// 第一引数（テンプレート名 + ファイル名）、第二引数（配列）
+// 第一引数（テンプレート名 + ファイル名）、第二引数（連想配列）
 return view('sample.index', $data);
 ```
 <br>
