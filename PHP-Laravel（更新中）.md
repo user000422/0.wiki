@@ -68,22 +68,19 @@ Route::get('/', [SampleController::class, 'index']);
 // クラス名は「xxxController」のように命名すること
 class SampleController extends Controller
 {
-  // アクションメソッド（ルーティングで呼び出されるアクション）
-  public function index() { /* return */ };
+  // アクションメソッド（ルーティングで呼び出されるアクション）基本型
+  public function index()
+  {
+    return view('sample.index');
+  };
 
   // 引数に「Request $request」、「Response $response」を指定するだけでインスタンスが利用できる
   public function index(Request $request, Response $response) { /* return */ };
-
-  public function index()
-  {
-    // viewメソッド コントローラーからテンプレートを呼び出す
-    return view('sample.index');
-  }
 }
 ```
 <br>
 
-**viewメソッド**
+**viewメソッド** … アクションメソッドからテンプレートを呼び出す
 ```php
 // 第一引数（テンプレート名 + ファイル名）
 return view('sample.index');
