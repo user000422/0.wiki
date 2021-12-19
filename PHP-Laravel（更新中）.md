@@ -58,7 +58,7 @@ Route::get('sample/{sample_data?}', [SampleController::class, 'index']);
 <br>
 
 ## 【MVC】MVC
-`コントローラー` > `テンプレート`<br>
+`ルーティング` > `コントローラー` > `テンプレート`<br>
 
 ## 【MVC】コントローラー  … モデルとビューを制御
 **コマンドプロンプトでコントローラ（スクリプトファイル）を作成**<br>
