@@ -76,10 +76,20 @@ class SampleController extends Controller
 
   public function index()
   {
-    // コントローラーからテンプレートを呼び出す
+    // viewメソッド コントローラーからテンプレートを呼び出す
     return view('sample.index');
   }
 }
+```
+<br>
+
+**viewメソッド**
+```php
+// 第一引数（テンプレート名 + ファイル名）
+return view('sample.index');
+
+// 第一引数（テンプレート名 + ファイル名）、第二引数（配列）
+return view('sample.index', $data);
 ```
 <br>
 
