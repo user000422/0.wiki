@@ -21,16 +21,26 @@ $sample_num = 100; // 数値
 ```
 <br>
 
-**配列**
+**配列**<br>
+最後のデータ行の末尾のカンマは不問
 ```php
 // 配列
 $sample_array = array("スライム", "ドラキー"); // 宣言と同時に値を設定
 
 // 連想配列
 $sample_array = array(
-  "スライム" => "red",
-  "ドラキー" => "brack"
+  'apple' => 'red',
+  'banana' => 'yellow'
 );
+
+// 連想配列 短縮構文
+$sample_array = [
+  'apple' => 'red',
+  'banana' => 'yellow',
+];
+
+// 値を取得
+$result = $sample_array['apple'];
 ```
 <br>
 
