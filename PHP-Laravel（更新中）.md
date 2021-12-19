@@ -73,6 +73,12 @@ class SampleController extends Controller
 
   // 引数に「Request $request」、「Response $response」を指定するだけでインスタンスが利用できる
   public function index(Request $request, Response $response) { /* return */ };
+
+  public function index()
+  {
+    // コントローラーからテンプレートを呼び出す
+    return view('sample.index');
+  }
 }
 ```
 <br>
