@@ -39,10 +39,18 @@ Alias / "/xampp/htdocs/laravelapp/public"
 ```
 <br>
 
-## 基本
-**ルーティング** … アクセス割当<br>
+## ルーティング … アクセス割当
 routesフォルダパス ` laravelプロジェクト\routes `<br>
 web.php … 一般的なルーティング<br>
+laravelのバージョンによりルーティングの記述が異なる<br>
+```php
+// Laravel 7 以前
+Route::get( '/', 'SampleController@index');
+
+// Laravel 8
+Route::get( '/', [SampleController::class, 'show']);
+```
+<br>
 
 ## 【MVC】コントローラー  … モデルとビューを制御
 **コマンドプロンプトでコントローラ（スクリプトファイル）を作成**<br>
