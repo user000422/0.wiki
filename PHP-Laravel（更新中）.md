@@ -57,6 +57,8 @@ Route::get('sample/{sample_data?}', [SampleController::class, 'index']);
 ```
 <br>
 
+リクエスト（クエリー）URL例 ` http://localhost:8000/sample?id=hoge `<br>
+
 ## 【MVC】MVC
 `ルーティング` > `コントローラー` > `テンプレート`<br>
 
