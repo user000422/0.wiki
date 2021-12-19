@@ -63,9 +63,10 @@ if (isset($data)) { return true; }　// nullチェック
 **function**<br>
 メソッド名はスネークケースをよくみかける（sample_sample）
 ```php
-function sample_method($sample_text, $sample_num) {
-  return true;
-}
+function sample_method($sample_text, $sample_num) { return true; }
+
+// 引数で参照渡し（引数の先頭に「&」）
+function sample_method(&$data) { return true; }
 ```
 <br>
 
