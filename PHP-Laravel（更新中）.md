@@ -43,13 +43,14 @@ Alias / "/xampp/htdocs/laravelapp/public"
 routesフォルダパス ` laravelプロジェクト\routes `<br>
 web.php … 一般的なルーティング<br>
 laravelのバージョンによりルーティングの記述が異なる<br>
+` Route::get(アドレス, 呼び出すコントロールとアクション); `
 ```php
 // Laravel 7 以前
-Route::get( '/', 'SampleController@index');
+Route::get('/', 'SampleController@index');
 
 // Laravel 8
 use App\Http\Controllers\SampleController; // useも指定しなければならない
-Route::get( '/', [SampleController::class, 'show']);
+Route::get('/', [SampleController::class, 'index']);
 ```
 <br>
 
