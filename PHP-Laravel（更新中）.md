@@ -80,3 +80,13 @@ class SampleController extends Controller
 **テンプレートファイルを作成**<br>
 テンプレートフォルダパス … ` resources\views `<br>
 テンプレートは、コントロールフォルダを作成し、コントロールごとに分けるのが一般的<br>
+
+**ルーティング**<br>
+```php
+/*-- web.php --*/
+Route::get('sample', function() {
+  // viewメソッド テンプレートフォルダパスと、テンプレートファイル名を連結
+  return view('sample.index');
+});
+```
+<br>
