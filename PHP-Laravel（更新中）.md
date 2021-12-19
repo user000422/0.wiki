@@ -45,12 +45,15 @@ web.php … 一般的なルーティング<br>
 laravelのバージョンによりルーティングの記述が異なる<br>
 ` Route::get(アドレス, 呼び出すコントロールとアクション); `
 ```php
-// Laravel 7 以前
+// 基本型（Laravel 7 以前）
 Route::get('/', 'SampleController@index');
 
-// Laravel 8
+// 基本型（Laravel 8）
 use App\Http\Controllers\SampleController; // useも指定しなければならない
 Route::get('/', [SampleController::class, 'index']);
+
+// ルートパラメータを渡す（アクションメソッドの引数をテンプレートへ渡す）
+Route::get('sample/{sample_data?}', [SampleController::class, 'index']);
 ```
 <br>
 
