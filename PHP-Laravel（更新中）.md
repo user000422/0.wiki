@@ -111,3 +111,13 @@ Route::get('sample', function() {
 });
 ```
 <br>
+
+**Blade** … Laravelテンプレートエンジンの1つ<br>
+Bladeテンプレートフォルダパス … ` resources\views `<br>
+Bladeテンプレートファイル名 … `sample.blade.php` （[名].blade.php）<br>
+
+```php
+// 変数をテンプレートに埋め込む
+{{$sample}}
+```
+<br>
