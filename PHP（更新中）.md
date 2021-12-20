@@ -124,9 +124,13 @@ EOM;
 $result = strcmp("こんにちは", $sample_text); // 大文字と小文字を区別する
 $result = strcasecmp("HELLO", $sample_text); // 大文字と小文字を区別しない
 
-// 連結 ドット
+// 連結（ドット）
 $result = $sample_text.$sample_word; // 変数と変数の連結
 $result = $sample_text."です。"; // 変数と文字列の連結も可能
+
+// 同じ変数に連結して代入
+$result = "Hello";
+$result .= " World";
 ```
 <br>
 
