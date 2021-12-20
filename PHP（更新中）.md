@@ -82,8 +82,8 @@ function sample_method(&$data) { return true; }
 
 **class**<br>
 ```php
-class Sample { /* innner */ } // 基本型
-class Sample extends Master { /* innner */ } // extends（継承）
+class SampleClass { /* innner */ } // 基本型
+class SampleClass extends Master { /* innner */ } // extends（継承）
 ```
 <br>
 
