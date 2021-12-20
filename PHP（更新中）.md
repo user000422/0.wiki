@@ -79,10 +79,9 @@ if (1 < $data) {
 }
 
 if (!$data == 100) { return true; }　// 真偽逆転
-
 if (empty($data)) { return true; }　// 空、未入力チェック
-
 if (isset($data)) { return true; }　// nullチェック
+if (is_array($data)) { return true; }　// データ型が配列かチェック
 ```
 <br>
 
