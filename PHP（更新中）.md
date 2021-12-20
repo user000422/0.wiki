@@ -1,3 +1,9 @@
+バージョン
+| バージョン | サポート終了 |
+| ---- | ---- |
+| 5.6 | 2018/12 |
+| 7.4 | 2022/11 |
+
 **myadminへアクセス** … URL ` http://localhost/phpmyadmin/index.php `<br>
 
 ## 導入
