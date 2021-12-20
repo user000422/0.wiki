@@ -49,6 +49,10 @@ __FILE__ // 実行中のファイル名
 // 配列
 $sample_array = array("スライム", "ドラキー"); // 宣言と同時に値を設定
 
+$result = $sample_array[0]; // 値を取得（インデックス指定）
+$sample_array[0] = 'apple'; // 値を格納（インデックス指定）
+$sample_array = 'apple'; // 値を格納（末尾に）
+
 // 連想配列
 $sample_array = array(
   'apple' => 'red',
