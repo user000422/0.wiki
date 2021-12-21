@@ -134,6 +134,10 @@ $result = $sample_text."です。"; // 変数と文字列の連結も可能
 // 同じ変数に連結して代入
 $result = "Hello";
 $result .= " World";
+
+// 文字列の長さを取得
+$result = strlen($text); // バイト数（全角は2バイト）
+$result = mb_strlen($text); // 文字数（全角半角無関係）
 ```
 <br>
 
