@@ -140,6 +140,9 @@ $result = mb_strlen($str); // 文字列の長さを取得 文字数（全角半�
 
 $result = strtolower($str); // 英字の文字列を小文字に変換 アルファベット以外はそのまま（半角英字のみ）
 $result = mb_strtolower($str); // 英字の文字列を小文字に変換 アルファベット以外はそのまま（全角半角無関係）
+
+$result = mb_substr($str, 2); // 文字列を部分取得 3文字目以降を取得
+$result = mb_substr($str, 5, 2); // 文字列を部分取得 6文字目から2文字取得
 ```
 <br>
 
