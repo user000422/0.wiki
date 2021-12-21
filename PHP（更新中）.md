@@ -67,10 +67,14 @@ $sample_array = [
 
 // 値を取得
 $result = $sample_array['apple'];
+
+// 連想配列の結合 重複キーは結合しない
+$array1 + $array2;
 ```
 <br>
 
-**if**
+**if**<br>
+カッコは省略可能だが、ブロックの範囲が不明確になりバグの温床となるため非推奨
 ```php
 if (1 < $data) {
   return true;
