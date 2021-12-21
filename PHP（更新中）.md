@@ -135,9 +135,11 @@ $result = $sample_text."です。"; // 変数と文字列の連結も可能
 $result = "Hello";
 $result .= " World";
 
-// 文字列の長さを取得
-$result = strlen($text); // バイト数（全角は2バイト）
-$result = mb_strlen($text); // 文字数（全角半角無関係）
+$result = strlen($str); // 文字列の長さを取得 バイト数（全角は2バイト）
+$result = mb_strlen($str); // 文字列の長さを取得 文字数（全角半角無関係）
+
+$result = strtolower($str); // 英字の文字列を小文字に変換 アルファベット以外はそのまま（半角英字のみ）
+$result = mb_strtolower($str); // 英字の文字列を小文字に変換 アルファベット以外はそのまま（全角半角無関係）
 ```
 <br>
 
