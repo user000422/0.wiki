@@ -53,6 +53,7 @@ $sample_array[0] = 'apple'; // 値を格納（インデックス指定）
 $sample_array = 'apple'; // 値を格納（末尾に）
 array_push($sample_array, 'apple'); // 値を格納（末尾に）
 array_pop($sample_array); // 値を削除（末尾の要素）
+$array_result = array_slice($sample_array, 2, 3); // 値を取得（第二引数:開始位置インデックス、第三引数:取得対象要素数）
 
 $result = count($sample_array); // 配列の要素数を取得
 ```
