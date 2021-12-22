@@ -46,7 +46,6 @@ __FILE__ // 実行中のファイル名
 **配列**<br>
 最後のデータ行の末尾のカンマは不問
 ```php
-// 配列
 $sample_array = array("スライム", "ドラキー"); // 宣言と同時に値を設定
 
 $result = $sample_array[0]; // 値を取得（インデックス指定）
@@ -56,24 +55,24 @@ array_push($sample_array, 'apple'); // 値を格納（末尾に）
 array_pop($sample_array); // 値を削除（末尾の要素）
 
 $result = count($sample_array); // 配列の要素数を取得
+```
+<br>
 
-// 連想配列
+**連想配列**
+```php
 $sample_array = array(
   'apple' => 'red',
   'banana' => 'yellow'
 );
 
-// 連想配列 短縮構文
+// 短縮構文
 $sample_array = [
   'apple' => 'red',
   'banana' => 'yellow',
 ];
 
-// 値を取得
-$result = $sample_array['apple'];
-
-// 連想配列の結合 重複キーは結合しない
-$array1 + $array2;
+$result = $sample_array['apple']; // 値を取得
+$array1 + $array2; // 連想配列の結合 重複キーは結合しない
 ```
 <br>
 
