@@ -52,6 +52,10 @@ $sample_array = array("スライム", "ドラキー"); // 宣言と同時に値�
 $result = $sample_array[0]; // 値を取得（インデックス指定）
 $sample_array[0] = 'apple'; // 値を格納（インデックス指定）
 $sample_array = 'apple'; // 値を格納（末尾に）
+array_push($sample_array, 'apple'); // 値を格納（末尾に）
+
+$result = count($sample_array); // 配列の要素数を取得
+
 
 // 連想配列
 $sample_array = array(
