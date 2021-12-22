@@ -186,6 +186,13 @@ URL` http://localhost/htdocs以降のパス及びファイル名`<br>
 ```
 <br>
 
+**POST送信値を取得**<br>
+` $_POST ` … POST情報取得（グローバル変数）<br>
+```php
+$result = $_POST["sample_data"];
+```
+<br>
+
 **入力値（リクエストパラメータ）取得**<br>
 ` $_REQUEST ` … リクエスト情報取得（グローバル変数）<br>
 ```php
