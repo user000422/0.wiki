@@ -57,7 +57,6 @@ array_pop($sample_array); // 値を削除（末尾の要素）
 
 $result = count($sample_array); // 配列の要素数を取得
 
-
 // 連想配列
 $sample_array = array(
   'apple' => 'red',
