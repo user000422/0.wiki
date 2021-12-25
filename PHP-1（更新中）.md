@@ -7,11 +7,11 @@
 
 | 項目 | 役割 |
 | ---- | ---- |
-| コントローラー | アクションを実行 |
-| アクション | ビジネスロジックを実行 |
-| ビジネス | DAOを実行 |
-| DAO | SQL処理担当 |
-| テンプレート | HTML 表示を担当 |
+| コントローラー（Controller） | アクションを実行 |
+| アクション（Controller） | ビジネスロジックを実行 |
+| ビジネス（Model） | DAOを実行 |
+| DAO（Model） | SQL処理担当 |
+| テンプレート（View） | HTML 表示を担当 |
 
 **myadminへアクセス** … URL ` http://localhost/phpmyadmin/index.php `<br>
 
