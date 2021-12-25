@@ -222,5 +222,8 @@ file_put_contents("./sample.txt", $data);
 
 // 書き込み追記 : 第三引数に「FILE_APPEND」
 file_put_contents("./sample.txt", $data, FILE_APPEND);
+
+// ファイルを開く（第一引数:パス、第二引数:モード）
+$handle = fopen("sample.txt", "r"); // rモード : 読み込み用
 ```
 <br>
