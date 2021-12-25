@@ -215,6 +215,14 @@ $result = htmlspecialchars($_REQUEST["sample_data"], ENT_QUOTES);
 
 ## ファイル
 
+**読み込み**<br>
+`fopen`は使わない
+```php
+// ファイルの中身をすべて読み込む
+$result = file_get_contents('sample_folder/sample.txt');
+```
+<br>
+
 **書き込み**
 ```php
 // 書き込み上書き : 第一引数 ファイルパス、第二引数 書き込み内容
@@ -222,8 +230,5 @@ file_put_contents("./sample.txt", $data);
 
 // 書き込み追記 : 第三引数に「FILE_APPEND」
 file_put_contents("./sample.txt", $data, FILE_APPEND);
-
-// ファイルを開く（第一引数:パス、第二引数:モード）
-$handle = fopen("sample.txt", "r"); // rモード : 読み込み用
 ```
 <br>
