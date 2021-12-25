@@ -15,14 +15,6 @@ if (isset($_POST['submit_1'])){
 ```
 <br>
 
-ファイルを読み込む
-```php
-$file_name = "sample.txt";
-$handle = fopen($file_name, "r"); // ファイルを開く
-
-```
-<br>
-
 **複数のsubmit分岐（Jquery使用）**
 ```html
 <form action="next.php" method="post" id="form">
