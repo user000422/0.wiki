@@ -1,3 +1,11 @@
+**DateTime** … 年月日時分秒
+```php
+$dt = new DateTime(); // 引数なしでオブジェクトを生成（現在情報が生成される）
+echo $dt->format('Y年 m月 d日 H:i:s'); // formatメソッド（DateTime情報を加工）
+
+```
+<br>
+
 **ページ遷移**
 ```html
 <form method="post" action="index.php">
