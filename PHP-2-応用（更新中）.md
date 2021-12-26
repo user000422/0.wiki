@@ -3,6 +3,8 @@
 $dt = new DateTime(); // 引数なしでオブジェクトを生成（現在情報が生成される）
 echo $dt->format('Y年 m月 d日 H:i:s'); // formatメソッド（DateTime情報を加工）
 
+$dt = new DateTime('2021/01/01 00:00:01'); // 引数に情報を指定してオブジェクトを生成
+echo $dt->format('Y年 m月 d日 H:i:s'); // formatメソッド（DateTime情報を加工）
 ```
 <br>
 
