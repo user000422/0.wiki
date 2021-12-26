@@ -214,20 +214,19 @@ URL` http://localhost/htdocs以降のパス及びファイル名`<br>
 ```
 <br>
 
-**POST送信値を取得**<br>
-` $_POST ` … POST情報取得（グローバル変数）<br>
+**スーパーグローバル変数** … PHPが最初から持っている変数、スコープも縛りがない<br>
+REQUEST非推奨の理由 … どこから取得したものか曖昧、同名キーで事故がおきる<br>
 ```php
-$result = $_POST["sample_data"];
-```
-<br>
+// POST POST形式のHTMLフォームから送信された情報（formでsubmit）
+$result = $_POST['sample_data']; // 取得
 
-**入力値（リクエストパラメータ）取得**<br>
-` $_REQUEST ` … リクエスト情報取得（グローバル変数）<br>
-```php
-$result = $_REQUEST["sample_data"];
+// GET クエリ情報経由で渡された情報
 
-// 基本型 xss対応（htmlspecialchars）
-$result = htmlspecialchars($_REQUEST["sample_data"], ENT_QUOTES);
+// SESSION セッション経由で渡された情報
+
+// REQUEST GET、POST、COOKIEをまとめて管理
+$result = $_REQUEST["sample_data"]; // 取得
+$result = htmlspecialchars($_REQUEST["sample_data"], ENT_QUOTES); // 基本型 xss対応（htmlspecialchars）
 ```
 <br>
 
