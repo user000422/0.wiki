@@ -6,7 +6,7 @@ echo $dt->format('Y年 m月 d日 H:i:s'); // formatメソッド（DateTime情報
 $dt = new DateTime('2021/01/01 00:00:01'); // 引数に情報を指定してオブジェクトを生成
 echo $dt->format('Y年 m月 d日 H:i:s'); // formatメソッド（DateTime情報を加工）
 
-dt->setDate(2021, 12, 31); // 年月日情報を設定
+$dt->setDate(2021, 12, 31); // 年月日情報を設定
 ```
 <br>
 
