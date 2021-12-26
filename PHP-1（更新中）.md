@@ -104,6 +104,13 @@ if (is_array($data)) { return true; }　// データ型が配列かチェック
 ```
 <br>
 
+for
+```php
+// 基本型
+foreach ($array as $key => $value) { /**/ }
+```
+<br>
+
 **function**<br>
 メソッド名はスネークケースをよくみかける（sample_sample）
 ```php
