@@ -125,6 +125,14 @@ function sample_method(&$data) { return true; }
 ```php
 class SampleClass { /* innner */ } // 基本型
 class SampleClass extends Master { /* innner */ } // extends（継承）
+
+// コンストラクタ 基本型 ※記述方法は固定（public function __construct）
+public function __construct($name) { this->name = $name; }
+
+// インスタンス化 オブジェクト変数に格納
+$sampleClass = new SampleClass();
+// インスタンスプロパティ（変数）へアクセス 演算子:アロー演算子
+echo sampleClass->name;
 ```
 <br>
 
