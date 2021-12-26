@@ -95,8 +95,11 @@ if (1 < $data) {
 }
 
 if (!$data == 100) { return true; }　// 真偽逆転
-if (empty($data)) { return true; }　// 空、未入力チェック
-if (isset($data)) { return true; }　// nullチェック
+if ($data == null) { return true; } // nullチェック（is_nullよりパフォーマンスが良い）
+if (empty($data)) { return true; }　// 空、未定義、null、空配列チェック
+if (isset($data)) { return true; }　// 未定義とnullチェック
+
+// データ型判定
 if (is_array($data)) { return true; }　// データ型が配列かチェック
 ```
 <br>
@@ -125,8 +128,8 @@ EOM（End Of Message）、EOF（End Of File）<br>
 ```php
 // 開始ID ヒアドキュメント開始
 $result = <<< EOM
-我が生涯に
-一片の悔い無し
+Hello
+World
 EOM;
 // 終端ID ヒアドキュメント終了
 ```
@@ -214,6 +217,12 @@ $result = htmlspecialchars($_REQUEST["sample_data"], ENT_QUOTES);
 <br>
 
 ## ファイル
+
+ディレクトリ存在確認
+```php
+if(file_exists($path)) { return true; }
+```
+<br>
 
 **読み込み**<br>
 `fopen`は使わない
