@@ -27,6 +27,22 @@ if (isset($_POST['submit_1'])){
 ```
 <br>
 
+**ajaxでPHPへPOST**
+```js
+let userId = $("#input-user-id").val();
+$.ajax({
+  type: "POST",
+  url: "sample_folder/sample.php", // POST先
+  data: { "id" : userId },
+  dataType : "json"
+}).done(function(data){ // POST後、行う処理
+  echo 'SUCCESS';
+}).fail(function(XMLHttpRequest, status, e){
+ //
+});
+```
+<br>
+
 **複数のsubmit分岐（Jquery使用）**
 ```html
 <form action="next.php" method="post" id="form">
