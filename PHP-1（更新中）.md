@@ -236,7 +236,7 @@ $result = htmlspecialchars($_REQUEST["sample_data"], ENT_QUOTES); // 基本型 x
 データはサーバに保管される<br>
 ```php
 session_start(); // セッション開始
-$_SESSION['userId'] = $POST['userId']; // POST送信されてきた値を格納
+$_SESSION['userId'] = $_POST['userId']; // POST送信されてきた値を格納
 ```
 <br>
 
