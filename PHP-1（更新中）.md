@@ -267,3 +267,12 @@ file_put_contents("./sample.txt", $data);
 file_put_contents("./sample.txt", $data, FILE_APPEND);
 ```
 <br>
+
+**ファイルアップロード処理**
+```php
+// POSTされたファイル情報を取得
+// _FILES[ input要素のname属性 ][ _FILES情報名 ]
+$extension = pathinfo($_FILES['upfile']['name']);
+```
+<br>
+
