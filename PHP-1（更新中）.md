@@ -209,8 +209,10 @@ URL` http://localhost/htdocs以降のパス及びファイル名`<br>
 **FORM**<br>
 受け取り方指定（ GET , POST ）　･･･　一旦基本 POST で…<br>
 ```html
-<!--- HTML --->
 <form method="post" action="result.php"> <!-- sample --> </form>
+
+// ファイルアップロードなどはenctypeを指定
+<form method="post" action="upload.php" enctype="multipart/form-data"> <!-- sample --> </form>
 ```
 <br>
 
