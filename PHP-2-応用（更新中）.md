@@ -49,6 +49,10 @@ $(function(){
 ```php
 // 型変換は関数よりキャスト（2倍差）
 $result = (int)$data; // キャストによる型変換
+
+// グローバル変数より定数（1.5倍差）
+define('SAMPLE_DATA', 100);
+$result = SAMPLE_DATA;
 ```
 <br>
 
