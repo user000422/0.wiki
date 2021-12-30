@@ -225,11 +225,18 @@ $result = $_POST['sample_data']; // 取得
 // SERVER ヘッダ情報
 $result = $_SERVER['SERVER_NAME']; // 要素「SERVER_NAME（サーバーのホスト名）」を取得
 
-// SESSION セッション経由で渡された情報
-
 // REQUEST GET、POST、COOKIEをまとめて管理
 $result = $_REQUEST["sample_data"]; // 取得
 $result = htmlspecialchars($_REQUEST["sample_data"], ENT_QUOTES); // 基本型 xss対応（htmlspecialchars）
+```
+<br>
+
+**セッション** … セッション経由で渡された情報<br>
+ブラウザを閉じるまで有効<br>
+データはサーバに保管される<br>
+```php
+session_start(); // セッション開始
+$_SESSION['userId'] = $POST['userId']; // POST送信されてきた値を格納
 ```
 <br>
 
