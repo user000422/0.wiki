@@ -286,6 +286,7 @@ try {
 
 ## PDO（PHP Data Objects）
 基本的なDBに対応している<br>
+finally句は、PHP5.5で実装された<br>
 
 ```php
 // インスタンス化（第一引数:DB接続情報、第二引数:ユーザ、第三引数:パスワード）
