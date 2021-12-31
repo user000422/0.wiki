@@ -273,3 +273,13 @@ $extension = pathinfo($_FILES['upfile']['name']);
 ```
 <br>
 
+## PDO
+PDO（PHP Data Objects）… xxx<br>
+基本的なDBに対応している<br>
+
+```php
+// インスタンス化（第一引数:DB接続情報、第二引数:ユーザ、第三引数:パスワード）
+$db = new PDO($dsn, $usr, $pass);
+```
+<br>
+
