@@ -10,6 +10,14 @@ $dt->setDate(2021, 12, 31); // 年月日情報を設定
 ```
 <br>
 
+**リダイレクト**<br>
+urlは必ず絶対パス<br>
+```php
+header('Location: '. $url); // 基本型
+header('Location: http://'.$_SERVER['HTTP_HOST'].dirname($_SERVER['PHP_SELF'])'./sample.php'); // 応用
+```
+<br>
+
 **ページ遷移**
 ```html
 <form method="post" action="index.php">
