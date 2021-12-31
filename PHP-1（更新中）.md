@@ -291,11 +291,13 @@ try {
 // インスタンス化（第一引数:DB接続情報、第二引数:ユーザ、第三引数:パスワード）失敗の場合 PDOException
 $db = new PDO($dsn, $usr, $pass);
 
-// prepareメソッド … SQL実行準備 「:foo」でプレースホルダー（後続のバインドで値を設定する）
-$stmt = $db->prepare('SELECT * FROM sample_table WHERE id = :id');
+// prepareメソッド … SQL実行準備 プレースホルダー（後続のバインドで値を設定する）
+$stmt = $db->prepare('SELECT * FROM sample_table WHERE id = :id'); // 名前付きパラメータの場合「:foo」
+$stmt = $db->prepare('SELECT * FROM sample_table WHERE id = ?'); // 名前なしパラメータの場合「:foo」
 
 // bindValueメソッド … プレースホルダーへ値を設定
-$stmt = bindValue(':id', $sample_id);
+$stmt = bindValue(':id', $sample_id); // 名前付きパラメータの場合
+$stmt = bindValue(1, $sample_id); // 名前なしパラメータの場合 ※インデックスは「1」から
 
 $stmt->execute(); // 実行
 ```
