@@ -273,12 +273,23 @@ $extension = pathinfo($_FILES['upfile']['name']);
 ```
 <br>
 
-## PDO
-PDO（PHP Data Objects）… xxx<br>
+## 例外処理
+getMessage … 例外メソッド 例外メッセージを取得<br>
+```php
+try {
+  // 例外が発生する可能性のある処理
+} catch(Exception $e) {
+  echo $e->getMessage();
+}
+```
+<br>
+
+## PDO（PHP Data Objects）
 基本的なDBに対応している<br>
 
 ```php
 // インスタンス化（第一引数:DB接続情報、第二引数:ユーザ、第三引数:パスワード）
+// 失敗の場合 PDOException
 $db = new PDO($dsn, $usr, $pass);
 ```
 <br>
