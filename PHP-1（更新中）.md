@@ -285,8 +285,9 @@ try {
 ```
 <br>
 
-## PDO（PHP Data Objects）
-基本的なDBに対応している<br>
+## DB
+**PDO（PHP Data Objects）**<br>
+基本的なDBに対応している
 ```php
 // インスタンス化（第一引数:DB接続情報、第二引数:ユーザ、第三引数:パスワード）失敗の場合 PDOException
 $db = new PDO($dsn, $usr, $pass);
@@ -303,6 +304,22 @@ $stmt->execute(); // 実行
 
 // fetchAllメソッド … 実行結果を配列で取得 引数でモードを設定
 $result_list = $stmt->fetchAll(PDO::FETCH_ASSOC); // PDO::FETCH_ASSOC … カラム名と値のみ ※基本はこのモード
+```
+
+**トランザクション**<br>
+```php
+try {
+  // トランザクション開始
+  $db->beginTransaction();
+
+  // DB処理
+
+  // コミット（処理の最後に）
+  $db->commit();
+} catch(PDOException e) {
+  // ロールバック
+  $db->rollBack();
+}
 ```
 <br>
 
