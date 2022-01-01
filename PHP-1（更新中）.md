@@ -124,19 +124,20 @@ function sample_method(&$data) { return true; }
 **メソッド（メンバ関数）** … クラスで管理される値を編集する関数<br>
 アクセス修飾子を省略すると ` public ` として扱われるが、コードの読みやすさのために明示することを推奨<br>
 ```php
-class SampleClass { /* innner */ } // 基本型
 class SampleClass extends Master { /* innner */ } // extends（継承）
-
-// コンストラクタ 基本型 ※記述方法は固定（public function __construct）
-public function __construct($name) { this->name = $name; }
 
 // インスタンス化 オブジェクト変数に格納
 $sampleClass = new SampleClass();
+
 // インスタンスプロパティ（変数）へアクセス 演算子:アロー演算子
 echo $sampleClass->name;
 
+// クラス 基本型
 class SampleClass {
   public $sampleData; // プロパティ（アクセス修飾子必須）
+
+  // コンストラクタ 基本型 ※記述方法は固定（public function __construct）
+  public function __construct($name) { this->name = $name; }
 
   // メソッド（アクセス修飾子必須）
   public function sampleMethod() {
