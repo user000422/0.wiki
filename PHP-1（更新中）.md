@@ -300,6 +300,9 @@ $stmt = bindValue(':id', $sample_id); // 名前付きパラメータの場合
 $stmt = bindValue(1, $sample_id); // 名前なしパラメータの場合 ※インデックスは「1」から
 
 $stmt->execute(); // 実行
+
+// fetchAll 実行結果を配列で取得 引数でモードを設定
+$result_list = $stmt->fetchAll(PDO::FETCH_ASSOC); // PDO::FETCH_ASSOC … カラム名と値のみ
 ```
 <br>
 
