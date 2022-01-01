@@ -118,8 +118,11 @@ function sample_method(&$data) { return true; }
 ```
 <br>
 
-**クラス**<br>
+## クラス
 クラス名は大文字で始める（Pascal記法）が一般的<br>
+**プロパティ（メンバ変数）** … クラス内部で定義される変数<br>
+**メソッド（メンバ関数）** … クラスで管理される値を編集する関数<br>
+アクセス修飾子を省略すると ` public ` として扱われるが、コードの読みやすさのために明示することを推奨<br>
 ```php
 class SampleClass { /* innner */ } // 基本型
 class SampleClass extends Master { /* innner */ } // extends（継承）
@@ -130,16 +133,21 @@ public function __construct($name) { this->name = $name; }
 // インスタンス化 オブジェクト変数に格納
 $sampleClass = new SampleClass();
 // インスタンスプロパティ（変数）へアクセス 演算子:アロー演算子
-echo sampleClass->name;
-```
+echo $sampleClass->name;
 
-**プロパティ（メンバ変数）** … クラス内部で定義される変数<br>
-```php
 class SampleClass {
-  public $sampleData; // アクセス修飾子必須
+  public $sampleData; // プロパティ（アクセス修飾子必須）
+
+  // メソッド（アクセス修飾子必須）
+  public function sampleMethod() {
+    // this … インスタンスのプロパティを参照
+    echo $this->sampleData;
+  }
 }
 ```
 <br>
+
+## その他
 
 **ヒアドキュメント** … 複数行の文章を出力する場合に用いる<br>
 コメントアウトを含めることはできない（記号がそのまま出力されるため）<br>
