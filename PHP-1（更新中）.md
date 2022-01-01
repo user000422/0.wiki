@@ -309,16 +309,13 @@ $result_list = $stmt->fetchAll(PDO::FETCH_ASSOC); // PDO::FETCH_ASSOC … カラ
 **トランザクション**<br>
 ```php
 try {
-  // トランザクション開始
-  $db->beginTransaction();
+  $db->beginTransaction(); // トランザクション開始
 
   // DB処理
 
-  // コミット（処理の最後に）
-  $db->commit();
+  $db->commit(); // コミット（処理の最後に）
 } catch(PDOException e) {
-  // ロールバック
-  $db->rollBack();
+  $db->rollBack(); // ロールバック
 }
 ```
 <br>
