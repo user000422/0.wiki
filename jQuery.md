@@ -18,6 +18,8 @@ JavaScript同様、IDへのアクセスが最も速い<br>
 alert('Hello'); // アラート
 console.log('Hello'); // コンソール
 
+$(this).attr('id'); // ID名を取得
+
 $('#sample').text('Hello'); // テキストを変える
 $('#text-box').val(''); // 入力欄のテキスト削除
 
