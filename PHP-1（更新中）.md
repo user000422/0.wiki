@@ -156,6 +156,22 @@ class SampleClass {
 ```
 <br>
 
+**アクセサメソッド（ゲッター、セッター）** … カプセル化を意識した外部からアクセスするための仕組み<br>
+```php
+private $data; // アクセス修飾子をprivateにする
+
+// ゲッターメソッド
+public function getData() {
+  return $this->data;
+}
+
+// セッターメソッド
+public function setData() {
+  //
+}
+```
+<br>
+
 ## その他
 
 **ヒアドキュメント** … 複数行の文章を出力する場合に用いる<br>
