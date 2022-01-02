@@ -157,6 +157,7 @@ class SampleClass {
 <br>
 
 **アクセサメソッド（ゲッター、セッター）** … カプセル化を意識した外部からアクセスするための仕組み<br>
+マジックメソッドを使用した処理も可能（使い分けは要検討）<br>
 ```php
 private $data; // アクセス修飾子をprivateにする
 
@@ -169,6 +170,12 @@ public function getData() {
 public function setData($data) {
   $this->data = $data;
 }
+
+// マジックメソッド ゲッター
+public function __get($key) { return $this->$key; }
+
+// マジックメソッド セッター
+public function __set($key, $val) { $this->$key = $val; }
 ```
 <br>
 
