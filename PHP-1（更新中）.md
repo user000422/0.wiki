@@ -323,6 +323,10 @@ try {
 } catch(Exception $e) {
   echo $e->getMessage();
 }
+
+if(true) {
+  throw new Exception('例外が発生しました。'); // 例外を発生させる（処理は親のcatchへ渡す）
+}
 ```
 <br>
 
