@@ -122,6 +122,7 @@ function sample_method(&$data) { return true; }
 **プロパティ（メンバ変数）** … クラス内部で定義される変数<br>
 **メソッド（メンバ関数）** … クラスで管理される値を編集する関数<br>
 アクセス修飾子を省略すると ` public ` として扱われるが、コードの読みやすさのために明示することを推奨<br>
+コンストラクタ名は「__construct」にすること（PHP4まではクラス名と同じだったが以降は余程のことが無い限りそうしないこと）<br>
 ```php
 class SampleClass extends Master { /* innner */ } // extends（継承）
 
