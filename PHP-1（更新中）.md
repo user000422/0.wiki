@@ -123,7 +123,8 @@ function sample_method(&$data) { return true; }
 **メソッド（メンバ関数）** … クラスで管理される値を編集する関数<br>
 アクセス修飾子を省略すると ` public ` として扱われるが、コードの読みやすさのために明示することを推奨<br>
 コンストラクタ名は「__construct」にすること（PHP4まではクラス名と同じだったが以降は余程のことが無い限りそうしないこと）<br>
-staticについて … 使用機会は少ない、原則として読み取り専用の用途で使用する
+staticについて … 使用機会は少ない、原則として読み取り専用の用途で使用する<br>
+**クラス定数** … クラス内部で使用する定数<br>
 ```php
 class SampleClass extends Master { /* innner */ } // extends（継承）
 
@@ -138,6 +139,7 @@ echo $sampleClass->name;
 // クラス 基本型
 class SampleClass {
   public $sampleData; // プロパティ（アクセス修飾子必須）
+  const APPLE_COLOR = "red"; // クラス定数
 
   // コンストラクタ 基本型 ※記述方法は固定（public function __construct）
   public function __construct($name) { this->name = $name; }
@@ -146,6 +148,9 @@ class SampleClass {
   public function sampleMethod() {
     // this … インスタンスのプロパティを参照
     echo $this->sampleData;
+
+    // クラス定数をクラス内部から参照する場合は「self::定数名」
+    $result = self::APPLE_COLOR;
   }
 }
 ```
