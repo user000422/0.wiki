@@ -165,9 +165,9 @@ public function getData() {
   return $this->data;
 }
 
-// セッターメソッド
-public function setData() {
-  //
+// セッターメソッド（データ型などを意識して簡単な型チェックを行うこともある）
+public function setData($data) {
+  $this->data = $data;
 }
 ```
 <br>
