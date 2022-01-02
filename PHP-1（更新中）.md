@@ -151,6 +151,8 @@ class SampleClass {
 
     // クラス定数をクラス内部から参照する場合は「self::定数名」
     $result = self::APPLE_COLOR;
+
+    parent::sampleParentMethod(); // parent:: 親クラスのメソッドを呼び出す
   }
 }
 ```
