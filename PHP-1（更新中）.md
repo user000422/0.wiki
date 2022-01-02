@@ -49,8 +49,10 @@ __FILE__ // 実行中のファイル名
 <br>
 
 **配列**<br>
-最後のデータ行の末尾のカンマは不問
+最後のデータ行の末尾のカンマは不問<br>
+**連想配列**
 ```php
+// 配列
 $sample_array = array("スライム", "ドラキー"); // 宣言と同時に値を設定
 
 $result = $sample_array[0]; // 値を取得（インデックス指定）
@@ -61,11 +63,8 @@ array_pop($sample_array); // 値を削除（末尾の要素）
 $array_result = array_slice($sample_array, 2, 3); // 値を取得（第二引数:開始位置インデックス、第三引数:取得対象要素数）
 
 $result = count($sample_array); // 配列の要素数を取得
-```
-<br>
 
-**連想配列**
-```php
+// 連想配列
 $sample_array = array(
   'apple' => 'red',
   'banana' => 'yellow'
@@ -128,6 +127,8 @@ class SampleClass extends Master { /* innner */ } // extends（継承）
 
 // インスタンス化 オブジェクト変数に格納
 $sampleClass = new SampleClass();
+
+$result = $sampleClass->sampleMethod(); // メソッドを実行
 
 // インスタンスプロパティ（変数）へアクセス 演算子:アロー演算子
 echo $sampleClass->name;
