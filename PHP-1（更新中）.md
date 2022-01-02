@@ -315,8 +315,9 @@ $extension = pathinfo($_FILES['upfile']['name']);
 <br>
 
 ## 例外処理
+例外処理が導入されたのは ` PHP 5 ` からである（finally句は、` PHP 5.5 ` ）<br>
 getMessage … 例外メソッド 例外メッセージを取得<br>
-finally句は、PHP5.5で実装された<br>
+
 ```php
 try {
   // 例外が発生する可能性のある処理
