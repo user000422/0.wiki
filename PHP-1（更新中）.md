@@ -123,6 +123,7 @@ function sample_method(&$data) { return true; }
 **メソッド（メンバ関数）** … クラスで管理される値を編集する関数<br>
 アクセス修飾子を省略すると ` public ` として扱われるが、コードの読みやすさのために明示することを推奨<br>
 コンストラクタ名は「__construct」にすること（PHP4まではクラス名と同じだったが以降は余程のことが無い限りそうしないこと）<br>
+staticについて … 使用機会は少ない、原則として読み取り専用の用途で使用する
 ```php
 class SampleClass extends Master { /* innner */ } // extends（継承）
 
