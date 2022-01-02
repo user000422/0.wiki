@@ -221,6 +221,8 @@ $result = mb_strtolower($str); // 英字の文字列を小文字に変換 アル
 $result = mb_substr($str, 2); // 文字列を部分取得 3文字目以降を取得
 $result = mb_substr($str, 5, 2); // 文字列を部分取得 6文字目から2文字取得
 
+$result = trim($str); // 文字列の先頭及び末尾の空白文字を除去
+
 // 文字列置換 第一引数:対象文字、第二引数:置換文字、第三引数:対象文字列
 // str_replaceは、パフォーマンスも最高
 $result = str_replace('apple', 'google', $str);
