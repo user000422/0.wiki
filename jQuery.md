@@ -30,70 +30,61 @@ $(function() { /* inner */ }); // readyメソッドは省略可
 **セレクター** … jQuery命令の対象を指定<br>
 ` CSS1 ` ～ ` CSS3 ` のセレクタを使用することができる<br>
 ```javascript
-$(function() {
+$('div').css('color', 'red');            // 要素セレクター（HTML要素を指定）
+$('#sample').css('color', 'red');        // IDセレクター（id属性を指定）
+$('.sample').css('color', 'red');        // クラスセレクター（class属性を指定）
+$('.sample > div').css('color', 'red');  // 子セレクター（セレクターの直下の要素を指定）
+$('.sample div').css('color', 'red');    // 子孫セレクター（セレクターの内側の要素を指定）
+$('#sample, #test').css('color', 'red'); // グループセレクター（複数のセレクターを指定）
 
-  $('div').css('color', 'red');            // 要素セレクター（HTML要素を指定）
-  $('#sample').css('color', 'red');        // IDセレクター（id属性を指定）
-  $('.sample').css('color', 'red');        // クラスセレクター（class属性を指定）
-  $('.sample > div').css('color', 'red');  // 子セレクター（セレクターの直下の要素を指定）
-  $('.sample div').css('color', 'red');    // 子孫セレクター（セレクターの内側の要素を指定）
-  $('#sample, #test').css('color', 'red'); // グループセレクター（複数のセレクターを指定）
+// nth-child疑似セレクター（複数のうち特定のセレクターを指定）
+$('li:nth-child(odd)').css('color', 'red');  // nth-child(odd) 奇数位置のセレクターを指定
+$('li:nth-child(even)').css('color', 'red'); // nth-child(even) 偶数位置のセレクターを指定
 
-  // nth-child疑似セレクター（複数のうち特定のセレクターを指定）
-  $('li:nth-child(odd)').css('color', 'red');  // nth-child(odd) 奇数位置のセレクターを指定
-  $('li:nth-child(even)').css('color', 'red'); // nth-child(even) 偶数位置のセレクターを指定
+// 属性セレクター
+$('[name="sample"]').css('color', 'red'); // name属性を指定
+$('[type="submit"]').css('color', 'red'); // type属性を指定（submit）
+$('[type="button"]').css('color', 'red'); // type属性を指定（button）
 
-  // 属性セレクター
-  $('[name="sample"]').css('color', 'red'); // name属性を指定
-  $('[type="submit"]').css('color', 'red'); // type属性を指定（submit）
-  $('[type="button"]').css('color', 'red'); // type属性を指定（button）
+// jQuery独自セレクター
+$('li:first').css('color', 'red'); // セレクターのうち最初の要素
+$('li:last').css('color', 'red');  // セレクターのうち最後の要素
+$('li:eq(2)').css('color', 'red'); // セレクターのうち指定した順番に位置する要素（インデックスは「0」から始まる）
+$('li:lt(2)').css('color', 'red'); // セレクターのうち指定した順番より前の要素（インデックスは「0」から始まる）
+$('li:gt(2)').css('color', 'red'); // セレクターのうち指定した順番より後の要素（インデックスは「0」から始まる）
 
-  // jQuery独自セレクター
-  $('li:first').css('color', 'red'); // セレクターのうち最初の要素
-  $('li:last').css('color', 'red');  // セレクターのうち最後の要素
-  $('li:eq(2)').css('color', 'red'); // セレクターのうち指定した順番に位置する要素（インデックスは「0」から始まる）
-  $('li:lt(2)').css('color', 'red'); // セレクターのうち指定した順番より前の要素（インデックスは「0」から始まる）
-  $('li:gt(2)').css('color', 'red'); // セレクターのうち指定した順番より後の要素（インデックスは「0」から始まる）
-
-  // その他のセレクター
-  $('.sample').eq(0).css('color', 'red'); // インデックス指定
-  $('input:disabled').css('color', 'red'); // 非活性（input要素で非活性なもの）
-  $('.sample:disabled').css('color', 'red'); // 非活性（class属性で非活性なもの）
-  $('.sample:not(:disabled)').css('color', 'red'); // 非活性ではないもの（class属性で非活性なもの）
-  $('○○○').next().css('color', 'red'); // 指定要素の次の要素を指定（ position干渉悩みで使いました ）
-
-});
+// その他のセレクター
+$('.sample').eq(0).css('color', 'red'); // インデックス指定
+$('input:disabled').css('color', 'red'); // 非活性（input要素で非活性なもの）
+$('.sample:disabled').css('color', 'red'); // 非活性（class属性で非活性なもの）
+$('.sample:not(:disabled)').css('color', 'red'); // 非活性ではないもの（class属性で非活性なもの）
+$('○○○').next().css('color', 'red'); // 指定要素の次の要素を指定（ position干渉悩みで使いました ）
 ```
 <br>
 
 **命令** … jQueryの命令<br>
 `.css()`より`.addClass()`のほうが速い
 ```javascript
-$(function() {
+$('#sample').text('Hello'); // テキストを変更
+$('#sample').text();        // テキストを取得
 
-  $('#sample').text('Hello'); // テキストを変更
-  $('#sample').text();        // テキストを取得
+$('#sample').html('<span>Hello</span>');   // 対象要素内のHTML構造を変更
+$('#sample').html();                       // 対象要素内のHTML構造を取得
+$('#sample').append('<span>Hello</span>'); // 対象要素内の最後（終了タグの直前）にHTML構造を追加
+$('#sample').after('<div>Hello</div>');    // 対象要素の後ろにHTML構造を追加
 
-  $('#sample').html('<span>Hello</span>');   // 対象要素内のHTML構造を変更
-  $('#sample').html();                       // 対象要素内のHTML構造を取得
-  $('#sample').append('<span>Hello</span>'); // 対象要素内の最後（終了タグの直前）にHTML構造を追加
-  $('#sample').after('<div>Hello</div>');    // 対象要素の後ろにHTML構造を追加
+$('#sample').remove(); // セレクターで指定した要素を削除
 
-  $('#sample').remove(); // セレクターで指定した要素を削除
+$('#sample').attr('href', 'sample/sample.php'); // 対象要素の属性値を変更
+$('#sample').attr('href');                      // 対象要素の属性値を取得
+$('#sample').attr('id');                        // 対象要素のid名を取得 応用
+$('#sample').removeAttr('target');              // 対象要素の属性を削除
 
-  $('#sample').attr('href', 'sample/sample.php'); // 対象要素の属性値を変更
-  $('#sample').attr('href');                      // 対象要素の属性値を取得
-  $('#sample').attr('id');                        // 対象要素のid名を取得 応用
-  $('#sample').removeAttr('target');              // 対象要素の属性を削除
-
-  $('#sample').css('color', 'red');         // cssの制御
-  $('#sample').addClass('sample-class');    // class属性を追加
-  $('#sample').removeClass('sample-class'); // class属性を削除
+$('#sample').addClass('sample-class');    // class属性を追加
+$('#sample').removeClass('sample-class'); // class属性を削除
 
   // To 対象要素を移動する命令は使用頻度が低そうなため割愛
   // wrap 対象要素をHTML構造で包む命令は使用頻度が低そうなため割愛
-
-
 alert('Hello'); // アラート
 console.log('Hello'); // コンソール
 
@@ -111,23 +102,17 @@ $('指定先').attr('placeholder', 'ここに表示したいテキスト'); // �
 Math.ceil(99.1); // 小数点切り上げ
 
 $('指定先').animate({width:'toggle'}); // display: none; と display: block; 切り替え & 横からスライド表示
-
-});
 ```
 
 **cssの制御**
 ```javascript
-$(function() {
+// 基本型 単一のcssプロパティ
+$('#sample').css('color', 'red');
 
-  // 基本型 単一のcssプロパティ
-  $('#sample').css('color', 'red');
-
-  // 複数のcssプロパティ
-  $('#sample').css({
-    'color' : 'red',
-    'background-color' : 'yellow'
-  });
-
+// 複数のcssプロパティ
+$('#sample').css({
+  'color' : 'red',
+  'background-color' : 'yellow'
 });
 ```
 <br>
