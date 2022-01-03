@@ -28,13 +28,16 @@ $(function() { /* inner */ }); // readyメソッドは省略可
 <br>
 
 **セレクター** … jQuery命令の対象を指定<br>
+` CSS1 ` ～ ` CSS3 ` のセレクタを使用することができる<br>
 ```javascript
 $(function() {
 
-  $('div').css('color', 'red');         // 要素セレクター HTML要素を指定
-  $('#sample').css('color', 'red');     // IDセレクター id属性を指定
-  $('.sample').css('color', 'red');     // クラスセレクター class属性を指定
-  $('.sample div').css('color', 'red'); // 子孫セレクター セレクタの内側の要素を指定
+  $('div').css('color', 'red');              // 要素セレクター HTML要素を指定
+  $('#sample').css('color', 'red');          // IDセレクター id属性を指定
+  $('.sample').css('color', 'red');          // クラスセレクター class属性を指定
+  $('.sample > div').css('color', 'red');    // 子セレクター セレクターの直下の要素を指定
+  $('.sample div').css('color', 'red');      // 子孫セレクター セレクターの内側の要素を指定
+  $('#sample, #test').css('color', 'red');   // グループセレクター 複数のセレクターを指定
 
 
 $('input[name="sample"]'); // name属性を指定
