@@ -23,7 +23,11 @@ JavaScript同様、IDへのアクセスが最も速い<br>
 ```javascript
 // readyメソッド HTML読み込み後に実行 ※基本的にjQueryはreadyメソッドに記述すること
 $(document).ready(function() { /* inner */ });
-$(function() { /* inner */ }); // readyメソッドは省略可
+
+// readyメソッドは省略可
+$(function() {
+  // inner
+});
 ```
 <br>
 
@@ -103,6 +107,7 @@ Math.ceil(99.1); // 小数点切り上げ
 
 $('指定先').animate({width:'toggle'}); // display: none; と display: block; 切り替え & 横からスライド表示
 ```
+<br>
 
 **cssの制御**
 ```javascript
@@ -117,14 +122,7 @@ $('#sample').css({
 ```
 <br>
 
-## その他
-
-```javascript
-var 変数名 = location.pathname
-変数名.match('○○○.jsp') // URL に ○○○.jsp の文字列が含まれているページ
-```
-
-**イベント**
+## イベント
 `click`メソッドなどは使わずに、`on`メソッドを使用すること<br>
 `on`メソッドは同画面で何度も呼び出すと重複処理されてしまうので、その場合は`off`を前に配置する
 ```javascript
@@ -159,6 +157,13 @@ $('a').click(function(){
 })
 ```
 <br>
+
+## その他
+
+```javascript
+var 変数名 = location.pathname
+変数名.match('○○○.jsp') // URL に ○○○.jsp の文字列が含まれているページ
+```
 
 **変数**<br>
 var を 先頭につけると ローカル変数（ 関数内のみ適用 ）<br>
