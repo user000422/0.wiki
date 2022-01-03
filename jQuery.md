@@ -123,9 +123,18 @@ $('#sample').css({
 <br>
 
 ## イベント
+イベントは必ず ` ready ` 命令の内側に入れること（外側だとタイミング次第で感知されないため）<br>
 `click`メソッドなどは使わずに、`on`メソッドを使用すること<br>
 `on`メソッドは同画面で何度も呼び出すと重複処理されてしまうので、その場合は`off`を前に配置する
 ```javascript
+// 必ずready（ここでは省略形）の内側で定義すること
+$(function() {
+
+$('#sample').click(function(){ /* inner */ }); // 対象がクリックされた時
+
+
+});
+
 $(document).on('click', '#sample-btn', function(){ /* 内容 */ }); // クリック
 $(document).on('change', '#sample-chk', function(){ /* 内容 */ }); // チェックボックスなど切り替わり時
 
@@ -150,11 +159,20 @@ $('input[type="checkbox"]').click(function() {
 	if($(this).prop('checked')){
 	}
 });
+```
+<br>
 
-// aタグ 無効化（ なぜかdisabled効かない ）
+**` href `属性を持つ要素（a要素など）のクリック時のデフォルト動作対応**<br>
+パターンA : javascript:void(0)で対応 ※欠点は、ユーザがJavaScriptをオフにしていると変化が起きなくなる<br>
+```html
+<a href="javascript:void(0)"> サンプルリンク </a>
+```
+パターンB : ` return false; ` で対応 ※欠点は、なぜかdisabled効かないことがある<br>
+```javascript
 $('a').click(function(){
-	return false;
-})
+  // 処理
+  return false; // 処理の最後に return false
+});
 ```
 <br>
 
