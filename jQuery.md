@@ -1,3 +1,5 @@
+**jQuery** … 簡単な記述で効果や動きを付けられるJavaScriptライブラリー<br>
+
 Googleで「 jQuery google API 」と検索<br>
 3.x snippet: `<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>`<br>
 
