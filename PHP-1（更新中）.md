@@ -237,9 +237,14 @@ require_once("sample.php");
 
 **名前空間** … フルパスを省略するために定義（` PHP5.3 ` から導入）<br>
 可読性を考慮するため1ファイルにつき名前空間は1つとする<br>
+**use命令** … 名前空間にエイリアス（別名）を付与<br>
+※名前空間と、use命令は同時に扱うものではない（要調査 自信がドキュメントを見る限り）<br>
 ```php
 <?php
 namespace sampleDir1/sampleDir2; // 定義（ソースの最初に記述）
+
+use /sampleDir1/sampleDir2/sampleClass; // use命令 クラスエイリアス（クラス名まで）
+$sample = new sampleClass(); // フルパスで指定しなくてもよくなる
 ```
 <br>
 
