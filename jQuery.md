@@ -55,13 +55,12 @@ $(function() {
   $('li:lt(2)').css('color', 'red'); // セレクターのうち指定した順番より前の要素（インデックスは「0」から始まる）
   $('li:gt(2)').css('color', 'red'); // セレクターのうち指定した順番より後の要素（インデックスは「0」から始まる）
 
-  $('.sample').eq(0); // インデックス指定
-
-$('input:disabled'); // 非活性（input要素で非活性なもの）
-$('.sample:disabled'); // 非活性（class属性で非活性なもの）
-$('.sample:not(:disabled)'); // 非活性ではないもの（class属性で非活性なもの）
-
-$('○○○').next() // 指定要素の次の要素を指定（ position干渉悩みで使いました ）
+  // その他のセレクター
+  $('.sample').eq(0).css('color', 'red'); // インデックス指定
+  $('input:disabled').css('color', 'red'); // 非活性（input要素で非活性なもの）
+  $('.sample:disabled').css('color', 'red'); // 非活性（class属性で非活性なもの）
+  $('.sample:not(:disabled)').css('color', 'red'); // 非活性ではないもの（class属性で非活性なもの）
+  $('○○○').next().css('color', 'red'); // 指定要素の次の要素を指定（ position干渉悩みで使いました ）
 
 });
 ```
