@@ -6,8 +6,12 @@ Googleで「 jQuery google API 」と検索<br>
 IDにはクォーテーションが必要、変数には必要ない<br>
 JavaScript同様、IDへのアクセスが最も速い<br>
 
-**HTML内部に直接記述** … どの位置に記述しても問題ない
+実務上は「外部ファイルを参照」を推奨（キャッシュされるため2回目以降の高速化に）<br>
 ```html
+<!-- 外部ファイルを参照 -->
+<script src="./sample.js"></script>
+
+<!-- HTML内部に直接記述（どの位置に記述しても問題ない） -->
 <script>
   $(document).ready(function() { /*  */ });
 </script>
