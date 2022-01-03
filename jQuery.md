@@ -19,12 +19,40 @@ JavaScript同様、IDへのアクセスが最も速い<br>
   $(document).ready(function() { /*  */ });
 </script>
 ```
-<br>
 
 ```javascript
 // readyメソッド HTML読み込み後に実行 ※基本的にjQueryはreadyメソッドに記述すること
 $(document).ready(function() { /* inner */ });
 $(function() { /* inner */ }); // readyメソッドは省略可
+```
+<br>
+
+**セレクター** … jQuery命令の対象を指定<br>
+```javascript
+$(function() {
+
+  $('div').css('color', 'red');         // 要素セレクター HTML要素を指定
+  $('#sample').css('color', 'red');     // IDセレクター id属性を指定
+  $('.sample').css('color', 'red');     // クラスセレクター class属性を指定
+  $('.sample div').css('color', 'red'); // 子孫セレクター セレクタの内側の要素を指定
+
+
+$('input[name="sample"]'); // name属性を指定
+
+$('input:disabled'); // 非活性（input要素で非活性なもの）
+$('.sample:disabled'); // 非活性（class属性で非活性なもの）
+$('.sample:not(:disabled)'); // 非活性ではないもの（class属性で非活性なもの）
+
+$('.sample').eq(0); // インデックス指定
+
+$('○○○').next() // 指定要素の次の要素を指定（ position干渉悩みで使いました ）
+
+$('input[type="submit"]') // input タイプ属性submit
+$('button[type="button"]') // button タイプ属性button
+
+var 変数名 = location.pathname
+変数名.match('○○○.jsp') // URL に ○○○.jsp の文字列が含まれているページ
+});
 ```
 <br>
 
@@ -96,26 +124,6 @@ $('input[type="checkbox"]').click(function() {
 $('a').click(function(){
 	return false;
 })
-```
-<br>
-
-**セレクタ指定（ 指定先名 ）**
-```javascript
-$('input[name="sample"]'); // name属性を指定
-
-$('input:disabled'); // 非活性（input要素で非活性なもの）
-$('.sample:disabled'); // 非活性（class属性で非活性なもの）
-$('.sample:not(:disabled)'); // 非活性ではないもの（class属性で非活性なもの）
-
-$('.sample').eq(0); // インデックス指定
-
-$('○○○').next() // 指定要素の次の要素を指定（ position干渉悩みで使いました ）
-
-$('input[type="submit"]') // input タイプ属性submit
-$('button[type="button"]') // button タイプ属性button
-
-var 変数名 = location.pathname
-変数名.match('○○○.jsp') // URL に ○○○.jsp の文字列が含まれているページ
 ```
 <br>
 
