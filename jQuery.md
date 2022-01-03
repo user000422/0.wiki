@@ -73,8 +73,20 @@ $(function() {
   $('#sample').text('Hello'); // テキストを変更
   $('#sample').text();        // テキストを取得
 
-  $('#sample').html('<span>Hello</span>'); // 対象要素内のHTML構造を変更
-  $('#sample').html();                     // 対象要素内のHTML構造を取得
+  $('#sample').html('<span>Hello</span>');   // 対象要素内のHTML構造を変更
+  $('#sample').html();                       // 対象要素内のHTML構造を取得
+  $('#sample').append('<span>Hello</span>'); // 対象要素内の最後（終了タグの直前）にHTML構造を追加
+  $('#sample').after('<div>Hello</div>');    // 対象要素の後ろにHTML構造を追加
+
+  $('#sample').remove(); // セレクターで指定した要素を削除
+
+  // attr(属性名, 属性値)
+  $('#sample').attr('href', 'sample/sample.php'); // 対象要素の属性値を変更
+  $('#sample').attr('href');                      // 対象要素の属性値を取得
+  $('#sample').attr('id');                        // 対象要素のid名を取得 応用
+
+  // To 対象要素を移動する命令は使用頻度が低そうなため割愛
+  // wrap 対象要素をHTML構造で包む命令は使用頻度が低そうなため割愛
 
 });
 ```
@@ -93,8 +105,6 @@ var 変数名 = location.pathname
 alert('Hello'); // アラート
 console.log('Hello'); // コンソール
 
-$(this).attr('id'); // ID名を取得
-
 $('#text-box').val(''); // 入力欄のテキスト削除
 
 $('#sample').fadeOut(1000); // フェードアウトさせる（数値指定はミリ秒）（click等と組み合わせる）
@@ -110,8 +120,6 @@ $('#sample').hide(); // 非表示（ display:none と同等 ）
 // placeholder 消去 & 設定（表示）
 $('指定先').removeAttr('placeholder'); // 消去
 $('指定先').attr('placeholder', 'ここに表示したいテキスト'); // 設定
-
-$('#sample').append('<div> Hello </div>'); // 対象の最後（終了タグの直前）に要素を追加
 
 Math.ceil(99.1); // 小数点切り上げ
 
