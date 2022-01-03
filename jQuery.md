@@ -67,6 +67,7 @@ $(function() {
 <br>
 
 **命令** … jQueryの命令<br>
+`.css()`より`.addClass()`のほうが速い
 ```javascript
 $(function() {
 
@@ -80,13 +81,52 @@ $(function() {
 
   $('#sample').remove(); // セレクターで指定した要素を削除
 
-  // attr(属性名, 属性値)
   $('#sample').attr('href', 'sample/sample.php'); // 対象要素の属性値を変更
   $('#sample').attr('href');                      // 対象要素の属性値を取得
   $('#sample').attr('id');                        // 対象要素のid名を取得 応用
+  $('#sample').removeAttr('target');              // 対象要素の属性を削除
+
+  $('#sample').css('color', 'red');         // cssの制御
+  $('#sample').addClass('sample-class');    // class属性を追加
+  $('#sample').removeClass('sample-class'); // class属性を削除
 
   // To 対象要素を移動する命令は使用頻度が低そうなため割愛
   // wrap 対象要素をHTML構造で包む命令は使用頻度が低そうなため割愛
+
+
+alert('Hello'); // アラート
+console.log('Hello'); // コンソール
+
+$('#text-box').val(''); // 入力欄のテキスト削除
+
+$('#sample').fadeOut(1000); // フェードアウトさせる（数値指定はミリ秒）（click等と組み合わせる）
+
+$('#sample').show(); // 表示（ display:block と同等 ）
+$('#sample').hide(); // 非表示（ display:none と同等 ）
+
+// 応用 placeholder 消去 & 設定（表示）
+$('指定先').removeAttr('placeholder'); // 消去
+$('指定先').attr('placeholder', 'ここに表示したいテキスト'); // 設定
+
+Math.ceil(99.1); // 小数点切り上げ
+
+$('指定先').animate({width:'toggle'}); // display: none; と display: block; 切り替え & 横からスライド表示
+
+});
+```
+
+**cssの制御**
+```javascript
+$(function() {
+
+  // 基本型 単一のcssプロパティ
+  $('#sample').css('color', 'red');
+
+  // 複数のcssプロパティ
+  $('#sample').css({
+    'color' : 'red',
+    'background-color' : 'yellow'
+  });
 
 });
 ```
@@ -98,34 +138,6 @@ $(function() {
 var 変数名 = location.pathname
 変数名.match('○○○.jsp') // URL に ○○○.jsp の文字列が含まれているページ
 ```
-
-**メソッド**<br>
-`.css()`より`.addClass()`のほうが速い
-```javascript
-alert('Hello'); // アラート
-console.log('Hello'); // コンソール
-
-$('#text-box').val(''); // 入力欄のテキスト削除
-
-$('#sample').fadeOut(1000); // フェードアウトさせる（数値指定はミリ秒）（click等と組み合わせる）
-
-$('#sample').css('opacity', '0.5'); // インラインスタイル設定
-
-$('#sample').addClass('sample-color'); // クラス追加
-$('#sample').removeClass('sample-color'); // クラス削除
-
-$('#sample').show(); // 表示（ display:block と同等 ）
-$('#sample').hide(); // 非表示（ display:none と同等 ）
-
-// placeholder 消去 & 設定（表示）
-$('指定先').removeAttr('placeholder'); // 消去
-$('指定先').attr('placeholder', 'ここに表示したいテキスト'); // 設定
-
-Math.ceil(99.1); // 小数点切り上げ
-
-$('指定先').animate({width:'toggle'}); // display: none; と display: block; 切り替え & 横からスライド表示
-```
-<br>
 
 **イベント**
 `click`メソッドなどは使わずに、`on`メソッドを使用すること<br>
