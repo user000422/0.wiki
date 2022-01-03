@@ -124,18 +124,36 @@ $('#sample').css({
 
 ## イベント
 イベントは必ず ` ready ` 命令の内側に入れること（外側だとタイミング次第で感知されないため）<br>
+` $(this) ` … イベントが発生した対象要素<br>
+` on ` は、jQuery 1.7 より導入された<br>
+` on ` メソッドのメリット … 複数のイベントを登録できる、子要素を対象にできる<br>
 `click`メソッドなどは使わずに、`on`メソッドを使用すること<br>
 `on`メソッドは同画面で何度も呼び出すと重複処理されてしまうので、その場合は`off`を前に配置する
 ```javascript
 // 必ずready（ここでは省略形）の内側で定義すること
 $(function() {
 
-$('#sample').click(function(){ /* inner */ }); // 対象がクリックされた時
+// onメソッド
+$('li').on('click', function(){ /* inner */ });     // 基本型
+$('ul').on('click', li, function(){ /* inner */ }); // 子要素指定
 
+$('#sample').off('click', function(){ /* inner */ }); // offメソッド イベント処理を取り消す
+
+$('#sample').on('click', function(){ /* inner */ }); // 対象がクリックされた時（マウスの左ボタン）
+
+// ドラッグ＆ドロップ用
+$('#sample').on('mousedown', function(){ /* inner */ }); // 対象がクリックされた時（マウスの何らかのボタン）
+$('#sample').on('mouseup', function(){ /* inner */ });   // 対象がクリックされた状態からクリックが解除された時（マウスの何らかのボタン）
+
+// ロールオーバー用 ※mouseover/mouseoutは、バブリングが発生するので非推奨という説もある
+$('#sample').on('mouseover', function(){ /* inner */ }); // 対象にマウスカーソルが重なった時
+$('#sample').on('mouseout', function(){ /* inner */ });  // 対象にマウスカーソルが重なった状態からマウスカーソルが離れた時
+
+$('#sample').one('click', function(){ /* inner */ }); // one 一度だけイベントを発生させる
 
 });
 
-$(document).on('click', '#sample-btn', function(){ /* 内容 */ }); // クリック
+// 下記は独学
 $(document).on('change', '#sample-chk', function(){ /* 内容 */ }); // チェックボックスなど切り替わり時
 
 // onメソッド重複処理対処（offメソッドを前に配置する）
@@ -151,8 +169,6 @@ $('指定先').focus(function(){ … }); // input に focus したとき
 $('指定先').blur(function(){ … }); // input の focus が外れたとき
 
 setTimeout(function(){ … },指定秒数); // 指定秒数後 に 実行
-
-$(document).ready(function(){ … }); // ページ遷移後
 
 // checkbox を クリックしたとき チェックされてるか
 $('input[type="checkbox"]').click(function() {
