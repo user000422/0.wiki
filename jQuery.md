@@ -6,6 +6,8 @@ Googleで「 jQuery google API 」と検索<br>
 IDにはクォーテーションが必要、変数には必要ない<br>
 JavaScript同様、IDへのアクセスが最も速い<br>
 
+## 基本
+
 実務上は「外部ファイルを参照」を推奨（キャッシュされるため2回目以降の高速化に）<br>
 ` <head> ` 内、もしくは ` </body> ` 直前に記述する方法が一般的<br>
 ```html
@@ -18,6 +20,15 @@ JavaScript同様、IDへのアクセスが最も速い<br>
 </script>
 ```
 <br>
+
+```javascript
+// readyメソッド HTML読み込み後に実行 ※基本的にjQueryはreadyメソッドに記述すること
+$(document).ready(function() { /* inner */ });
+$(function() { /* inner */ }); // readyメソッドは省略可
+```
+<br>
+
+## その他
 
 **メソッド**<br>
 `.css()`より`.addClass()`のほうが速い
