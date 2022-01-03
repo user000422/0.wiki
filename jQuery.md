@@ -64,14 +64,28 @@ $(function() {
 
 });
 ```
+<br>
+
+**命令** … jQueryの命令<br>
+```javascript
+$(function() {
+
+  $('#sample').text('Hello'); // テキストを変更
+  $('#sample').text();        // テキストを取得
+
+  $('#sample').html('<span>Hello</span>'); // 対象要素内のHTML構造を変更
+  $('#sample').html();                     // 対象要素内のHTML構造を取得
+
+});
+```
+<br>
+
+## その他
 
 ```javascript
 var 変数名 = location.pathname
 変数名.match('○○○.jsp') // URL に ○○○.jsp の文字列が含まれているページ
 ```
-<br>
-
-## その他
 
 **メソッド**<br>
 `.css()`より`.addClass()`のほうが速い
@@ -81,7 +95,6 @@ console.log('Hello'); // コンソール
 
 $(this).attr('id'); // ID名を取得
 
-$('#sample').text('Hello'); // テキストを変える
 $('#text-box').val(''); // 入力欄のテキスト削除
 
 $('#sample').fadeOut(1000); // フェードアウトさせる（数値指定はミリ秒）（click等と組み合わせる）
