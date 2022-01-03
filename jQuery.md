@@ -32,30 +32,43 @@ $(function() { /* inner */ }); // readyメソッドは省略可
 ```javascript
 $(function() {
 
-  $('div').css('color', 'red');              // 要素セレクター HTML要素を指定
-  $('#sample').css('color', 'red');          // IDセレクター id属性を指定
-  $('.sample').css('color', 'red');          // クラスセレクター class属性を指定
-  $('.sample > div').css('color', 'red');    // 子セレクター セレクターの直下の要素を指定
-  $('.sample div').css('color', 'red');      // 子孫セレクター セレクターの内側の要素を指定
-  $('#sample, #test').css('color', 'red');   // グループセレクター 複数のセレクターを指定
+  $('div').css('color', 'red');            // 要素セレクター（HTML要素を指定）
+  $('#sample').css('color', 'red');        // IDセレクター（id属性を指定）
+  $('.sample').css('color', 'red');        // クラスセレクター（class属性を指定）
+  $('.sample > div').css('color', 'red');  // 子セレクター（セレクターの直下の要素を指定）
+  $('.sample div').css('color', 'red');    // 子孫セレクター（セレクターの内側の要素を指定）
+  $('#sample, #test').css('color', 'red'); // グループセレクター（複数のセレクターを指定）
 
+  // nth-child疑似セレクター（複数のうち特定のセレクターを指定）
+  $('li:nth-child(odd)').css('color', 'red');  // nth-child(odd) 奇数位置のセレクターを指定
+  $('li:nth-child(even)').css('color', 'red'); // nth-child(even) 偶数位置のセレクターを指定
 
-$('input[name="sample"]'); // name属性を指定
+  // 属性セレクター
+  $('[name="sample"]').css('color', 'red'); // name属性を指定
+  $('[type="submit"]').css('color', 'red'); // type属性を指定（submit）
+  $('[type="button"]').css('color', 'red'); // type属性を指定（button）
+
+  // jQuery独自セレクター
+  $('li:first').css('color', 'red'); // セレクターのうち最初の要素
+  $('li:last').css('color', 'red');  // セレクターのうち最後の要素
+  $('li:eq(2)').css('color', 'red'); // セレクターのうち指定した順番に位置する要素（インデックスは「0」から始まる）
+  $('li:lt(2)').css('color', 'red'); // セレクターのうち指定した順番より前の要素（インデックスは「0」から始まる）
+  $('li:gt(2)').css('color', 'red'); // セレクターのうち指定した順番より後の要素（インデックスは「0」から始まる）
+
+  $('.sample').eq(0); // インデックス指定
 
 $('input:disabled'); // 非活性（input要素で非活性なもの）
 $('.sample:disabled'); // 非活性（class属性で非活性なもの）
 $('.sample:not(:disabled)'); // 非活性ではないもの（class属性で非活性なもの）
 
-$('.sample').eq(0); // インデックス指定
-
 $('○○○').next() // 指定要素の次の要素を指定（ position干渉悩みで使いました ）
 
-$('input[type="submit"]') // input タイプ属性submit
-$('button[type="button"]') // button タイプ属性button
+});
+```
 
+```javascript
 var 変数名 = location.pathname
 変数名.match('○○○.jsp') // URL に ○○○.jsp の文字列が含まれているページ
-});
 ```
 <br>
 
