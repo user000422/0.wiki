@@ -87,12 +87,17 @@ $('#sample').removeAttr('target');              // 対象要素の属性を削�
 $('#sample').addClass('sample-class');    // class属性を追加
 $('#sample').removeClass('sample-class'); // class属性を削除
 
-  // To 対象要素を移動する命令は使用頻度が低そうなため割愛
-  // wrap 対象要素をHTML構造で包む命令は使用頻度が低そうなため割愛
+// val
+$('#sample').val();         // value属性の値を取得
+$('select#sample').val();   // value属性の値を取得（selectboxの場合は選択値を取得）
+$('textarea#sample').val(); // value属性の値を取得（textareaの場合は入力値を取得）
+$('#text-box').val('');     // value属性の値を削除
+
+
+
+//
 alert('Hello'); // アラート
 console.log('Hello'); // コンソール
-
-$('#text-box').val(''); // 入力欄のテキスト削除
 
 $('#sample').fadeOut(1000); // フェードアウトさせる（数値指定はミリ秒）（click等と組み合わせる）
 
@@ -151,6 +156,15 @@ $('#sample').on('mouseout', function(){ /* inner */ });  // 対象にマウス�
 
 $('#sample').one('click', function(){ /* inner */ }); // one 一度だけイベントを発生させる
 
+// フォーカス用 メソッドチェーン込でよく使われる
+$('#sample').on('focus', function(){
+  // focus フォーカス状態になった時（マウスやタブキーで）
+}).on('blur', function(){
+  // blur フォーカス状態が解除された時
+});
+
+
+
 });
 
 // 下記は独学
@@ -163,10 +177,6 @@ $(document).on('click', '#sample-btn', function(){ /* 内容 */ });
 // マウスオーバーイベント（mouseover/mouseout はバブリングが発生するので非推奨）
 $(document).on('mouseenter', '#sample-btn', function(){ /* 内容 */ });
 $(document).on('mouseleave', '#sample-btn', function(){ /* 内容 */ });
-
-$('指定先').focus(function(){ … }); // input に focus したとき
-
-$('指定先').blur(function(){ … }); // input の focus が外れたとき
 
 setTimeout(function(){ … },指定秒数); // 指定秒数後 に 実行
 
