@@ -162,12 +162,16 @@ $('#sample').on('focus', function(){
   // blur フォーカス状態が解除された時
 });
 
+// change フォーム部品の値が変更された時（例はセレクトボックス応用）
+$('select#sample').on('change', function(){
+  var sample = $(this).val(); // 変更後のoption属性の値を取得
+});
 
+$('form#sample').on('submit', function(){ /* inner */ }); // フォームの送信を感知し、送信される前に処理を行う
 
 });
 
 // 下記は独学
-$(document).on('change', '#sample-chk', function(){ /* 内容 */ }); // チェックボックスなど切り替わり時
 
 // onメソッド重複処理対処（offメソッドを前に配置する）
 $(document).off('click', '#sample-btn');
@@ -192,7 +196,7 @@ $('input[type="checkbox"]').click(function() {
 ```html
 <a href="javascript:void(0)"> サンプルリンク </a>
 ```
-パターンB : ` return false; ` で対応 ※欠点は、なぜかdisabled効かないことがある<br>
+パターンB : ` return false; ` で対応 ※欠点は、なぜかdisabled効かないことがある submitにも使用可<br>
 ```javascript
 $('a').click(function(){
   // 処理
