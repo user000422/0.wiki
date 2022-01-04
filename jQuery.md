@@ -91,8 +91,7 @@ $('#sample').removeClass('sample-class'); // class属性を削除
 $('#sample').val();         // value属性の値を取得
 $('select#sample').val();   // value属性の値を取得（selectboxの場合は選択値を取得）
 $('textarea#sample').val(); // value属性の値を取得（textareaの場合は入力値を取得）
-$('#text-box').val('');     // value属性の値を削除
-
+$('#sample').val('');     // value属性の値を削除
 
 
 //
