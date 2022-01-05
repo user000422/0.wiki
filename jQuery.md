@@ -257,8 +257,9 @@ for(var i = 0; i < $('#sample').length; i++) { /* */ }
 ```javascript
 // 基本型
 $.ajax({
-  url: xxx // 送信先（Javaの場合はアクションクラスなど）
+  url: './sample.php' // 送信先（Javaの場合はアクションクラスなど）
   ,type: 'POST' // メソッド
+  ,dataType: 'json' // 送信するデータのタイプ
   ,data: xxx // 送信するデータ
   ,contentType: false // リクエスト時に使用するContent-Typeヘッダー（基本は何もしなくていい）
 });
