@@ -46,9 +46,8 @@ $('li:nth-child(odd)').css('color', 'red');  // nth-child(odd) 奇数位置の�
 $('li:nth-child(even)').css('color', 'red'); // nth-child(even) 偶数位置のセレクターを指定
 
 // 属性セレクター
-$('[name="sample"]').css('color', 'red'); // name属性を指定
-$('[type="submit"]').css('color', 'red'); // type属性を指定（submit）
-$('[type="button"]').css('color', 'red'); // type属性を指定（button）
+$('[name="sample"]').css('color', 'red');      // name属性を指定
+$('input[type="submit"]').css('color', 'red'); // type属性を指定（submit）
 
 // jQuery独自セレクター
 $('li:first').css('color', 'red'); // セレクターのうち最初の要素
@@ -57,7 +56,10 @@ $('li:eq(2)').css('color', 'red'); // セレクターのうち指定した順番
 $('li:lt(2)').css('color', 'red'); // セレクターのうち指定した順番より前の要素（インデックスは「0」から始まる）
 $('li:gt(2)').css('color', 'red'); // セレクターのうち指定した順番より後の要素（インデックスは「0」から始まる）
 
-// その他のセレクター
+$(':checked').css('color', 'red');  // チェックされている要素を指定（チェックボックス、ラジオボタン）
+$(':selected').css('color', 'red'); // 選択されている要素を指定（セレクトボックス）
+
+// その他のセレクター（参考書では触れなかった）
 $('.sample').eq(0).css('color', 'red'); // インデックス指定
 $('input:disabled').css('color', 'red'); // 非活性（input要素で非活性なもの）
 $('.sample:disabled').css('color', 'red'); // 非活性（class属性で非活性なもの）
