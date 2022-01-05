@@ -1,3 +1,11 @@
+**show（またはhide）命令が止まらなくなる問題の解決**<br>
+アニメーション中の要素に対し、showやhide命令を実行すると起こる
+```javascript
+// アニメーション中ではない要素にのみアニメーションを実行
+$('#sample:not(:animated)').show();
+```
+<br>
+
 **jquery-ui.js（jQuery UI）… UIウィジェット作成支援**<br>
 `$("#sample").resizable();` … 対象要素をリサイズ（縁をドラッグで）可能な要素にする<br>
 ```html
