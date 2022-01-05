@@ -100,7 +100,8 @@ $('.sample').each(function(){
   $(this).css('color', 'red'); // thisをよく使う
 });
 
-//
+
+// 下記独学
 $('#sample').fadeOut(1000); // フェードアウトさせる（数値指定はミリ秒）（click等と組み合わせる）
 
 $('#sample').show(); // 表示（ display:block と同等 ）
