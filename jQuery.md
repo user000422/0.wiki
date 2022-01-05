@@ -95,11 +95,12 @@ $('select#sample').val();   // value属性の値を取得（selectboxの場合�
 $('textarea#sample').val(); // value属性の値を取得（textareaの場合は入力値を取得）
 $('#sample').val('');     // value属性の値を削除
 
+// each 指定したセレクタに該当する要素が複数ある場合に使える
+$('.sample').each(function(){
+  $(this).css('color', 'red'); // thisをよく使う
+});
 
 //
-alert('Hello'); // アラート
-console.log('Hello'); // コンソール
-
 $('#sample').fadeOut(1000); // フェードアウトさせる（数値指定はミリ秒）（click等と組み合わせる）
 
 $('#sample').show(); // 表示（ display:block と同等 ）
