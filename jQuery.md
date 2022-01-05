@@ -100,12 +100,14 @@ $('.sample').each(function(){
   $(this).css('color', 'red'); // thisをよく使う
 });
 
+// アニメーション
+$('#sample').show();       // 非表示状態の要素を表示する（ display:block と同等 ）
+$('#sample').hide();       // 表示状態の要素を非表示にする（ display:none と同等 ）
+$('#sample').show('slow'); // 変化速度を設定（「slow」、「fast」、1000ミリ秒）
+
 
 // 下記独学
 $('#sample').fadeOut(1000); // フェードアウトさせる（数値指定はミリ秒）（click等と組み合わせる）
-
-$('#sample').show(); // 表示（ display:block と同等 ）
-$('#sample').hide(); // 非表示（ display:none と同等 ）
 
 // 応用 placeholder 消去 & 設定（表示）
 $('指定先').removeAttr('placeholder'); // 消去
