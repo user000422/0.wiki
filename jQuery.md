@@ -108,14 +108,12 @@ $('#sample').show('slow'); // 変化速度を設定（「slow」、「fast」、
 $('#sample').toggle();       // 要素の表示非表示を切り替える
 $('#sample').toggle("slow"); // 変化速度を設定（「slow」、「fast」、1000ミリ秒）
 
+$('#sample').fadeIn();     // 要素をフェードインさせる（ opacity と同等 ）
+$('#sample').fadeOut();    // 要素をフェードアウトさせる（ opacity と同等 ）
+$('#sample').fadeIn(1000); // 変化速度を設定（「slow」、「fast」、1000ミリ秒）
+
 
 // 下記独学
-$('#sample').fadeOut(1000); // フェードアウトさせる（数値指定はミリ秒）（click等と組み合わせる）
-
-// 応用 placeholder 消去 & 設定（表示）
-$('指定先').removeAttr('placeholder'); // 消去
-$('指定先').attr('placeholder', 'ここに表示したいテキスト'); // 設定
-
 Math.ceil(99.1); // 小数点切り上げ
 
 $('指定先').animate({width:'toggle'}); // display: none; と display: block; 切り替え & 横からスライド表示
