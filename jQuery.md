@@ -105,6 +105,9 @@ $('#sample').show();       // 非表示状態の要素を表示する（ display
 $('#sample').hide();       // 表示状態の要素を非表示にする（ display:none と同等 ）
 $('#sample').show('slow'); // 変化速度を設定（「slow」、「fast」、1000ミリ秒）
 
+$('#sample').toggle();       // 要素の表示非表示を切り替える
+$('#sample').toggle("slow"); // 変化速度を設定（「slow」、「fast」、1000ミリ秒）
+
 
 // 下記独学
 $('#sample').fadeOut(1000); // フェードアウトさせる（数値指定はミリ秒）（click等と組み合わせる）
