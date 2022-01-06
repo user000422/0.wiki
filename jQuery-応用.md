@@ -6,6 +6,13 @@ $('#sample:not(:animated)').show();
 ```
 <br>
 
+**placeholder 消去 & 設定（表示）**
+```javascript
+$('#sample').removeAttr('placeholder'); // 消去
+$('#sample').attr('placeholder', 'ここに表示したいテキスト'); // 設定
+```
+<br>
+
 **jquery-ui.js（jQuery UI）… UIウィジェット作成支援**<br>
 `$("#sample").resizable();` … 対象要素をリサイズ（縁をドラッグで）可能な要素にする<br>
 ```html
