@@ -108,9 +108,11 @@ $('#sample').show('slow'); // 変化速度を設定（「slow」、「fast」、
 $('#sample').toggle();       // 要素の表示非表示を切り替える
 $('#sample').toggle("slow"); // 変化速度を設定（「slow」、「fast」、1000ミリ秒）
 
+// fade ※Toはエリアが確保される、Outはエリアごと消える
 $('#sample').fadeIn();     // 要素をフェードインさせる（ opacity と同等 ）
-$('#sample').fadeOut();    // 要素をフェードアウトさせる（ opacity と同等 ）
+$('#sample').fadeOut();    // 要素をフェードアウトさせる（ opacity と同等 ）（ 最終的には display:none ）
 $('#sample').fadeIn(1000); // 変化速度を設定（「slow」、「fast」、1000ミリ秒）
+$('#sample').fadeTo("slow", 0); // 要素をフェードアウトさせる 引数で最終透明度を設定（ opacity と同等 ）
 
 
 // 下記独学
@@ -281,11 +283,12 @@ $('<input>', {
 ```
 <br>
 
-<b>animate</b><br>
-animate関数は数値しか扱えない<br>
-プラグインを使うことで数値以外も扱えるようになる
+**animate** … 任意のcssプロパティを変化させる<br>
+数値で制御のできるプロパティのみ扱える（例: height top opacity）<br>
+liner … 等速、swing … 徐々に早く<br>
 ```html
-// jQuery Color CDN（ color プラグイン ）古いかも
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-color/2.1.2/jquery.color.js"></script>
+$('#sample').animate({'margin-left' : '-100px'}, 'slow', 'liner');
+
+
 ```
 <br>
