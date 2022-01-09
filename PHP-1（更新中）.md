@@ -304,6 +304,20 @@ $_SESSION['userId'] = $_POST['userId']; // POST送信されてきた値を格納
 ```
 <br>
 
+**cookie** … ブラウザにデータを保存<br>
+文字列を扱う<br>
+実際に使用した例）apple=100,banana=20,melon=300<br>
+```php
+// 基本型 クッキーを送信する
+// 第一引数:クッキー名、第二引数:データ、第三引数:有効期限
+setcookie("sampleCookie", $data);
+setcookie("sampleCookie", $data, time()+3600); // 有効期限 3600=1時間
+
+// クッキーを取得（文字列で返却）
+$result = $_COOKIE["sampleCookie"];
+```
+<br>
+
 ## ファイル
 
 ディレクトリ存在確認
