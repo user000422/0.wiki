@@ -311,11 +311,12 @@ $_SESSION['userId'] = $_POST['userId']; // POST送信されてきた値を格納
 文字列を扱う<br>
 カート情報などに使用する（画面から離れたとしても一定期間は保存しておきたい情報）<br>
 実際に使用した例）apple=100,banana=20,melon=300<br>
+有効期限には`time()`を推奨（`DataTime()`よりシンプルに記述が可能なため）<br>
 ```php
 // 基本型 クッキーを送信する
 // 第一引数:クッキー名、第二引数:データ、第三引数:有効期限
-setcookie("sampleCookie", $data);
-setcookie("sampleCookie", $data, time()+3600); // 有効期限 3600=1時間
+setcookie("sampleCookie", $value);
+setcookie("sampleCookie", $value, time()+3600); // 有効期限 3600=1時間
 
 // クッキーを取得（文字列で返却）
 $result = $_COOKIE["sampleCookie"];
