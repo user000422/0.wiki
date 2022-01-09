@@ -275,11 +275,13 @@ sandboxの値は半角スペースを挟むことで複数指定<br>
 <br>
 
 **a** … リンク<br>
-HTML5から`a`要素内に`div`要素を含むことが可能になった
+HTML5から`a`要素内に`div`要素を含むことが可能になった<br>
+`disabled` 属性を使えない<br>
+`tabindex`属性を使い、値に負の整数を指定することで`TABキー`でフォーカスが当たるのを防ぐ<br>
 ```html
-<a href="/"> … <!-- リンク -->
 <a href="/" target="_blank"> <!-- リンク先表示方法を指定（"_blank"は別タブで表示）-->
 <a href="img/sample.jpg" download="test.jpg"> <!-- download属性 保存する際の名前を指定 -->
+<a href="sample.html" tabindex="-1"> xxx </a> <!-- tabindex -1 TABキーでフォーカスが当たるのを防ぐ -->
 ```
 <br>
 
@@ -354,33 +356,9 @@ summary属性 … 省略すると「詳細」というテキスト等になる�
 `「 & 」` … `「 &amp; 」`<br>
 `「 " 」` … `「 &quot; 」`<br>
 
-aタグは `disabled` 属性を使えない<br>
-`tabindex`属性を使い、値に負の整数を指定することで`TABキー`でフォーカスが当たるのを防ぐ<br>
-```html
-<a href="xxx" tabindex="-1"> xxx </a>
-```
-<br>
-
 **誤植修正**<br>
 ```html
 東日本大震災は<del>2010</del><ins>2011</ins>年に発生した。
-```
-<br>
-
-**Google icon**<br>
-https://material.io/tools/icons/?style=baseline
-```html
-<!--- head に 記述 --->
-<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-
-<!-- 各種アイコン body に 記述 -->
-<i class="material-icons">menu</i> <!-- ハンバーガー -->
-<i class="material-icons">search</i> <!-- 虫眼鏡 -->
-<i class="material-icons">clear</i> <!-- ばつ印 -->
-<i class="material-icons">settings</i> <!-- 設定 -->
-<i class="material-icons">create</i> <!-- えんぴつ -->
-<i class="material-icons">arrow_back_ios</i> <!-- 矢（左向き） -->
-<i class="material-icons">arrow_forward_ios</i> <!-- 矢（右向き） -->
 ```
 <br>
 
