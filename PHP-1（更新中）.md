@@ -106,8 +106,11 @@ if (is_array($data)) { return true; }　// データ型が配列かチェック
 
 for
 ```php
-// 基本型
-foreach ($array as $key => $value) { /**/ }
+// foreach 基本型
+foreach ($array as $key => $value) {
+  continue; // ループをスキップする（次のループへ）
+  break;    // ループを終了する（ループを抜けて終了する）
+}
 ```
 <br>
 
