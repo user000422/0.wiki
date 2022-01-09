@@ -135,13 +135,9 @@ staticについて … 使用機会は少ない、原則として読み取り専
 ```php
 class SampleClass extends Master { /* innner */ } // extends（継承）
 
-// インスタンス化 オブジェクト変数に格納
-$sampleClass = new SampleClass();
-
-$result = $sampleClass->sampleMethod(); // メソッドを実行
-
-// インスタンスプロパティ（変数）へアクセス 演算子:アロー演算子
-echo $sampleClass->name;
+$sampleClass = new SampleClass();       // インスタンス化
+$result = $sampleClass->sampleMethod(); // インスタンスメソッドを実行
+$result = $sampleClass->name;           // インスタンスプロパティ（変数）へアクセス
 
 // クラス 基本型
 class SampleClass {
@@ -195,12 +191,10 @@ public function __set($key, $val) { $this->$key = $val; }
 IDの前後に空白や文字列が記述されているとエラー<br>
 EOM（End Of Message）、EOF（End Of File）<br>
 ```php
-// 開始ID ヒアドキュメント開始
 $result = <<< EOM
 Hello
 World
 EOM;
-// 終端ID ヒアドキュメント終了
 ```
 <br>
 
@@ -212,20 +206,17 @@ $result = strcmp("こんにちは", $sample_text); // 大文字と小文字を�
 $result = strcasecmp("HELLO", $sample_text); // 大文字と小文字を区別しない
 
 // 連結（ドット）
-$result = $sample_text.$sample_word; // 変数と変数の連結
-$result = $sample_text."です。"; // 変数と文字列の連結も可能
+$result = $text.$word;    // 変数と変数の連結
+$result = $text."apple";  // 変数と文字列の連結も可能
+$result .= $text2;        // 同じ変数に連結して代入
 
-// 同じ変数に連結して代入
-$result = "Hello";
-$result .= " World";
-
-$result = strlen($str); // 文字列の長さを取得 バイト数（全角は2バイト）
+$result = strlen($str);    // 文字列の長さを取得 バイト数（全角は2バイト）
 $result = mb_strlen($str); // 文字列の長さを取得 文字数（全角半角無関係）
 
-$result = strtolower($str); // 英字の文字列を小文字に変換 アルファベット以外はそのまま（半角英字のみ）
+$result = strtolower($str);    // 英字の文字列を小文字に変換 アルファベット以外はそのまま（半角英字のみ）
 $result = mb_strtolower($str); // 英字の文字列を小文字に変換 アルファベット以外はそのまま（全角半角無関係）
 
-$result = mb_substr($str, 2); // 文字列を部分取得 3文字目以降を取得
+$result = mb_substr($str, 2);    // 文字列を部分取得 3文字目以降を取得
 $result = mb_substr($str, 5, 2); // 文字列を部分取得 6文字目から2文字取得
 
 $result = trim($str); // 文字列の先頭及び末尾の空白文字を除去
