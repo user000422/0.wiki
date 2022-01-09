@@ -23,4 +23,10 @@ VScode<br>
 フィールド変数へのアクセスは`this`を使うこと（ローカル変数と混ざらないようにするため）<br>
 コマンドからJavaを実行<br>
 
-特約店とは
+**シーケンス**<br>
+nextval > CURRVAL > nextval と三段階行わないとだめみたい<br>
+```sql
+SELECT シーケンス名.CURRVAL FROM DUAL; // 現在の値を取得
+SELECT シーケンス名.nextval FROM DUAL; // 次の値を得る。
+```
+<br>
