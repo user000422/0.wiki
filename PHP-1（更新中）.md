@@ -405,3 +405,12 @@ try {
 ```
 <br>
 
+**DateTime** … 日付や時刻の整形、演算を行う<br>
+```php
+$date = new DateTime(); // オブジェクト生成（引数なしの場合は現在時刻）
+$result = $data->format('Y-m-d'); // 形式を変更（ 2020-12-31 ）
+$result = $data->format('Y-m-d H:i:s'); // 形式を変更（ 2020-12-31 23:59:59 ）
+```
+<br>
+
+
