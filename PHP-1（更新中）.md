@@ -104,13 +104,15 @@ if (is_array($data)) { return true; }　// データ型が配列かチェック
 ```
 <br>
 
-for
+**for**
 ```php
-// foreach 基本型
+// foreach（連想配列）※配列でこの型を使用する場合、$keyにインデックスが設定される
 foreach ($array as $key => $value) {
   continue; // ループをスキップする（次のループへ）
   break;    // ループを終了する（ループを抜けて終了する）
 }
+
+foreach ($array as $key => $value) { /* innner */ } // foreach（配列）
 ```
 <br>
 
