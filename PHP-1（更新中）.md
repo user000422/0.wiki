@@ -100,7 +100,8 @@ if (empty($data)) { return true; }　// 空、未定義、null、空配列チェ
 if (isset($data)) { return true; }　// 未定義とnullチェック
 
 // データ型判定
-if (is_array($data)) { return true; }　// データ型が配列かチェック
+if (is_array($data)) { return true; }　  // TRUE 配列
+if (is_numeric($data)) { return true; }　// TRUE 数値
 ```
 <br>
 
