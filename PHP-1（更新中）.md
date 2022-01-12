@@ -164,6 +164,8 @@ class SampleClass {
     // this … インスタンスのプロパティを参照
     echo $this->sampleData;
 
+    $this->sampleMethod2(); // 同じクラスのメソッドを呼ぶ 
+
     // クラス定数をクラス内部から参照する場合は「self::定数名」
     $result = self::APPLE_COLOR;
 
@@ -240,6 +242,14 @@ $result = trim($str); // 文字列の先頭及び末尾の空白文字を除去
 $result = str_replace('apple', 'google', $str);
 
 $array = mb_split(",", "apple,banana"); // 文字列を指定文字部分で分割し配列に格納（例ではカンマで分割）
+```
+<br>
+
+```php
+$result = ceil($data); // 小数点以下繰り上げ
+
+// フォーマット
+$result = number_format($data); // 千円単位でカンマ
 ```
 <br>
 
