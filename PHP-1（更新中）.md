@@ -63,6 +63,8 @@ array_push($sample_array, 'apple'); // 値を格納（末尾に）
 array_pop($sample_array); // 値を削除（末尾の要素）
 $array_result = array_slice($sample_array, 2, 3); // 値を取得（第二引数:開始位置インデックス、第三引数:取得対象要素数）
 
+$sample_array = array(); // 配列を初期化
+
 $result = count($sample_array); // 配列の要素数を取得
 ```
 <br>
@@ -98,6 +100,8 @@ if (!$data == 100) { return true; }　// 真偽逆転
 if ($data == null) { return true; } // nullチェック（is_nullよりパフォーマンスが良い）
 if (empty($data)) { return true; }　// 空、未定義、null、空配列チェック
 if (isset($data)) { return true; }　// 未定義とnullチェック
+
+if ($data) { return true; } // bool判定 空文字、「0」はfalse
 
 // データ型判定
 if (is_array($data)) { return true; }　  // TRUE 配列
@@ -219,14 +223,18 @@ $result = mb_strlen($str); // 文字列の長さを取得 文字数（全角半�
 $result = strtolower($str);    // 英字の文字列を小文字に変換 アルファベット以外はそのまま（半角英字のみ）
 $result = mb_strtolower($str); // 英字の文字列を小文字に変換 アルファベット以外はそのまま（全角半角無関係）
 
-$result = mb_substr($str, 2);    // 文字列を部分取得 3文字目以降を取得
-$result = mb_substr($str, 5, 2); // 文字列を部分取得 6文字目から2文字取得
+$result = mb_substr($str, 2);          // 文字列を部分取得 3文字目以降を取得
+$result = mb_substr($str, 5, 2);       // 文字列を部分取得 6文字目から2文字取得
+$result = mb_strstr($str, ",");        // 文字列を部分取得 指定文字より後
+$result = mb_strstr($str, ",", true);  // 文字列を部分取得 指定文字より前
 
 $result = trim($str); // 文字列の先頭及び末尾の空白文字を除去
 
 // 文字列置換 第一引数:対象文字、第二引数:置換文字、第三引数:対象文字列
 // str_replaceは、パフォーマンスも最高
 $result = str_replace('apple', 'google', $str);
+
+$array = mb_split(",", "apple,banana"); // 文字列を指定文字部分で分割し配列に格納（例ではカンマで分割）
 ```
 <br>
 
