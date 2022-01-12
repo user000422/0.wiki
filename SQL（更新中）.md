@@ -27,10 +27,14 @@ create table テーブル名(
 
 `id int primary key not null auto_increment` … ID連番のテンプレート<br>
 
-<b>テーブルへデータを挿入</b><br>
+**テーブルへデータを挿入**<br>
 `INSERT INTO テーブル名 ( データA, データB ) VALUES(A挿入データ, B挿入データ) ;`<br>
 ```sql
+-- 単一
 INSERT INTO blueteam(id, password) VALUES(1, "123");
+
+-- 複数
+INSERT INTO blueteam(id, password) VALUES(1, "123"),(2, "456");
 ```
 <br>
 
