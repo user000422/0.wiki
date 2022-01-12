@@ -1,3 +1,8 @@
+**COALESCE** … xxxxx<br>
+```php
+SELECT COALESCS (userId, 1) FROM sampleTable;
+```
+<br>
 
 **Oracle Net リスナー（リスナー）** … クライアントからOracleDBへの接続要求を処理する<br>
 listener.ora … リスナー構成（ファイルはDBサーバ側に配置）<br>
