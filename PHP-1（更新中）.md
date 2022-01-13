@@ -431,6 +431,12 @@ try {
 ```
 <br>
 
+**date**
+```php
+$result = date('Y'); // 現在日時を取得 引数フォーマット
+```
+<br>
+
 **DateTime** … 日付や時刻の整形、演算を行う<br>
 ```php
 $date = new DateTime(); // オブジェクト生成（引数なしの場合は現在時刻）
