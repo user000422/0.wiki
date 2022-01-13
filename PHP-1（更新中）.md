@@ -313,7 +313,8 @@ $result = $_POST['sample_data']; // 取得
 // GET クエリ情報経由で渡された情報
 
 // SERVER ヘッダ情報
-$result = $_SERVER['SERVER_NAME']; // 要素「SERVER_NAME（サーバーのホスト名）」を取得
+$result = $_SERVER['SERVER_NAME'];  // 要素「SERVER_NAME（サーバーのホスト名）」を取得
+$result = $_SERVER['HTTP_REFERER']; // 要素 遷移前のページURL
 
 // REQUEST GET、POST、COOKIEをまとめて管理
 $result = $_REQUEST["sample_data"]; // 取得
