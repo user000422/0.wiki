@@ -385,6 +385,10 @@ $extension = pathinfo($_FILES['upfile']['name']);
 ```
 <br>
 
+## エラー
+**E_PARSE** … シンタックスエラー（文法違反）<br>
+**E_ERROR** … 実行時の致命的なエラー<br>
+
 ## 例外処理
 例外処理が導入されたのは ` PHP 5 ` からである（finally句は、` PHP 5.5 ` ）<br>
 例外処理が導入される前は、エラー報告で処理を行っていた<br>
