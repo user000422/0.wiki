@@ -13,12 +13,22 @@
 **SQL*Plus** … CUI DB管理ツール SQL操作<br>
 **SQL Developer** … GUI DB管理ツール<br>
 
+**EM Express** … Webブラウザ DB管理、監視ツール<br>
+Webブラウザでアクセス ` https://ホスト名:ポート番号/em `<br>
+OUIインストール時に自動でインストールされる<br>
+
 ## SQL
 **■基本4機能**<br>
 **・DML（データ操作言語）**… データ取り出し、挿入、変更、削除など<br>
 **・DDL（データ定義言語）**… オブジェクト設定、変更、削除など（CREATE、ALTERなど）<br>
 **・DCL（データ制御言語）**… DBと構造体に対するアクセス権の付与、取り消しなど<br>
 **・トランザクション制御** … COMMIT、ROLLBACKなど<br>
+
+## SQLコマンド
+```sql
+SELECT dbms_xdb_config.gethttpsport FROM DUAL; -- EM Express ポート番号取得
+```
+<br>
 
 
 ## その他
