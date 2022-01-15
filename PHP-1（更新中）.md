@@ -132,7 +132,7 @@ foreach ($array as $key => $value) {
   break;    // ループを終了する（ループを抜けて終了する）
 }
 
-foreach ($array as $key => $value) { /* innner */ } // foreach（配列）
+foreach ($array as $value) { /* innner */ } // foreach（配列）
 ```
 <br>
 
@@ -255,17 +255,15 @@ $array = mb_split(",", "apple,banana"); // 文字列を指定文字部分で分�
 ```
 <br>
 
+## その他
+
 ```php
+require_once("sample.php"); // 外部ファイル読み込み（対象がない場合はエラー）
+
 $result = ceil($data); // 小数点以下繰り上げ
 
 // フォーマット
 $result = number_format($data); // 千円単位でカンマ
-```
-<br>
-
-**外部ファイル読み込み**
-```php
-require_once("sample.php");
 ```
 <br>
 
