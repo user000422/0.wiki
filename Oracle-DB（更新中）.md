@@ -11,6 +11,21 @@
 
 ## ツール
 **SQL*Plus** … CUI DB管理ツール SQL操作<br>
+```bat
+rem 起動コマンド（DB接続せずに起動）
+sqlplus /nolog
+
+rem DB接続（as sysdba : 管理者権限で）
+connect ユーザー名/パスワード as sysdba
+```
+
+**SQL*Plus（バッチモード）** … バッチファイル（拡張子 : sql）で操作<br>
+```bat
+rem コマンドプロンプトからファイル名を指定してバッチを実行
+@ sample_dir/sample_file.sql
+```
+<br>
+
 **SQL Developer** … GUI DB管理ツール<br>
 
 **EM Express** … Webブラウザ DB管理、監視ツール<br>
