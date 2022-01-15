@@ -67,6 +67,9 @@ AS OF TIMESTAMP TO_TIMESTAMP('2021-01-01 10:00:00'), ('YYYY-MM-DD HH24:MI:SS');
 ```
 <br>
 
+## バックアップ
+xxxxx
+
 ## 環境構築
 **OUI（Oracle Universal Installer）**… GUIでOracleをインストールできるソフトウェア<br>
 インストール要件を満たしているか確認できる<br>
