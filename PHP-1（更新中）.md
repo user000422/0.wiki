@@ -79,6 +79,8 @@ $result = count($sample_array); // 配列の要素数を取得
 <br>
 
 **連想配列** … キーと値で管理<br>
+入力順が保証される<br>
+キーとして用いることができる型（※基本的に） … 整数、文字列<br>
 ```php
 $sample_array = array( // 宣言と代入
   'apple' => 'red',
@@ -95,6 +97,8 @@ $sample_array['apple'] = 'red';   // 値を追加
 unset($sample_array['apple']);    // 値を削除
 
 $array1 + $array2; // 連想配列の結合 重複キーは結合しない
+
+$result = isset($sample_array['apple']); // キーが存在するか確認
 ```
 <br>
 
