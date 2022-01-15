@@ -137,12 +137,9 @@ foreach ($array as $value) { /* innner */ } // foreach（配列）
 <br>
 
 **function**<br>
-メソッド名はスネークケースをよくみかける（sample_sample）
 ```php
-function sample_method($sample_text, $sample_num) { return true; }
-
-// 引数で参照渡し（引数の先頭に「&」）
-function sample_method(&$data) { return true; }
+function sampleMethod($data) { return true; }  // 基本型
+function sampleMethod(&$data) { return true; } // 引数で参照渡し（引数の先頭に「&」）
 ```
 <br>
 
@@ -230,28 +227,25 @@ $result = strcmp("こんにちは", $sample_text); // 大文字と小文字を�
 $result = strcasecmp("HELLO", $sample_text); // 大文字と小文字を区別しない
 
 // 連結（ドット）
-$result = $text.$word;    // 変数と変数の連結
-$result = $text."apple";  // 変数と文字列の連結も可能
-$result .= $text2;        // 同じ変数に連結して代入
+$result = $str."apple"; // 変数と文字列の連結も可能
+$result .= $str2;       // 同じ変数に連結して代入
 
-$result = strlen($str);    // 文字列の長さを取得 バイト数（全角は2バイト）
 $result = mb_strlen($str); // 文字列の長さを取得 文字数（全角半角無関係）
 
-$result = strtolower($str);    // 英字の文字列を小文字に変換 アルファベット以外はそのまま（半角英字のみ）
-$result = mb_strtolower($str); // 英字の文字列を小文字に変換 アルファベット以外はそのまま（全角半角無関係）
-
-$result = mb_substr($str, 2);          // 文字列を部分取得 3文字目以降を取得
-$result = mb_substr($str, 5, 2);       // 文字列を部分取得 6文字目から2文字取得
-$result = mb_strstr($str, ",");        // 文字列を部分取得 指定文字より後
-$result = mb_strstr($str, ",", true);  // 文字列を部分取得 指定文字より前
+$result = mb_substr($str, 2);         // 文字列を部分取得 3文字目以降を取得
+$result = mb_substr($str, 5, 2);      // 文字列を部分取得 6文字目から2文字取得
+$result = mb_strstr($str, ",");       // 文字列を部分取得 指定文字より後
+$result = mb_strstr($str, ",", true); // 文字列を部分取得 指定文字より前
 
 $result = trim($str); // 文字列の先頭及び末尾の空白文字を除去
+
+$result = mb_strtolower($str); // 英字の文字列を小文字に変換 アルファベット以外はそのまま（全角半角無関係）
 
 // 文字列置換 第一引数:対象文字、第二引数:置換文字、第三引数:対象文字列
 // str_replaceは、パフォーマンスも最高
 $result = str_replace('apple', 'google', $str);
 
-$array = mb_split(",", "apple,banana"); // 文字列を指定文字部分で分割し配列に格納（例ではカンマで分割）
+$array = mb_split(",", $str); // 文字列を指定文字部分で分割し配列に格納（例ではカンマで分割）
 ```
 <br>
 
@@ -287,16 +281,6 @@ $sample = new sampleClass(); // フルパスで指定しなくてもよくなる
 if(preg_match("/Hello/", "Hello World")) { return true; }
 ```
 <br>
-
-**製作中に検証するページ**<br>
-URL` http://localhost/htdocs以降のパス及びファイル名`<br>
-例）`http://localhost/test/index.html`<br>
-<br>
-
-<b>（エラー）PHPランタイムが見つかりません</b><br>
-<b>brackets.json</b><br>
-右部のパスはそれぞれの環境に合わせて。この一文を記述すると直る。<br>
-`"php":{"executablePath":"C:/xampp/php/php.exe"}`<br>
 
 ## フォーム
 
@@ -458,4 +442,13 @@ $result = $data->format('Y-m-d H:i:s'); // 形式を変更（ 2020-12-31 23:59:5
 ```
 <br>
 
+**（エラー）PHPランタイムが見つかりません**<br>
+<b>brackets.json</b><br>
+右部のパスはそれぞれの環境に合わせて。この一文を記述すると直る。<br>
+`"php":{"executablePath":"C:/xampp/php/php.exe"}`<br>
+
+**製作中に検証するページ**<br>
+URL` http://localhost/htdocs以降のパス及びファイル名`<br>
+例）`http://localhost/test/index.html`<br>
+<br>
 
