@@ -17,6 +17,9 @@ sqlplus /nolog
 
 rem DB接続（as sysdba : 管理者権限で）
 connect ユーザー名/パスワード as sysdba
+
+rem DB接続（サービス指定で）
+connect ユーザー名/パスワード@ネットサービス名
 ```
 
 **SQL*Plus（バッチモード）** … バッチファイル（拡張子 : sql）で操作<br>
@@ -45,16 +48,6 @@ SELECT dbms_xdb_config.gethttpsport FROM DUAL; -- EM Express ポート番号取�
 ```
 <br>
 
-
-## その他
-
-**COALESCE** … カラムnullの場合、第二引数の値を設定<br>
-```sql
--- 第一引数:カラム、第二引数:nullだった場合の値
-SELECT COALESCS (userId, 1) FROM sampleTable;
-```
-<br>
-
 ## ネットワーク
 **Oracle Net** … クライアントがDB（DBサーバ）へアクセスするためのツール<br>
 クライアント/サーバ接続では、DBサーバとクライアントにOracle Netのインストールが必要<br>
@@ -76,6 +69,14 @@ OUIインストール時にDB作成を行わず、DBCAでDB作成を行った場
 listener.oraファイルを自分で作成する場合は ` Oracle Net Configuration Assistant ` を使用する<br>
 手順 > リスナー名「LISTENER」> プロトコル「TCP」> ポート「1521」<br>
 
+**SERVICE_NAMES** … サービス名<br>
+
+**接続記述子** … DBへの接続情報 listener.oraに記述されている情報など<br>
+**ネットサービス名** … 接続記述子に付けた名前<br>
+
+**接続文字列** … 「ユーザ名」、「パスワード」、「@」、「接続識別子」 で構成<br>
+接続識別子は「接続記述子」か「ネットサービス名」で指定<br>
+
 
 ## バックアップ
 xxxxx
@@ -86,6 +87,14 @@ xxxxx
 
 **DBCA（Oracle Database Configuration Assistant）**… データベースを作成できるソフトウェア<br>
 
+## その他
+
+**COALESCE** … カラムnullの場合、第二引数の値を設定<br>
+```sql
+-- 第一引数:カラム、第二引数:nullだった場合の値
+SELECT COALESCS (userId, 1) FROM sampleTable;
+```
+<br>
 
 tnsnames.ora … DB接続情報（ファイルはクライアント側に配置）<br>
 sqlnet.ora … プロファイル構成（ファイルはどこに配置しても問題なし）<br>
