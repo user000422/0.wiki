@@ -31,5 +31,10 @@ SELECT シーケンス名.nextval FROM DUAL; // 次の値を得る。
 ```
 <br>
 
+```php
+$result = date('Y-m-d', strtotime($date));
+```
+
+
 
 http://oldwww.php.gr.jp/php/phplib/documentation-4.html#ss4.2
