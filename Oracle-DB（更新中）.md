@@ -99,10 +99,14 @@ tnsnames.oraファイルを自分で作成する場合は ` Oracle Net Configura
 接続識別子は「接続記述子」か「ネットサービス名」で指定<br>
 
 ## インスタンス（Oracle インスタンス）
-OracleDBは、OracleインスタンスとOracleDBで構成されている<br>
+OracleDBは、OracleインスタンスとOracleDBで構成<br>
+システム識別子（SID） … インスタンスを区別 環境変数` ORACLE_SID `<br>
 
 **SGA（システムグローバル領域）** … OSの共有メモリ内に確保される領域<br>
 よく使用されるデータをSGA上にキャッシュすることでパフォーマンス悪化を防ぐ<br>
+
+**Oracleバックグラウンドプロセス** … プロセス郡（インスタンス起動時に自動起動）<br>
+Oracleがスムーズに動作するために管理<br>
 
 ## バックアップ
 xxxxx
