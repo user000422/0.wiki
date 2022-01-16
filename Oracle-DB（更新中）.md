@@ -63,6 +63,25 @@ DROP INDEX sample_index;
 ```
 <br>
 
+## PL/SQL（拡張SQL）
+DECLARE … 宣言部 変数などを定義<br>
+BEGIN～END … 処理部<br>
+
+**SELECT INTO** … SELECT結果を変数に代入（主にMAXやCOUNTで使う）<br>
+結果が0件、複数件の場合はエラー<br>
+
+```sql
+-- SELECT INTO 基本型
+DECLARE
+ c_userId sample_table.userId%TYPE; -- 変数宣言（SELECT結果を代入）
+BEGIN
+  SELECT userId
+  INTO c_userId -- 
+  FROM sample_table;
+END
+```
+<br>
+
 ## ネットワーク
 **Oracle Net** … クライアントがDB（DBサーバ）へアクセスするためのツール<br>
 クライアント/サーバ接続では、DBサーバとクライアントにOracle Netのインストールが必要<br>
