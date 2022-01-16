@@ -61,13 +61,20 @@ SELECT COALESCS (userId, 1) FROM sampleTable;
 Webクライアント接続では、DBサーバとWebサーバにOracle Netのインストールが必要<br>
 
 **リスナー** … クライアントからOracleDBへの接続要求を処理する<br>
+DBサーバーで運用を行う<br>
 デフォルトでは自動起動しないため、起動コマンドで起動させる必要がある<br>
 ```bat
-rem リスナー起動
+rem リスナー起動（リスナー名が「LISTENER」以外の場合はリスナー名も記述）
 lsnrctl start
-```
-<br>
 
+rem リスナー停止（リスナー名が「LISTENER」以外の場合はリスナー名も記述）
+lsnrctl stop
+```
+
+listener.ora … リスナー構成（ファイルはDBサーバ側に配置）<br>
+OUIインストール時にDB作成を行わず、DBCAでDB作成を行った場合はlistener.oraファイルを自分で作成する必要がある<br>
+listener.oraファイルを自分で作成する場合は ` Oracle Net Configuration Assistant ` を使用する<br>
+手順 > リスナー名「LISTENER」> プロトコル「TCP」> ポート「1521」<br>
 
 
 ## バックアップ
@@ -79,7 +86,7 @@ xxxxx
 
 **DBCA（Oracle Database Configuration Assistant）**… データベースを作成できるソフトウェア<br>
 
-listener.ora … リスナー構成（ファイルはDBサーバ側に配置）<br>
+
 tnsnames.ora … DB接続情報（ファイルはクライアント側に配置）<br>
 sqlnet.ora … プロファイル構成（ファイルはどこに配置しても問題なし）<br>
 
