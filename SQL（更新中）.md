@@ -47,22 +47,22 @@ SELECT * FROM sample_table;
 SELECT id FROM sample_table;
 SELECT id, password FROM sample_table;
 
--- 条件つき検索（ point が 80 以上 の データ ）
+-- WHERE 基本型
 SELECT * FROM テーブル名 WHERE point >= 80;
 
--- 条件つき検索（ point が 60 以上かつ 80 以下 の データ ）
-SELECT * FROM テーブル名 WHERE point between 60 AND 80;
+-- BETWEEN 範囲検索（ 最小値 AND 最大値 ）
+SELECT * FROM テーブル名 WHERE point BETWEEN 60 AND 80;
 
--- 条件つき検索（ team が red と green の データ ）
+-- IN 含まれているか
 SELECT * FROM テーブル名 WHERE team IN ('red','green');
 
--- 条件つき検索（ team が red と green 以外の データ ）
+-- NOT IN 含まれていなければ
 SELECT * FROM テーブル名 WHERE team NOT IN ('red','green');
 
 -- 条件つき検索（ 名前 の 頭文字 が T で 始まる データ ）
 SELECT * FROM テーブル名 WHERE name like 'T%';
 
--- 条件つき検索（ NULL 以外 ）
+-- NOT NULL NULL以外
 SELECT * FROM テーブル名 WHERE name IS NOT NULL;
 
 -- LIMIT 検索結果取得件数の上限を設定（1件でもヒットすればよいという場合に使う）
@@ -70,7 +70,7 @@ SELECT * FROM sample_table WHERE color='red' LIMIT 1;
 ```
 <br>
 
-<b>並び替え</b>
+並び替え
 ```sql
 -- 昇順
 SELECT * FROM テーブル名 ORDER BY 基準フィールド;
