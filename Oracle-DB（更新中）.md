@@ -26,6 +26,9 @@ connect ユーザー名/パスワード as sysdba
 
 rem DB接続（サービス指定で）
 connect ユーザー名/パスワード@ネットサービス名
+
+rem DB接続（簡易接続ネーミング）
+connect ユーザー名/パスワード@サーバ名:1521/サービス名
 ```
 
 **SQL*Plus（バッチモード）** … バッチファイル（拡張子 : sql）で操作<br>
@@ -66,13 +69,17 @@ rem リスナー停止（リスナー名が「LISTENER」以外の場合はリ�
 lsnrctl stop
 ```
 
-listener.ora … リスナー構成（ファイルはDBサーバ側に配置）<br>
+サービス … クライアントがDBを判別する際に利用する<br>
+
+**listener.ora** … リスナー構成（ファイルはDBサーバ側に配置）<br>
 OUIインストール時にDB作成を行わず、DBCAでDB作成を行った場合はlistener.oraファイルを自分で作成する必要がある<br>
 listener.oraファイルを自分で作成する場合は ` Oracle Net Configuration Assistant ` を使用する<br>
 手順 > リスナー名「LISTENER」> プロトコル「TCP」> ポート「1521」<br>
 
-サービス … クライアントがDBを判別する際に利用する<br>
-**SERVICE_NAMES** … サービス名<br>
+**tnsnames.ora** … DB接続情報（ファイルはクライアント側に配置）<br>
+**ローカルネーミング** … 「tnsnames.ora」を利用し、ネットサービス名と接続記述子をマッピング<br>
+tnsnames.oraファイルを自分で作成する場合は ` Oracle Net Configuration Assistant ` を使用する<br>
+手順 > ローカル・ネットサービス名構成 > 追加 > プロトコル「TCP」> ポート「1521」<br>
 
 **接続記述子** … DBへの接続情報 listener.oraに記述されている情報など<br>
 **ネットサービス名** … 接続記述子に付けた名前<br>
@@ -90,13 +97,6 @@ listener.oraファイルを自分で作成する場合は ` Oracle Net Configura
 
 **接続文字列** … 「ユーザ名」、「パスワード」、「@」、「接続識別子」 で構成<br>
 接続識別子は「接続記述子」か「ネットサービス名」で指定<br>
-
-ローカルネーミング … 「tnsnames.ora」を利用し、ネットサービス名と接続記述子をマッピング<br>
-tnsnames.oraファイルを自分で作成する場合は ` Oracle Net Configuration Assistant ` を使用する<br>
-手順 > ローカル・ネットサービス名構成 > 追加 > プロトコル「TCP」> ポート「1521」<br>
-
-
-
 
 ## バックアップ
 xxxxx
@@ -116,7 +116,7 @@ SELECT COALESCS (userId, 1) FROM sampleTable;
 ```
 <br>
 
-tnsnames.ora … DB接続情報（ファイルはクライアント側に配置）<br>
+
 sqlnet.ora … プロファイル構成（ファイルはどこに配置しても問題なし）<br>
 
 **間違えてテーブルのデータをすべて削除してしまった場合の対応**
