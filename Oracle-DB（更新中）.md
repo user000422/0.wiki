@@ -15,6 +15,10 @@
 **DCL（データ制御言語）**… DBと構造体に対するアクセス権の付与、取り消しなど<br>
 **トランザクション制御** … COMMIT、ROLLBACKなど<br>
 
+**インデックス** … 検索高速化<br>
+列の値の種類が多い場合は効果が大きい（値が0、1のみは効果が小さい）<br>
+WHERE句の条件によく指定される列は効果が大きい<br>
+
 ## ツール
 **SQL*Plus** … CUI DB管理ツール SQL操作<br>
 ```bat
@@ -45,11 +49,17 @@ Webブラウザでアクセス ` https://ホスト名:ポート番号/em `<br>
 OUIインストール時に自動でインストールされる<br>
 
 ## SQL
-
-
-## SQLコマンド
 ```sql
 SELECT dbms_xdb_config.gethttpsport FROM DUAL; -- EM Express ポート番号取得
+
+-- インデックス 作成
+CREATE INDEX sample_index -- インデックス名
+ON sample_table( -- テーブル名
+  user_id -- インデックス対象カラム
+);
+
+-- インデックス削除（インデックス名を指定）
+DROP INDEX sample_index;
 ```
 <br>
 
