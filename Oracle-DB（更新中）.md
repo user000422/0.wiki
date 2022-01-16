@@ -64,8 +64,8 @@ DROP INDEX sample_index;
 <br>
 
 ## PL/SQL（拡張SQL）
-DECLARE … 宣言部 変数などを定義<br>
-BEGIN～END … 処理部<br>
+**DECLARE** … 宣言部 変数などを定義<br>
+**BEGIN～END** … 処理部<br>
 
 **SELECT INTO** … SELECT結果を変数に代入（主にMAXやCOUNTで使う）<br>
 結果が0件、複数件の場合はエラー<br>
