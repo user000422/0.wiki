@@ -162,6 +162,7 @@ OracleDBは、OracleインスタンスとOracleDBで構成<br>
 SQL*Plusを利用したインスタンスの起動 ※SYSDBA権限が必要<br>
 ```sql
 startup -- インスタンス起動
+shutdown immediate -- インスタンス停止 オプションimmediate（即時終了）
 ```
 <br>
 
