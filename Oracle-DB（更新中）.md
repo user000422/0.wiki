@@ -62,6 +62,9 @@ ON sample_table( -- テーブル名
 
 -- インデックス削除（インデックス名を指定）
 DROP INDEX sample_index;
+
+-- 制御ファイルのフルパス取得
+SELECT name FROM V$CONTROLFILE;
 ```
 <br>
 
@@ -191,6 +194,9 @@ xxxxx
 SELECT COALESCS (userId, 1) FROM sampleTable;
 ```
 <br>
+
+## その他
+制御ファイル … DBに関する様々な管理情報が格納されている<br>
 
 
 sqlnet.ora … プロファイル構成（ファイルはどこに配置しても問題なし）<br>
