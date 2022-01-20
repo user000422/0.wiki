@@ -1,11 +1,4 @@
-<b>雛形</b>
-```sql
-set names utf8;
-set foreign_key_checks = 0;
-```
-<br>
-
-<b>データベースを削除 , 作成 , 選択</b>
+**データベースを削除 , 作成 , 選択**
 ```sql
 drop database if exists データベース名 ; -- データベースを削除
 create database if not exists データベース名 ; -- データベースを作成
@@ -40,8 +33,7 @@ INSERT INTO blueteam(id, password) VALUES(1, "123"),(2, "456");
 
 **SELECT（ 選択、検索 ）**
 ```sql
--- 基本型
-SELECT * FROM sample_table;
+SELECT * FROM sample_table; -- 基本型
 
 -- カラムを指定して検索 複数条件指定はカンマで区切る
 SELECT id FROM sample_table;
@@ -70,13 +62,11 @@ SELECT * FROM sample_table WHERE color='red' LIMIT 1;
 ```
 <br>
 
-並び替え
+**並び替え**
 ```sql
--- 昇順
-SELECT * FROM テーブル名 ORDER BY 基準フィールド;
-
--- 降順
-SELECT * FROM テーブル名 ORDER BY 基準フィールド DESC;
+-- ASC 昇順（省略可）、DESC 降順
+SELECT * FROM sampleTable ORDER BY 基準フィールド;
+SELECT * FROM sampleTable ORDER BY 基準フィールド DESC;
 
 -- 複数指定
 SELECT * FROM テーブル名 ORDER BY 基準フィールドA DESC, 基準フィールドB DESC;
@@ -86,7 +76,7 @@ SELECT * FROM テーブル名 LIMIT 件数;
 ```
 <br>
 
-<b>集計</b>
+**集計**
 ```sql
 -- 件数
 SELECT COUNT(*) FROM テーブル名;
@@ -148,6 +138,7 @@ ALTER TABLE テーブル名 DROP オプション名;
 <br>
 
 **テーブル結合**<br>
+JOINで結合し、ONで関連させるカラムを指定<br>
 NULlを含む結果が欲しい場合は ` LEFT JOIN `、そうでなければ ` INNER JOIN `<br>
 select 後 に「 * 」も 使える<br>
 ```sql
