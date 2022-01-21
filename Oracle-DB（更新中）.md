@@ -1,8 +1,6 @@
 **RDBMS（リレーショナルデータベース管理システム）**… 行、列、表でデータを管理するシステム<br>
 
 ## 基本
-**表領域** … 表や索引などのデータベースオブジェクトが格納される<br>
-
 **主キー** … 行を一意に識別するための列<br>
 重複やNULLは設定不可<br>
 1つの表に1つだけ設定可能<br>
@@ -22,6 +20,23 @@ DB作成時には、初期管理者として ` SYS ` ユーザが登録される
 **インデックス** … 検索高速化<br>
 列の値の種類が多い場合は効果が大きい（値が0、1のみは効果が小さい）<br>
 WHERE句の条件によく指定される列は効果が大きい<br>
+
+## 表領域（TABLESPACE）
+表や索引などのデータベースオブジェクトが格納される
+```sql
+-- TABLESPACE 作成
+CREATE TABLESPACE sample_tablespace
+DATEFILE 'sample_path/sample_tablespace.dbf' SIZE 50M;
+
+-- TABLESPACE サイズ変更
+ALTER DATABASE DATAFILE 'sample_path/sample_tablespace.dbf' RESIZE 1G;
+
+-- TABLESPACE 削除
+ALTER TABLESPACE sample_tablespace OFLINE; -- 表領域がアクティブの場合、オフラインに
+DROP TABLESPACE sample_tablespace INCLUDING CONTENTS;
+```
+<br>
+
 
 ## ツール
 **SQL*Plus** … CUI DB管理ツール SQL操作<br>
