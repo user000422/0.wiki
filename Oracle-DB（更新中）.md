@@ -198,6 +198,20 @@ Oracleがスムーズに動作するために管理<br>
 **SQL Developerでバックアップ**<br>
 テーブルを選択 > 右クリック > エクスポート<br>
 
+**コマンド**<br>
+```sql
+-- TABLE EXPORT（テーブル指定でエクスポート）
+-- EXPDP ユーザ/パスワード@接続文字列
+EXPDP user/pass@orcl TABLES=sample_tableA, sample_tableB
+DIRECTORY=sample_dir DUMPFILE=sample_dmp.dmp LOGFILE=exp.log
+
+-- TABLE IMPDP（テーブル指定でインポート）
+-- IMPDP ユーザ/パスワード@接続文字列
+IMPDP user/pass@orcl TABLES=sample_tableA, sample_tableB
+DIRECTORY=sample_dir DUMPFILE=sample_dmp.dmp LOGFILE=imp.log
+```
+<br>
+
 ## 環境構築
 **OUI（Oracle Universal Installer）**… GUIでOracleをインストールできるソフトウェア<br>
 インストール要件を満たしているか確認できる<br>
