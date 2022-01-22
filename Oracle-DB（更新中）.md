@@ -195,7 +195,8 @@ shutdown immediate -- インスタンス停止 オプションimmediate（即時
 Oracleがスムーズに動作するために管理<br>
 
 ## バックアップ
-xxxxx
+**SQL Developerでバックアップ**<br>
+テーブルを選択 > 右クリック > エクスポート<br>
 
 ## 環境構築
 **OUI（Oracle Universal Installer）**… GUIでOracleをインストールできるソフトウェア<br>
