@@ -54,18 +54,16 @@ EC2インスタンスを必要な必要なだ稼働できる<br>
 ソースを用意するだけで構築（運用、管理）を行ってくれる<br>
 イベントをトリガーにしてアプリケーションを実行することもできる<br>
 
-**■AWS Fargate**<br>
-コンテナ向けのサーバーレスコンピューティング<br>
+**■AWS Fargate** … コンテナ向けのサーバーレスコンピューティング<br>
 
-**Elastic Cache**<br>
-インメモリ型のキャッシュデータベース<br>
+**■Elastic Cache** … インメモリ型のキャッシュデータベース<br>
 
-**Elastic Beanstalk**<br>
+**■Elastic Beanstalk**<br>
 ウェブアプリケーションをデプロイおよび、スケーリングする<br>
 頻繁なリソースの更新にも対応<br>
 
-**SNS（Simple Notification Service）**<br>
-フルマネージド型メッセージングサービス<br>
+**■SNS（Simple Notification Service）**　… フルマネージド型メッセージングサービス<br>
+
 
 ## サービス（ストレージ）
 **■EBS（Amazon Elastic Block Store）… ブロックストレージ**<br>
