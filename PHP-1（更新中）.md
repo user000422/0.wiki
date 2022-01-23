@@ -16,11 +16,9 @@
 **myadminへアクセス** … URL ` http://localhost/phpmyadmin/index.php `<br>
 
 ## 導入
-**PHPダウンロード**<br>
-` https://www.php.net/downloads ` > ` Windows downloads ` > Thread Safe ` Zip `<br>
+**PHPダウンロード** ` https://www.php.net/downloads ` > ` Windows downloads ` > Thread Safe ` Zip `<br>
 
-**PHPインストール**<br>
-` 環境変数 ` > ` Path ` > ` C:\php `<br>
+**PHPインストール** ` 環境変数 ` > ` Path ` > ` C:\php `<br>
 
 ## XAMPP
 管理者として起動する必要がある（毎回の管理者起動が面倒な場合は下記）<br>
