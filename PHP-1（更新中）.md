@@ -17,7 +17,6 @@
 
 ## 導入
 **PHPダウンロード** ` https://www.php.net/downloads ` > ` Windows downloads ` > Thread Safe ` Zip `<br>
-
 **PHPインストール** ` 環境変数 ` > ` Path ` > ` C:\php `<br>
 
 **■XAMPP**<br>
