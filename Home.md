@@ -31,9 +31,7 @@ SELECT シーケンス名.nextval FROM DUAL; // 次の値を得る。
 ```
 <br>
 
-```php
-$result = date('Y-m-d', strtotime($date));
-```
+プロジェクト用のテーブル定義書のみを集めたブックを作る<br>
 
 
 
