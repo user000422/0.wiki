@@ -57,41 +57,38 @@ SELECT * FROM テーブル名 WHERE name like 'T%';
 -- NOT NULL NULL以外
 SELECT * FROM テーブル名 WHERE name IS NOT NULL;
 
--- LIMIT 検索結果取得件数の上限を設定（1件でもヒットすればよいという場合に使う）
-SELECT * FROM sample_table WHERE color='red' LIMIT 1;
+-- LIMIT 検索結果の上限設定
+SELECT * FROM sample_table LIMIT 1;
+SELECT * FROM sample_table WHERE color='red' LIMIT 1; -- 条件
 ```
 <br>
 
 **並び替え**
 ```sql
--- ASC 昇順（省略可）、DESC 降順
-SELECT * FROM sampleTable ORDER BY 基準フィールド;
-SELECT * FROM sampleTable ORDER BY 基準フィールド DESC;
+SELECT * FROM sampleTable ORDER BY 基準フィールド ASC;  -- ASC 昇順（省略可）
+SELECT * FROM sampleTable ORDER BY 基準フィールド DESC; -- DESC 降順
 
 -- 複数指定
 SELECT * FROM テーブル名 ORDER BY 基準フィールドA DESC, 基準フィールドB DESC;
+```
+<br>
 
--- 件数指定
-SELECT * FROM テーブル名 LIMIT 件数;
+**サブクエリ**
+```sql
+SELECT stock
+  ( SELECT item FROM sample_table WHERE price < 100 ) AS item
+FROM sample_table;
 ```
 <br>
 
 **集計**
 ```sql
--- 件数
-SELECT COUNT(*) FROM テーブル名;
+SELECT COUNT(*) FROM sample_table; -- 件数
+SELECT COUNT(*) AS レコード件数 FROM sample_table; -- 集計名設定（件数）
 
--- 合計値
-SELECT SUM(フィールド名) FROM テーブル名;
-
--- 最高値
-SELECT MAX(フィールド名) FROM テーブル名;
-
--- 平均値
-SELECT AVG(フィールド名) FROM テーブル名;
-
--- 集計名設定（件数）
-SELECT COUNT(*) AS レコード件数 FROM テーブル名;
+SELECT SUM(フィールド名) FROM sample_table; -- 合計値
+SELECT MAX(フィールド名) FROM sample_table; -- 最高値
+SELECT AVG(フィールド名) FROM sample_table; -- 平均値
 ```
 <br>
 
