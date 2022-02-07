@@ -90,6 +90,7 @@ $sample_array = [ // 宣言と代入（短縮構文）
 
 $result = $sample_array['apple']; // 値を取得
 $sample_array['apple'] = 'red';   // 値を追加
+$sample_array += $add_array;      // 値を追加
 unset($sample_array['apple']);    // 値を削除
 
 $array1 + $array2; // 連想配列の結合 重複キーは結合しない
