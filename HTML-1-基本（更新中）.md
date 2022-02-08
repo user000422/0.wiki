@@ -259,6 +259,16 @@ IE10以上でしか対応していないので、対策が必須（スクリプ�
 `<th>`要素に`rowspan="0"`を指定すると、そのセル以降のセルが1つのセルとしてまとまる<br>
 `<caption>`要素は `<table>`要素の開始タグ直後に記述しなければならない<br>
 `border-collapse: collapse;`にしていると`border-radius`が無効化される<br>
+```html
+<!-- 横テーブル -->
+<table>
+  <tr>
+    <th> HEADER </th>
+    <td> DATA </td>
+  </tr>
+</table>
+```
+<br>
 
 **iframe** … 外部ページのコンテンツを埋め込む<br>
 iframe要素のwidth属性には `px` しか使えないので `%` を使う場合はcss等で<br>
