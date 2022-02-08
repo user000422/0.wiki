@@ -9,3 +9,9 @@ FROM (
 WHERE ROWNUM <= 1
 ```
 <br>
+
+**ROWNUM** … OracleSQLの検索結果上限指定
+```sql
+SELECT * FROM sample_table WHERE ROWNUM <= 1
+```
+<br>
