@@ -60,8 +60,8 @@ $sample_array = array("スライム", "ドラキー"); // 宣言と同時に値�
 
 $result = $sample_array[0]; // 値を取得（インデックス指定）
 $sample_array[0] = 'apple'; // 値を格納（インデックス指定）
-$sample_array = 'apple';    // 値を格納（末尾に）
-array_push($sample_array, 'apple'); // 値を格納（末尾に）
+$sample_array[] = 'apple';  // 値を格納（末尾に）
+array_push($sample_array, 'apple'); // 配列を格納（末尾に）
 
 array_pop($sample_array);   // 値を削除（末尾の要素）
 array_shift($sample_array); // 値を削除（先頭の要素）
