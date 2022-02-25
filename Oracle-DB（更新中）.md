@@ -22,14 +22,19 @@ DB作成時には、初期管理者として ` SYS ` ユーザが登録される
 WHERE句の条件によく指定される列は効果が大きい<br>
 
 ## 表領域（TABLESPACE）
-表や索引などのデータベースオブジェクトが格納される
+表や索引などのデータベースオブジェクトが格納される<br>
 ```sql
 -- TABLESPACE 作成
 CREATE TABLESPACE sample_tablespace
 DATEFILE 'sample_path/sample_tablespace.dbf' SIZE 50M;
 
--- TABLESPACE サイズ変更
+-- 表領域の拡張 サイズ変更（既存のデータファイルを手動で拡張）
 ALTER DATABASE DATAFILE 'sample_path/sample_tablespace.dbf' RESIZE 1G;
+
+-- 表領域の拡張 既存のデータファイルに自動拡張設定
+ALTER DATABASE DATAFILE 'sample_path/sample_tablespace.dbf'
+AUTOEXTEND ON
+NEXT 512k MAXSIZE 500M;
 
 -- TABLESPACE 削除
 ALTER TABLESPACE sample_tablespace OFLINE; -- 表領域がアクティブの場合、オフラインに
