@@ -42,6 +42,10 @@ DROP TABLESPACE sample_tablespace INCLUDING CONTENTS;
 ```
 <br>
 
+## UNDO
+**UNDOデータ** … トランザクション前のデータ<br>
+UNDOデータは主に「ロールバック」、「フラッシュバック」、「DBリカバリ」、「読取り一貫性」で使われる<br>
+
 
 ## ツール
 **SQL*Plus** … CUI DB管理ツール SQL操作<br>
