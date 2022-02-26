@@ -47,6 +47,7 @@ DROP TABLESPACE sample_tablespace INCLUDING CONTENTS;
 UNDOデータは主に「ロールバック」、「フラッシュバック」、「DBリカバリ」、「読取り一貫性」で使われる<br>
 UNDOデータはトランザクションのコミット後も一定期間は保存される（UNDO保存期間）<br>
 **UNDO保存期間の保証オプション** … UNDO保存期間内にUNDOデータが上書きされるのを防ぐ ※表領域不足に注意<br>
+<br>
 
 ## ツール
 **SQL*Plus** … CUI DB管理ツール SQL操作<br>
