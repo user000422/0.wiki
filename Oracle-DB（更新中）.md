@@ -81,8 +81,17 @@ rem コマンドプロンプトからファイル名を指定してバッチを�
 **SQL Developer** … GUI DB管理ツール<br>
 
 **EM Express** … Webブラウザ DB管理、監視ツール<br>
-Webブラウザでアクセス ` https://ホスト名:ポート番号/em `<br>
+<br>
+
+## EM Express（11gではEMDC）
+Webブラウザ DB管理、監視ツール<br>
+Webブラウザでアクセス ` https://DBホスト名:5500/em ` ※5500はデフォルトポート番号<br>
 OUIインストール時に自動でインストールされる<br>
+
+**ユーザアカウント作成方法**<br>
+`セキュリティ` > `ユーザー` > `ユーザーの作成`<br>
+権限では「CREATE SESSION」を付与すること（DB接続許可権限）<br>
+<br>
 
 ## SQL
 ```sql
