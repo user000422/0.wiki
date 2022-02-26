@@ -23,6 +23,7 @@ WHERE句の条件によく指定される列は効果が大きい<br>
 
 ## 表領域（TABLESPACE）
 表や索引などのデータベースオブジェクトが格納される<br>
+表領域を削除すると表領域に格納されているオブジェクトも削除される<br>
 ```sql
 -- TABLESPACE 作成
 CREATE TABLESPACE sample_tablespace
@@ -43,7 +44,7 @@ DROP TABLESPACE sample_tablespace INCLUDING CONTENTS;
 <br>
 
 ## UNDO
-**UNDOデータ** … トランザクション前のデータ<br>
+**UNDOデータ** … トランザクションによって変更される前のデータ<br>
 UNDOデータは主に「ロールバック」、「フラッシュバック」、「DBリカバリ」、「読取り一貫性」で使われる<br>
 UNDOデータはトランザクションのコミット後も一定期間は保存される（UNDO保存期間）<br>
 **UNDO保存期間の保証オプション** … UNDO保存期間内にUNDOデータが上書きされるのを防ぐ ※表領域不足に注意<br>
