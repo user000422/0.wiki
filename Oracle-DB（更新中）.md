@@ -61,7 +61,10 @@ UNDOデータはトランザクションのコミット後も一定期間は保�
 rem 起動コマンド（DB接続せずに起動）
 sqlplus /nolog
 
-rem DB接続（as SYSDBA : 管理者権限）
+rem DB接続（管理者権限 : OS認証）
+connect / as sysdba
+
+rem DB接続（管理者権限 : パスワード認証）
 connect ユーザー名/パスワード as sysdba
 
 rem DB接続（サービス指定）
