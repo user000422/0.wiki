@@ -103,7 +103,13 @@ connect ユーザー名/パスワード@サーバ名:1521/サービス名
 **SQL*Plus（バッチモード）** … バッチファイル（拡張子 : sql）で操作<br>
 ```bat
 rem コマンドプロンプトからファイル名を指定してバッチを実行
-@ sample_dir/sample_file.sql
+@c:\sample_file.sql
+
+rem SQL*Plus起動とバッチ実行
+sqlplus sampleuser/samplepassword @c:\sample_file.sql
+
+rem 引数を指定して実行
+@c:\sample_file.sql 100
 ```
 <br>
 
