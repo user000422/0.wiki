@@ -76,6 +76,9 @@ CUI DB管理ツール SQL操作<br>
 ```bat
 rem ユーザ名とパスワード
 sqlplus sample/1234
+
+rem ユーザ名とパスワード（管理者で接続）
+sqlplus sys/1234 as sysdba
 ```
 
 **SQL*Plus 起動と接続（/nolog DB接続せずに起動）**
