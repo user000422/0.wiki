@@ -1,12 +1,6 @@
 **RDBMS（リレーショナルデータベース管理システム）**… 行、列、表でデータを管理するシステム<br>
 
 ## 基本
-**■基本4機能**<br>
-**DML（データ操作言語）**… データ取り出し、挿入、変更、削除など<br>
-**DDL（データ定義言語）**… オブジェクト設定、変更、削除など（CREATE、ALTERなど）<br>
-**DCL（データ制御言語）**… DBと構造体に対するアクセス権の付与、取り消しなど<br>
-**トランザクション制御** … COMMIT、ROLLBACKなど<br>
-
 DB作成時には、初期管理者として ` SYS ` ユーザが登録される<br>
 ` SYS ` ユーザはデフォルトで ` SYSDBA ` 権限が付与されている<br>
 
@@ -122,6 +116,11 @@ OUIインストール時に自動でインストールされる<br>
 <br>
 
 ## SQL
+**DML（データ操作言語）**… INSERT UPDATE DELETE<br>
+**DDL（データ定義言語）**… CREATE DROP ALTER TRUNCATE<br>
+**DCL（データ制御言語）**… GRANT REVOKE<br>
+**トランザクション制御** … COMMIT ROLLBACK<br>
+
 ```sql
 SELECT dbms_xdb_config.gethttpsport FROM DUAL; -- EM Express ポート番号取得
 
