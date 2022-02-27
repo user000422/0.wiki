@@ -69,8 +69,16 @@ UNDOデータはトランザクションのコミット後も一定期間は保�
 **UNDO保存期間の保証オプション** … UNDO保存期間内にUNDOデータが上書きされるのを防ぐ ※表領域不足に注意<br>
 <br>
 
-## ツール
-**SQL*Plus** … CUI DB管理ツール SQL操作<br>
+## SQL*Plus
+CUI DB管理ツール SQL操作<br>
+
+**SQL*Plus 起動と接続**
+```bat
+rem ユーザ名とパスワード
+sqlplus sample/1234
+```
+
+**SQL*Plus 起動と接続（/nolog DB接続せずに起動）**
 ```bat
 rem 起動コマンド（DB接続せずに起動）
 sqlplus /nolog
@@ -87,6 +95,7 @@ connect ユーザー名/パスワード@ネットサービス名
 rem DB接続（簡易接続ネーミング）
 connect ユーザー名/パスワード@サーバ名:1521/サービス名
 ```
+<br>
 
 **SQL*Plus（バッチモード）** … バッチファイル（拡張子 : sql）で操作<br>
 ```bat
@@ -95,7 +104,8 @@ rem コマンドプロンプトからファイル名を指定してバッチを�
 ```
 <br>
 
-**SQL Developer** … GUI DB管理ツール<br>
+## SQL Developer
+GUI DB管理ツール<br>
 <br>
 
 ## SQL*Loader
