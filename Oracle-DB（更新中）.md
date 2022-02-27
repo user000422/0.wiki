@@ -129,6 +129,12 @@ Webブラウザ DB管理、監視ツール<br>
 Webブラウザでアクセス ` https://DBホスト名:5500/em ` ※5500はデフォルトポート番号<br>
 OUIインストール時に自動でインストールされる<br>
 
+ポートを調べる
+```sql
+SELECT DBMS_XDB_CONFIG.GETHTTPSPORT FROM DUAL;
+```
+<br>
+
 **ユーザアカウント作成方法**<br>
 `セキュリティ` > `ユーザー` > `ユーザーの作成`<br>
 権限では「CREATE SESSION」を付与すること（DB接続許可権限）<br>
