@@ -74,8 +74,11 @@ CUI DB管理ツール SQL操作<br>
 
 **SQL*Plus 起動と接続**
 ```bat
-rem ユーザ名とパスワード
+rem ユーザ名とパスワード（ローカル接続の場合は、接続識別子は不要）
 sqlplus sample/1234
+
+rem ユーザ名とパスワードと接続識別子（リモート接続の場合は、接続識別子が必要）
+sqlplus sample/1234@orcl
 
 rem ユーザ名とパスワード（管理者で接続）
 sqlplus sys/1234 as sysdba
@@ -227,6 +230,9 @@ lsnrctl start
 
 rem リスナー停止（リスナー名が「LISTENER」以外の場合はリスナー名も記述）
 lsnrctl stop
+
+rem リスナー稼働確認（リスナー名が「LISTENER」の場合）
+lsnrctl status listener
 ```
 
 **listener.ora** … リスナー構成（ファイルはDBサーバ側に配置）<br>
