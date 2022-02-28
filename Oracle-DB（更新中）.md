@@ -216,6 +216,8 @@ FROM sample_table;
 クライアント/サーバ接続では、DBサーバとクライアントにOracle Netのインストールが必要<br>
 Webクライアント接続では、DBサーバとWebサーバにOracle Netのインストールが必要<br>
 
+サービス … クライアントがDBを判別する際に利用する<br>
+
 **リスナー** … クライアントからOracleDBへの接続要求を処理する<br>
 DBサーバーで運用を行う<br>
 デフォルトでは自動起動しないため、起動コマンドで起動させる必要がある<br>
@@ -227,12 +229,12 @@ rem リスナー停止（リスナー名が「LISTENER」以外の場合はリ�
 lsnrctl stop
 ```
 
-サービス … クライアントがDBを判別する際に利用する<br>
-
 **listener.ora** … リスナー構成（ファイルはDBサーバ側に配置）<br>
 OUIインストール時にDB作成を行わず、DBCAでDB作成を行った場合はlistener.oraファイルを自分で作成する必要がある<br>
 listener.oraファイルを自分で作成する場合は ` Oracle Net Configuration Assistant ` を使用する<br>
 手順 > リスナー名「LISTENER」> プロトコル「TCP」> ポート「1521」<br>
+
+**Oracle Net Manager** … 「listener.ora」を編集するツール<br>
 
 **tnsnames.ora** … DB接続情報（ファイルはクライアント側に配置）<br>
 **ローカルネーミング** … 「tnsnames.ora」を利用し、ネットサービス名と接続記述子をマッピング<br>
