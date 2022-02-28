@@ -240,8 +240,6 @@ OUIインストール時にDB作成を行わず、DBCAでDB作成を行った場
 listener.oraファイルを自分で作成する場合は ` Oracle Net Configuration Assistant ` を使用する<br>
 手順 > リスナー名「LISTENER」> プロトコル「TCP」> ポート「1521」<br>
 
-**Oracle Net Manager** … 「listener.ora」を編集するツール<br>
-
 **tnsnames.ora** … DB接続情報（ファイルはクライアント側に配置）<br>
 **ローカルネーミング** … 「tnsnames.ora」を利用し、ネットサービス名と接続記述子をマッピング<br>
 tnsnames.oraファイルを自分で作成する場合は ` Oracle Net Configuration Assistant ` を使用する<br>
@@ -263,6 +261,8 @@ tnsnames.oraファイルを自分で作成する場合は ` Oracle Net Configura
 
 **接続文字列** … 「ユーザ名」、「パスワード」、「@」、「接続識別子」 で構成<br>
 接続識別子は「接続記述子」か「ネットサービス名」で指定<br>
+
+**Oracle Net Manager** … 「listener.ora」、「tnsnames.ora」を編集するツール<br>
 
 ## インスタンス（Oracle インスタンス）
 OracleDBは、OracleインスタンスとOracleDBで構成<br>
