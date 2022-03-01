@@ -41,3 +41,11 @@ SELECT
 FROM sample_table;
 ```
 <br>
+
+## その他
+**COALESCE** … カラムnullの場合、第二引数の値を設定<br>
+```sql
+-- 第一引数:カラム、第二引数:nullだった場合の値
+SELECT COALESCS (userId, 1) FROM sampleTable;
+```
+<br>
