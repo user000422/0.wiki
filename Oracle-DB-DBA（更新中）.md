@@ -276,15 +276,6 @@ DIRECTORY=sample_dir DUMPFILE=sample_dmp.dmp LOGFILE=imp.log
 **DBCA（Oracle Database Configuration Assistant）**… データベースを作成できるソフトウェア<br>
 
 ## その他
-
-**COALESCE** … カラムnullの場合、第二引数の値を設定<br>
-```sql
--- 第一引数:カラム、第二引数:nullだった場合の値
-SELECT COALESCS (userId, 1) FROM sampleTable;
-```
-<br>
-
-## その他
 sqlnet.ora … プロファイル構成（ファイルはどこに配置しても問題なし）<br>
 
 **間違えてテーブルのデータをすべて削除してしまった場合の対応**
