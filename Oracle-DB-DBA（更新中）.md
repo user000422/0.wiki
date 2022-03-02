@@ -256,9 +256,8 @@ Oracleがスムーズに動作するために管理<br>
 | パラメータ名 | 起動中に変更 | 説明 |
 | ---- | ---- | ---- |
 | MEMORY_TARGET | ○ | SGAとPGAのメモリを自動管理 上限値を設定 |
-| SGA_TARGET | ○ | SGAのメモリを自動管理 下限値を設定 |
-| PGA_AGGREGATE_TARGET | ○ | PGAのメモリを自動管理 下限値を設定 |
-| xxx | xxx | xxx |
+| SGA_TARGET | ○ | 自動メモリー管理有効時に、SGAの下限値を設定 |
+| PGA_AGGREGATE_TARGET | ○ | 自動メモリー管理有効時に、PGAの下限値を設定 |
 
 ## バックアップ
 **SQL Developerでバックアップ**<br>
