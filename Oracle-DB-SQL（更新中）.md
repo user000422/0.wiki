@@ -1,4 +1,3 @@
-
 未分別
 ```sql
 SELECT dbms_xdb_config.gethttpsport FROM DUAL; -- EM Express ポート番号取得
