@@ -34,6 +34,26 @@ END
 ```
 <br>
 
+## 表領域（TABLESPACE）
+```sql
+-- TABLESPACE 作成
+CREATE TABLESPACE sample_tablespace
+DATEFILE 'sample_path/sample_tablespace.dbf' SIZE 50M;
+
+-- 表領域の拡張 サイズ変更（既存のデータファイルを手動で拡張）
+ALTER DATABASE DATAFILE 'sample_path/sample_tablespace.dbf' RESIZE 1G;
+
+-- 表領域の拡張 既存のデータファイルに自動拡張設定
+ALTER DATABASE DATAFILE 'sample_path/sample_tablespace.dbf'
+AUTOEXTEND ON
+NEXT 512k MAXSIZE 500M;
+
+-- TABLESPACE 削除
+ALTER TABLESPACE sample_tablespace OFLINE; -- 表領域がアクティブの場合、オフラインに
+DROP TABLESPACE sample_tablespace INCLUDING CONTENTS;
+```
+<br>
+
 **CASE** … 分岐<br>
 WHEN … 条件式、THEN … 結果<br>
 単純CASE式では複雑な条件が指定できない<br>
