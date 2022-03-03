@@ -1,3 +1,22 @@
+
+未分別
+```sql
+SELECT dbms_xdb_config.gethttpsport FROM DUAL; -- EM Express ポート番号取得
+
+-- インデックス 作成
+CREATE INDEX sample_index -- インデックス名
+ON sample_table( -- テーブル名
+  user_id -- インデックス対象カラム
+);
+
+-- インデックス削除（インデックス名を指定）
+DROP INDEX sample_index;
+
+-- 制御ファイルのフルパス取得
+SELECT name FROM V$CONTROLFILE;
+```
+<br>
+
 ## PL/SQL（拡張SQL）
 **DECLARE** … 宣言部 変数などを定義<br>
 **BEGIN～END** … 処理部<br>
