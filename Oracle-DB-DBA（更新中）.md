@@ -147,29 +147,6 @@ SELECT DBMS_XDB_CONFIG.GETHTTPSPORT FROM DUAL;
 アクションメニューで変更したい項目を選択<br>
 <br>
 
-## SQL
-**DML（データ操作言語）**… INSERT UPDATE DELETE<br>
-**DDL（データ定義言語）**… CREATE DROP ALTER TRUNCATE<br>
-**DCL（データ制御言語）**… GRANT REVOKE<br>
-**トランザクション制御** … COMMIT ROLLBACK<br>
-
-```sql
-SELECT dbms_xdb_config.gethttpsport FROM DUAL; -- EM Express ポート番号取得
-
--- インデックス 作成
-CREATE INDEX sample_index -- インデックス名
-ON sample_table( -- テーブル名
-  user_id -- インデックス対象カラム
-);
-
--- インデックス削除（インデックス名を指定）
-DROP INDEX sample_index;
-
--- 制御ファイルのフルパス取得
-SELECT name FROM V$CONTROLFILE;
-```
-<br>
-
 ## ネットワーク
 **Oracle Net** … クライアントがDB（DBサーバ）へアクセスするためのツール<br>
 クライアント/サーバ接続では、DBサーバとクライアントにOracle Netのインストールが必要<br>
