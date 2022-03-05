@@ -26,6 +26,8 @@ OracleDBには管理者ユーザー（SYS、SYSTEM）があらかじめ作成さ
 **システム権限** … DB操作（CREATE）<br>
 **オブジェクト権限** … オブジェクト操作（SELECT、UPDATE）<br>
 
+**ロール** … 複数の権限をグループ化したもの<br>
+
 <br>
 
 ## 表（TABLE）
