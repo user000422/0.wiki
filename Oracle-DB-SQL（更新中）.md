@@ -28,8 +28,9 @@ AUTOEXTEND ON; -- 自動拡張
 
 **TABLESPACE 拡張**
 ```sql
--- サイズ変更（既存のデータファイルを手動で拡張）
-ALTER DATABASE DATAFILE 'sample_path/sample_tablespace.dbf' RESIZE 1G;
+-- 既存のデータファイルを手動で拡張
+ALTER DATABASE DATAFILE 'sample_path/sample_tablespace.dbf'
+RESIZE 1G; -- 拡張サイズ
 
 -- 既存のデータファイルに自動拡張設定
 ALTER DATABASE DATAFILE 'sample_path/sample_tablespace.dbf'
