@@ -25,6 +25,11 @@ CREATE USER sample_user
   TEMPORARY TABLESPACE temp     -- デフォルト一時領域
 ;
 ```
+
+**アンロック**
+```sql
+ALTER USER sample_user ACCOUNT UNLOCK;
+```
 <br>
 
 ## 表領域（TABLESPACE）
