@@ -30,6 +30,12 @@ CREATE USER sample_user
 ```sql
 ALTER USER sample_user ACCOUNT UNLOCK;
 ```
+
+**ユーザーの削除**<br>
+オブジェクトを所持しているユーザーを削除する場合は、`CASCADE`オプションが必要
+```sql
+DROP USER sample_user CASCADE;
+```
 <br>
 
 ## 表領域（TABLESPACE）
