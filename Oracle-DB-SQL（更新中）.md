@@ -16,6 +16,17 @@ SELECT name FROM V$CONTROLFILE;
 ```
 <br>
 
+## ユーザー
+**ユーザー作成**
+```sql
+CREATE USER sample_user
+  IDENTIFIED BY samplepass      -- パスワード
+  DEFAULT TABLESPACE sample_tbs -- デフォルト表領域
+  TEMPORARY TABLESPACE temp     -- デフォルト一時領域
+;
+```
+<br>
+
 ## 表領域（TABLESPACE）
 **TABLESPACE 作成**
 ```sql
