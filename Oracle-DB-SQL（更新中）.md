@@ -17,19 +17,26 @@ SELECT name FROM V$CONTROLFILE;
 <br>
 
 ## 表領域（TABLESPACE）
+**TABLESPACE 作成**
 ```sql
--- TABLESPACE 作成
 CREATE TABLESPACE sample_tablespace
-DATEFILE 'sample_path/sample_tablespace.dbf' SIZE 50M;
+DATEFILE 'sample_path/sample_tablespace.dbf' -- データファイル
+SIZE 100M -- 初期表示サイズ
+AUTOEXTEND ON; -- 自動拡張
+```
+<br>
 
--- 表領域の拡張 サイズ変更（既存のデータファイルを手動で拡張）
+**TABLESPACE 拡張**
+```sql
+-- サイズ変更（既存のデータファイルを手動で拡張）
 ALTER DATABASE DATAFILE 'sample_path/sample_tablespace.dbf' RESIZE 1G;
 
--- 表領域の拡張 既存のデータファイルに自動拡張設定
+-- 既存のデータファイルに自動拡張設定
 ALTER DATABASE DATAFILE 'sample_path/sample_tablespace.dbf'
 AUTOEXTEND ON
 NEXT 512k MAXSIZE 500M;
-
+```
+```sql
 -- TABLESPACE 削除
 ALTER TABLESPACE sample_tablespace OFLINE; -- 表領域がアクティブの場合、オフラインに
 DROP TABLESPACE sample_tablespace INCLUDING CONTENTS;
