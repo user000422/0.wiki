@@ -282,6 +282,9 @@ Oracleがスムーズに動作するために管理<br>
 **SQL Developerでバックアップ**<br>
 テーブルを選択 > 右クリック > エクスポート<br>
 
+**ARCHIVELOGモード** … 変更履歴を保管<br>
+メディアリカバリを行うにはARCHIVELOGモードでなければならない<br>
+
 **コマンド**<br>
 ```sql
 -- TABLE EXPORT（テーブル指定でエクスポート）
