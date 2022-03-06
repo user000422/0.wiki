@@ -101,6 +101,16 @@ UNDOデータは1つのDBに1つしか使用可能（アクティブ）にでき
 
 **■Data Pump** … あらゆる単位でデータをインポート、エクスポートするツール<br>
 
+**■OUI（Oracle Universal Installer）**… GUIでOracleをインストールできるソフトウェア<br>
+インストール要件を満たしているか確認できる<br>
+インストールされている製品の一覧を確認できる<br>
+製品をアンインストールできる<br>
+
+**■DBCA（Oracle Database Configuration Assistant）**… データベースを作成できるソフトウェア<br>
+高速リカバリ領域の指定ができる<br>
+サンプルスキーマの作成ができる<br>
+既存データベースからテンプレートを作成できる<br>
+
 <br>
 
 ## SQL*Plus
@@ -300,12 +310,6 @@ IMPDP user/pass@orcl TABLES=sample_tableA, sample_tableB
 DIRECTORY=sample_dir DUMPFILE=sample_dmp.dmp LOGFILE=imp.log
 ```
 <br>
-
-## 環境構築
-**OUI（Oracle Universal Installer）**… GUIでOracleをインストールできるソフトウェア<br>
-インストール要件を満たしているか確認できる<br>
-
-**DBCA（Oracle Database Configuration Assistant）**… データベースを作成できるソフトウェア<br>
 
 ## その他
 sqlnet.ora … プロファイル構成（ファイルはどこに配置しても問題なし）<br>
