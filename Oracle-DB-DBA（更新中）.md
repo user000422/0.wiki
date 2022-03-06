@@ -89,6 +89,18 @@ UNDOデータは1つのDBに1つしか使用可能（アクティブ）にでき
 **UNDO保存期間の保証オプション** … UNDO保存期間内にUNDOデータが上書きされるのを防ぐ ※表領域不足に注意<br>
 <br>
 
+## ツール
+**■SQL*Loader**<br>
+外部ファイルに保存されている大量のデータをバッチ処理で読み込む<br>
+データファイル … ロードするデータが記述されているファイル（.csv）<br>
+制御ファイル … ロード方法や場所などが記述されているファイル（.ctl）<br>
+
+**■SQL Developer** … GUI DB管理ツール<br>
+
+**■Recovery Manager** … バックアップ取得ツール<br>
+
+<br>
+
 ## SQL*Plus
 CUI DB管理ツール SQL操作<br>
 
@@ -137,16 +149,6 @@ sqlplus sampleuser/samplepassword @c:\sample_file.sql
 rem 引数を指定して実行
 @c:\sample_file.sql 100
 ```
-<br>
-
-## SQL Developer
-GUI DB管理ツール<br>
-<br>
-
-## SQL*Loader
-外部ファイルに保存されている大量のデータをバッチ処理で読み込む<br>
-データファイル … ロードするデータが記述されているファイル（.csv）<br>
-制御ファイル … ロード方法や場所などが記述されているファイル（.ctl）<br>
 <br>
 
 ## EM Express（11gではEMDC）
