@@ -194,6 +194,8 @@ Webクライアント接続では、DBサーバとWebサーバにOracle Netの�
 **リスナー** … クライアントからOracleDBへの接続要求を処理する<br>
 DBサーバーで運用を行う<br>
 デフォルトでは自動起動しないため、起動コマンドで起動させる必要がある<br>
+
+**リスナー制御ユーティリティ（lsnrctl）** … コマンドでリスナーを管理<br>
 ```bat
 rem リスナー起動（リスナー名が「LISTENER」以外の場合はリスナー名も記述）
 lsnrctl start
@@ -234,6 +236,8 @@ tnsnames.oraファイルを自分で作成する場合は ` Oracle Net Configura
 
 **Oracle Net Manager** … 「listener.ora」、「tnsnames.ora」を編集するツール<br>
 
+<br>
+
 ## インスタンス（Oracle インスタンス）
 OracleDBは、OracleインスタンスとOracleDBで構成<br>
 システム識別子（SID） … インスタンスを区別 環境変数` ORACLE_SID `<br>
@@ -272,7 +276,7 @@ Oracleがスムーズに動作するために管理<br>
 
 **インスタンスの起動からデータベースオープン**<br>
 1.SHUTDOWN … インスタンス停止、データベースクローズ<br>
-2.NOMOUNT  … インスタンス起動、SGA割り当て<br>
+2.NOMOUNT  … インスタンス起動、SGA割り当て、初期化パラメータファイル読み込み<br>
 3.MOUNT    … 制御ファイルをオープン<br>
 4.OPEN     … データベースオープン、REDOログファイル読書可能、データファイル読書可能<br>
 
