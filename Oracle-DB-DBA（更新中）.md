@@ -108,10 +108,11 @@ UNDOデータは1つのDBに1つしか使用可能（アクティブ）にでき
 インストールされている製品の一覧を確認できる<br>
 製品をアンインストールできる<br>
 
-**■DBCA（Oracle Database Configuration Assistant）**… データベースを作成できるソフトウェア<br>
+**■DBCA（Oracle Database Configuration Assistant）**… データベースの作成・削除を行える<br>
+既存データベースからテンプレートを作成できる<br>
 高速リカバリ領域の指定ができる<br>
 サンプルスキーマの作成ができる<br>
-既存データベースからテンプレートを作成できる<br>
+SQL `CREATE DATABASE`で作成したデータベースは削除できない<br>
 
 **■Cloud Control** … Webブラウザ上で複数のデータベースを管理する<br>
 
