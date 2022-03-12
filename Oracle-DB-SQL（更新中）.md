@@ -16,6 +16,14 @@ SELECT name FROM V$CONTROLFILE;
 ```
 <br>
 
+## ALTER
+**ALTER TABLE**
+```sql
+-- 制約定義 CONSTRAINT:制約名
+ALTER TABLE sample_table ADD CONSTRAINT sample_pk PRIMARY KEY(sample_id);
+```
+<br>
+
 ## ユーザー
 **ユーザー作成**
 ```sql
