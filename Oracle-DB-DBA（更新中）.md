@@ -124,53 +124,6 @@ SQL `CREATE DATABASE`で作成したデータベースは削除できない<br>
 ## SQL*Plus
 CUI DB管理ツール SQL操作<br>
 
-**SQL*Plus 起動と接続**
-```bat
-rem ユーザ名とパスワード（ローカル接続の場合は、接続識別子は不要）
-sqlplus sample/1234
-
-rem ユーザ名とパスワードと接続識別子（リモート接続の場合は、接続識別子が必要）
-sqlplus sample/1234@orcl
-
-rem SYSユーザーで接続（SYSDBA権限）
-sqlplus / as sysdba
-
-rem ユーザ名とパスワード（管理者で接続）
-sqlplus sys/1234 as sysdba
-```
-
-**SQL*Plus 起動と接続（/nolog DB接続せずに起動）**
-```bat
-rem 起動コマンド（DB接続せずに起動）
-sqlplus /nolog
-
-rem DB接続（管理者権限 : OS認証）
-connect / as sysdba
-
-rem DB接続（管理者権限 : パスワード認証）
-connect ユーザー名/パスワード as sysdba
-
-rem DB接続（サービス指定）
-connect ユーザー名/パスワード@ネットサービス名
-
-rem DB接続（簡易接続ネーミング）
-connect ユーザー名/パスワード@サーバ名:1521/サービス名
-```
-<br>
-
-**SQL*Plus（バッチモード）** … バッチファイル（拡張子 : sql）で操作<br>
-```bat
-rem コマンドプロンプトからファイル名を指定してバッチを実行
-@c:\sample_file.sql
-
-rem SQL*Plus起動とバッチ実行
-sqlplus sampleuser/samplepassword @c:\sample_file.sql
-
-rem 引数を指定して実行
-@c:\sample_file.sql 100
-```
-<br>
-
 ## EM Express（11gではEMDC）
 Webブラウザ DB管理、監視ツール<br>
 起動、停止、バックアップ、リカバリは行えない<br>
