@@ -93,6 +93,8 @@ UNDOデータは1つのDBに1つしか使用可能（アクティブ）にでき
 <br>
 
 ## ツール
+**■SQL*Plus** … CUI DB管理ツール SQL操作<br>
+
 **■SQL*Loader** … 外部ファイルをデータベースにロードする<br>
 外部ファイルに保存されている大量のデータをバッチ処理で読み込む<br>
 データファイル … ロードするデータが記述されているファイル（.csv）<br>
@@ -120,9 +122,6 @@ SQL `CREATE DATABASE`で作成したデータベースは削除できない<br>
 **■Cloud Control** … Webブラウザ上で複数のデータベースを管理する<br>
 
 <br>
-
-## SQL*Plus
-CUI DB管理ツール SQL操作<br>
 
 ## EM Express（11gではEMDC）
 Webブラウザ DB管理、監視ツール<br>
