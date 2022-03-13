@@ -24,6 +24,13 @@ ALTER TABLE sample_table ADD CONSTRAINT sample_pk PRIMARY KEY(sample_id);
 ```
 <br>
 
+## FLASHBACK（フラッシュバック）
+```sql
+-- DROP TABLE を取り消す
+FLASHBACK TABLE sample_table TO BEFORE DROP;
+```
+<br>
+
 ## ユーザー
 **ユーザー作成**
 ```sql
