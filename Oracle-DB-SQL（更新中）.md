@@ -22,6 +22,15 @@ SELECT name FROM V$CONTROLFILE;
 -- 制約定義 CONSTRAINT:制約名
 ALTER TABLE sample_table ADD CONSTRAINT sample_pk PRIMARY KEY(sample_id);
 ```
+
+ALTER SYSTEM
+```sql
+-- 基本型
+ALTER SYSTEM SET db_cache_size = 150M;
+
+-- SCOPE指定
+ALTER SYSTEM SET db_cache_size = 150M SCOPE = BOTH;
+```
 <br>
 
 ## FLASHBACK（フラッシュバック）
