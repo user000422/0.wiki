@@ -16,7 +16,7 @@ SELECT name FROM V$CONTROLFILE;
 ```
 <br>
 
-## ALTER
+## ALTER ※読み「おるたー」（Oracle公式セミナーより）
 **ALTER TABLE テーブル定義変更**
 ```sql
 -- 制約定義 CONSTRAINT:制約名
