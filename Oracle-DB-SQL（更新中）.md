@@ -17,13 +17,13 @@ SELECT name FROM V$CONTROLFILE;
 <br>
 
 ## ALTER
-**ALTER TABLE**
+**ALTER TABLE テーブル定義変更**
 ```sql
 -- 制約定義 CONSTRAINT:制約名
 ALTER TABLE sample_table ADD CONSTRAINT sample_pk PRIMARY KEY(sample_id);
 ```
 
-ALTER SYSTEM
+**ALTER SYSTEM 初期化パラメータ変更**
 ```sql
 -- 基本型
 ALTER SYSTEM SET db_cache_size = 150M;
