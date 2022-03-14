@@ -1,3 +1,12 @@
+**複数クラスの値を取得**
+```javascript
+// クラスをループさせ、thisで取得
+$('.sample').each(function(){
+  console.log($(this).text());
+});
+```
+<br>
+
 **show（またはhide）命令が止まらなくなる問題の解決**<br>
 アニメーション中の要素に対し、show（またはhide）命令を実行すると起こる
 ```javascript
