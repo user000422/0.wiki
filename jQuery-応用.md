@@ -15,6 +15,15 @@ $('#sample:not(:animated)').show();
 ```
 <br>
 
+**【汎用】フォーム生成 & 送信**
+```javascript
+var html = '<form method="post" action="sample.php">';
+    html = '<input type="hidden" name="sample" value="sample">';
+    html = '</fome>'
+$('body').append(html); // 生成したフォームを設置
+```
+<br>
+
 **placeholder 消去 & 設定（表示）**
 ```javascript
 $('#sample').removeAttr('placeholder'); // 消去
