@@ -31,6 +31,7 @@ $('#sample').attr('placeholder', 'ここに表示したいテキスト'); // 設
 ```
 <br>
 
+## ライブラリ
 **jquery-ui.js（jQuery UI）… UIウィジェット作成支援**<br>
 `$("#sample").resizable();` … 対象要素をリサイズ（縁をドラッグで）可能な要素にする<br>
 ```html
@@ -43,7 +44,6 @@ $(function() {
 ```
 <br>
 
-## ライブラリ
 **jquery.layout.js（jQuery UI Layout Plug-in）… ページを分割しアプリケーション風に表示**<br>
 `jquery.js`を読み込ませる必要がある（ZIPでダウンロードしたら入ってる）<br>
 画面を5分割にレイアウトするプラグイン（上、右、下、左、中）<br>
