@@ -98,6 +98,7 @@ tar xvf sample.tar # xxx
 | コマンド | 説明 |
 | ---- | ---- |
 | vi | 起動 |
+| :q! | 変更を保存せず終了 |
 | :wq | ファイルを保存し終了 |
 | i | 文字入力モード開始 |
 | esc | 文字入力モード終了 |
@@ -109,6 +110,13 @@ tar xvf sample.tar # xxx
 ```bash
 $ sh sample.sh # シェル実行
 $ sh sample.sh 2021 # 引数を指定し、シェル実行
+```
+<br>
+
+**Apache**
+```bash
+# 再起動
+service httpd restart
 ```
 <br>
 
