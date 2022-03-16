@@ -14,10 +14,10 @@ git config user.name                        #ユーザーネーム表示
 
 **コミット**
 ```shell
-git commit -m "メッセージ"         #コミットメッセージ
-git commit --amend -m "メッセージ" #コミットコメントを修正（直前の）
+git commit -m "メッセージ"         # コミットメッセージ
+git commit --amend -m "メッセージ" # コミットコメントを修正（直前の）
 
-#空コミット（ブランチ作成後の初回コミットなど）
+# 空コミット（ブランチ作成後の初回コミットなど）
 git commit --allow -empty -m "メッセージ"
 ```
 <br>
