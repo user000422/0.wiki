@@ -249,6 +249,12 @@ $array = mb_split(",", $str); // 文字列を指定文字部分で分割し配�
 <br>
 
 ## その他
+**ログ**
+```php
+-- ログファイルとして出力（第1引数に「print_r」を使用することで配列にも対応）
+error_log(print_r($data, true), 3, /sample_dir/sample.log);
+```
+<br>
 
 ```php
 require_once("sample.php"); // 外部ファイル読み込み（対象がない場合はエラー）
