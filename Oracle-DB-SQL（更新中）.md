@@ -19,6 +19,13 @@ SELECT * FROM ORDER BY CONCAT(sample_id, sample_name) ASC; -- ??
 ```
 <br>
 
+## CREATE TABLE
+```sql
+-- テーブルをコピー
+CREATE TABLE to_table AS SELECT * FROM from_table;
+```
+<br>
+
 ## SYSTEM
 ```sql
 -- EM Express ポート番号取得
