@@ -280,13 +280,15 @@ Oracleがスムーズに動作するために管理<br>
 | MEMORY_TARGET | ○ | SGAとPGAのメモリを自動管理 上限値を設定 |
 | SGA_TARGET | ○ | 自動メモリー管理有効時に、SGAの下限値を設定 |
 | PGA_AGGREGATE_TARGET | ○ | 自動メモリー管理有効時に、PGAの下限値を設定 |
+<br>
 
 **■インスタンス停止モード**<br>
 | 停止モード | 説明 |
 | ---- | ---- |
 | NORMAL | 切断を待機 |
-| IMMEDIATE | 即時停止 インスタンリカバリなし |
 | TRANSACTIONAL | トランザクションを待機 |
+| IMMEDIATE | 即時停止 インスタンリカバリなし |
+| ABORT | 即時停止 インスタンリカバリあり |
 
 <br>
 
