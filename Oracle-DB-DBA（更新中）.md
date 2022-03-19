@@ -1,7 +1,7 @@
 ## 基本
 **RDBMS（リレーショナルデータベース管理システム）**… 行、列、表でデータを管理するシステム<br>
 
-**DML（データ操作言語）**… INSERT UPDATE DELETE<br>
+**DML（データ操作言語）**… SELECT INSERT UPDATE DELETE<br>
 **DDL（データ定義言語）**… CREATE DROP ALTER TRUNCATE<br>
 **DCL（データ制御言語）**… GRANT REVOKE<br>
 **トランザクション制御** … COMMIT ROLLBACK<br>
