@@ -1,7 +1,5 @@
 未分別
 ```sql
-SELECT dbms_xdb_config.gethttpsport FROM DUAL; -- EM Express ポート番号取得
-
 -- インデックス 作成
 CREATE INDEX sample_index -- インデックス名
 ON sample_table( -- テーブル名
@@ -10,6 +8,21 @@ ON sample_table( -- テーブル名
 
 -- インデックス削除（インデックス名を指定）
 DROP INDEX sample_index;
+```
+<br>
+
+## SELECT
+```sql
+-- CONCAT カラム連結
+SELECT CONCAT(sample_id, sample_name) FROM sample_table; -- 基本型
+SELECT * FROM ORDER BY CONCAT(sample_id, sample_name) ASC; -- ??
+```
+<br>
+
+## SYSTEM
+```sql
+-- EM Express ポート番号取得
+SELECT dbms_xdb_config.gethttpsport FROM DUAL;
 
 -- 制御ファイルのフルパス取得
 SELECT name FROM V$CONTROLFILE;
