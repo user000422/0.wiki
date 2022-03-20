@@ -143,6 +143,7 @@ type属性 … 初期値は `text`<br>
 size属性 … 入力フィールド幅<br>
 form属性 … 関連付けさせたい`form要素`の`id属性`と同じ値にすることで関連付けする<br>
 IE11に対応していないtype属性の値 … `date` `month` `week` `datetime-local` `time` `color`<br>
+**submitの扱いについて** … 画面上で適当に「Enter」キーを押下されて困る処理をsubmitにしないこと<br>
 ```html
 <input type="text"> <!-- 1行のテキスト入力フィールド -->
 
