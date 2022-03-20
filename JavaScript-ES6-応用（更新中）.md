@@ -55,6 +55,12 @@ var ○○○ = confirm('xxx'); // 返り値用変数宣言 "OK"が押される�
 ```
 <br>
 
+**Cookieをブラウザコンソールで編集**
+```javascript
+document.cookie = 'sample_cookie=sample_value';
+```
+<br>
+
 **開発中でのクロスドメイン制約回避**<br>
 `chromeのショートカット作成` -> `ショートカットを右クリック` -> `プロパティ`<br>
 下記をリンク先に入力（自分の環境に合わせたパス）<br>
