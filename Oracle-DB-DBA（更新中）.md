@@ -346,6 +346,11 @@ DIRECTORY=sample_dir DUMPFILE=sample_dmp.dmp LOGFILE=imp.log
 ## その他
 sqlnet.ora … プロファイル構成（ファイルはどこに配置しても問題なし）<br>
 
+**■Real Application Clusters** … <br>
+**■Automatic Storage Management** … <br>
+**■Data Guard** … <br>
+**■Clusterware** … <br>
+
 **間違えてテーブルのデータをすべて削除してしまった場合の対応**
 ```sql
 SELECT * FROM sampleTable
