@@ -99,7 +99,7 @@ $result = isset($sample_array['apple']); // キーが存在するか確認
 ```
 <br>
 
-**if**<br>
+**■if**<br>
 カッコは省略可能だが、ブロックの範囲が不明確になりバグの温床となるため非推奨
 ```php
 if (1 < $data) {
@@ -121,7 +121,7 @@ if (is_numeric($data)) { return true; }　// TRUE 数値
 ```
 <br>
 
-**for**
+**■for**
 ```php
 // foreach（連想配列）※配列でこの型を使用する場合、$keyにインデックスが設定される
 foreach ($array as $key => $value) {
@@ -133,10 +133,12 @@ foreach ($array as $value) { /* innner */ } // foreach（配列）
 ```
 <br>
 
-**function**<br>
+**■function（関数）**<br>
 ```php
 function sampleMethod($data) { return true; }  // 基本型
+
 function sampleMethod(&$data) { return true; } // 引数で参照渡し（引数の先頭に「&」）
+function sampleMethod($data, $num=10) { return true; }  // 引数にデフォルト値設定（メソッドを呼び出す際に引数を省略可能に）
 ```
 <br>
 
