@@ -9,3 +9,9 @@ SELECT * FROM pg_roles;
 GRANT ALL PRIVILEGES sample_table TO sample_role;
 ```
 <br>
+
+## その他
+```sql
+-- テーブルのデータをすべて削除
+TRUNCATE TABLE sample_table;
+```
