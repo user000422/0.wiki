@@ -130,12 +130,6 @@ COMMIT
 ```
 <br>
 
-**ローカルのSQLファイルを実行**
-```sql
-@c:/sample/sample.sql
-```
-<br>
-
 ## DBAwikiから移行
 
 **SQL*Plus（バッチモード）** … バッチファイル（拡張子 : sql）で操作<br>
