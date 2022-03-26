@@ -63,7 +63,16 @@ SET NULL @ -- nullデータを別の文字に置換して表示
 
 **■COLUMN** … 列の表示形式を設定、確認
 ```bat
-COLUMN name format a12 -- name列の表示設定（例:半角12）
+rem name列の表示設定（例:半角12）
+COLUMN name format a12
+```
+<br>
+
+**■STARTUP** … インスタンスの起動<br>
+SYSDBA権限が必須
+```bat
+rem SHUTDOWN状態からインスタンスを起動
+STARTUP
 ```
 <br>
 
