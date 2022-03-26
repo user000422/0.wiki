@@ -14,11 +14,12 @@ sqlplus sample/1234@orcl
 <br>
 
 **SYSユーザで接続**<br>
+オプション「as sysdba」が必須<br>
 ```bat
-rem ユーザ名とパスワード（管理者で接続）
+rem ユーザ名とパスワード
 sqlplus sys/1234 as sysdba
 
-rem OS認証で接続
+rem OS認証で接続（ユーザ名とパスワード省略）
 sqlplus / as sysdba
 ```
 <br>
