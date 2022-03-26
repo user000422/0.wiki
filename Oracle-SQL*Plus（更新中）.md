@@ -10,13 +10,19 @@ sqlplus sample/1234
 ```bat
 rem ユーザ名とパスワードと接続識別子（リモート接続の場合は、接続識別子が必要）
 sqlplus sample/1234@orcl
+```
+<br>
 
-rem SYSユーザーで接続（SYSDBA権限）
-sqlplus / as sysdba
-
+**SYSユーザで接続**<br>
+```bat
 rem ユーザ名とパスワード（管理者で接続）
 sqlplus sys/1234 as sysdba
+
+rem OS認証で接続
+sqlplus / as sysdba
 ```
+<br>
+
 ```bat
 rem 起動コマンド（DB接続せずに起動）
 sqlplus /nolog
