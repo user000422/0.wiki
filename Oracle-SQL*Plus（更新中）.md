@@ -79,6 +79,12 @@ STARTUP NOMOUNT
 ```
 <br>
 
+**■DESCRIBE** … テーブルの列定義を確認<br>
+```bat
+DESCRIBE sample_table
+```
+<br>
+
 <br>
 
 ## その他
@@ -95,12 +101,6 @@ SELECT * FROM sample;
 SPOOL OFF
 
 SPOOL C:\log.txt APPEND -- 上書きせず追記
-```
-<br>
-
-**DESCRIBE** … テーブル列定義を表示<br>
-```sql
-DESCRIBE table_name
 ```
 <br>
 
