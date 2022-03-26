@@ -51,18 +51,25 @@ connect ユーザー名/パスワード@サーバ名:1521/サービス名
 ## SQL*Plusコマンド
 セミコロンで終了する必要はない<br>
 
-<br>
-
-## その他
-**SET … システム変数を設定**<br>
-```sql
-SET HEADING OFF -- SELECT結果などのヘッダ表示（カラム名など） ※初期値 ON
-SET LINESIZE 100 -- 1行に表示する文字（バイト数） ※初期値 80 ※spool出力にも影響
+**■SET** … SQL*Plusシステム変数を設定
+```bat
 SET PAGESIZE 100 -- 1ページの行数 ※初期値 14
+SET LINESIZE 100 -- 1行に表示する文字（バイト数） ※初期値 80 ※spool出力にも影響
+
+SET HEADING OFF -- SELECT結果などのヘッダ表示（カラム名など） ※初期値 ON
 SET NULL @ -- nullデータを別の文字に置換して表示
 ```
 <br>
 
+**■COLUMN** … 列の表示形式を設定、確認
+```bat
+COLUMN name format a12 -- name列の表示設定（例:半角12）
+```
+<br>
+
+<br>
+
+## その他
 **PROMPT** … メッセージ出力
 ```sql
 PROMPT Hello
