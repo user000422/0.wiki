@@ -1,4 +1,17 @@
-## 
+## ALTER
+```sql
+-- カラムを追加（末尾）
+ALTER TABLE sample_table ADD COLUMN sample_colum VARCHAR(10);
+
+-- カラムの制約を変更（主キー）
+ALTER TABLE sample_table
+  ADD CONSTRANT sample_pkey PRIMARY KEY(sample_colum);
+
+-- カラムの制約を変更（NOT NULL）
+ALTER TABLE sample_table
+  ALTER COLUMN sample_colum SET NOT NULL;
+```
+<br>
 
 ## ロール
 ```sql
