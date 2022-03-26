@@ -1,4 +1,35 @@
-SQL PLUSとは … OracleDBとのSQLのやり取りを行う仕組み<br>
+## 基本
+**■起動と接続**
+```bat
+rem ユーザ名とパスワード（ローカル接続の場合は、接続識別子は不要）
+sqlplus sample/1234
+
+rem ユーザ名とパスワードと接続識別子（リモート接続の場合は、接続識別子が必要）
+sqlplus sample/1234@orcl
+
+rem SYSユーザーで接続（SYSDBA権限）
+sqlplus / as sysdba
+
+rem ユーザ名とパスワード（管理者で接続）
+sqlplus sys/1234 as sysdba
+```
+```bat
+rem 起動コマンド（DB接続せずに起動）
+sqlplus /nolog
+
+rem DB接続（管理者権限 : OS認証）
+connect / as sysdba
+
+rem DB接続（管理者権限 : パスワード認証）
+connect ユーザー名/パスワード as sysdba
+
+rem DB接続（サービス指定）
+connect ユーザー名/パスワード@ネットサービス名
+
+rem DB接続（簡易接続ネーミング）
+connect ユーザー名/パスワード@サーバ名:1521/サービス名
+```
+<br>
 
 **SET … システム変数を設定**<br>
 ```sql
@@ -64,39 +95,6 @@ COMMIT
 <br>
 
 ## DBAwikiから移行
-**SQL*Plus 起動と接続**
-```bat
-rem ユーザ名とパスワード（ローカル接続の場合は、接続識別子は不要）
-sqlplus sample/1234
-
-rem ユーザ名とパスワードと接続識別子（リモート接続の場合は、接続識別子が必要）
-sqlplus sample/1234@orcl
-
-rem SYSユーザーで接続（SYSDBA権限）
-sqlplus / as sysdba
-
-rem ユーザ名とパスワード（管理者で接続）
-sqlplus sys/1234 as sysdba
-```
-
-**SQL*Plus 起動と接続（/nolog DB接続せずに起動）**
-```bat
-rem 起動コマンド（DB接続せずに起動）
-sqlplus /nolog
-
-rem DB接続（管理者権限 : OS認証）
-connect / as sysdba
-
-rem DB接続（管理者権限 : パスワード認証）
-connect ユーザー名/パスワード as sysdba
-
-rem DB接続（サービス指定）
-connect ユーザー名/パスワード@ネットサービス名
-
-rem DB接続（簡易接続ネーミング）
-connect ユーザー名/パスワード@サーバ名:1521/サービス名
-```
-<br>
 
 **SQL*Plus（バッチモード）** … バッチファイル（拡張子 : sql）で操作<br>
 ```bat
