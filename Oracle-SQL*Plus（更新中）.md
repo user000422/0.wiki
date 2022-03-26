@@ -71,8 +71,11 @@ COLUMN name format a12
 **■STARTUP** … インスタンスの起動<br>
 SYSDBA権限が必須
 ```bat
-rem SHUTDOWN状態からインスタンスを起動
+rem インスタンスを起動（OPEN状態まで）
 STARTUP
+
+rem インスタンスを起動（NOMOUNT状態まで）
+STARTUP NOMOUNT
 ```
 <br>
 
