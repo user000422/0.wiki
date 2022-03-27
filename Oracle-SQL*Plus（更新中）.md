@@ -68,6 +68,13 @@ COLUMN name format a12
 ```
 <br>
 
+**■SHOW** … xxxの確認<br>
+```bat
+rem 初期化パラメータの設定値を確認
+SHOW PARAMETERS
+```
+<br>
+
 **■STARTUP** … インスタンスの起動<br>
 SYSDBA権限が必須
 ```bat
