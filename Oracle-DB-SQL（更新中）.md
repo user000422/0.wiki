@@ -48,8 +48,10 @@ ALTER TABLE sample_table ADD CONSTRAINT sample_pk PRIMARY KEY(sample_id);
 -- 基本型
 ALTER SYSTEM SET db_cache_size = 150M;
 
--- SCOPE指定
+-- SCOPE指定 BOTH 稼働中インスタンスとSPFILE両方に適用される
+-- BOTHと省略は同じ扱い
 ALTER SYSTEM SET db_cache_size = 150M SCOPE = BOTH;
+ALTER SYSTEM SET db_cache_size = 150M;
 ```
 <br>
 
