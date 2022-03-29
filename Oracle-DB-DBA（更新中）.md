@@ -134,6 +134,9 @@ UNDOデータは1つのDBに1つしか使用可能（アクティブ）にでき
 **■SQL Developer** … GUI DB管理ツール<br>
 オブジェクトの管理、データの管理、PL/SQL開発、SQLワークシート、データベース管理タスク<br>
 
+**■Oracle Net Manager**<br>
+listener.oraの編集<br>
+
 **■Recovery Manager** … バックアップ取得ツール<br>
 
 **■Data Pump** … あらゆる単位でデータをインポート、エクスポートするツール<br>
@@ -188,21 +191,12 @@ Webクライアント接続では、DBサーバとWebサーバにOracle Netの�
 
 サービス … クライアントがDBを判別する際に利用する<br>
 
-**リスナー** … クライアントからOracleDBへの接続要求を処理する<br>
+**■リスナー** … クライアントからOracleDBへの接続要求を処理する<br>
 DBサーバーで運用を行う<br>
-デフォルトでは自動起動しないため、起動コマンドで起動させる必要がある<br>
+デフォルトでは自動起動しないため起動コマンドで起動させる必要がある<br>
 
 **リスナー制御ユーティリティ（lsnrctl）** … コマンドでリスナーを管理<br>
-```bat
-rem リスナー起動（リスナー名が「LISTENER」以外の場合はリスナー名も記述）
-lsnrctl start
-
-rem リスナー停止（リスナー名が「LISTENER」以外の場合はリスナー名も記述）
-lsnrctl stop
-
-rem リスナー稼働確認（リスナー名が「LISTENER」の場合）
-lsnrctl status listener
-```
+起動、停止、稼働状態の確認などを行う<br>
 
 **listener.ora** … リスナー構成（ファイルはDBサーバ側に配置）<br>
 OUIインストール時にDB作成を行わず、DBCAでDB作成を行った場合はlistener.oraファイルを自分で作成する必要がある<br>
