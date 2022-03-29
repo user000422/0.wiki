@@ -156,6 +156,17 @@ FROM sample_table;
 ```
 <br>
 
+##リスナー制御ユーティリティ（lsnrctl）
+リスナー名がデフォルトの場合はリスナー名省略可
+```bat
+rem リスナーを起動
+lsnrctlt start
+
+rem リスナーを停止
+lsnrctlt stop
+```
+<br>
+
 ## その他
 **COALESCE** … カラムnullの場合、第二引数の値を設定<br>
 ```sql
