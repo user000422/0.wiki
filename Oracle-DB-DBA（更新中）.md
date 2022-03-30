@@ -135,7 +135,7 @@ UNDOデータは1つのDBに1つしか使用可能（アクティブ）にでき
 オブジェクトの管理、データの管理、PL/SQL開発、SQLワークシート、データベース管理タスク<br>
 
 **■Oracle Net Manager**<br>
-listener.oraの編集<br>
+` listener.ora ` 、` tnsnames.ora ` の編集<br>
 
 **■Recovery Manager** … バックアップ取得ツール<br>
 
