@@ -1,4 +1,5 @@
-未分別
+未分別<br>
+
 ```sql
 -- インデックス 作成
 CREATE INDEX sample_index -- インデックス名
@@ -16,6 +17,12 @@ DROP INDEX sample_index;
 -- CONCAT カラム連結
 SELECT CONCAT(sample_id, sample_name) FROM sample_table; -- 基本型
 SELECT * FROM ORDER BY CONCAT(sample_id, sample_name) ASC; -- ??
+```
+<br>
+
+**ROWNUM** … 検索結果上限指定
+```sql
+SELECT * FROM sample_table WHERE ROWNUM <= 1
 ```
 <br>
 
@@ -172,5 +179,17 @@ lsnrctlt stop
 ```sql
 -- 第一引数:カラム、第二引数:nullだった場合の値
 SELECT COALESCS (userId, 1) FROM sampleTable;
+```
+<br>
+
+**並べ替えした検索結果の件数指定（ORDER BY したものを ROWNUM）**
+```sql
+SELECT * 
+FROM (
+  SELECT * 
+  FROM sample_table
+  ORDER BY sample_column
+)
+WHERE ROWNUM <= 1
 ```
 <br>
