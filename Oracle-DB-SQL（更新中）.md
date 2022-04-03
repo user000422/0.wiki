@@ -92,6 +92,12 @@ DROP USER sample_user CASCADE;
 <br>
 
 ## 表領域（TABLESPACE）
+**TABLESPACE 確認**
+```sql
+SELECT * FROM DBA_TABLESPACES; -- 表領域の情報を確認（データディクショナリビュー）
+```
+<br>
+
 **TABLESPACE 作成**
 ```sql
 CREATE TABLESPACE sample_tablespace
