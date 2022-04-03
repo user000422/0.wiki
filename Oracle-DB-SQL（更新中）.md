@@ -95,6 +95,8 @@ DROP USER sample_user CASCADE;
 **TABLESPACE 確認**
 ```sql
 SELECT * FROM DBA_TABLESPACES; -- 表領域の情報を確認（データディクショナリビュー）
+
+SELECT * FROM DBA_FREE_SPACE; -- 表領域の空き領域を確認（データディクショナリビュー）
 ```
 <br>
 
