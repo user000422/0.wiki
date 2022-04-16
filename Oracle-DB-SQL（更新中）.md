@@ -28,6 +28,12 @@ SELECT * FROM sample_table WHERE ROWNUM <= 1
 
 ## CREATE TABLE
 ```sql
+CREATE TABLE sample_table(
+  name varchar2(255)
+)
+ROW STORE COMPRESS BASIC; -- 表圧縮適用
+```
+```sql
 -- テーブルをコピー
 CREATE TABLE to_table AS SELECT * FROM from_table;
 ```
