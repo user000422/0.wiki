@@ -21,6 +21,14 @@ ALTER TABLE sample_table
 ```
 <br>
 
+## psql
+```bash
+-a # -a 改行なし
+-f , # -f 区切り文字指定
+\i output.csv # ファイル出力
+```
+<br>
+
 ## ロール
 ```sql
 -- ロール確認
