@@ -120,6 +120,13 @@ service httpd restart
 ```
 <br>
 
+**ユーザ一覧確認**
+```bash
+-- スペルは passwd で合ってる
+cat /etc/passwd
+```
+<br>
+
 **応用**<br>
 ```bash
 $ xxx # サブディレクトリから特定のファイルを検索
