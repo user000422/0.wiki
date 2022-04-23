@@ -385,6 +385,8 @@ $extension = pathinfo($_FILES['upfile']['name']);
 <br>
 
 ## エラー
+エラーログの場所 … php.ini の `err.log`<br>
+
 **E_PARSE** … シンタックスエラー（文法違反）<br>
 **E_ERROR** … 実行時の致命的なエラー<br>
 
