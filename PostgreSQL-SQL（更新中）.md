@@ -1,3 +1,6 @@
+## パス
+Postgresql8 ` /usr/local/pgsql/bin `<br>
+
 ## ALTER
 ```sql
 -- カラムを追加（末尾）
