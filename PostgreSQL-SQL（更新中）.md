@@ -1,7 +1,8 @@
 ## ALTER
 ```sql
 -- カラムを追加（末尾）
-ALTER TABLE sample_table ADD COLUMN sample_colum VARCHAR(10);
+ALTER TABLE sample_table
+  ADD COLUMN sample_colum VARCHAR(10);
 
 -- カラムの制約を変更（主キー）
 ALTER TABLE sample_table
@@ -10,6 +11,10 @@ ALTER TABLE sample_table
 -- カラムの制約を変更（NOT NULL）
 ALTER TABLE sample_table
   ALTER COLUMN sample_colum SET NOT NULL;
+
+-- カラムの削除
+ALTER TABLE sample_table
+  DROP COLUMN sample_colum;
 ```
 <br>
 
