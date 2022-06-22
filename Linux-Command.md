@@ -83,6 +83,12 @@ $ rm -i sample.txt # 確認して削除
 ```
 <br>
 
+**grep** … xxx
+```bash
+grep -r 'sampleword' sampleDir/targetfile* # カレント配下の特定ファイル名にgrep
+```
+<br>
+
 **リダイレクト**
 ```bash
 $ ls > sample_log.txt #ファイルに出力
