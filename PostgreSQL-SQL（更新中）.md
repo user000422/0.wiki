@@ -1,6 +1,15 @@
 ## パス
 Postgresql8 ` /usr/local/pgsql/bin `<br>
 
+<br>
+
+## SELECT
+```sql
+-- 上限 LIMIT（上限レコード数）、OFFSET（開始レコード）
+SELECT * FROM sample_table LIMIT 100 OFFSET 0;
+```
+<br>
+
 ## ALTER
 ```sql
 -- カラムを追加（末尾）
@@ -23,6 +32,9 @@ ALTER TABLE sample_table
 
 ## psql
 ```bash
+# ログイン -U（ユーザ名）、-d（DB名）
+psql -U postgres -d sample_db;
+
 -a # -a 改行なし
 -f , # -f 区切り文字指定
 \i output.csv # ファイル出力
