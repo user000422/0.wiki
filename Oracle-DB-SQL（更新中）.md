@@ -44,6 +44,11 @@ CREATE TABLE to_table AS SELECT * FROM from_table;
 -- EM Express ポート番号取得
 SELECT dbms_xdb_config.gethttpsport FROM DUAL;
 
+-- 表領域 情報取得
+-- カラム「TABLESPACENAME」… 表領域名
+-- カラム「SEGMENT_SPACE_MANAGEMENT」… セグメント管理方法
+SELECT * FROM DBA_TABLESPACES;
+
 -- 制御ファイルのフルパス取得
 SELECT name FROM V$CONTROLFILE;
 ```
