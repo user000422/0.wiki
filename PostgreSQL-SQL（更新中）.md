@@ -1,5 +1,5 @@
 ## パス
-Postgresql8 ` /usr/local/pgsql/bin `<br>
+**Postgresql8** ` /usr/local/pgsql/bin `<br>
 
 <br>
 
@@ -37,7 +37,7 @@ psql -U postgres -d sample_db;
 
 -a # -a 改行なし
 -f , # -f 区切り文字指定
-\i output.csv # ファイル出力
+\i sampleDir/sample.sql # ファイル実行
 ```
 <br>
 
