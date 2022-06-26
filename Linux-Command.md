@@ -134,6 +134,12 @@ sudo vi sample.txt
 ```
 <br>
 
+**su** … xxx
+```bash
+su - oracle # Oracleユーザに切り替え
+```
+<br>
+
 **sh** … シェル
 ```bash
 $ sh sample.sh # シェル実行
