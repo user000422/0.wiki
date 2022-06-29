@@ -32,9 +32,7 @@ SELECT シーケンス名.nextval FROM DUAL; // 次の値を得る。
 <br>
 
 プロジェクト用のテーブル定義書のみを集めたブックを作る<br>
+開発リソース用シートを作成すると便利。パス、ファイル名、画面名、機能名などの<br>
 
-https://qiita.com/umenosuke/items/1d8aa04f56970ceaa978
+業務知識を叩き込むのは有用。お客様とスムーズなやり取り、信頼を得る。
 
-実機でどうなっているか。
-
-http://oldwww.php.gr.jp/php/phplib/documentation-4.html#ss4.2
