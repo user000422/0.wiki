@@ -50,6 +50,8 @@ echo SAMPLE_DATA; // 呼び出し（先頭に「$」は必要ない）
 
 // マジック定数（PHPがデフォルトで持っている）
 __FILE__ // 実行中のファイル名（フルパス）
+
+$sample_eol = PHP_EOL; // 改行コードを出力（OSを自動で判別）
 ```
 <br>
 
@@ -298,9 +300,13 @@ if(preg_match("/Hello/", "Hello World")) { return true; }
 ## フォーム
 
 **FORM**<br>
-受け取り方指定（ GET , POST ）　･･･　一旦基本 POST で…<br>
 ```html
-<form method="post" action="result.php"> <!-- sample --> </form>
+<!-- html -->
+<!-- 基本型 雛形 -->
+<form method="post" action="sample.php">
+  <input type="text"> <!-- 実行（送信）時にPOSTされる値 -->
+  <input type="submit"> <!-- form の action を 実行（送信） -->
+</form>
 
 // ファイルアップロードなどはenctypeを指定
 <form method="post" action="upload.php" enctype="multipart/form-data"> <!-- sample --> </form>
