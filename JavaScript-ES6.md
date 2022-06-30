@@ -47,7 +47,7 @@ sample.classList.containes('class-name'); // classがあればtrue, なければ
 <br>
 
 **値加工**<br>
-`substring` と `substr` どちらを使用すべきか（考察中）<br>
+`substring` と `substr` のどちらを使用すべきかは、`substring` を推奨（公式より）<br>
 ```javascript
 // substring 値分割抽出
 let result = sample.substring(2); // 引数（開始文字位置）から末尾までの値
