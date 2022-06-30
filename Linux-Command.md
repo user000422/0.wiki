@@ -100,6 +100,9 @@ $ ls >> sample_log.txt #上書きせずに追加
 ```bash
 # カレントディレクトリに作成
 zip -r sample.zip .
+
+# zipファイルを展開（カレントディレクトリに）
+unzip sample.zip
 ```
 <br>
 
