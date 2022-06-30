@@ -57,9 +57,13 @@ SELECT name FROM V$CONTROLFILE;
 ## ALTER ※読み「おるたー」（Oracle公式セミナーより）
 **ALTER TABLE テーブル定義変更**
 ```sql
+-- カラム削除
+ALTER TABLE sample_table DROP sample_col;
+
 -- 制約定義 CONSTRAINT:制約名
 ALTER TABLE sample_table ADD CONSTRAINT sample_pk PRIMARY KEY(sample_id);
 ```
+<br>
 
 **ALTER SYSTEM 初期化パラメータ変更**
 ```sql
