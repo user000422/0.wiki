@@ -186,6 +186,19 @@ FROM sample_table;
 ```
 <br>
 
+**WHILE LOOP（応用）**
+```sql
+DECLARE
+  i NUMBER := 0;
+  WHILE i < 10
+  LOOP
+    SELECT * INTO sample FROM sample_table; -- INTO句 必須
+    i := i + 1;
+  END LOOP
+END
+```
+<br>
+
 ## リスナー制御ユーティリティ（lsnrctl）
 リスナー名がデフォルトの場合はリスナー名省略可
 ```bat
