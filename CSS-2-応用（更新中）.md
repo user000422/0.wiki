@@ -118,6 +118,15 @@ header {
 ```
 <br>
 
+**表示切り替え目的で ` <tr> ` 要素を ` display: block ` すると、レイアウトが崩れる対処**<br>
+tr要素のdisplayプロパティ値は「table-row」なので「table-row」と「none」で切り替える必要がある
+```css
+.sample_tr {
+  display: table-row;
+}
+```
+<br>
+
 **リスト要素を横並びにするには display: inline-block; (flexと要考察)**<br>
 
 xx<br>
