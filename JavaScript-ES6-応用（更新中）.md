@@ -61,6 +61,16 @@ document.cookie = 'sample_cookie=sample_value';
 ```
 <br>
 
+HTMLの`<script>`タグ内にHTMLコメントがある理由<br>
+昔JavaScriptを理解できないブラウザが存在しておりそのなごり<br>
+```js
+<script>
+<!--
+-->
+</script>
+```
+<br>
+
 **開発中でのクロスドメイン制約回避**<br>
 `chromeのショートカット作成` -> `ショートカットを右クリック` -> `プロパティ`<br>
 下記をリンク先に入力（自分の環境に合わせたパス）<br>
