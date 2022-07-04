@@ -52,8 +52,6 @@ EC2を同じ構成で複数のアベイラビリティゾーンに配置でき�
 
 **■AWS Fargate** … コンテナ向けのサーバーレスコンピューティング<br>
 
-**■Elastic Cache** … インメモリ型のキャッシュデータベース<br>
-
 **■Elastic Beanstalk**<br>
 ウェブアプリケーションをデプロイおよび、スケーリングする<br>
 頻繁なリソースの更新にも対応<br>
@@ -113,9 +111,11 @@ DNSヘルスチェック機能 … リソースの正常性を確認<br>
 | 自動バックアップ | ○ | - | ○ |
 | - | - | - | - |
 
-**リードレプリカ** … 冗長化、災害復旧対策を実現<br>
+**・リードレプリカ** … 冗長化、災害復旧対策を実現<br>
 
-**AWS DMS（Database Migration Service）** … データベースをAWSに迅速かつ安全に移行する<br>
+**・AWS DMS（Database Migration Service）** … データベースをAWSに迅速かつ安全に移行する<br>
+
+**・Elastic Cache** … インメモリ型のキャッシュデータベース、超高速な処理に対応<br>
 
 **■RDS（Relational Database Service）** … AWSのリレーショナルデータベース<br>
 メジャーなデータベースは全て使える<br>
