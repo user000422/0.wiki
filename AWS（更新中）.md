@@ -58,6 +58,7 @@ EC2を同じ構成で複数のアベイラビリティゾーンに配置でき�
 
 **■SNS（Simple Notification Service）**　… フルマネージド型メッセージングサービス<br>
 
+<br>
 
 ## サービス（ストレージ）
 |     |  S3  |  EBS  |  EFS  |
