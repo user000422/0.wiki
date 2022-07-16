@@ -145,6 +145,7 @@ JSON形式のデータを扱うことができる<br>
 
 **■EMR**<br>
 
+<br>
 
 ## サービス（管理）
 **■IAM（AWS Identity and Access Management）** … ユーザのAWSクラウドリソースへのアクセス管理サービス<br>
@@ -175,8 +176,6 @@ ClowdWatchLogs … ログを収集<br>
 EC2などの利用料金の見直しをチェック<br>
 パフォーマンス低下の原因をチェック<br>
 セキュリティリスクのチェック<br>
-
-**■AWS Config**<br>
 
 **■Auto Scaling** … アプリケーションをモニタリングし容量を自動で調節<br>
 インスタンスの数は、Auto Scalingグループで設定した最小数と最大数の間で調整される<br>
