@@ -38,6 +38,8 @@ psql -U postgres -d sample_db;
 -a # -a 改行なし
 -f , # -f 区切り文字指定
 \i sampleDir/sample.sql # ファイル実行
+
+\q # 終了
 ```
 <br>
 
