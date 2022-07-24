@@ -39,6 +39,12 @@ $ cat > sample.txt # ファイルを新規作成
 ```
 <br>
 
+**touch** … ファイル作成<br>
+```bash
+touch sample.txt
+```
+<br>
+
 **diff** … xxxxx
 ```bash
 $ diff sample.txt after.txt # ファイル内容の差分を確認
@@ -79,13 +85,19 @@ $ mkdir -m 777 `date '+%Y%m%d'`sample # dateコマンドで日付利用したデ
 
 **rm** … ファイル削除
 ```bash
-$ rm -i sample.txt # 確認して削除
+rm -i sample.txt # 確認して削除
 ```
 <br>
 
 **grep** … xxx
 ```bash
 grep -r 'sampleword' sampleDir/targetfile* # カレント配下の特定ファイル名にgrep
+```
+<br>
+
+**chmod** … 権限変更<br>
+```bash
+chmod 777 sample.txt # 777（パーミッション）
 ```
 <br>
 
