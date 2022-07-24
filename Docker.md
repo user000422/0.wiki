@@ -15,8 +15,8 @@ WORKDIR /sample
 ```
 <br>
 
-## docker-compose.yml
+## docker-compose.yml（ComposeFile）
 ```yml
-version: 2
+version: '2'
 ```
 <br>
