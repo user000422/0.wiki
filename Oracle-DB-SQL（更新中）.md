@@ -12,6 +12,13 @@ DROP INDEX sample_index;
 ```
 <br>
 
+## 関数
+```sql
+-- CURRENT_TIMESTAMP システム時刻取得
+SELECT CURRENT_TIMESTAMP FROM dual;
+```
+<br>
+
 ## SELECT
 ```sql
 -- CONCAT カラム連結
