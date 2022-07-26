@@ -125,9 +125,11 @@ SELECT * FROM DBA_FREE_SPACE; -- 表領域の空き領域を確認（データ�
 **TABLESPACE 作成**
 ```sql
 CREATE TABLESPACE sample_tablespace
-DATEFILE 'sample_path/sample_tablespace.dbf' -- データファイル
-SIZE 100M -- 初期表示サイズ
-AUTOEXTEND ON; -- 自動拡張
+DATAFILE '$ORACLE_BASE/sample_path/sample_tablespace.dbf' -- データファイル（既存ファイルと同様に配置推奨）
+SIZE 100M -- データファイルサイズ
+AUTOEXTEND ON -- 自動拡張
+NEXT 100M -- 自動拡張時追加サイズ
+MAXSIZE UNLIMITED; -- 最大サイズ
 ```
 <br>
 
