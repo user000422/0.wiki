@@ -101,6 +101,13 @@ chmod 777 sample.txt # 777（パーミッション）
 ```
 <br>
 
+**ln** … シンボリックリンク<br>
+```bash
+ln targetDir sampleLink # 作成
+unlink sampleLink # 削除（参照先は削除しない）
+```
+<br>
+
 **リダイレクト**
 ```bash
 $ ls > sample_log.txt #ファイルに出力
