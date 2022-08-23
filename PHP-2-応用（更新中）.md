@@ -80,3 +80,16 @@ $result = SAMPLE_DATA;
 ```
 <br>
 
+# Smarty
+**■HTML**
+```html
+{* コメント *}
+
+{ * literal 構文解析を行わない設定 タグを囲む * }
+{literal}
+<script>
+  // JavaScript
+</script>
+{/literal}
+```
+<br>
