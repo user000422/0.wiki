@@ -23,8 +23,9 @@ document.getElementsByClassName('class-name'); // CSS属性の要素を取得
 document.getElementsByTagName('input'); // 要素を取得（連想配列として全て格納される）
 document.querySelectorAll('[id^=○○○]'); // 正規表現 id名が○○○と完全一致
 
-sample.textContent = '○○○'; // テキストを書き換える
-sample.xxx.value // name属性（xxx）のvalueを取得
+element.textContent = 'sample'; // テキストを書き換える
+element.value = 'sample';   // valueを設定
+let result = element.value; // valueを取得
 
 element = document.createElement('div'); // 要素作成
 sample.appendChild(element); // 対象の要素の最後に追加
