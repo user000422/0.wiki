@@ -42,6 +42,12 @@ git branch -r # リモートブランチ一覧表示
 ```
 <br>
 
+**show コミット一覧**
+```shell
+git show sample_commit_ID --name-only
+```
+<br>
+
 **コミットせずに変更を退避**
 ```shell
 git stash # 変更を退避
