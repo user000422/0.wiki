@@ -44,7 +44,7 @@ git branch -r # リモートブランチ一覧表示
 
 **show コミット一覧**
 ```shell
-git show sample_commit_ID --name-only
+git show sample_commit_ID --name-only # ファイル名のみの一覧
 ```
 <br>
 
