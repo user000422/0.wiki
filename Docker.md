@@ -24,7 +24,7 @@ version: '2'
 ```
 <br>
 
-## xxxx
+## devcontainer.json（VSCode用）
 ```
 ```
 <br>
