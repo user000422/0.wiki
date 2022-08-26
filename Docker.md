@@ -4,10 +4,13 @@ Dockerコンテナの構成情報
 # Dockerベースイメージ
 FROM php:7.2-apache
 
-# 実行コマンド
+# ビルド時のコマンド
 # && … コマンドを分別（一区切り）
 # \ … コマンドを続ける（Dockerfileで改行したいがコマンドを続けたい場合に指定）
 RUN mkdir sampleDir
+
+# docker run時のコマンド
+CMD
 
 # コピー
 # ホスト側は上位ディレクトリを指定できない（「../」は禁止）
@@ -19,8 +22,18 @@ WORKDIR /sample
 <br>
 
 ## docker-compose.yml（ComposeFile）
+コロン区切り … マッピング（ホスト側:コンテナ側）
 ```yml
 version: '2'
+
+service:
+  ap: // コンテナ
+    container_name: ap // コンテナ表示名
+    ports:
+      - 80:80
+    restart: always // 毎回起動
+    volumes:
+      - ./sampleDir/sample.txt:/sampleDir/sample.txt
 ```
 <br>
 
