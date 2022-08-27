@@ -1,3 +1,6 @@
 # 拡張機能
-**■PHP**<br>
-Intelephense … コード解析<br>
+**■Intelephense**<br>
+PHPコード解析<br>
+
+**■Remote - WSL**<br>
+WSL連携<br>
