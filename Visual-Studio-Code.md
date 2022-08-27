@@ -4,3 +4,11 @@ PHPコード解析<br>
 
 **■Remote - WSL**<br>
 WSL連携<br>
+
+## WSL 連携
+■**前提**<br>
+WSL2環境構築<br>
+拡張機能のインストール（「Remote - WSL」）<br>
+
+**■WSL2ウィンドウを開く**<br>
+VSCode > 右下の緑ボタン > `新しい WSL ウィンドウ`<br>
