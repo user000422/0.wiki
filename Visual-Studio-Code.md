@@ -5,6 +5,8 @@
 | Ctrl + P | ファイル検索 |
 | Ctrl + G | ジャンプ |
 
+<br>
+
 # 拡張機能
 **■Intelephense**<br>
 PHPコード解析<br>
@@ -14,6 +16,8 @@ WSL連携<br>
 
 **■Python（Microsoftの）**<br>
 Python開発に必須<br>
+
+<br>
 
 ## WSL 連携
 ■**前提**<br>
