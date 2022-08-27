@@ -5,6 +5,9 @@ PHPコード解析<br>
 **■Remote - WSL**<br>
 WSL連携<br>
 
+**■Python（Microsoftの）**<br>
+Python開発に必須<br>
+
 ## WSL 連携
 ■**前提**<br>
 WSL2環境構築<br>
