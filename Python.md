@@ -19,6 +19,8 @@ Unixコマンド<br>
 <br>
 
 ## プログラミング
+文末のセミコロン（` ; `）は非推奨<br>
+
 **■コメント**<br>
 ```python
 # TODO 2022/01/01
@@ -29,10 +31,10 @@ Unixコマンド<br>
 データ型の指定は不要<br>
 定数は存在しないため、変数名を大文字にすることで定数として扱う<br>
 ```python
-sample_num = 10;      # 数値
-sample_str = 'Hello'; # 文字列
+sample_num = 10   # 数値
+sample_str = 'OK' # 文字列
 
-SAMPLE_CONST = 100; # 定数
+SAMPLE_CONST = 100 # 定数
 ```
 <br>
 
