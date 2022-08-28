@@ -4,6 +4,8 @@
 **■アプリ**<br>
 **APIアクセスの許可**<br>
 `APIアクセス許可` > `アクセス許可の追加` > `Microsoft Graph` > `アプリケーションの許可`<br>
+
+なぜか下記2つは重要（ないと動かなかった）<br>
 Directory.Read.All … アプリからの情報読み取り許可<br>
 AuditLog.Read.All … xx<br>
 
