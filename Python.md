@@ -48,7 +48,15 @@ def sampleFunction(argument1, argument2):
 
 **■ディクショナリ（連想配列）**<br>
 ```python
-result = sample_dict['color']
+result = sample_dict['color'] # 取得
+```
+<br>
+
+**■for in**<br>
+```python
+# 値
+for value in sample_dict.values():
+  print(value)
 ```
 <br>
 
