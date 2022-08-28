@@ -7,3 +7,8 @@
 Directory.Read.All … アプリからの情報読み取り許可<br>
 AuditLog.Read.All … xx<br>
 
+## Azure AD
+**■ユーザー**<br>
+オブジェクトID … `ユーザー`<br>
+
+
