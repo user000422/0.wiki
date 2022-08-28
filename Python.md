@@ -15,3 +15,19 @@ Unixコマンド<br>
 ## ライブラリ
 **MSAL** … MSAL Python<br>
 `pip install msal`<br>
+
+<br>
+
+## プログラミング
+**■変数**<br>
+データ型の指定は不要<br>
+```python
+sample_num = 10;
+sample_str = 'Hello';
+```
+<br>
+
+
+
+
+
