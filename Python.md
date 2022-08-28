@@ -13,6 +13,9 @@ Unixコマンド<br>
 <br>
 
 ## ライブラリ
+**psycopg2** … postgreSQL<br>
+`pip install psycopg2`<br>
+
 **MSAL** … MSAL Python<br>
 `pip install msal`<br>
 
