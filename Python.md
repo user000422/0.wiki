@@ -10,6 +10,8 @@ Pythonバージョン確認 コマンド（Unix）<br>
 Unixコマンド<br>
 ` sudo apt install python3-pip `<br>
 
+<br>
+
 ## ライブラリ
 **MSAL** … MSAL Python<br>
 `pip install msal`<br>
