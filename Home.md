@@ -44,4 +44,40 @@ SELECT シーケンス名.nextval FROM DUAL; // 次の値を得る。
 https://docs.microsoft.com/ja-jp/azure/active-directory/develop/scenario-daemon-acquire-token?tabs=python<br>
 https://dev.classmethod.jp/articles/microsoft-graph-python/<br>
 
+```python
+import json
+import requests
+import msal
+import traceback
+
+# Graph API configuration
+CLIENT_ID = 'b3c7e822-ca3b-465d-be72-f0ca1610f0f9'
+CLIENT_SECRET = 'Pnu8Q~ZWy-cEYSqTnj5j0~r0vl-2bEtIXT1jbaRF'
+TENANT_ID = 'd2a47e53-7227-4efc-aaec-0ca32fc3e58c'
+AUTHORITY = 'https://login.microsoftonline.com/' + TENANT_ID
+SCOPE = ["https://graph.microsoft.com/.default"]
+GRAPH_URL = 'https://graph.microsoft.com'
+
+# xxx
+app = msal.ConfidentialClientApplication(
+    CLIENT_ID,
+    authority=AUTHORITY,
+    client_credential=CLIENT_SECRET
+)
+
+# クライアント（アクセス）トークン取得
+CLIENT_TOKEN = app.acquire_token_for_client(SCOPE)
+
+# xxx
+http_headers = {
+    'Authorization': 'Bearer ' + CLIENT_TOKEN['access_token'],
+    'Accept': 'application/json',
+    'Content-Type': 'application/json'}
+
+# xxx
+data = requests.get(GRAPH_URL + '/v1.0/', headers=http_headers, stream=False).json()
+
+print(data)
+```
+
 
