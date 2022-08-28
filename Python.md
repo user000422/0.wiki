@@ -46,6 +46,11 @@ def sampleFunction(argument1, argument2):
 ```
 <br>
 
+**■ディクショナリ（連想配列）**<br>
+```python
+result = sample_dict['color']
+```
+<br>
 
 
 
