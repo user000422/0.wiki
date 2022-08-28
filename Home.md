@@ -1,3 +1,6 @@
+**■正規**<br>
+` sample@sample0588.onmicrosoft.com `<br>
+
 Java, C#<br>
 JavaScript ( Node.js ・ React)<br>
 Javascriptに関しては、フロントエンド用と割り切って勉強するのがいい<br>
