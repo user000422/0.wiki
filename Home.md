@@ -5,7 +5,7 @@
 
 
 **■アカウント**<br>
-` x `<br>
+https://www.microsoft.com/ja-jp/microsoft-365/enterprise/office-365-e3?activetab=pivot:overviewtab<br>
 
 **■APIアクセス許可**<br>
 AuditLog.Read.All<br>
