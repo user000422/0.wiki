@@ -3,6 +3,18 @@
 `ClientID : 56f52416-4163-4506-8163-bbfdfb8cae7d`<br>
 `Tenant : ae1e091e-60ca-4837-821b-60bb28273207`<br>
 
+
+**■アカウント**<br>
+` x `<br>
+
+**■APIアクセス許可**<br>
+AuditLog.Read.All<br>
+Directory.Read.All<br>
+Mail.ReadBasic（委任）<br>
+Mail.ReadBasic.All<br>
+User.Read（委任）<br>
+User.Read.All（委任）<br>
+
 Java, C#<br>
 JavaScript ( Node.js ・ React)<br>
 Javascriptに関しては、フロントエンド用と割り切って勉強するのがいい<br>
