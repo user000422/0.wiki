@@ -63,6 +63,24 @@ for value in sample_dict.values():
 ```
 <br>
 
+**■PostgreSQL（psycopg2）**<br>
+```python
+import psycopg2
+
+DB_NAME = 'sample_db'
+DB_HOST = 'localhost'
+DB_USER = 'sample_user'
+DB_PASS = 'sample_password'
+
+# 接続
+con = psycopg2.connect(
+  host=DB_HOST,
+  port='5432'
+  user=DB_USER,
+  password=DB_PASS,
+  database=DB_NAME)
+```
+<br>
 
 
 
