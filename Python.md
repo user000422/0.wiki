@@ -29,10 +29,10 @@ Unixコマンド<br>
 データ型の指定は不要<br>
 定数は存在しないため、変数名を大文字にすることで定数として扱う<br>
 ```python
-sample_num = 10;
-sample_str = 'Hello';
+sample_num = 10;      # 数値
+sample_str = 'Hello'; # 文字列
 
-SAMPLE_CONST = 100 // 定数
+SAMPLE_CONST = 100; # 定数
 ```
 <br>
 
