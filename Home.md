@@ -52,7 +52,7 @@ import traceback
 
 # Graph API configuration
 CLIENT_ID = 'b3c7e822-ca3b-465d-be72-f0ca1610f0f9'
-CLIENT_SECRET = 'Pnu8Q~ZWy-cEYSqTnj5j0~r0vl-2bEtIXT1jbaRF'
+CLIENT_SECRET = '---'
 TENANT_ID = 'd2a47e53-7227-4efc-aaec-0ca32fc3e58c'
 AUTHORITY = 'https://login.microsoftonline.com/' + TENANT_ID
 SCOPE = ["https://graph.microsoft.com/.default"]
