@@ -67,10 +67,9 @@ import requests
 import msal
 import traceback
 
-# Graph API configuration
-CLIENT_ID = 'b3c7e822-ca3b-465d-be72-f0ca1610f0f9'
+CLIENT_ID = '56f52416-4163-4506-8163-bbfdfb8cae7d'
 CLIENT_SECRET = '---'
-TENANT_ID = 'd2a47e53-7227-4efc-aaec-0ca32fc3e58c'
+TENANT_ID = 'ae1e091e-60ca-4837-821b-60bb28273207'
 AUTHORITY = 'https://login.microsoftonline.com/' + TENANT_ID
 SCOPE = ["https://graph.microsoft.com/.default"]
 GRAPH_URL = 'https://graph.microsoft.com'
@@ -85,16 +84,20 @@ app = msal.ConfidentialClientApplication(
 # クライアント（アクセス）トークン取得
 CLIENT_TOKEN = app.acquire_token_for_client(SCOPE)
 
-# xxx
+# HTTP HEADER
 http_headers = {
     'Authorization': 'Bearer ' + CLIENT_TOKEN['access_token'],
     'Accept': 'application/json',
     'Content-Type': 'application/json'}
 
-# xxx
-data = requests.get(GRAPH_URL + '/v1.0/', headers=http_headers, stream=False).json()
+# USER OBJECT ID
+USER_OBJECT_ID = '6c4c6d57-e784-4160-acf2-b0b512aa233d'
 
-print(data)
+# END POINT
+END_POINT = GRAPH_URL + '/v1.0/' + ''
+
+# Request
+data = requests.get(GRAPH_URL + '/v1.0/' + 'users' + '/' + USER_OBJECT_ID + '/messages', headers=http_headers, stream=False).json()
 ```
 
 
