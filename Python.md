@@ -9,3 +9,7 @@ Pythonバージョン確認 コマンド（Unix）<br>
 **■サードパーティ製パッケージ インストール**<br>
 Unixコマンド<br>
 ` sudo apt install python3-pip `<br>
+
+## ライブラリ
+**MSAL** … MSAL Python<br>
+`pip install msal`<br>
