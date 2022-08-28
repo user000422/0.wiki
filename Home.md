@@ -60,6 +60,7 @@ SELECT シーケンス名.nextval FROM DUAL; // 次の値を得る。
 ■文化の概念
 https://docs.microsoft.com/ja-jp/azure/active-directory/develop/scenario-daemon-acquire-token?tabs=python<br>
 https://dev.classmethod.jp/articles/microsoft-graph-python/<br>
+https://docs.microsoft.com/ja-jp/graph/api/message-get?view=graph-rest-1.0&tabs=http<br>
 
 ```python
 import json
