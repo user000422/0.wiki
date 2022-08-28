@@ -38,6 +38,14 @@ SAMPLE_CONST = 100 # 定数
 ```
 <br>
 
+**■関数**<br>
+インデントに注意<br>
+```python
+def sampleFunction(argument1, argument2):
+  return 'RESULT'
+```
+<br>
+
 
 
 
