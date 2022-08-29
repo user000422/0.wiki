@@ -56,11 +56,18 @@ result = sample_dict['color'] # 取得
 ```
 <br>
 
+**■if**<br>
+```python
+if color == "red":
+    color_name = "赤"
+```
+<br>
+
 **■for in**<br>
 ```python
 # 値
 for value in sample_dict.values():
-  print(value)
+    print(value)
 ```
 <br>
 
