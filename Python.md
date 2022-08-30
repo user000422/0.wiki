@@ -52,7 +52,11 @@ def sampleFunction(argument1, argument2):
 
 **■ディクショナリ（連想配列）**<br>
 ```python
-result = sample_dict['color'] # 取得
+# 作成（基本）
+sample_dict = {'りんご':100, 'めろん':300}
+
+sample_dict['りんご'] = 120 # 値を設定
+result = sample_dict['color'] # 値を取得
 ```
 <br>
 
@@ -69,7 +73,7 @@ else:
 
 **■for in**<br>
 ```python
-# 値
+# 配列を値でループ
 for value in sample_dict.values():
     print(value)
 ```
