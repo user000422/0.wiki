@@ -76,6 +76,10 @@ else:
 # 配列を値でループ
 for value in sample_dict.values():
     print(value)
+
+# 多次元配列を値でループ
+for value in sample_dict[0].values():
+    print(value)
 ```
 <br>
 
