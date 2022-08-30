@@ -58,8 +58,12 @@ result = sample_dict['color'] # 取得
 
 **■if**<br>
 ```python
-if color == "red":
-    color_name = "赤"
+if num == 0:
+    status = "END"
+elif num >= 1:
+    status = "ROW"
+else:
+    status = "HIGH"
 ```
 <br>
 
