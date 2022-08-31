@@ -106,6 +106,13 @@ class SampleClass:
 ```
 <br>
 
+**■文字列加工**<br>
+```python
+# split 引数に指定した文字で分割（戻り値:配列）
+result = sample_str.split(',')
+```
+<br>
+
 
 **■PostgreSQL（psycopg2）**<br>
 ```python
