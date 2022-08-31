@@ -56,7 +56,8 @@ def sampleFunction(argument1, argument2):
 sample_dict = {'りんご':100, 'めろん':300}
 
 sample_dict['りんご'] = 120 # 値を設定
-result = sample_dict['color'] # 値を取得
+result = sample_dict['color']     # 値を取得（値が存在しない場合はエラー）
+result = sample_dict.get('color') # 値を取得（値が存在しない場合は「None」を返す）
 ```
 <br>
 
