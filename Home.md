@@ -15,6 +15,12 @@ Mail.ReadBasic.All<br>
 User.Read（委任）<br>
 User.Read.All（委任）<br>
 
+**■工数見積指南**<br>
+・導入予定のライブラリは環境に適合しているか（バージョンによってインストール不可）<br>
+・設計書、DBテーブル定義書は更新されているか、存在しているか<br>
+・xxx<br>
+・xxx<br>
+
 Java, C#<br>
 JavaScript ( Node.js ・ React)<br>
 Javascriptに関しては、フロントエンド用と割り切って勉強するのがいい<br>
