@@ -68,6 +68,10 @@ elif num >= 1:
     status = "ROW"
 else:
     status = "HIGH"
+
+# not 結果を反転
+if not True:
+    return
 ```
 <br>
 
@@ -97,7 +101,8 @@ instance.sample_method(sample_data) # クラス外からはインスタンスで
 
 **■クラス**<br>
 ```python
-class sample
+class SampleClass:
+    # innner
 ```
 <br>
 
