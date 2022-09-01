@@ -71,6 +71,10 @@ else:
 # not 結果を反転
 if not True:
     return
+
+# 特定文字列が含まれるか
+if 'A' in sample_text:
+   return
 ```
 <br>
 
