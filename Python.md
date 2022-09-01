@@ -42,14 +42,6 @@ SAMPLE_CONST = 100 # 定数
 ```
 <br>
 
-**■関数**<br>
-インデントに注意<br>
-```python
-def sampleFunction(argument1, argument2):
-  return 'RESULT'
-```
-<br>
-
 **■配列系**<br>
 ```python
 # 辞書（ディクショナリー）宣言
@@ -118,6 +110,16 @@ class SampleClass:
 ```python
 # split 引数に指定した文字で分割（戻り値:配列）
 result = sample_str.split(',')
+```
+<br>
+
+**■型**<br>
+```python
+# 変数の型を取得
+result = type(sample_value)
+
+result = int(sample_text) # 文字列を数値型に変換
+result = str(sample_num)  # 数値を文字列型に変換
 ```
 <br>
 
