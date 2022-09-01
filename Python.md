@@ -110,6 +110,9 @@ class SampleClass:
 ```python
 # split 引数に指定した文字で分割（戻り値:配列）
 result = sample_str.split(',')
+
+# replace 置換（第1引数「置換対象」、第2引数「この文字列に置換」）
+result = sample_text.replace('red', 'blue')
 ```
 <br>
 
