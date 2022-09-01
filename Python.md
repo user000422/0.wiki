@@ -50,14 +50,20 @@ def sampleFunction(argument1, argument2):
 ```
 <br>
 
-**■ディクショナリ（連想配列）**<br>
+**■配列系**<br>
 ```python
-# 作成（基本）
+# 辞書（ディクショナリー）宣言
+sample_dict = {}
 sample_dict = {'りんご':100, 'めろん':300}
 
 sample_dict['りんご'] = 120 # 値を設定
 result = sample_dict['color']     # 値を取得（値が存在しない場合はエラー）
 result = sample_dict.get('color') # 値を取得（値が存在しない場合は「None」を返す）
+
+# List 宣言
+sample_list = [10, 20]
+
+result = sample_list[0] # 取得
 ```
 <br>
 
@@ -77,6 +83,7 @@ if not True:
 <br>
 
 **■for in**<br>
+Listか辞書か把握するのがとても大切<br>
 ```python
 # 配列を値でループ
 for value in sample_dict.values():
