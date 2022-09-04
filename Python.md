@@ -110,7 +110,7 @@ class SampleClass:
 ```
 <br>
 
-**■文字列加工**<br>
+**■文字列操作**<br>
 ```python
 # スライス（開始インデックスから終了インデックスまでの文字を取得）
 # 終了インデックスの文字は含まない
@@ -119,6 +119,9 @@ result = sample_str[0:2] # 基本型 [開始:終了]
 result = sample_str[:2]  # 開始インデックス省略（インデックス「0」が指定される）
 result = sample_str[2:]  # 終了インデックス省略（最終文字のインデックスが指定される）
 result = sample_str[-1:] # 終了インデックス省略（末尾）
+
+# len 文字列の長さを取得
+result = len(sample_str)
 
 # split 引数に指定した文字で分割（戻り値:配列）
 result = sample_str.split(',')
