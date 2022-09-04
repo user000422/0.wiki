@@ -112,6 +112,11 @@ class SampleClass:
 
 **■文字列加工**<br>
 ```python
+# スライス
+# 開始インデックスから終了インデックスまでの文字を取得（終了インデックスの文字は含まない）
+result = sample_str[0:2]
+result = sample_str[:2] # 開始インデックス省略（インデックス「0」が指定される）
+
 # split 引数に指定した文字で分割（戻り値:配列）
 result = sample_str.split(',')
 
