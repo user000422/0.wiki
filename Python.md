@@ -128,6 +128,9 @@ result = sample_str.split(',')
 
 # replace 置換（第1引数「置換対象」、第2引数「この文字列に置換」）
 result = sample_text.replace('red', 'blue')
+
+# lower 小文字に変換
+result = sample_text.lower()
 ```
 <br>
 
