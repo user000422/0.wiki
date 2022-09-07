@@ -14,7 +14,8 @@ Unixコマンド<br>
 
 ## ライブラリ
 **psycopg2** … postgreSQL<br>
-`pip install psycopg2`<br>
+`pip install psycopg2-binary` ※AWS Lambdaに対応している<br>
+`pip install psycopg2` ※AWS Lambdaに対応していない<br>
 
 **MSAL** … MSAL Python<br>
 `pip install msal`<br>
