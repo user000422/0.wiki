@@ -43,20 +43,27 @@ SAMPLE_CONST = 100 # 定数
 ```
 <br>
 
-**■配列系**<br>
+**■辞書**<br>
 ```python
-# 辞書（ディクショナリー）宣言
 sample_dict = {}
 sample_dict = {'りんご':100, 'めろん':300}
 
 sample_dict['りんご'] = 120 # 値を設定
 result = sample_dict['color']     # 値を取得（値が存在しない場合はエラー）
 result = sample_dict.get('color') # 値を取得（値が存在しない場合は「None」を返す）
+```
+<br>
 
-# List 宣言
-sample_list = [10, 20]
+**■List**<br>
+```python
+sample_list = []       # 宣言（空）
+sample_list = [10, 20] # 宣言（初期値）
 
 result = sample_list[0] # 取得
+
+sample_list.append(30) # append 末尾に要素を追加
+
+result = len(sample_list) # len 要素数を取得
 ```
 <br>
 
