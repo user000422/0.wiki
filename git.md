@@ -48,6 +48,13 @@ git show sample_commit_ID --name-only # ファイル名のみの一覧
 ```
 <br>
 
+**revert … コミットを取り消すコミットを作成**<br>
+実行後vi状態になるので`:wq`で抜ける
+```shell
+git revert [コミットID]
+```
+<br>
+
 **コミットせずに変更を退避**
 ```shell
 git stash # 変更を退避
