@@ -78,6 +78,7 @@
 | --- | --- | --- |
 <br>
 
+**ディジタル署名** … 公開鍵暗号の技術を応用しディジタル文書の正当性（改ざん、発信元）を確認できる<br>
 **CRL（Certificate Revocation List）** … 失効したディジタル証明書のシリアル番号と失効日時が登録されたリスト<br>
 **OCSP（Online Certificate Status Protocol）** … リアルタイムでディジタル証明書の有効性をチェック<br>
 
