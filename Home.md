@@ -1,3 +1,6 @@
+■
+https://www.saisoncard.co.jp/credictionary/bussinesscard/soho-tax-payment.html
+
 **■正規**<br>
 ` sample@sample0588.onmicrosoft.com `<br>
 `ClientID : 56f52416-4163-4506-8163-bbfdfb8cae7d`<br>
