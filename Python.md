@@ -108,6 +108,7 @@ for value in sample_dict[0].values():
 
 **■メソッド**<br>
 第一引数は`self`を設定すること（呼び出し側での第一引数の設定は必要なし）<br>
+辞書型引数は参照渡し<br>
 ```python
 def sample_method(self, data):
     return True
