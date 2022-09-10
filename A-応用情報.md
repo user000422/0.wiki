@@ -105,3 +105,24 @@
 
 <br>
 
+## 組込みシステム
+**■覚えておくべき単語 概要 IPA**<br>
+マイコンピューター<br>
+省電力<br>
+高信頼設計<br>
+安全性設計<br>
+耐環境性<br>
+組込み OS<br>
+リアルタイム OS<br>
+リアルタイム制御<br>
+イベント<br>
+センサ<br>
+シーケンス制御<br>
+ロボティクス<br>
+ファームウェア<br>
+WPS（Wi-Fi Protected Setup）<br>
+Wi-Fi Direct<br>
+Wi-Fi 中継器<br>
+ワイヤレス給電<br>
+BLE ビーコン<br>
+
