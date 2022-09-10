@@ -160,6 +160,15 @@ result = str(sample_num)  # 数値を文字列型に変換
 ```
 <br>
 
+**■logging** … ログ<br>
+```python
+import logging
+
+# basicConfig 出力設定
+logging.basicConfig(filename='sample/sample.log')
+```
+<br>
+
 
 **■PostgreSQL（psycopg2）**<br>
 ```python
