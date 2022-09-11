@@ -56,6 +56,10 @@ EC2作成時にキーペアを作成し、インスタンス接続に用いる<b
 
 <br>
 
+## CloudWatch
+**■設定雛形**<br>
+`CloudWatch Agent` インストール > EC2にロール付与 > Agentのウィザード（対話形式）で設定 > ロググループ確認（反映されていたら完了）<br>
+
 ## サービス
 **■AMI（Amazon Machine Image）**<br>
 EC2インスタンスを起動する<br>
