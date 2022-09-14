@@ -89,6 +89,8 @@
 **CRL（Certificate Revocation List）** … 失効したディジタル証明書のシリアル番号と失効日時が登録されたリスト<br>
 **OCSP（Online Certificate Status Protocol）** … リアルタイムでディジタル証明書の有効性をチェック<br>
 
+**ディジタルフォレンジックス** … インシデント発生時に原因を追求するために電子的記録を収集解析する<br>
+
 <br>
 
 # システム監査（ ★ 選択 ★ ）
