@@ -1,3 +1,7 @@
+https://i.imgur.com/jvnHAWr.jpg<br>
+https://i.imgur.com/PfwrFDg.jpg<br>
+https://i.imgur.com/WP89O9Y.jpg<br>
+
 ■
 https://www.saisoncard.co.jp/credictionary/bussinesscard/soho-tax-payment.html
 
