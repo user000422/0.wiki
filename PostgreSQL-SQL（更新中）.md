@@ -41,6 +41,16 @@ psql -U postgres -d sample_db;
 
 \q # 終了
 ```
+
+```bash
+# テーブルのデータをcsv形式で出力
+COPY sample_table TO 'sampleDir/sample.csv' WITH CSV DELIMITER ',' HEADER;
+
+# SELECT結果をcsv形式で出力
+COPY (SELECT * FROM sample_table) TO 'sampleDir/sample.csv' WITH CSV DELIMITER ',' HEADER;
+```
+<br>
+
 <br>
 
 ## ロール
