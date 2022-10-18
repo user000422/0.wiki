@@ -149,6 +149,10 @@ NEXT 512k MAXSIZE 500M;
 ALTER TABLESPACE sample_tablespace OFLINE; -- 表領域がアクティブの場合、オフラインに
 DROP TABLESPACE sample_tablespace INCLUDING CONTENTS;
 ```
+```sql
+-- ユーザのデフォルトTABLESPACE変更
+ALTER USER sample_user DEFAULT TABLESPACE sample_tablespace;
+```
 <br>
 
 ## PL/SQL（拡張SQL）
