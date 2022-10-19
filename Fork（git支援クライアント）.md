@@ -18,3 +18,6 @@ git add .
 git commit 'create gitignore';
 ```
 <br>
+
+**マージ**<br>
+mainブランチに切り替えて、マージしたいブランチを選択 > `merge into`<br>
