@@ -66,15 +66,12 @@ find /home/abc.dat # ディレクトリを指定しファイルを検索
 find -name "*abc.dat" # ワイルドカードを使用し、ファイル名で検索
 find -name "*.dat" -o -name "*.sh" # or検索
 
+# grep xxx
+grep -r 'sampleword' sampleDir/targetfile* # カレント配下の特定ファイル名にgrep
+
 # diff xxx
 diff sample.txt after.txt # ファイル内容の差分を確認
 diff -s sample.txt after.txt # ファイル内容の差分を確認し一致していたら「同一」と表示
-```
-<br>
-
-**grep** … xxx
-```bash
-grep -r 'sampleword' sampleDir/targetfile* # カレント配下の特定ファイル名にgrep
 ```
 <br>
 
