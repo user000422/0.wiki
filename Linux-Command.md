@@ -32,38 +32,29 @@ $ cd .. # 1つ上のディレクトリへ移動
 ```
 <br>
 
-**cat** … ファイル閲覧
+# ファイル関係
 ```bash
-$ cat sample.txt # ファイル内容を出力（閲覧）
-$ cat > sample.txt # ファイルを新規作成
-```
-<br>
+# cat ファイル閲覧
+cat sample.txt # ファイル内容を出力（閲覧）
 
-**touch** … ファイル作成<br>
-```bash
+# touch ファイル作成
 touch sample.txt
-```
-<br>
 
-**diff** … xxxxx
-```bash
-$ diff sample.txt after.txt # ファイル内容の差分を確認
-$ diff -s sample.txt after.txt # ファイル内容の差分を確認し一致していたら「同一」と表示
+# cp コピー
+cp sample.txt newdir #
+cp -r sampleDir newDir # ディレクトリごとコピー
+cp -p sample/sample.txt newdir # ディレクトリ構造ごとコピー
+cp sample/sample.txt . # 現在位置にコピー
+
+# diff xxx
+diff sample.txt after.txt # ファイル内容の差分を確認
+diff -s sample.txt after.txt # ファイル内容の差分を確認し一致していたら「同一」と表示
 ```
 <br>
 
 **pwd** … 今自分がいる階層を表示
 ```bash
 $ pwd
-```
-<br>
-
-**cp** … コピー
-```bash
-cp sample.txt newdir #
-cp -r sampleDir newDir # ディレクトリごとコピー
-cp -p sample/sample.txt newdir # ディレクトリ構造ごとコピー
-cp sample/sample.txt . # 現在位置にコピー
 ```
 <br>
 
