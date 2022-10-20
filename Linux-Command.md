@@ -32,7 +32,13 @@ $ cd .. # 1つ上のディレクトリへ移動
 ```
 <br>
 
-# ファイル関係
+**pwd** … 今自分がいる階層を表示
+```bash
+$ pwd
+```
+<br>
+
+# ファイル ディレクトリ操作
 ```bash
 # cat ファイル閲覧
 cat sample.txt # ファイル内容を出力（閲覧）
@@ -46,38 +52,23 @@ cp -r sampleDir newDir # ディレクトリごとコピー
 cp -p sample/sample.txt newdir # ディレクトリ構造ごとコピー
 cp sample/sample.txt . # 現在位置にコピー
 
+# rm ファイル削除
+rm -i sample.txt # 確認して削除
+
+# mkdir ディレクトリ作成
+mkdir sample # フォルダ作成
+mkdir /tmp/sample # パスを指定
+mkdir -m 777 sample # パーミッション指定（基本型）
+mkdir -m 777 `date '+%Y%m%d'`sample # dateコマンドで日付利用したディレクトリを作成
+
+# find ファイル検索
+find /home/abc.dat # ディレクトリを指定しファイルを検索
+find -name "*abc.dat" # ワイルドカードを使用し、ファイル名で検索
+find -name "*.dat" -o -name "*.sh" # or検索
+
 # diff xxx
 diff sample.txt after.txt # ファイル内容の差分を確認
 diff -s sample.txt after.txt # ファイル内容の差分を確認し一致していたら「同一」と表示
-```
-<br>
-
-**pwd** … 今自分がいる階層を表示
-```bash
-$ pwd
-```
-<br>
-
-**find** … ファイル検索
-```bash
-$ find /home/abc.dat # ディレクトリを指定しファイルを検索
-$ find -name "*abc.dat" # ワイルドカードを使用し、ファイル名で検索
-$ find -name "*.dat" -o -name "*.sh" # or検索
-```
-<br>
-
-**mkdir** … ディレクトリ作成
-```bash
-$ mkdir sample # フォルダ作成
-$ mkdir /tmp/sample # パスを指定
-$ mkdir -m 777 sample # パーミッション指定（基本型）
-$ mkdir -m 777 `date '+%Y%m%d'`sample # dateコマンドで日付利用したディレクトリを作成
-```
-<br>
-
-**rm** … ファイル削除
-```bash
-rm -i sample.txt # 確認して削除
 ```
 <br>
 
