@@ -151,15 +151,12 @@ tar xvf sample.tar # xxx
 | o（小文字） | 現在行の次の行で文字入力モード開始 |
 | O（大文字） | 現在行の前の行で文字入力モード開始 |
 
-**sudo権限でvi**
-```bash
-sudo vi sample.txt
-```
-<br>
-
-**su** … xxx
+**ユーザ切り替え**
 ```bash
 su - oracle # Oracleユーザに切り替え
+
+sudo su # rootユーザに切り替え（パスワードは現在ユーザのパスワードでよい）
+sudo vi sample.txt # rootユーザでコマンド実行
 ```
 <br>
 
