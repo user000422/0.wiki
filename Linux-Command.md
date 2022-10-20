@@ -142,6 +142,13 @@ sudo vi sample.txt # rootユーザでコマンド実行
 ```
 <br>
 
+**cron**
+```bash
+crontab -l # 確認
+crontab -e # 編集
+```
+<br>
+
 **sh** … シェル
 ```bash
 $ sh sample.sh # シェル実行
