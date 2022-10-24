@@ -216,10 +216,10 @@ END
 リスナー名がデフォルトの場合はリスナー名省略可
 ```bat
 rem リスナーを起動
-lsnrctlt start
+lsnrctl start
 
 rem リスナーを停止
-lsnrctlt stop
+lsnrctl stop
 ```
 <br>
 
