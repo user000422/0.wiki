@@ -67,7 +67,7 @@ find -name "*abc.dat" # ワイルドカードを使用し、ファイル名で�
 find -name "*.dat" -o -name "*.sh" # or検索
 
 # grep xxx
-grep -r 'sampleword' sampleDir/targetfile* # カレント配下の特定ファイル名にgrep
+grep -r 'sampleword' sampleDir # rオプション ディレクトリ内のファイルも検索（なければディレクトリ内を検索できない）
 
 # diff xxx
 diff sample.txt after.txt # ファイル内容の差分を確認
