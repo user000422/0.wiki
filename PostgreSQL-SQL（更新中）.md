@@ -32,8 +32,9 @@ ALTER TABLE sample_table
 
 ## psql
 ```bash
-# ログイン -U（ユーザ名）、-d（DB名）
+# ログイン -h（ホスト）、-p（ポート）、-U（ユーザ名）、-d（DB名）
 psql -U postgres -d sample_db;
+psql -h 000.000.000.000 -p 5432 -U postgres -d sample_db;
 
 -a # -a 改行なし
 -f , # -f 区切り文字指定
