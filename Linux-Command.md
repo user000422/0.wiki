@@ -7,14 +7,6 @@
 
 <br>
 
-# コマンド
-
-**ls** … ファイル、ディレクトリの情報表示
-```bash
-
-```
-<br>
-
 # ファイル ディレクトリ操作
 ```shell
 # ls … ファイル、ディレクトリの情報表示
@@ -72,6 +64,13 @@ diff -s sample.txt after.txt # ファイル内容の差分を確認し一致し�
 **chmod** … 権限変更<br>
 ```bash
 chmod 777 sample.txt # 777（パーミッション）
+```
+<br>
+
+**chown** … 権限所持者変更<br>
+```bash
+chown sampleuser /tmp/sample.txt
+chown -R sampleuser /tmp # -R ディレクトリ配下すべて変更
 ```
 <br>
 
