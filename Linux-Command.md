@@ -153,6 +153,13 @@ cat /etc/passwd
 ```
 <br>
 
+**openssl** … xxx<br>
+```bash
+# 秘密鍵
+openssl genrsa -out private.pem 2048
+```
+<br>
+
 **応用**<br>
 ```bash
 $ xxx # サブディレクトリから特定のファイルを検索
