@@ -146,13 +146,6 @@ $ sh sample.sh 2021 # 引数を指定し、シェル実行
 ```
 <br>
 
-**Apache**
-```bash
-# 再起動
-service httpd restart
-```
-<br>
-
 **ユーザ一覧確認**
 ```bash
 # スペルは passwd で合ってる
