@@ -43,11 +43,12 @@ psql -U postgres -d sample_db;
 ```
 
 ```bash
+# COPY 絶対パスしか許容しない
 # テーブルのデータをcsv形式で出力
-COPY sample_table TO 'sampleDir/sample.csv' WITH CSV DELIMITER ',' HEADER;
+COPY sample_table TO '/tmp/sample.csv' WITH CSV DELIMITER ',' HEADER;
 
 # SELECT結果をcsv形式で出力
-COPY (SELECT * FROM sample_table) TO 'sampleDir/sample.csv' WITH CSV DELIMITER ',' HEADER;
+COPY (SELECT * FROM sample_table) TO '/tmp/sample.csv' WITH CSV DELIMITER ',' HEADER;
 ```
 <br>
 
