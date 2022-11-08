@@ -34,5 +34,5 @@ VSCode > 右下の緑ボタン > `新しい WSL ウィンドウ`<br>
 <br>
 
 # （応用）リモートデバッグ
-**■拡張機能**
-・Remote - SSH
+**■拡張機能**<br>
+・Remote - SSH<br>
