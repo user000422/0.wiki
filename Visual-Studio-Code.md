@@ -16,6 +16,7 @@ WSL連携<br>
 
 **■Remote - SSH**<br>
 SSH接続<br>
+左下に接続用緑ボタン<br>
 
 **■Python（Microsoftの）**<br>
 Python開発に必須<br>
@@ -29,3 +30,5 @@ WSL2環境構築<br>
 
 **■WSL2ウィンドウを開く**<br>
 VSCode > 右下の緑ボタン > `新しい WSL ウィンドウ`<br>
+
+# （応用）リモートデバッグ
