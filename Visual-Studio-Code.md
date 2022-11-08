@@ -14,6 +14,9 @@ PHPコード解析<br>
 **■Remote - WSL**<br>
 WSL連携<br>
 
+**■Remote - SSH**<br>
+SSH接続<br>
+
 **■Python（Microsoftの）**<br>
 Python開発に必須<br>
 
