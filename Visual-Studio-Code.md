@@ -44,7 +44,14 @@ VSCode > 右下の緑ボタン > `新しい WSL ウィンドウ`<br>
 []
 xxx
 ```
+<br>
 
 **■launch.json（リモート先）**<br>
+xxxxx
 ```
+"configurations": [
+  {
+    "name": "Listen for XDebug",
+    ""
+  },
 ```
