@@ -35,12 +35,16 @@ VSCode > 右下の緑ボタン > `新しい WSL ウィンドウ`<br>
 
 # （応用）リモートデバッグ PHP
 **■拡張機能**<br>
-・（ローカル側）Remote - SSH<br>
-・（リモート先）PHP Debug<br>
+・Remote - SSH（ローカル側）<br>
+・PHP Debug（リモート先）<br>
 
-**（リモート先）php.ini**<br>
+**■php.ini（リモート先）**<br>
 下記を追加
 ```
 []
 xxx
+```
+
+**■launch.json（リモート先）**<br>
+```
 ```
