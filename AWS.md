@@ -104,9 +104,9 @@ AZ内の複数のサーバで自動的にレプリケートされる<br>
 
 **S3**<br>
 
-| Glacier Deep Archive | h |
-| --- | --- |
-| x | x |
+| | Standard | Standard IA | Glacier | Glacier Deep Archive |
+| --- | --- | --- | --- | --- |
+| データ取り出し費用 | なし | なし | 有 | 有 |
 
 <br>
 
