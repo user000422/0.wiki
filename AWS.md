@@ -185,21 +185,14 @@ JSON形式のデータを扱うことができる<br>
 
 <br>
 
-| | 監視 |
-| --- | --- |
-| Cloud Watch | インスタンスの現在状態・情報 |
-| Cloud Trail | ユーザーのアクティビティ、API使用状況 |
-| AWS Config | リソースの設定、変更履歴 |
-| AWS Systems Manager | インフラストラクチャ |
-
-**■Cloud Watch**<br>
-追加設定などなしで自動収集される<br>
-EC2のカスタムメトリクスはCloudWatchエージェントで取得<br>
-ClowdWatchLogs … ログを収集<br>
-アラームの設定も可能<br>
-
-**■Cloud Trail**<br>
-アカウントのガバナンス、コンプライアンス、運用監査、リスク監査を行うためのサービス<br>
+| | 監視 | その他 |
+| --- | --- | --- |
+| Cloud Watch | インスタンスの現在状態・情報 | アラームの設定も可能 |
+| Cloud Watch Logs | Cloud Watch ログを収集 |  |
+| Cloud Watch Agent | EC2のカスタムメトリクス取得 |  |
+| Cloud Trail | ユーザーのアクティビティ、API使用状況、アカウントのガバナンス、コンプライアンス | |
+| AWS Config | リソースの設定、変更履歴 | |
+| AWS Systems Manager | インフラストラクチャ | |
 
 **■Trusted Advisor** … AWS環境を自動でチェックしアドバイスをレポートする<br>
 EC2などの利用料金の見直しをチェック<br>
@@ -210,8 +203,6 @@ EC2などの利用料金の見直しをチェック<br>
 インスタンスの数は、Auto Scalingグループで設定した最小数と最大数の間で調整される<br>
 
 **■AWS Organizations** … AWSアカウントの権限を管理<br>
-
-**■Systems Manager**<br>
 
 **AWS CLI** … スクリプトを使用して複数のAWSサービスを管理<br>
 
