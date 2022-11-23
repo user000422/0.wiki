@@ -104,7 +104,7 @@ AZ内の複数のサーバで自動的にレプリケートされる<br>
 
 **S3**<br>
 
-| h | h |
+| Glacier Deep Archive | h |
 | --- | --- |
 | x | x |
 
