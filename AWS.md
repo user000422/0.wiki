@@ -106,6 +106,7 @@ AZ内の複数のサーバで自動的にレプリケートされる<br>
 
 | | Standard | Standard IA | Glacier | Glacier Deep Archive |
 | --- | --- | --- | --- | --- |
+| 価格 | --- | --- | --- | 最安 |
 | データ取り出し費用 | なし | なし | 有 | 有 |
 
 <br>
