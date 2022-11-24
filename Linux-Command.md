@@ -76,7 +76,7 @@ chown -R sampleuser /tmp # -R ディレクトリ配下すべて変更
 
 **ln** … シンボリックリンク<br>
 ```bash
-ln targetDir sampleLink # 作成
+ln -s targetDir sampleLink # -s シンボリックリンク作成
 unlink sampleLink # 削除（参照先は削除しない）
 ```
 <br>
