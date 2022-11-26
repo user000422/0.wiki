@@ -188,8 +188,9 @@ JSON形式のデータを扱うことができる<br>
 | Cloud Watch Logs | Cloud Watch ログを収集 |  |
 | Cloud Watch Agent | EC2のカスタムメトリクス取得 |  |
 | Cloud Trail | ユーザーのアクティビティ、API使用状況、アカウントのガバナンス、コンプライアンス | |
-| AWS Config | リソースの設定、変更履歴 | |
+| AWS Config | リソースの設定、変更履歴 | 自動でSNS連携 |
 | AWS Systems Manager | インフラストラクチャ | |
+| GuardDuty | AWSアカウント、ワークロード | 脅威検出 |
 
 **■Trusted Advisor** … AWS環境を自動でチェックしアドバイスをレポートする<br>
 EC2などの利用料金の見直しをチェック<br>
