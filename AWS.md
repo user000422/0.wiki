@@ -198,15 +198,16 @@ JSON形式のデータを扱うことができる<br>
 
 <br>
 
-| | 監視 | その他 |
-| --- | --- | --- |
-| Cloud Watch | インスタンスの現在状態・情報 | アラームの設定も可能 |
-| Cloud Watch Logs | Cloud Watch ログを収集 |  |
-| Cloud Watch Agent | EC2のカスタムメトリクス取得 |  |
-| Cloud Trail | ユーザーのアクティビティ、API使用状況、アカウントのガバナンス、コンプライアンス | |
-| AWS Config | リソースの設定、変更履歴 | 自動でSNS連携 |
-| AWS Systems Manager | インフラストラクチャ | |
-| GuardDuty | AWSアカウント、ワークロード | 脅威検出 |
+| | 監視 | 目的 | 機能 |
+| --- | --- | --- | --- |
+| Cloud Watch | インスタンスの現在状態・情報 |  | アラームの設定も可能 |
+| Cloud Watch Logs | Cloud Watch ログを収集 |  | |
+| Cloud Watch Agent | EC2のカスタムメトリクス取得 |  | |
+| Cloud Trail | ユーザーのアクティビティ、API使用状況、アカウントのガバナンス、コンプライアンス | | |
+| AWS Config | リソースの設定、変更履歴 |  | 自動でSNS連携 |
+| AWS Systems Manager | インフラストラクチャ | | |
+| GuardDuty | AWSアカウント、ワークロード | 脅威検出 | |
+| AWS Security Hub | AWS内 | セキュリティ状態 | |
 
 **■Trusted Advisor** … AWS環境を自動でチェックしアドバイスをレポートする<br>
 EC2などの利用料金の見直しをチェック<br>
