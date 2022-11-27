@@ -198,7 +198,7 @@ JSON形式のデータを扱うことができる<br>
 
 <br>
 
-| | 監視 | 目的 | 機能 |
+| | 監視 | 目的 | その他 |
 | --- | --- | --- | --- |
 | Cloud Watch | インスタンスの現在状態・情報 |  | アラームの設定も可能 |
 | Cloud Watch Logs | Cloud Watch ログを収集 |  | |
@@ -208,6 +208,7 @@ JSON形式のデータを扱うことができる<br>
 | AWS Systems Manager | インフラストラクチャ | | |
 | GuardDuty | AWSアカウント、ワークロード | 脅威検出 | |
 | AWS Security Hub | AWS内 | セキュリティ状態 | |
+| X-Ray | アプリケーション | リクエスト監視 | |
 
 **■Trusted Advisor** … AWS環境を自動でチェックしアドバイスをレポートする<br>
 EC2などの利用料金の見直しをチェック<br>
