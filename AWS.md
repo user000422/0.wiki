@@ -216,6 +216,7 @@ JSON形式のデータを扱うことができる<br>
 | AWS Systems Manager | インフラストラクチャ | | |
 | GuardDuty | AWSアカウント、ワークロード | 脅威検出 | |
 | AWS Security Hub | AWS内 | セキュリティ状態 | |
+| AWS Migration Hub | アプリケーション移行の進捗状況 | | |
 | X-Ray | アプリケーション | リクエスト監視 | |
 
 **■Trusted Advisor** … AWS環境を自動でチェックしアドバイスをレポートする<br>
