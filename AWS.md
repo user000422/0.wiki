@@ -17,8 +17,12 @@
 | PaaS | ハードウェア、ミドルウェア、OS | ---- |
 | IaaS | ハードウェア | 自由に環境を選べるが知識が必要 |
 
+<br>
+
 **AWS Well-Architectedフレームワーク**<br>
 「運用上の優秀性」、「セキュリティ」、「信頼性」、「パフォーマンス効率」、「コスト最適化」<br>
+
+**AWSの責任範囲**<br>
 
 **インスタンス基本構成（Udemyより）** … `ELB` `Route53` `AutoScaling` `CloudFront`<br>
 
