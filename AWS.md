@@ -203,7 +203,7 @@ JSON形式のデータを扱うことができる<br>
 | Cloud Watch | インスタンスの現在状態・情報 |  | アラームの設定も可能 |
 | Cloud Watch Logs | Cloud Watch ログを収集 |  | |
 | Cloud Watch Agent | EC2のカスタムメトリクス取得 |  | |
-| Cloud Trail | ユーザーのアクティビティ、API使用状況、アカウントのガバナンス、コンプライアンス | | |
+| Cloud Trail | ユーザーのアクティビティ、API使用状況、アカウントのガバナンス、コンプライアンス | アクセスログ解析 | |
 | AWS Config | リソースの設定、変更履歴 |  | 自動でSNS連携 |
 | AWS Systems Manager | インフラストラクチャ | | |
 | GuardDuty | AWSアカウント、ワークロード | 脅威検出 | |
