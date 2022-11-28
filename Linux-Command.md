@@ -35,16 +35,16 @@ touch sample.txt
 # cp コピー
 cp sample.txt newdir #
 cp -r sampleDir newDir # ディレクトリごとコピー
-cp -p sample/sample.txt newdir # ディレクトリ構造ごとコピー
+cp -p sample/sample.txt newdir # -p ディレクトリ構造ごとコピー（パーミッション属性保持）
 cp sample/sample.txt . # 現在位置にコピー
 
 # rm ファイル削除
 rm -i sample.txt # 確認して削除
 
 # mkdir ディレクトリ作成
-mkdir sample # フォルダ作成
-mkdir /tmp/sample # パスを指定
-mkdir -m 777 sample # パーミッション指定（基本型）
+mkdir /tmp/sample
+mkdir -p /tmp/sample # -p 必要に応じて親ディレクトリも作成
+mkdir -m 777 /tmp/sample # パーミッション指定（基本型）
 mkdir -m 777 `date '+%Y%m%d'`sample # dateコマンドで日付利用したディレクトリを作成
 
 # find ファイル検索
@@ -108,7 +108,8 @@ tar cvf sample.tar sample.txt # 1つ目がtarファイル、2つ目がアーカ�
 tar cvf sample.tar /tmp sample # tmp下のsampleフォルダごとアーカイブ
 
 # アーカイブ展開（基本型）
-tar xvf sample.tar # xxx
+tar xvf /tmp/sample.tar
+tar xvzf /tmp/sample.tar.gz -C /tmp/targetDir # -C 指定ディレクトリに展開
 ```
 <br>
 
