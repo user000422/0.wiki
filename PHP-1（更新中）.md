@@ -335,6 +335,7 @@ $result = htmlspecialchars($_REQUEST["sample_data"], ENT_QUOTES); // 基本型 x
 **セッション** … セッション経由で渡された情報<br>
 ブラウザを閉じるまで有効<br>
 データはサーバに保管される<br>
+セッションは「PHPSESSID」というcookieで管理される<br>
 ```php
 session_start(); // セッション開始
 $_SESSION['userId'] = $_POST['userId']; // POST送信されてきた値を格納
