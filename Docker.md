@@ -14,7 +14,7 @@ CMD
 
 # コピー
 # ホスト側は上位ディレクトリを指定できない（「../」は禁止）
-COPY xxx
+COPY ./sampleDir/sample.txt /tmp/sample.txt
 
 # コンテナ最初のパス（起動時のカレントパス
 WORKDIR /sample
