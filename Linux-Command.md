@@ -28,6 +28,7 @@ cd .. # 1つ上のディレクトリへ移動
 
 # cat ファイル閲覧
 cat sample.txt # ファイル内容を出力（閲覧）
+cat sample.txt | grep 'word' # 応用 grepと組み合わせ
 
 # touch ファイル作成
 touch sample.txt
