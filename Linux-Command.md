@@ -134,10 +134,14 @@ sudo vi sample.txt # rootユーザでコマンド実行
 ```
 <br>
 
-**cron**
+**cron**<br>
+ユーザによってcronは異なる
 ```bash
 crontab -l # 確認
 crontab -e # 編集
+
+# cron
+*/10 * * * * sample.sh # 10分ごとに実行
 ```
 <br>
 
