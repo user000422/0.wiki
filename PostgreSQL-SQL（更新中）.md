@@ -7,6 +7,9 @@
 ```sql
 -- 上限 LIMIT（上限レコード数）、OFFSET（開始レコード）
 SELECT * FROM sample_table LIMIT 100 OFFSET 0;
+
+-- 重複除去
+SELECT DISTINCT ON(samplecol) * FROM sample_table;
 ```
 <br>
 
