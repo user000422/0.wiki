@@ -120,4 +120,5 @@ data = requests.get(GRAPH_URL + '/v1.0/' + 'users' + '/' + USER_OBJECT_ID + '/me
 php4ダウンロードコマンド（※カレントにダウンロードされる）<br>
 https://qiita.com/kooohei/items/2d590c617ec9ded02701<br>
 ※「--no-check-certificate」つけないとエラー<br>
+事前に実態をダウンロードしてもいいかも「http://museum.php.net/php4」<br>
 `wget http://museum.php.net/php4/php-4.4.9.tar.gz --no-check-certificate`<br>
