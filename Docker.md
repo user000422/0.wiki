@@ -33,7 +33,7 @@ WORKDIR /sample
 
 <br>
 
-Ubuntu 基本型
+**Ubuntu 基本型**
 ```sh
 FROM ubuntu:22.04
 
