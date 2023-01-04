@@ -52,8 +52,11 @@ service:
 コンテナ上のVSCodeに拡張機能を設定
 ```
 {
-    // コンテナ起動に使用するDockerfileパスを記述
-    "dockerFile": "./Dockerfile"
+    // 【必須】コンテナ起動に使用するDockerfileパスを記述
+    "dockerFile": "./Dockerfile",
+
+    // 【推奨】コンテナ起動のカレントディレクトリ（VScodeのディレクトリツリーでルートから見たい場合は「/」）
+    "workspaceFolder": "/"
 }
 ```
 <br>
