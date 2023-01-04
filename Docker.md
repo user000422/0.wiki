@@ -1,7 +1,7 @@
 # 基本構成
 
 ```
-/
+projectdir
 └ .devcontainer
   └ Dockerfile
   └ devcontainer.json
