@@ -37,7 +37,9 @@ WORKDIR /sample
 ```sh
 FROM ubuntu:22.04
 
-RUN apt update && apt upgrade
+RUN apt update \
+ && apt-get install --no-install-recommends -y \
+    unzip
 ```
 <br>
 
