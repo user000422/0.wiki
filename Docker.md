@@ -33,7 +33,7 @@ WORKDIR /sample
 
 <br>
 
-**Ubuntu 基本型**
+**Ubuntu 基本型**<br>
 高速化について https://genzouw.com/entry/2019/09/04/085135/1718/
 ```sh
 FROM ubuntu:22.04
