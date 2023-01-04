@@ -1,3 +1,12 @@
+# 基本構成
+
+/
+└ .devcontainer
+  └ Dockerfile
+    devcontainer.json
+
+<br>
+
 ## Dockerfile
 Dockerコンテナの構成情報
 ```sh
