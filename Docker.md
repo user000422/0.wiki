@@ -41,7 +41,8 @@ service:
 コンテナ上のVSCodeに拡張機能を設定
 ```
 {
-    "dockerFile": "Dockerfile"
+    // コンテナ起動に使用するDockerfileパスを記述
+    "dockerFile": "./Dockerfile"
 }
 ```
 <br>
