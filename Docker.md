@@ -30,6 +30,15 @@ COPY ./sampleDir/sample.txt /tmp/sample.txt
 # コンテナ最初のパス（起動時のカレントパス
 WORKDIR /sample
 ```
+
+<br>
+
+Ubuntu 基本型
+```sh
+FROM ubuntu:22.04
+
+RUN apt update && apt upgrade
+```
 <br>
 
 ## docker-compose.yml（ComposeFile）
