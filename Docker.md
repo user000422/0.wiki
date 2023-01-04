@@ -2,7 +2,7 @@
 Dockerコンテナの構成情報
 ```sh
 # Dockerベースイメージ
-FROM php:7.2-apache
+FROM ubuntu:22.04
 
 # ビルド時のコマンド
 # && … コマンドを分別（一区切り）
