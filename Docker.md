@@ -38,6 +38,7 @@ service:
 <br>
 
 ## devcontainer.json（VSCode用）
+コンテナ上のVSCodeに拡張機能を設定
 ```
 ```
 <br>
