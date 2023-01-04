@@ -1,9 +1,9 @@
 # 基本構成
 
 /
-└ .devcontainer
-  └ Dockerfile
-    devcontainer.json
+└ .devcontainer<br>
+  └ Dockerfile<br>
+    devcontainer.json<br>
 
 <br>
 
