@@ -4,7 +4,7 @@
 /
 └ .devcontainer
   └ Dockerfile
-    devcontainer.json
+  └ devcontainer.json
 ```
 
 <br>
