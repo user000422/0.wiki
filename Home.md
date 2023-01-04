@@ -114,4 +114,10 @@ END_POINT = GRAPH_URL + '/v1.0/' + ''
 data = requests.get(GRAPH_URL + '/v1.0/' + 'users' + '/' + USER_OBJECT_ID + '/messages', headers=http_headers, stream=False).json()
 ```
 
+<br>
 
+**■2023/1**<br>
+php4ダウンロードコマンド（※カレントにダウンロードされる）<br>
+https://qiita.com/kooohei/items/2d590c617ec9ded02701<br>
+※「--no-check-certificate」つけないとエラー<br>
+`wget http://museum.php.net/php4/php-4.4.9.tar.gz --no-check-certificate`<br>
