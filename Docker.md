@@ -1,6 +1,6 @@
 # 基本構成
 
-/
+/<br>
 └ .devcontainer<br>
   └ Dockerfile<br>
     devcontainer.json<br>
