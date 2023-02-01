@@ -53,11 +53,13 @@ find /home/abc.dat # ディレクトリを指定しファイルを検索
 find -name "*abc.dat" # ワイルドカードを使用し、ファイル名で検索
 find -name "*.dat" -o -name "*.sh" # or検索
 
-# grep xxx
-grep -r 'sampleword' sampleDir # rオプション ディレクトリ内のファイルも検索（なければディレクトリ内を検索できない）
+# grep 文字列検索
+grep sampleword sample.txt
+grep -r sampleword sampleDir # rオプション ディレクトリ内のファイルも検索（なければディレクトリ内を検索できない）
 
-# tail
-tail -n 10 /tmp/sample.txt # -n 指定行数末尾から閲覧
+# tail ファイル内末尾閲覧
+tail sample.txt
+tail -n 10 sample.txt # -n 指定行数末尾から閲覧
 
 # diff xxx
 diff sample.txt after.txt # ファイル内容の差分を確認
