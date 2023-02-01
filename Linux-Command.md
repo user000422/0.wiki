@@ -140,6 +140,7 @@ sudo vi sample.txt # rootユーザでコマンド実行
 <br>
 
 **cron**<br>
+ログファイル `/var/log/cron`<br>
 ユーザによってcronは異なる
 ```bash
 crontab -l # 確認
