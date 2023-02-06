@@ -32,6 +32,7 @@ cat sample.txt | grep 'word' # 応用 grepと組み合わせ
 
 # touch ファイル作成
 touch sample.txt
+touch -d "2023-01-01 23:59" sample.txt # -d タイムスタンプ変更
 
 # cp コピー
 cp sample.txt newdir #
@@ -60,6 +61,9 @@ grep -r sampleword sampleDir # rオプション ディレクトリ内のファ�
 # tail ファイル内末尾閲覧
 tail sample.txt
 tail -n 10 sample.txt # -n 指定行数末尾から閲覧
+
+# sed ファイル内文字操作
+sed -i -e 's/RED/BLUE/g' sample.txt # ファイル内 文字置換
 
 # diff xxx
 diff sample.txt after.txt # ファイル内容の差分を確認
