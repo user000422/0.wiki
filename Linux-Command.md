@@ -64,6 +64,7 @@ tail -n 10 sample.txt # -n 指定行数末尾から閲覧
 
 # sed ファイル内文字操作
 sed -i -e 's/RED/BLUE/g' sample.txt # ファイル内 文字置換
+sed -i '$asample_word' sample.txt # ファイル内 行末に追記（$aの後ろに追記する文字）
 
 # diff xxx
 diff sample.txt after.txt # ファイル内容の差分を確認
