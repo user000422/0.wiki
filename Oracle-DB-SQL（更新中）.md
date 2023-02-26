@@ -1,6 +1,9 @@
 未分別<br>
 
 ```sql
+-- バージョン確認
+SELECT BANNER_FULL FROM V$VERSION;
+
 -- インデックス 作成
 CREATE INDEX sample_index -- インデックス名
 ON sample_table( -- テーブル名
@@ -14,6 +17,9 @@ DROP INDEX sample_index;
 
 ## 関数
 ```sql
+-- TO_CHAR 日付加工
+SELECT TO_CHAR(sample_date, 'YYYY/MM/DD') AS sampe_date FROM sample_table;
+
 -- CURRENT_TIMESTAMP システム時刻取得
 SELECT CURRENT_TIMESTAMP FROM dual;
 ```
