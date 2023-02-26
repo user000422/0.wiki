@@ -71,16 +71,17 @@ diff -s sample.txt after.txt # ファイル内容の差分を確認し一致し�
 ```
 <br>
 
-**chmod** … 権限変更<br>
-```bash
+# 権限
+```shell
+# chmod 権限変更
 chmod 777 sample.txt # 777（パーミッション）
-```
-<br>
 
-**chown** … 権限所持者変更<br>
-```bash
+# chown 権限所持者変更
 chown sampleuser /tmp/sample.txt
 chown -R sampleuser /tmp # -R ディレクトリ配下すべて変更
+
+# chgrp 権限所持グループ変更
+chgrp samplegroup /tmp/sample.txt
 ```
 <br>
 
