@@ -17,7 +17,7 @@ systemctl start httpd
 ```
 <br>
 
-**URLリダイレクト**
+**URLリダイレクト**<br>
 .htaccess
 ```shell
 ```
