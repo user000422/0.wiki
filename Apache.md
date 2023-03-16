@@ -16,3 +16,9 @@ systemctl reload httpd
 systemctl start httpd
 ```
 <br>
+
+**URLリダイレクト**
+.htaccess
+```shell
+```
+<br>
