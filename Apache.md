@@ -20,5 +20,7 @@ systemctl start httpd
 **URLリダイレクト**<br>
 .htaccess
 ```shell
+RewriteEngine on
+RewriteRule from.html to.html
 ```
 <br>
