@@ -1,4 +1,7 @@
 # プロンプト
+**■ルール**
+優先順位 … 左のプロンプトが高
+
 ```
 // テンプレート
 HIGH QUALITY, VERY HIGH RESOLUTION
