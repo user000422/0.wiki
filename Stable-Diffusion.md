@@ -3,10 +3,10 @@
 // テンプレート
 HIGH QUALITY, VERY HIGH RESOLUTION
 ```
+<br>
 
 **■髪**
 ```
-// 前髪ぱっつん
-blunt bangs
+blunt bangs // 前髪ぱっつん
 ```
 <br>
