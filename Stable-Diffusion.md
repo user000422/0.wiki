@@ -21,9 +21,11 @@ full body // 全身
 
 **■髪**
 ```
-blunt bangs // 前髪ぱっつん
 black hair // 黒髪
 long hair // 長髪
+
+bangs // 前髪有り
+blunt bangs // 前髪ぱっつん
 ```
 <br>
 
@@ -33,3 +35,12 @@ long skirt // ロングスカート
 brown skirt // スカート 色（茶色）
 ```
 <br>
+
+■胸
+```
+medium breasts // 大きさ（並）
+large breasts // 大きさ（大）
+```
+<br>
+
+
