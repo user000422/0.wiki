@@ -23,3 +23,9 @@ black hair // 黒髪
 long hair // 長髪
 ```
 <br>
+
+**■服**
+```
+long skirt // ロングスカート
+```
+<br>
