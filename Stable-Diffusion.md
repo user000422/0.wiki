@@ -31,6 +31,7 @@ blunt bangs // 前髪ぱっつん
 
 **■服**
 ```
+knit sweater // ニットセーター
 long skirt // ロングスカート
 brown skirt // スカート 色（茶色）
 ```
