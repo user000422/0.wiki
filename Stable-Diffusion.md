@@ -6,7 +6,7 @@
 
 ```
 // テンプレート
-high quality, very high resolution
+RAW photo, best quality
 
 // カメラ
 Sony α7
@@ -16,11 +16,22 @@ Sony α7
 **■構図**
 ```
 full body // 全身
+selfie // 自撮り
+```
+<br>
+
+**■顔**
+```
+// テンプレート
+detailed beautiful face and eyes
+
+black eyes // 黒目
 ```
 <br>
 
 **■髪**
 ```
+detailed beautiful hair // テンプレート
 black hair // 黒髪
 long hair // 長髪
 
