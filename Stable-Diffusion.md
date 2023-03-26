@@ -47,7 +47,7 @@ large breasts // 大きさ（大）
 ここではStable Diffusionのテキストエリアに入力する記述方法（プラスがマイナス）
 ```
 painting, sketches // 実写用
-(worst quality:2) // ★これでかなり改善された
+(worst quality:2), (low quality:2) // ★これでかなり改善された
 ```
 <br>
 
