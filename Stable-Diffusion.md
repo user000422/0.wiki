@@ -10,6 +10,12 @@ high quality, very high resolution
 ```
 <br>
 
+**■構図**
+```
+full body // 全身
+```
+<br>
+
 **■髪**
 ```
 blunt bangs // 前髪ぱっつん
