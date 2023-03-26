@@ -7,6 +7,9 @@
 ```
 // テンプレート
 high quality, very high resolution
+
+// カメラ
+Sony α7
 ```
 <br>
 
@@ -27,5 +30,6 @@ long hair // 長髪
 **■服**
 ```
 long skirt // ロングスカート
+brown skirt // スカート 色（茶色）
 ```
 <br>
