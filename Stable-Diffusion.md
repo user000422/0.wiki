@@ -6,12 +6,14 @@
 
 ```
 // テンプレート
-HIGH QUALITY, VERY HIGH RESOLUTION
+high quality, very high resolution
 ```
 <br>
 
 **■髪**
 ```
 blunt bangs // 前髪ぱっつん
+black hair // 黒髪
+long hair // 長髪
 ```
 <br>
