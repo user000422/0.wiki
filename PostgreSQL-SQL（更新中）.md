@@ -39,11 +39,15 @@ ALTER TABLE sample_table
 psql -U postgres -d sample_db;
 psql -h 000.000.000.000 -p 5432 -U postgres -d sample_db;
 
+\l # DB一覧表示
+\dx # 拡張機能確認
+\dC # CAST定義確認
+\q # psql終了
+
+# ファイル出力
 -a # -a 改行なし
 -f , # -f 区切り文字指定
 \i sampleDir/sample.sql # ファイル実行
-
-\q # 終了
 ```
 
 ```bash
@@ -56,6 +60,8 @@ COPY (SELECT * FROM sample_table) TO '/tmp/sample.csv' WITH CSV DELIMITER ',' HE
 ```
 <br>
 
+## CAST
+CAST（型変換）INSERT時などに型変換<br>
 <br>
 
 ## ロール
