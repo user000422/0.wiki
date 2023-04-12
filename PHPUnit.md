@@ -41,7 +41,7 @@ class targetClassTest extends PHPUnit_Framework_TestCase
 <br>
 
 # エラー対応
-**■テスト実行時に「Warning: require_once…」**
+**■テスト実行時に「Warning: require_once…」**<br>
 1.対象クラスの「require_once」で定数を使用している場合はその定数をインクルードするための「require_once」をテストケースの最初に記述する。
 
 
