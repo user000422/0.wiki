@@ -1,3 +1,8 @@
+# 基本情報
+実行時エラーログは`php_errors.log`
+
+<br>
+
 # ディレクトリ構成
 ```
 /プロジェクトフォルダ
@@ -26,4 +31,11 @@ class targetClassTest extends PHPUnit_Framework_TestCase
 }
 ```
 <br>
+
+<br>
+
+# エラー対応
+**■テスト実行時に「Warning: require_once…」**
+1.対象クラスの「require_once」で定数を使用している場合はその定数をインクルードするための「require_once」をテストケースの最初に記述する。
+
 
