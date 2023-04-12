@@ -39,6 +39,11 @@ class targetClassTest extends PHPUnit_Framework_TestCase
 ```
 <br>
 
+## （応用）データプロバイダ
+```php
+```
+<br>
+
 <br>
 
 # エラー対応
