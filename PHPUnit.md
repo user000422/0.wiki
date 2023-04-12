@@ -40,7 +40,25 @@ class targetClassTest extends PHPUnit_Framework_TestCase
 <br>
 
 ## （応用）データプロバイダ
+コメントのアノテーションは重要<br>
 ```php
+<?php
+require_once('/sample/targetClass.php');
+
+class targetClassTest extends PHPUnit_Framework_TestCase
+{
+    // データプロバイダ定義
+    public function sampleDataProvider(){
+        //
+    }
+
+    /**
+     * @dataProvider sampleDataProvider
+     */
+    public function testTargetMethod($x, $y, $expected){
+        //
+    }
+}
 ```
 <br>
 
