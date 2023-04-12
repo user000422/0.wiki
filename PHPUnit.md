@@ -49,14 +49,20 @@ class targetClassTest extends PHPUnit_Framework_TestCase
 {
     // データプロバイダ定義
     public function sampleDataProvider(){
-        //
+        return [
+            'パターン1' => ['1', '2'],
+            'パターン2' => ['2', '3']
+        ];
     }
 
     /**
      * @dataProvider sampleDataProvider
      */
-    public function testTargetMethod($x, $y, $expected){
-        //
+    // データプロバイダの戻り値が引数に渡される
+    public function testTargetMethod($num1, $expected){
+        // インスタンス生成省略
+        // アサーションで実行する対象メソッドの呼び出しにデータを渡すとデータプロバイダの配列分実行される
+        $this->assertEquals($expected, $sampleInstance->calcPlus1($num1, $end_date));
     }
 }
 ```
