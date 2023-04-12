@@ -454,7 +454,10 @@ try {
 
 **date**
 ```php
-$result = date('Y'); // 現在日時を取得 引数フォーマット
+$result = date('Y/m/d'); // 現在日時を取得 引数フォーマット
+
+$result = date('Y/m/d', strtotime('+1 day', date('Y/m/d'))); // 翌日を取得 strtotime応用
+$result = date('Y/m/d', strtotime('-1 day', date('Y/m/d'))); // 昨日を取得 strtotime応用
 ```
 <br>
 
