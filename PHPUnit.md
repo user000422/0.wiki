@@ -59,7 +59,7 @@ class targetClassTest extends PHPUnit_Framework_TestCase
      * @dataProvider sampleDataProvider
      */
     // データプロバイダの戻り値が引数に渡される
-    public function testTargetMethod($num1, $expected){
+    public function testMethod($num1, $expected){
         // インスタンス生成省略
         // アサーションで実行する対象メソッドの呼び出しにデータを渡すとデータプロバイダの配列分実行される
         $this->assertEquals($expected, $sampleInstance->calcPlus1($num1, $end_date));
