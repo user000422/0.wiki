@@ -253,8 +253,11 @@ $array = mb_split(",", $str); // 文字列を指定文字部分で分割し配�
 ```
 <br>
 
-**ログ**
+**ログ（error_log）**
 ```php
+// php.iniで設定しているエラーログへ出力
+error_log('Hello');
+
 // ログファイルとして出力（第1引数に「print_r」を使用することで配列にも対応）
 error_log(print_r($data, true), 3, "sample_dir/sample.log");
 error_log(print_r($data, true).PHP_EOL, 3, "sample_dir/sample.log"); // 改行込み
