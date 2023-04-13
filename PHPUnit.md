@@ -36,6 +36,8 @@ class targetClassTest extends PHPUnit_Framework_TestCase
 {
     // テストメソッド メソッド名は自由
     public function testMethod(){
+        // インスタンス生成（対象クラスのインスタンスを生成）
+        $targetClass = new targetClass();
     }
 }
 ```
