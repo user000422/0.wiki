@@ -45,6 +45,7 @@ class targetClassTest extends PHPUnit_Framework_TestCase
 
 ## （応用）データプロバイダ
 コメントのアノテーションは重要<br>
+アノテーションを設定したメソッドがデータプロバイダの配列分ループするイメージ
 ```php
 <?php
 require_once('/sample/targetClass.php');
