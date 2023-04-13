@@ -26,7 +26,7 @@ PHPテストを行うためのフレームワーク<br>
 <br>
 
 # [対象クラス名]Test.php（テストケース）
-※PHPUnit4実績のソース
+※PHPUnit4実績のソース（ひな形）
 ```php
 <?php
 require_once('/sample/targetClass.php'); // 対象クラスのパス
@@ -34,7 +34,9 @@ require_once('/sample/targetClass.php'); // 対象クラスのパス
 // 対象クラス+Testのクラスを作成 「PHPUnit_Framework_TestCase」継承は固定
 class targetClassTest extends PHPUnit_Framework_TestCase
 {
-  // HERE
+    // テストメソッド メソッド名は自由
+    public function testMethod(){
+    }
 }
 ```
 <br>
