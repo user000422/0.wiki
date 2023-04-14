@@ -122,3 +122,7 @@ https://qiita.com/kooohei/items/2d590c617ec9ded02701<br>
 ※「--no-check-certificate」つけないとエラー<br>
 事前に実態をダウンロードしてもいいかも「http://museum.php.net/php4」<br>
 `wget http://museum.php.net/php4/php-4.4.9.tar.gz --no-check-certificate`<br>
+
+**20230417**<br>
+データプロバイダは配列そのまま<br>
+テストメソッドのVOに`voinstance->diid[0] = データプロバイダ配列[diid]`<br>
