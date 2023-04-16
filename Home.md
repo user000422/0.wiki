@@ -1,6 +1,6 @@
-https://i.imgur.com/jvnHAWr.jpg<br>
-https://i.imgur.com/PfwrFDg.jpg<br>
-https://i.imgur.com/WP89O9Y.jpg<br>
+**■応用情報過去問道場（掲示板**<br>
+https://www.ap-siken.com/apbbs.php
+
 
 ■
 https://www.saisoncard.co.jp/credictionary/bussinesscard/soho-tax-payment.html
