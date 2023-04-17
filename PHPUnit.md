@@ -38,6 +38,9 @@ class targetClassTest extends PHPUnit_Framework_TestCase
     public function testMethod(){
         // インスタンス生成（対象クラスのインスタンスを生成）
         $targetClass = new targetClass();
+
+        // アサーション（第一引数が「期待結果」、第二引数が「実行結果」）
+        $this->assertEquals($expected, $sample_data);
     }
 }
 ```
