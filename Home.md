@@ -5,7 +5,7 @@ Oracle Silver 再受験無料 5月31日まで https://www.oracle.com/jp/educatio
 
 **■応用情報過去問道場（掲示板**<br>
 https://www.ap-siken.com/apbbs.php<br>
-システム監査 設問3）ウ<br>
+システム監査 設問3）ウ 設問4）ア<br>
 情報セキュリティ ネットワークから切り離す<br>
 午前 52問 アが正解<br>
 
