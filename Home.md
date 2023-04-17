@@ -1,6 +1,7 @@
 **■Oracle Silver**<br>
 1章アーキテクチャ…SGA、PGA、REDO、初期化パラメータ<br>
 2章各種ツール…DBCA、SQLPLUS、DEV、EMEXPRESS<br>
+Oracle Silver 再受験無料 5月31日まで https://www.oracle.com/jp/education/news-172121-ja.html#20230301-1<br>
 
 **■応用情報過去問道場（掲示板**<br>
 https://www.ap-siken.com/apbbs.php<br>
