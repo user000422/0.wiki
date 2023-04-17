@@ -2,6 +2,7 @@
 https://www.ap-siken.com/apbbs.php<br>
 システム監査 設問2）ウ<br>
 情報セキュリティ ネットワークから切り離す<br>
+午前 52問 アが正解<br>
 
 
 ■
