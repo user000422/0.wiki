@@ -1,5 +1,7 @@
 **■応用情報過去問道場（掲示板**<br>
-https://www.ap-siken.com/apbbs.php
+https://www.ap-siken.com/apbbs.php<br>
+システム監査 設問2）ウ<br>
+情報セキュリティ ネットワークから切り離す<br>
 
 
 ■
