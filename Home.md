@@ -1,6 +1,10 @@
+**■Oracle Silver**<br>
+1章アーキテクチャ…SGA、PGA、REDO、初期化パラメータ<br>
+2章各種ツール…DBCA、SQLPLUS、DEV、EMEXPRESS<br>
+
 **■応用情報過去問道場（掲示板**<br>
 https://www.ap-siken.com/apbbs.php<br>
-システム監査 設問2）ウ<br>
+システム監査 設問3）ウ<br>
 情報セキュリティ ネットワークから切り離す<br>
 午前 52問 アが正解<br>
 
