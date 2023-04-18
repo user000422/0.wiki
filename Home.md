@@ -7,6 +7,7 @@ Oracle Silver 再受験無料 5月31日まで https://www.oracle.com/jp/educatio
 https://www.ap-siken.com/apbbs.php<br>
 （回答）SEplus : https://www.seplus.jp/it-exam-guide/guide/news_flash_ans_ap_pm/r05s/<br>
 （回答）社内SE : https://syanaise-soudan.com/2023r05ap-answer-spring/#<br>
+（回答）TAC : https://www.tac-school.co.jp/kouza_joho/sokuhou.html<br>
 システム監査 設問3）ウ 設問4）ア（自動統制）設問5 g）在庫データ<br>
 情報セキュリティ ネットワークから切り離す<br>
 
