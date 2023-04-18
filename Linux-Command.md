@@ -63,11 +63,9 @@ tail sample.txt
 tail -n 10 sample.txt # -n 指定行数末尾から閲覧
 
 # zip unzip
-# カレントディレクトリに作成
-zip -r sample.zip .
+zip -r sample.zip . # カレントディレクトリに作成
 
-# zipファイルを展開（カレントディレクトリに）
-unzip sample.zip
+unzip sample.zip # zipファイルを展開（カレントディレクトリに）
 
 # sed ファイル内文字操作
 sed -i -e 's/RED/BLUE/g' sample.txt # ファイル内 文字置換
