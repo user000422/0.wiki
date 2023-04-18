@@ -15,42 +15,33 @@
 
 空のディレクトリをgit管理に含めるには「.gitkeep」というファイルをディレクトリに格納する<br>
 
-**設定**
+<br>
+
+# 基本コマンド
+
 ```shell
+# commit コミット
+git commit -m "メッセージ"         # コミットメッセージ
+git commit --amend -m "メッセージ" # コミットメッセージを修正（直前の）
+
+git commit --allow-empty -m "メッセージ" # 空コミット（ブランチ作成後の初回コミットなど）
+
+# config 設定
 git config --global user.name "○○○○"        #ユーザーネーム設定
 git config --global user.email "○○○○@○○○○"  #メールアドレス設定 
 git config --global --list                  #リスト表示
 git config user.name                        #ユーザーネーム表示
-```
-<br>
 
-**コミット**
-```shell
-git commit -m "メッセージ"         # コミットメッセージ
-git commit --amend -m "メッセージ" # コミットコメントを修正（直前の）
-
-# 空コミット（ブランチ作成後の初回コミットなど）
-git commit --allow-empty -m "メッセージ"
-```
-<br>
-
-**ログ**
-```shell
+# log ログ
 git log  #ログ確認
-```
-<br>
 
-**リポジトリの作成**
-```shell
-cd targetDir     #作成場所のディレクトリ名
-git init             # .git サブディレクトリ作成
-```
-<br>
-
-**ブランチ操作**
-```shell
+# branch ブランチ操作
 git branch # ブランチ名一覧表示
 git branch -r # リモートブランチ一覧表示
+
+# リポジトリ作成
+cd targetDir     #作成場所のディレクトリ名
+git init             # .git サブディレクトリ作成
 ```
 <br>
 
