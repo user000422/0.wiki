@@ -11,8 +11,6 @@
 
 **チェリーピック** … 特定のコミットのみ反映させる<br>
 
-リポジトリにファイルを追加 `git add ファイル名` <br>
-
 空のディレクトリをgit管理に含めるには「.gitkeep」というファイルをディレクトリに格納する<br>
 
 <br>
@@ -20,6 +18,9 @@
 # 基本コマンド
 
 ```shell
+# add ファイル追加
+git add "sample.txt"
+
 # commit コミット
 git commit -m "メッセージ"         # コミットメッセージ
 git commit --amend -m "メッセージ" # コミットメッセージを修正（直前の）
@@ -42,30 +43,23 @@ git branch -r # リモートブランチ一覧表示
 # リポジトリ作成
 cd targetDir     #作成場所のディレクトリ名
 git init             # .git サブディレクトリ作成
-```
-<br>
 
-**show コミット一覧**
-```shell
+# show コミット一覧
 git show sample_commit_ID --name-only # ファイル名のみの一覧
-```
-<br>
 
-**revert … コミットを取り消すコミットを作成**<br>
-実行後vi状態になるので`:wq`で抜ける
-```shell
+# revert コミットを取り消すコミットを作成
+# ※実行後vi状態になるので`:wq`で抜ける
 git revert [コミットID]
-```
-<br>
 
-**コミットせずに変更を退避**
-```shell
+# stash コミットを行わず変更を退避
 git stash # 変更を退避
 git stash apply # 直近で退避していた変更をブランチに適用
 ```
 <br>
 
-githubで使っていたコマンド<br>
+<br>
+
+スクールで使っていたコマンド<br>
 ```shell
 # git clone
 cd フォルダ位置パス # アップロード等で使う階層より1つ上
