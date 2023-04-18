@@ -62,6 +62,13 @@ grep -r sampleword sampleDir # rオプション ディレクトリ内のファ�
 tail sample.txt
 tail -n 10 sample.txt # -n 指定行数末尾から閲覧
 
+# zip unzip
+# カレントディレクトリに作成
+zip -r sample.zip .
+
+# zipファイルを展開（カレントディレクトリに）
+unzip sample.zip
+
 # sed ファイル内文字操作
 sed -i -e 's/RED/BLUE/g' sample.txt # ファイル内 文字置換
 sed -i '$asample_word' sample.txt # ファイル内 行末に追記（$aの後ろに追記する文字）
@@ -97,16 +104,6 @@ unlink sampleLink # 削除（参照先は削除しない）
 ```bash
 $ ls > sample_log.txt #ファイルに出力
 $ ls >> sample_log.txt #上書きせずに追加
-```
-<br>
-
-**zip**
-```bash
-# カレントディレクトリに作成
-zip -r sample.zip .
-
-# zipファイルを展開（カレントディレクトリに）
-unzip sample.zip
 ```
 <br>
 
