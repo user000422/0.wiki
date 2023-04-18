@@ -39,6 +39,17 @@ SELECT * FROM sample_table WHERE ROWNUM <= 1
 ```
 <br>
 
+## INSERT
+```sql
+-- INSERT ALL 複数同時にINSERT
+-- 他のDBMSのようにVALUESに複数はできない
+INSERT ALL
+INTO sample_table(sample_col) VALUES('red')
+INTO sample_table(sample_col) VALUES('blue')
+SELECT * FROM DUAL;
+```
+<br>
+
 ## CREATE TABLE
 ```sql
 CREATE TABLE sample_table(
@@ -67,9 +78,12 @@ SELECT name FROM V$CONTROLFILE;
 ```
 <br>
 
-## ALTER ※読み「おるたー」（Oracle公式セミナーより）
+## ALTER
 **ALTER TABLE テーブル定義変更**
 ```sql
+-- カラム追加
+ALTER TABLE sample_table ADD (sample_col CHAR(10));
+
 -- カラム削除（カッコが必須）
 ALTER TABLE sample_table DROP (sample_col);
 
