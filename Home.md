@@ -8,7 +8,6 @@ https://www.ap-siken.com/apbbs.php<br>
 （回答）社内SE : https://syanaise-soudan.com/2023r05ap-answer-spring/#<br>
 システム監査 設問3）ウ 設問4）ア（自動統制）設問5 g）在庫データ<br>
 情報セキュリティ ネットワークから切り離す<br>
-午前 52問 アが正解<br>
 
 
 ■
