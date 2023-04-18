@@ -83,45 +83,6 @@ https://docs.microsoft.com/ja-jp/azure/active-directory/develop/scenario-daemon-
 https://dev.classmethod.jp/articles/microsoft-graph-python/<br>
 https://docs.microsoft.com/ja-jp/graph/api/message-get?view=graph-rest-1.0&tabs=http<br>
 
-```python
-import json
-import requests
-import msal
-import traceback
-
-CLIENT_ID = '56f52416-4163-4506-8163-bbfdfb8cae7d'
-CLIENT_SECRET = '---'
-TENANT_ID = 'ae1e091e-60ca-4837-821b-60bb28273207'
-AUTHORITY = 'https://login.microsoftonline.com/' + TENANT_ID
-SCOPE = ["https://graph.microsoft.com/.default"]
-GRAPH_URL = 'https://graph.microsoft.com'
-
-# xxx
-app = msal.ConfidentialClientApplication(
-    CLIENT_ID,
-    authority=AUTHORITY,
-    client_credential=CLIENT_SECRET
-)
-
-# クライアント（アクセス）トークン取得
-CLIENT_TOKEN = app.acquire_token_for_client(SCOPE)
-
-# HTTP HEADER
-http_headers = {
-    'Authorization': 'Bearer ' + CLIENT_TOKEN['access_token'],
-    'Accept': 'application/json',
-    'Content-Type': 'application/json'}
-
-# USER OBJECT ID
-USER_OBJECT_ID = '6c4c6d57-e784-4160-acf2-b0b512aa233d'
-
-# END POINT
-END_POINT = GRAPH_URL + '/v1.0/' + ''
-
-# Request
-data = requests.get(GRAPH_URL + '/v1.0/' + 'users' + '/' + USER_OBJECT_ID + '/messages', headers=http_headers, stream=False).json()
-```
-
 <br>
 
 **■2023/1**<br>
