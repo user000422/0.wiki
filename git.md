@@ -47,6 +47,9 @@ git init             # .git サブディレクトリ作成
 # show コミット一覧
 git show sample_commit_ID --name-only # ファイル名のみの一覧
 
+# reset 直前のコミットを取り消す
+git reset --soft HEAD^
+
 # revert コミットを取り消すコミットを作成
 # ※実行後vi状態になるので`:wq`で抜ける
 git revert [コミットID]
@@ -58,6 +61,8 @@ git stash apply # 直近で退避していた変更をブランチに適用
 <br>
 
 <br>
+
+# 応用
 
 スクールで使っていたコマンド<br>
 ```shell
