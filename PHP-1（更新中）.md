@@ -297,8 +297,9 @@ $sample = new sampleClass(); // フルパスで指定しなくてもよくなる
 **パターンマッチ**<br>
 正規表現より定義済み関数を使用すること（パフォーマンス差3倍）
 ```php
-// 第一引数 正規表現、第二引数 対象文字列
-if(preg_match("/Hello/", "Hello World")) { return true; }
+// preg_match 第一引数 正規表現、第二引数 対象文字列
+$result = preg_match("/Hello/", "Hello World");
+$result = preg_match("/^[\da-zA-Z]+$/", $sample_data); // 半角英数
 ```
 <br>
 
