@@ -39,3 +39,12 @@ https://jmeter.apache.org
 **■Java11（Open JDK）**<br>
 https://jdk.java.net/java-se-ri/11
 
+<br>
+
+# 操作
+**■閉じる（メッセージダイアログ）**<br>
+There are test items that have not been saved.<br>
+Do you wish to save before exiting?<br>
+「保存されていないテスト項目があります。終了する前に保存しますか？」<br>
+
+
