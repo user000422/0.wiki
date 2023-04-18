@@ -36,5 +36,6 @@ HTTPリクエストサンプラーを使って、リクエストのURL、メソ�
 **■公式サイト**<br>
 https://jmeter.apache.org
 
-
+**■Java11（Open JDK）**<br>
+https://jdk.java.net/java-se-ri/11
 
