@@ -141,6 +141,17 @@ sudo vi sample.txt # rootユーザでコマンド実行
 ```
 <br>
 
+**その他**
+```bash
+# OS bit確認
+getconf LONG_BIT
+
+# ユーザ一覧確認
+# スペルは passwd で合ってる
+cat /etc/passwd
+```
+<br>
+
 **cron**<br>
 ログファイル `/var/log/cron`<br>
 ユーザによってcronは異なる
@@ -157,13 +168,6 @@ crontab -e # 編集
 ```bash
 $ sh sample.sh # シェル実行
 $ sh sample.sh 2021 # 引数を指定し、シェル実行
-```
-<br>
-
-**ユーザ一覧確認**
-```bash
-# スペルは passwd で合ってる
-cat /etc/passwd
 ```
 <br>
 
