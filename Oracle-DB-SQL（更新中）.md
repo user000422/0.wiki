@@ -29,6 +29,10 @@ SELECT CURRENT_TIMESTAMP FROM dual;
 -- CONCAT カラム連結
 SELECT CONCAT(sample_id, sample_name) FROM sample_table; -- 基本型
 SELECT * FROM ORDER BY CONCAT(sample_id, sample_name) ASC; -- ??
+
+-- COALESCE カラムnullの場合、第二引数の値を設定
+-- 第一引数:カラム、第二引数:nullだった場合の値
+SELECT COALESCS (sample_id, 1) FROM sample_table;
 ```
 <br>
 
@@ -240,13 +244,6 @@ lsnrctl stop
 <br>
 
 ## その他
-**COALESCE** … カラムnullの場合、第二引数の値を設定<br>
-```sql
--- 第一引数:カラム、第二引数:nullだった場合の値
-SELECT COALESCS (userId, 1) FROM sampleTable;
-```
-<br>
-
 **並べ替えした検索結果の件数指定（ORDER BY したものを ROWNUM）**
 ```sql
 SELECT * 
