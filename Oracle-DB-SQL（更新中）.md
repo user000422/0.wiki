@@ -28,7 +28,7 @@ SELECT CURRENT_TIMESTAMP FROM dual;
 
 -- CONCAT カラム連結
 SELECT CONCAT(sample_id, sample_name) FROM sample_table; -- 基本型
-SELECT * FROM ORDER BY CONCAT(sample_id, sample_name) ASC; -- ??
+SELECT * FROM ORDER BY CONCAT(sample_id, sample_name) ASC; -- ORDER BY
 
 -- COALESCE カラムnullの場合、第二引数の値を設定
 -- 第一引数:カラム、第二引数:nullだった場合の値
