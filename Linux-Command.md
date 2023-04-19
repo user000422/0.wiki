@@ -177,9 +177,3 @@ $ sh sample.sh 2021 # 引数を指定し、シェル実行
 openssl genrsa -out private.pem 2048
 ```
 <br>
-
-**応用**<br>
-```bash
-$ xxx # サブディレクトリから特定のファイルを検索
-```
-<br>
