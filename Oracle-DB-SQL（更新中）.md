@@ -1,9 +1,6 @@
 未分別<br>
 
 ```sql
--- バージョン確認
-SELECT BANNER_FULL FROM V$VERSION;
-
 -- インデックス 作成
 CREATE INDEX sample_index -- インデックス名
 ON sample_table( -- テーブル名
@@ -15,6 +12,12 @@ DROP INDEX sample_index;
 ```
 <br>
 
+**ROWNUM** … 検索結果上限指定
+```sql
+SELECT * FROM sample_table WHERE ROWNUM <= 1
+```
+<br>
+
 ## 関数
 ```sql
 -- TO_CHAR 日付加工
@@ -22,20 +25,10 @@ SELECT TO_CHAR(sample_date, 'YYYY/MM/DD') AS sampe_date FROM sample_table;
 
 -- CURRENT_TIMESTAMP システム時刻取得
 SELECT CURRENT_TIMESTAMP FROM dual;
-```
-<br>
 
-## SELECT
-```sql
 -- CONCAT カラム連結
 SELECT CONCAT(sample_id, sample_name) FROM sample_table; -- 基本型
 SELECT * FROM ORDER BY CONCAT(sample_id, sample_name) ASC; -- ??
-```
-<br>
-
-**ROWNUM** … 検索結果上限指定
-```sql
-SELECT * FROM sample_table WHERE ROWNUM <= 1
 ```
 <br>
 
@@ -65,6 +58,9 @@ CREATE TABLE to_table AS SELECT * FROM from_table;
 
 ## SYSTEM
 ```sql
+-- バージョン確認
+SELECT BANNER_FULL FROM V$VERSION;
+
 -- EM Express ポート番号取得
 SELECT dbms_xdb_config.gethttpsport FROM DUAL;
 
