@@ -68,6 +68,7 @@ zip -r sample.zip . # カレントディレクトリに作成
 unzip sample.zip # zipファイルを展開（カレントディレクトリに）
 
 # sed ファイル内文字操作
+sed -i 's/RED/BLUE/g' sample.txt # ファイル内（文字置換 例では「RED」を「BLUE」に置換）
 sed -i -e 's/RED/BLUE/g' sample.txt # ファイル内 文字置換
 sed -i '$asample_word' sample.txt # ファイル内 行末に追記（$aの後ろに追記する文字）
 
