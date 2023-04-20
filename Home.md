@@ -5,6 +5,7 @@ Oracle Silver 再受験無料 5月31日まで https://www.oracle.com/jp/educatio
 https://frontse.hatenablog.jp/entry/2023/01/30/211028<br>
 
 **■応用情報過去問道場（掲示板**<br>
+システムアーキテクチャとシステム開発 自分は得意では？選択してもよさそう<br>
 https://www.ap-siken.com/apbbs.php<br>
 （回答）SEplus : https://www.seplus.jp/it-exam-guide/guide/news_flash_ans_ap_pm/r05s/<br>
 （回答）社内SE : https://syanaise-soudan.com/2023r05ap-answer-spring/#<br>
