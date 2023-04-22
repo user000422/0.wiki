@@ -11,6 +11,7 @@ https://www.ap-siken.com/apbbs.php<br>
 （回答）社内SE : https://syanaise-soudan.com/2023r05ap-answer-spring/#<br>
 （回答）TAC : https://www.tac-school.co.jp/kouza_joho/sokuhou.html<br>
 （回答）ITEC : https://www.itec.co.jp/auto_mark/<br>
+（回答）大原 : https://www.o-hara.jp/course/joho/joh_answer_flash<br
 システム監査 設問3）ウ 設問4）ア（自動統制）設問5 g）在庫データ<br>
 情報セキュリティ ネットワークから切り離す<br>
 
