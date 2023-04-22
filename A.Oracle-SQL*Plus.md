@@ -57,7 +57,9 @@ SET HEADING OFF
 
 REM nullデータを別の文字に置換して表示
 SET NULL @
+```
 
+```bat
 REM COLUMN 列の表示形式を設定、確認
 rem name列の表示設定（例:半角12）
 COLUMN name format a12
