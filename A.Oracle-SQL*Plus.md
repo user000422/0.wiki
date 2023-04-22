@@ -46,12 +46,17 @@ connect ユーザー名/パスワード@サーバ名:1521/サービス名
 セミコロンで終了する必要はない<br>
 ```bat
 REM SET SQL*Plusシステム変数を設定
-SET PAGESIZE 100 -- 1ページの行数 ※初期値 14
-SET LINESIZE 100 -- 1行に表示する文字（バイト数） ※初期値 80 ※spool出力にも影響
+REM SET PAGESIZE 1ページの行数 ※初期値 14
+SET PAGESIZE 100
 
-SET HEADING OFF -- SELECT結果などのヘッダ表示（カラム名など） ※初期値 ON
-SET NULL @ -- nullデータを別の文字に置換して表示
+REM SET LINESIZE 1行に表示する文字（バイト数） ※初期値 80 ※spool出力にも影響
+SET LINESIZE 100
 
+REM SELECT結果などのヘッダ表示（カラム名など） ※初期値 ON
+SET HEADING OFF
+
+REM nullデータを別の文字に置換して表示
+SET NULL @
 
 REM COLUMN 列の表示形式を設定、確認
 rem name列の表示設定（例:半角12）
@@ -75,11 +80,13 @@ REM PROMPT メッセージ出力
 PROMPT Hello
 
 REM SPOOL ログ出力
-SPOOL c:\log.txt --　パスとファイル名
+REM パスとファイル名
+SPOOL c:\log.txt
 SELECT * FROM sample;
 SPOOL OFF
 
-SPOOL C:\log.txt APPEND -- 上書きせず追記
+REM 上書きせず追記
+SPOOL C:\log.txt APPEND
 ```
 <br>
 
