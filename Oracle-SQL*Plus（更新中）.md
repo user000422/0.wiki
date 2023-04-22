@@ -131,7 +131,7 @@ COMMIT
 ```
 <br>
 
-## DBAwikiから移行
+## スクリプトファイル
 
 **SQL*Plus（バッチモード）** … バッチファイル（拡張子 : sql）で操作<br>
 ```bat
@@ -145,10 +145,3 @@ rem 引数を指定して実行
 @c:\sample_file.sql 100
 ```
 <br>
-
-**Oracle Client導入手順（linux）**<br>
-zip配置<br>
-展開<br>
-パス設定<br>
-tnsnames.ora設定<br>
-のみ<br>
