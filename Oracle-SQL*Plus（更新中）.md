@@ -6,26 +6,20 @@ SQL、SQL*Plusコマンド、PL/SQL<br>
 
 ## 起動と接続
 **ローカル接続 ※環境変数ORACLE_SIDにインスタンスSIDの設定が必須**<br>
-ユーザ名とパスワードを指定
-```bat
-sqlplus sample/1234
-```
-<br>
 
-**xxx**
 ```bat
-rem ユーザ名とパスワードと接続識別子（リモート接続の場合は、接続識別子が必要）
+REM ユーザ名とパスワードを指定
+sqlplus sampleuser/samplepass
+
+REM ユーザ名とパスワードと接続識別子（リモート接続の場合は、接続識別子が必要）
 sqlplus sample/1234@orcl
-```
-<br>
 
-**SYSユーザで接続**<br>
-オプション「as sysdba」が必須<br>
-```bat
-rem ユーザ名とパスワード
+REM SYSユーザで接続
+REM オプション「as sysdba」が必須
+REM ユーザ名とパスワード
 sqlplus sys/1234 as sysdba
 
-rem OS認証で接続（ユーザ名とパスワード省略）
+REM OS認証で接続（ユーザ名とパスワード省略）
 sqlplus / as sysdba
 ```
 <br>
