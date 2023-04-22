@@ -58,40 +58,23 @@ rem name列の表示設定（例:半角12）
 COLUMN name format a12
 
 REM SHOW xxxの確認
-```
-<br>
+REM 初期化パラメータの設定値を確認
+SHOW PARAMETERS
 
-**■SHOW** … <br>
-```bat
-
-```
-<br>
-
-**■STARTUP** … インスタンスの起動<br>
-SYSDBA権限が必須
-```bat
-rem インスタンスを起動（OPEN状態まで）
+REM STARTUP インスタンスの起動 ※SYSDBA権限が必須
+REM インスタンスを起動（OPEN状態まで）
 STARTUP
 
-rem インスタンスを起動（NOMOUNT状態まで）
+REM インスタンスを起動（NOMOUNT状態まで）
 STARTUP NOMOUNT
-```
-<br>
 
-**■DESCRIBE** … テーブルの列定義を確認<br>
-```bat
+REM テーブルの列定義を確認
 DESCRIBE sample_table
-```
-<br>
 
-**■PROMPT** … メッセージ出力
-```bat
+REM PROMPT メッセージ出力
 PROMPT Hello
-```
-<br>
 
-**SPOOL** … ログ出力
-```sql
+REM SPOOL ログ出力
 SPOOL c:\log.txt --　パスとファイル名
 SELECT * FROM sample;
 SPOOL OFF
