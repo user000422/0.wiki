@@ -135,9 +135,6 @@ UNDOデータは1つのDBに1つしか使用可能（アクティブ）にでき
 <br>
 
 ## ツール
-**■SQL*Plus** … CUI DB管理ツール SQL操作<br>
-インスタンスの起動や停止、バックアップ、リカバリなども行える<br>
-
 **■SQL*Loader** … 外部ファイルをデータベースにロードする<br>
 外部ファイルに保存されている大量のデータをバッチ処理で読み込む<br>
 データファイル … ロードするデータが記述されているファイル（.csv）<br>
@@ -247,16 +244,10 @@ tnsnames.oraファイルを自分で作成する場合は ` Oracle Net Configura
 <br>
 
 ## インスタンス（Oracle インスタンス）
+インスタンスの起動ステップ 「SHUTDOWN」>「NOMOUNT」>「MOUNT」>「OPEN」<br>
 OracleDBは、OracleインスタンスとOracleDBで構成<br>
 システム識別子（SID） … インスタンスを区別 環境変数` ORACLE_SID `<br>
 ユーザがDBにアクセスするにはインスタンスが起動してなければならない<br>
-
-SQL*Plusを利用したインスタンスの起動 ※SYSDBA権限が必要<br>
-```sql
-startup -- インスタンス起動
-shutdown immediate -- インスタンス停止 オプションimmediate（即時終了）
-```
-<br>
 
 **■SGA（システムグローバル領域）** … OSの共有メモリ内に確保される領域<br>
 よく使用されるデータをSGA上にキャッシュすることでパフォーマンス悪化を防ぐ<br>
