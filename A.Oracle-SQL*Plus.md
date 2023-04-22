@@ -44,28 +44,26 @@ connect ユーザー名/パスワード@サーバ名:1521/サービス名
 
 ## SQL*Plusコマンド
 セミコロンで終了する必要はない<br>
-
-**■SET** … SQL*Plusシステム変数を設定
 ```bat
+REM SET SQL*Plusシステム変数を設定
 SET PAGESIZE 100 -- 1ページの行数 ※初期値 14
 SET LINESIZE 100 -- 1行に表示する文字（バイト数） ※初期値 80 ※spool出力にも影響
 
 SET HEADING OFF -- SELECT結果などのヘッダ表示（カラム名など） ※初期値 ON
 SET NULL @ -- nullデータを別の文字に置換して表示
-```
-<br>
 
-**■COLUMN** … 列の表示形式を設定、確認
-```bat
+
+REM COLUMN 列の表示形式を設定、確認
 rem name列の表示設定（例:半角12）
 COLUMN name format a12
+
+REM SHOW xxxの確認
 ```
 <br>
 
-**■SHOW** … xxxの確認<br>
+**■SHOW** … <br>
 ```bat
-rem 初期化パラメータの設定値を確認
-SHOW PARAMETERS
+
 ```
 <br>
 
