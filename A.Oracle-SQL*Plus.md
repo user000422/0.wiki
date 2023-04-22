@@ -72,8 +72,14 @@ REM STARTUP インスタンスの起動 ※SYSDBA権限が必須
 REM インスタンスを起動（OPEN状態まで）
 STARTUP
 
-REM インスタンスを起動（NOMOUNT状態まで）
+REM STARTUP インスタンスを起動（NOMOUNT状態まで）
 STARTUP NOMOUNT
+
+REM SHUTDOWN インスタンスを停止
+SHUTDOWN
+
+REM SHUTDOWN IMMEDIATE インスタンスを停止（実行中のトランザクションをロールバック）
+SHUTDOWN IMMEDIATE
 
 REM テーブルの列定義を確認
 DESCRIBE sample_table
