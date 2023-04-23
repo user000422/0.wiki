@@ -44,57 +44,50 @@ connect ユーザー名/パスワード@サーバ名:1521/サービス名
 
 ## SQL*Plusコマンド
 セミコロンで終了する必要はない<br>
-```bat
-REM SET SQL*Plusシステム変数を設定
-REM SET PAGESIZE 1ページの行数 ※初期値 14
+```sql
+-- SET SQL*Plusシステム変数を設定
+-- SET PAGESIZE 1ページの行数 ※初期値 14
 SET PAGESIZE 100
 
-REM SET LINESIZE 1行に表示する文字（バイト数） ※初期値 80 ※spool出力にも影響
+-- SET LINESIZE 1行に表示する文字（バイト数） ※初期値 80 ※spool出力にも影響
 SET LINESIZE 100
 
-REM SELECT結果などのヘッダ表示（カラム名など） ※初期値 ON
+-- SELECT結果などのヘッダ表示（カラム名など） ※初期値 ON
 SET HEADING OFF
 
-REM nullデータを別の文字に置換して表示
+-- nullデータを別の文字に置換して表示
 SET NULL @
 ```
 
-```bat
-REM COLUMN 列の表示形式を設定、確認
-rem name列の表示設定（例:半角12）
-COLUMN name format a12
+```sql
+-- COLUMN 列の表示形式を設定、確認
+COLUMN name format a12 -- name列の表示設定（例:半角12）
 
-REM SHOW xxxの確認
-REM 初期化パラメータの設定値を確認
+-- SHOW xxxの確認
+-- 初期化パラメータの設定値を確認
 SHOW PARAMETERS
 
-REM STARTUP インスタンスの起動 ※SYSDBA権限が必須
-REM インスタンスを起動（OPEN状態まで）
-STARTUP
+-- STARTUP インスタンスの起動 ※SYSDBA権限が必須
+STARTUP         -- STARTUP OPEN状態まで
+STARTUP NOMOUNT -- STARTUP NOMOUNT状態まで
 
-REM STARTUP インスタンスを起動（NOMOUNT状態まで）
-STARTUP NOMOUNT
-
-REM SHUTDOWN インスタンスを停止
+-- SHUTDOWN インスタンスを停止
 SHUTDOWN
+SHUTDOWN IMMEDIATE -- IMMEDIATE（実行中のトランザクションをロールバック）
 
-REM SHUTDOWN IMMEDIATE インスタンスを停止（実行中のトランザクションをロールバック）
-SHUTDOWN IMMEDIATE
-
-REM テーブルの列定義を確認
+-- テーブルの列定義を確認
 DESCRIBE sample_table
 
-REM PROMPT メッセージ出力
+-- PROMPT メッセージ出力
 PROMPT Hello
 
-REM SPOOL ログ出力
-REM パスとファイル名
+-- SPOOL ログ出力
+-- パスとファイル名
 SPOOL c:\log.txt
 SELECT * FROM sample;
 SPOOL OFF
 
-REM 上書きせず追記
-SPOOL C:\log.txt APPEND
+SPOOL C:\log.txt APPEND -- 上書きせず追記
 ```
 <br>
 
