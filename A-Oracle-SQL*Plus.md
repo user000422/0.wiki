@@ -63,8 +63,7 @@ SET NULL @
 -- COLUMN 列の表示形式を設定、確認
 COLUMN name format a12 -- name列の表示設定（例:半角12）
 
--- SHOW xxxの確認
--- 初期化パラメータの設定値を確認
+-- SHOW PARAMETERS 初期化パラメータの設定値を確認
 SHOW PARAMETERS
 
 -- STARTUP インスタンスの起動 ※SYSDBA権限が必須
