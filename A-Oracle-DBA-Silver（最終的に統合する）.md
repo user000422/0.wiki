@@ -11,6 +11,7 @@
 
 # ログ
 **■ADR（Automatic Diagnostic Repository）** … ログの自動集中管理<br>
+ディレクトリパス設定は初期化パラメータ「DIAGNOSTIC_DEST」<br>
 
 ■アラートログ … エラー内容、変更内容、管理情報が出力されるログファイル
 1つのインスタンスに1つ存在する
