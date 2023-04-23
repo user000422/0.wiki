@@ -31,6 +31,7 @@
 **■リスナー** … クライアントからOracleDBへの接続要求を処理する<br>
 DBサーバーで運用を行う<br>
 デフォルトでは自動起動しないため起動コマンドで起動させる必要がある<br>
+デフォルトリスナー名「LISTENER」<br>
 
 **■listener.ora** … リスナー構成（ファイルはDBサーバ側に配置）<br>
 `[ORACLE_HOME]/network/admin/listener.ora`<br>
