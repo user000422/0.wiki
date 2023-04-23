@@ -27,6 +27,11 @@
 
 <br>
 
+# ネットワーク
+x
+
+<br>
+
 # ログ
 **■ADR（Automatic Diagnostic Repository）** … ログの自動集中管理<br>
 ディレクトリパス設定は初期化パラメータ「DIAGNOSTIC_DEST」<br>
