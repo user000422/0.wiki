@@ -38,8 +38,16 @@ OUIインストール時にDB作成を行わず、DBCAでDB作成を行った場
 listener.oraファイルを自分で作成する場合は Oracle Net Configuration Assistant を使用する<br>
 手順 > リスナー名「LISTENER」> プロトコル「TCP」> ポート「1521」<br>
 
-リスナー制御ユーティリティ（lsnrctl） … コマンドでリスナーを管理<br>
+**■リスナー制御ユーティリティ（lsnrctl）** … コマンドラインベースのリスナー管理ツール<br>
 起動、停止、稼働状態の確認などを行う<br>
+```shell
+# コマンド
+lsnctl start [リスナー名]    # 起動
+lsnctl stop [リスナー名]     # 停止
+lsnctl status [リスナー名]   # 状態を確認
+lsnctl services [リスナー名] # 詳細情報を確認
+```
+<br>
 
 tnsnames.ora … DB接続情報（ファイルはクライアント側に配置）<br>
 tnsnames.oraファイルを自分で作成する場合は Oracle Net Configuration Assistant を使用する<br>
