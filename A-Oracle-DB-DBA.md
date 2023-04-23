@@ -202,18 +202,6 @@ Webクライアント接続では、DBサーバとWebサーバにOracle Netの�
 
 サービス … クライアントがDBを判別する際に利用する<br>
 
-**■リスナー** … クライアントからOracleDBへの接続要求を処理する<br>
-DBサーバーで運用を行う<br>
-デフォルトでは自動起動しないため起動コマンドで起動させる必要がある<br>
-
-**リスナー制御ユーティリティ（lsnrctl）** … コマンドでリスナーを管理<br>
-起動、停止、稼働状態の確認などを行う<br>
-
-**listener.ora** … リスナー構成（ファイルはDBサーバ側に配置）<br>
-OUIインストール時にDB作成を行わず、DBCAでDB作成を行った場合はlistener.oraファイルを自分で作成する必要がある<br>
-listener.oraファイルを自分で作成する場合は ` Oracle Net Configuration Assistant ` を使用する<br>
-手順 > リスナー名「LISTENER」> プロトコル「TCP」> ポート「1521」<br>
-
 **tnsnames.ora** … DB接続情報（ファイルはクライアント側に配置）<br>
 tnsnames.oraファイルを自分で作成する場合は ` Oracle Net Configuration Assistant ` を使用する<br>
 手順 > ローカル・ネットサービス名構成 > 追加 > プロトコル「TCP」> ポート「1521」<br>
