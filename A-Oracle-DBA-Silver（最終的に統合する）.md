@@ -39,7 +39,6 @@ listener.oraファイルを自分で作成する場合は Oracle Net Configurati
 手順 > リスナー名「LISTENER」> プロトコル「TCP」> ポート「1521」<br>
 
 **■リスナー制御ユーティリティ（lsnrctl）** … コマンドラインベースのリスナー管理ツール<br>
-起動、停止、稼働状態の確認などを行う<br>
 ```shell
 # コマンド
 lsnctl start [リスナー名]    # 起動
