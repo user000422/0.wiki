@@ -71,6 +71,7 @@ STARTUP         -- STARTUP OPEN状態まで
 STARTUP NOMOUNT -- STARTUP NOMOUNT状態まで
 
 -- SHUTDOWN インスタンスを停止
+-- ※ログインしているユーザが存在するとSHUTDOWNが行われない
 SHUTDOWN
 SHUTDOWN IMMEDIATE -- IMMEDIATE（実行中のトランザクションをロールバック）
 
