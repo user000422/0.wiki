@@ -286,6 +286,10 @@ Advanced（有償）… WAFを無制限に利用可能<br>
 
 マルチAZ（複数のAZ）で高可用性が実現できる<br>
 
+# 応用
+**■ec2-user以外にEC2にssh接続できるユーザを作成**<br>
+参考 : https://graff-it-i.com/2021/11/21/del-ec2-user<br>
+
 
 
 
