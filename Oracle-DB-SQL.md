@@ -36,6 +36,14 @@ SELECT COALESCS (sample_id, 1) FROM sample_table;
 ```
 <br>
 
+# データディクショナリビュー
+```sql
+-- 実行されたSQL
+SELECT * FROM V$SQL;
+SELECT * FROM V$SQL ORDER BY FIRST_LOAD_TIME DESC; -- 並び替え（作成時刻）
+```
+<br>
+
 ## INSERT
 ```sql
 -- INSERT ALL 複数同時にINSERT
