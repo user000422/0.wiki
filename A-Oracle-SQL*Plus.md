@@ -11,7 +11,7 @@ SQL、SQL*Plusコマンド、PL/SQL<br>
 REM ユーザ名とパスワードを指定
 sqlplus sampleuser/samplepass
 
-REM ユーザ名とパスワードと接続識別子（リモート接続の場合は、接続識別子が必要）
+REM ユーザ名とパスワードと接続識別子（tnsnames.oraのネットサービス名を接続識別子として記述）
 sqlplus sample/1234@orcl
 
 REM 簡易接続ネーミング（設定ファイルの準備が不要）
