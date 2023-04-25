@@ -6,9 +6,6 @@ CREATE INDEX sample_index -- インデックス名
 ON sample_table( -- テーブル名
   user_id -- インデックス対象カラム
 );
-
--- インデックス削除（インデックス名を指定）
-DROP INDEX sample_index;
 ```
 <br>
 
@@ -29,6 +26,9 @@ SELECT CURRENT_TIMESTAMP FROM dual;
 -- CONCAT カラム連結
 SELECT CONCAT(sample_id, sample_name) FROM sample_table; -- 基本型
 SELECT * FROM ORDER BY CONCAT(sample_id, sample_name) ASC; -- ORDER BY
+
+-- REGEXP_LIKE 正規表現
+SELECT * FROM sample_table WHERE REGEXP_LIKE(sample_id, '[^0-9]'); -- 数値以外を条件に
 
 -- COALESCE カラムnullの場合、第二引数の値を設定
 -- 第一引数:カラム、第二引数:nullだった場合の値
