@@ -14,6 +14,10 @@ sqlplus sampleuser/samplepass
 REM ユーザ名とパスワードと接続識別子（リモート接続の場合は、接続識別子が必要）
 sqlplus sample/1234@orcl
 
+REM 簡易接続ネーミング
+REM ユーザー名/パスワード@サーバ名:1521/サービス名
+sqlplus sampleuser/samplepass@sample.com:1521/orcl.world
+
 REM SYSユーザで接続
 REM オプション「as sysdba」が必須
 REM ユーザ名とパスワード
@@ -36,9 +40,6 @@ connect ユーザー名/パスワード as sysdba
 
 rem DB接続（サービス指定）
 connect ユーザー名/パスワード@ネットサービス名
-
-rem DB接続（簡易接続ネーミング）
-connect ユーザー名/パスワード@サーバ名:1521/サービス名
 ```
 <br>
 
