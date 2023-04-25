@@ -14,7 +14,7 @@ sqlplus sampleuser/samplepass
 REM ユーザ名とパスワードと接続識別子（リモート接続の場合は、接続識別子が必要）
 sqlplus sample/1234@orcl
 
-REM 簡易接続ネーミング
+REM 簡易接続ネーミング（設定ファイルの準備が不要）
 REM ユーザー名/パスワード@サーバ名:1521/サービス名
 sqlplus sampleuser/samplepass@sample.com:1521/orcl.world
 
