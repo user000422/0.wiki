@@ -32,5 +32,5 @@ ver2019以前はデバッグで開始すると処理終了後コンソールが�
 
 ・パッケージソースで「NuGet.org」が選択できない場合<br>
 `ツール` > `オプション` > `NuGetパッケージマネージャ` > `パッケージソース`<br>
-`追加（+）` > 名前「NuGet.org」、URL「https://api.nuget.org/v3/index.json」<br>
+`追加（+）` > 名前「NuGet.org」、URL「`https://api.nuget.org/v3/index.json`」<br>
 
