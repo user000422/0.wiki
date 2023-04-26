@@ -47,4 +47,7 @@ There are test items that have not been saved.<br>
 Do you wish to save before exiting?<br>
 「保存されていないテスト項目があります。終了する前に保存しますか？」<br>
 
+**■修正**<br>
+
+
 
