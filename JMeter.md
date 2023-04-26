@@ -24,6 +24,9 @@ https://jdk.java.net/java-se-ri/11
 <br>
 
 # 操作
+**■要素の名前変更**<br>
+要素をクリック > 右側のパネルで名前を変更<br>
+
 **■閉じる（メッセージダイアログ）**<br>
 There are test items that have not been saved.<br>
 Do you wish to save before exiting?<br>
