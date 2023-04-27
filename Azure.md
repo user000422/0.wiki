@@ -20,7 +20,7 @@ AuditLog.Read.All … xx<br>
 
 # Azure以外
 **■Graph Explorer**<br>
-公式Webアプリケーション
-Graph API を簡単に操作できる。
-https://developer.microsoft.com/en-us/graph/graph-explorer
+公式Webアプリケーション<br>
+Graph API を簡単に操作できる。<br>
+https://developer.microsoft.com/en-us/graph/graph-explorer<br>
 
