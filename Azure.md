@@ -16,4 +16,11 @@ AuditLog.Read.All … xx<br>
 **■ユーザーの招待**<br>
 `ユーザー` > `+ 新しいユーザー` > `外部ユーザーの招待`<br>
 
+<br>
+
+# Azure以外
+**■Graph Explorer**<br>
+公式Webアプリケーション
+Graph API を簡単に操作できる。
+https://developer.microsoft.com/en-us/graph/graph-explorer
 
