@@ -18,6 +18,8 @@ systemctl start httpd
 <br>
 
 **URLリダイレクト**<br>
+confファイルで「mod_rewrite.so」を読み込ませる必要がある<br>
+
 .htaccess
 ```shell
 RewriteEngine on
