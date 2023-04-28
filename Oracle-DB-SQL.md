@@ -73,6 +73,9 @@ CREATE TABLE to_table AS SELECT * FROM from_table;
 -- バージョン確認
 SELECT BANNER_FULL FROM V$VERSION;
 
+-- スキーマ一覧取得
+SELECT * FROM DBA_USERS;
+
 -- EM Express ポート番号取得
 SELECT dbms_xdb_config.gethttpsport FROM DUAL;
 
