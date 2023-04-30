@@ -27,6 +27,9 @@ SELECT COALESCS (sample_id, 1) FROM sample_table;
 
 # データディクショナリビュー
 ```sql
+-- V$VERSION バージョン確認
+SELECT BANNER_FULL FROM V$VERSION; -- BANNER_FULL バージョン確認
+
 -- V$SQL 実行されたSQL
 SELECT * FROM V$SQL;
 SELECT * FROM V$SQL ORDER BY FIRST_LOAD_TIME DESC; -- 並び替え（作成時刻）
@@ -36,6 +39,12 @@ SELECT * FROM DBA_TABLESPACES;
 
 -- DBA_FREE_SPACE 表領域の空き領域
 SELECT * FROM DBA_FREE_SPACE;
+
+-- DBA_USERS スキーマ一覧
+SELECT * FROM DBA_USERS;
+
+-- V$CONTROLFILE 制御ファイルのフルパス
+SELECT name FROM V$CONTROLFILE; -- name
 ```
 <br>
 
@@ -75,12 +84,6 @@ ALTER TABLE sample_table DROP (sample_col);
 
 ## SYSTEM
 ```sql
--- バージョン確認
-SELECT BANNER_FULL FROM V$VERSION;
-
--- スキーマ一覧取得
-SELECT * FROM DBA_USERS;
-
 -- EM Express ポート番号取得
 SELECT dbms_xdb_config.gethttpsport FROM DUAL;
 
@@ -88,9 +91,6 @@ SELECT dbms_xdb_config.gethttpsport FROM DUAL;
 -- カラム「TABLESPACENAME」… 表領域名
 -- カラム「SEGMENT_SPACE_MANAGEMENT」… セグメント管理方法
 SELECT * FROM DBA_TABLESPACES;
-
--- 制御ファイルのフルパス取得
-SELECT name FROM V$CONTROLFILE;
 ```
 <br>
 
