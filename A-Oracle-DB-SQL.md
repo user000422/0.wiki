@@ -54,6 +54,16 @@ ROW STORE COMPRESS BASIC; -- 表圧縮適用
 
 -- テーブルをコピー
 CREATE TABLE to_table AS SELECT * FROM from_table;
+
+-- ALTER
+-- ADD カラム追加
+ALTER TABLE sample_table ADD (sample_col CHAR(10));
+
+-- ADD CONSTRAINT 制約定義（CONSTRAINT:制約名）
+ALTER TABLE sample_table ADD CONSTRAINT sample_pk PRIMARY KEY(sample_id);
+
+-- DROP カラム削除（カッコが必須）
+ALTER TABLE sample_table DROP (sample_col);
 ```
 <br>
 
@@ -79,19 +89,6 @@ SELECT name FROM V$CONTROLFILE;
 <br>
 
 ## ALTER
-**ALTER TABLE テーブル定義変更**
-```sql
--- カラム追加
-ALTER TABLE sample_table ADD (sample_col CHAR(10));
-
--- カラム削除（カッコが必須）
-ALTER TABLE sample_table DROP (sample_col);
-
--- 制約定義 CONSTRAINT:制約名
-ALTER TABLE sample_table ADD CONSTRAINT sample_pk PRIMARY KEY(sample_id);
-```
-<br>
-
 **ALTER SYSTEM 初期化パラメータ変更**
 ```sql
 -- 基本型
