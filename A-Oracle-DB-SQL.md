@@ -225,17 +225,6 @@ END
 ```
 <br>
 
-## リスナー制御ユーティリティ（lsnrctl）
-リスナー名がデフォルトの場合はリスナー名省略可
-```bat
-rem リスナーを起動
-lsnrctl start
-
-rem リスナーを停止
-lsnrctl stop
-```
-<br>
-
 ## その他
 **並べ替えした検索結果の件数指定（ORDER BY したものを ROWNUM）**
 ```sql
