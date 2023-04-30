@@ -120,15 +120,14 @@ CREATE USER sample_user
   TEMPORARY TABLESPACE temp     -- デフォルト一時領域
 ;
 
--- ALTER USER（
--- 
--- ロック
-ALTER USER sample_user ACCOUNT LOCK; -- ロック
-ALTER USER sample_user ACCOUNT UNLOCK; -- アンロック
-
 -- ユーザーの削除
 -- オブジェクトを所持しているユーザーを削除する場合は、`CASCADE`オプションが必要
 DROP USER sample_user CASCADE;
+
+-- ALTER USER（ユーザ名以外の属性を変更可能）
+-- ロック
+ALTER USER sample_user ACCOUNT LOCK;   -- ロック
+ALTER USER sample_user ACCOUNT UNLOCK; -- アンロック
 ```
 <br>
 
