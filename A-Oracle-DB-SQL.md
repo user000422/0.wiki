@@ -1,14 +1,3 @@
-未分別<br>
-
-```sql
--- インデックス 作成
-CREATE INDEX sample_index -- インデックス名
-ON sample_table( -- テーブル名
-  user_id -- インデックス対象カラム
-);
-```
-<br>
-
 **ROWNUM** … 検索結果上限指定
 ```sql
 SELECT * FROM sample_table WHERE ROWNUM <= 1
@@ -132,9 +121,12 @@ CREATE USER sample_user
 ;
 ```
 
-**アンロック**
+**ALTER USER**<br>
+ユーザ名以外の属性を変更することができる<br
 ```sql
-ALTER USER sample_user ACCOUNT UNLOCK;
+-- ロック
+ALTER USER sample_user ACCOUNT LOCK; -- ロック
+ALTER USER sample_user ACCOUNT UNLOCK; -- アンロック
 ```
 
 **ユーザーの削除**<br>
