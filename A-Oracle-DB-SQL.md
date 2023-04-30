@@ -44,14 +44,14 @@ SELECT * FROM DUAL;
 ```
 <br>
 
-## CREATE TABLE
+# TABLE
 ```sql
+-- CREATE TABLE
 CREATE TABLE sample_table(
   name varchar2(255)
 )
 ROW STORE COMPRESS BASIC; -- 表圧縮適用
-```
-```sql
+
 -- テーブルをコピー
 CREATE TABLE to_table AS SELECT * FROM from_table;
 ```
