@@ -119,19 +119,15 @@ CREATE USER sample_user
   DEFAULT TABLESPACE sample_tbs -- デフォルト表領域
   TEMPORARY TABLESPACE temp     -- デフォルト一時領域
 ;
-```
 
-**ALTER USER**<br>
-ユーザ名以外の属性を変更することができる<br
-```sql
+-- ALTER USER（
+-- 
 -- ロック
 ALTER USER sample_user ACCOUNT LOCK; -- ロック
 ALTER USER sample_user ACCOUNT UNLOCK; -- アンロック
-```
 
-**ユーザーの削除**<br>
-オブジェクトを所持しているユーザーを削除する場合は、`CASCADE`オプションが必要
-```sql
+-- ユーザーの削除
+-- オブジェクトを所持しているユーザーを削除する場合は、`CASCADE`オプションが必要
 DROP USER sample_user CASCADE;
 ```
 <br>
