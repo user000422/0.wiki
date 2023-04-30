@@ -27,9 +27,15 @@ SELECT COALESCS (sample_id, 1) FROM sample_table;
 
 # データディクショナリビュー
 ```sql
--- 実行されたSQL
+-- V$SQL 実行されたSQL
 SELECT * FROM V$SQL;
 SELECT * FROM V$SQL ORDER BY FIRST_LOAD_TIME DESC; -- 並び替え（作成時刻）
+
+-- DBA_TABLESPACES 表領域の情報
+SELECT * FROM DBA_TABLESPACES;
+
+-- DBA_FREE_SPACE 表領域の空き領域
+SELECT * FROM DBA_FREE_SPACE;
 ```
 <br>
 
@@ -129,14 +135,6 @@ ALTER USER sample_user ACCOUNT UNLOCK; -- アンロック
 <br>
 
 ## 表領域（TABLESPACE）
-**TABLESPACE 確認**
-```sql
-SELECT * FROM DBA_TABLESPACES; -- 表領域の情報を確認（データディクショナリビュー）
-
-SELECT * FROM DBA_FREE_SPACE; -- 表領域の空き領域を確認（データディクショナリビュー）
-```
-<br>
-
 **TABLESPACE 作成**
 ```sql
 CREATE TABLESPACE sample_tablespace
