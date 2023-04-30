@@ -111,9 +111,9 @@ FLASHBACK TABLE sample_table TO BEFORE DROP;
 ```
 <br>
 
-## ユーザー
-**ユーザー作成**
+# ユーザー
 ```sql
+-- ユーザー作成
 CREATE USER sample_user
   IDENTIFIED BY samplepass      -- パスワード
   DEFAULT TABLESPACE sample_tbs -- デフォルト表領域
