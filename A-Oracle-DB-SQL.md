@@ -45,6 +45,19 @@ SELECT * FROM DBA_USERS;
 
 -- V$CONTROLFILE 制御ファイルのフルパス
 SELECT name FROM V$CONTROLFILE; -- name
+
+-- EM Express ポート番号取得
+SELECT dbms_xdb_config.gethttpsport FROM DUAL;
+```
+<br>
+
+# 権限
+```sql
+-- GRANT
+GRANT CREATE TABLE TO sample_user; -- CREATE TABLE 表作成権限付与
+
+-- WITH ADMIN OPTION 他のユーザへの付与（削除）する権限も同時に付与
+GRANT CREATE TABLE TO sample_user WITH ADMIN OPTION; -- CREATE TABLE 表作成権限付与
 ```
 <br>
 
@@ -79,18 +92,6 @@ ALTER TABLE sample_table ADD CONSTRAINT sample_pk PRIMARY KEY(sample_id);
 
 -- DROP カラム削除（カッコが必須）
 ALTER TABLE sample_table DROP (sample_col);
-```
-<br>
-
-## SYSTEM
-```sql
--- EM Express ポート番号取得
-SELECT dbms_xdb_config.gethttpsport FROM DUAL;
-
--- 表領域 情報取得
--- カラム「TABLESPACENAME」… 表領域名
--- カラム「SEGMENT_SPACE_MANAGEMENT」… セグメント管理方法
-SELECT * FROM DBA_TABLESPACES;
 ```
 <br>
 
