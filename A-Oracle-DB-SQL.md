@@ -1,3 +1,10 @@
+# 基本
+```sql
+-- TRUNCATE 表の全てのレコードを削除
+TRUNCATE TABLE sample_table;
+```
+<br>
+
 **ROWNUM** … 検索結果上限指定
 ```sql
 SELECT * FROM sample_table WHERE ROWNUM <= 1
