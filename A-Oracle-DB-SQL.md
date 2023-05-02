@@ -136,19 +136,15 @@ ALTER USER sample_user ACCOUNT UNLOCK; -- アンロック
 <br>
 
 ## 表領域（TABLESPACE）
-**TABLESPACE 作成**
 ```sql
+-- CREATE TABLESPACE 作成
 CREATE TABLESPACE sample_tablespace
 DATAFILE '$ORACLE_BASE/sample_path/sample_tablespace.dbf' -- データファイル（既存ファイルと同様に配置推奨）
 SIZE 100M -- データファイルサイズ
 AUTOEXTEND ON -- 自動拡張
 NEXT 100M -- 自動拡張時追加サイズ
 MAXSIZE UNLIMITED; -- 最大サイズ
-```
-<br>
 
-**TABLESPACE 拡張**
-```sql
 -- 既存のデータファイルを手動で拡張
 ALTER DATABASE DATAFILE 'sample_path/sample_tablespace.dbf'
 RESIZE 1G; -- 拡張サイズ
@@ -157,13 +153,11 @@ RESIZE 1G; -- 拡張サイズ
 ALTER DATABASE DATAFILE 'sample_path/sample_tablespace.dbf'
 AUTOEXTEND ON
 NEXT 512k MAXSIZE 500M;
-```
-```sql
+
 -- TABLESPACE 削除
 ALTER TABLESPACE sample_tablespace OFLINE; -- 表領域がアクティブの場合、オフラインに
-DROP TABLESPACE sample_tablespace INCLUDING CONTENTS;
-```
-```sql
+DROP TABLESPACE sample_tablespace INCLUDING CONTENTS; -- INCLUDING CONTENTS 格納されているオブジェクトごと削除
+
 -- ユーザのデフォルトTABLESPACE変更
 ALTER USER sample_user DEFAULT TABLESPACE sample_tablespace;
 ```
