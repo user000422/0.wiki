@@ -144,7 +144,9 @@ DATAFILE '$ORACLE_BASE/sample_path/sample_tablespace.dbf' -- データファイ�
 SIZE 100M -- データファイルサイズ
 AUTOEXTEND ON -- 自動拡張
 NEXT 100M -- 自動拡張時追加サイズ
-MAXSIZE UNLIMITED; -- 最大サイズ
+MAXSIZE UNLIMITED -- 最大サイズ
+SEGMENT SPACE MANAGEMENT AUTO -- セグメント領域管理方式（初期値「AUTO」）
+;
 
 -- 既存のデータファイルを手動で拡張
 ALTER DATABASE DATAFILE 'sample_path/sample_tablespace.dbf'
