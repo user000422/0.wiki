@@ -26,6 +26,7 @@ SELECT COALESCS (sample_id, 1) FROM sample_table;
 <br>
 
 # データディクショナリビュー
+動的パフォーマンスビュー … 「V$」で始まり、OPEN状態以外でも参照可能<br>
 ```sql
 -- V$VERSION バージョン確認
 SELECT BANNER_FULL FROM V$VERSION; -- BANNER_FULL バージョン確認
