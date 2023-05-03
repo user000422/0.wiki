@@ -173,6 +173,14 @@ ALTER USER sample_user DEFAULT TABLESPACE sample_tablespace;
 ```
 <br>
 
+## ディレクトリオブジェクト
+```sql
+-- [ディレクトリ名] AS [対応するOSのディレクトリパス]
+CREATE OR REPLACE DIRECTORY dmp_dir AS '/u01/work/oracle_dmp_dir';
+```
+
+<br>
+
 ## PL/SQL（拡張SQL）
 **DECLARE** … 宣言部 変数などを定義<br>
 **BEGIN～END** … 処理部<br>
