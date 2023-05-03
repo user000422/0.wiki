@@ -171,7 +171,7 @@ SQL*Loader制御ファイルにロードする表や形式などを記述する<
 sqlldr sample_user/sample_pass control=sample.ctl
 ```
 
-**■SQL*Loader エクスプレスモード**<br>
+**■SQL*Loader エクスプレスモード**
 Oracle12cから導入されたモード<br>
 SQL*Loader制御ファイルの用意が不要に<br>
 ロードするデータファイルは必要（[対象テーブル名].dat）<br>
