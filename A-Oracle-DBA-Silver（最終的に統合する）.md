@@ -161,5 +161,9 @@ impdp sample_user/pass SCHEMAS=sample_user DUMPFILE=dmp_dir:expdat.dmp
 impdp sample_user/pass DUMPFILE=dmp_dir:expdat.dmp TABLES=emp, dept
 ```
 
+<br>
+# SQL*Loader
+OSファイルシステム上データをOracleデータベースの表にロードするツール<br>
 
 <br>
+
