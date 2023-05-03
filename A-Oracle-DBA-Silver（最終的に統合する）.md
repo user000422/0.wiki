@@ -139,13 +139,20 @@ tnsnames.oraファイルを自分で作成する場合は Oracle Net Configurati
 
 <br>
 
-# ツール
-**■Oracle Data Pump**<br>
+# Oracle Data Pump
 データをデータベース外部にエクスポート、外部からデータベースにインポートするツール<br>
 `expdp` … エクスポート用コマンドラインツール<br>
 `impdp` … インポート用コマンドラインツール<br>
-「expdp」はデータベースサーバまたは、データベースサーバ以外のマシンで起動することも可能<br>
+`expdp`はデータベースサーバまたは、データベースサーバ以外のマシンで起動することも可能<br>
 ダンプファイルの入出力先のディレクトリを事前に決めておく必要がある（「CREATE DIRECTORY」）<br>
+動作モードを指定しなかった場合は接続したユーザのすべてのオブジェクトを対象とする<br>
+```shell
+# expdp エクスポート スキーマモード（接続したユーザのすべてのオブジェクトをエクスポート）
+expdp sample_user/pass SCHEMAS=sample_user DUMPFILE=dmp_dir:expdat.dmp
+
+# expdp エクスポート 表モード（指定テーブルのみエクスポート）
+expdp sample_user/pass DUMPFILE=dmp_dir:expdat.dmp TABLES=emp, dept
+```
 
 
 <br>
