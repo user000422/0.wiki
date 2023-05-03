@@ -140,5 +140,6 @@ tnsnames.oraファイルを自分で作成する場合は Oracle Net Configurati
 <br>
 
 # ツール
+**■Oracle Data Pump**<br>
 
 <br>
