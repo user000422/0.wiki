@@ -58,6 +58,11 @@ SELECT SUBSTR(sample_col, 2, 4) FROM sample_table; -- 対象, 何文字目から
 -- TRIM 文字列前後の指定文字を削除
 SELECT TRIM(sample_col) FROM sample_table; -- 文字指定なしの場合は「半角スペース」が削除される
 
+-- NVL NULLを別の値に変換
+SELECT NVL(sample_col, 'sample_val') FROM sample_table;
+
+-- NVL2 NULLの場合とNULLではない場合で値を変換
+
 -- CURRENT_TIMESTAMP システム時刻取得
 SELECT CURRENT_TIMESTAMP FROM dual;
 
