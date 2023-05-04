@@ -21,6 +21,8 @@ INSERT INTO sample_table(sample_col)
 INSERT INTO sample_table(sample_col) 
   VALUES(TO_DATE('2023/01/01 00:00:00'));
 
+-- TO_TIMESTAMP 文字列をTIMESTAMPデータに変換
+
 -- TO_CHAR 日付加工
 SELECT TO_CHAR(sample_date, 'YYYY/MM/DD') AS sampe_date FROM sample_table;
 
