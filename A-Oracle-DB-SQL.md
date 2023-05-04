@@ -17,7 +17,15 @@ SELECT DISTINCT sample_col, sample_col2 FROM sample_table; -- 組み合わせの
 -- TRUNCATE 表の全てのレコードを削除
 TRUNCATE TABLE sample_table;
 ```
-<br>
+
+```sql
+-- ■JOIN
+-- 結合処理で最も多く使われるのは内部結合
+
+-- JOIN 内部結合
+SELECT * FROM sample_table_a JOIN sample_table_b
+  ON sample_table_a.sample_col = sample_table_b.sample_col;
+```
 
 **ROWNUM** … 検索結果上限指定
 ```sql
