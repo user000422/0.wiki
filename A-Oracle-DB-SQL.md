@@ -13,6 +13,10 @@ SELECT * FROM sample_table WHERE ROWNUM <= 1
 
 ## 関数
 ```sql
+-- TO_DATE
+INSERT INTO sample_table(sample_col) 
+  VALUES(TO_DATE('2023/01/01 00:00:00', 'YYYY/MM/DD HH244:MI:SS'));
+
 -- TO_CHAR 日付加工
 SELECT TO_CHAR(sample_date, 'YYYY/MM/DD') AS sampe_date FROM sample_table;
 
