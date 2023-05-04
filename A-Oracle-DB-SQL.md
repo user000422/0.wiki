@@ -25,6 +25,11 @@ TRUNCATE TABLE sample_table;
 -- JOIN 内部結合
 SELECT * FROM sample_table_a JOIN sample_table_b
   ON sample_table_a.sample_col = sample_table_b.sample_col;
+
+-- LEFT OUTER JOIN 外部結合（左）
+-- 結合条件（ON）を満たしていないデータも表示する
+SELECT * FROM sample_table_a LEFT OUTER JOIN sample_table_b
+  ON sample_table_a.sample_col = sample_table_b.sample_col;
 ```
 
 **ROWNUM** … 検索結果上限指定
