@@ -6,6 +6,10 @@
 
 ```sql
 -- ■SELECT
+-- LIKE
+SELECT * FROM sample_table WHERE sample_col LIKE 'A%';
+SELECT * FROM sample_table WHERE sample_col LIKE '_A%'; -- _ 2文字目に指定文字があること
+
 -- DISTINCT 重複データの除外
 SELECT DISTINCT sample_col FROM sample_table;
 SELECT DISTINCT sample_col, sample_col2 FROM sample_table; -- 組み合わせの重複データの除外
