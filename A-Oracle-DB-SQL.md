@@ -17,6 +17,10 @@ SELECT * FROM sample_table WHERE ROWNUM <= 1
 INSERT INTO sample_table(sample_col) 
   VALUES(TO_DATE('2023/01/01 00:00:00', 'YYYY/MM/DD HH244:MI:SS'));
 
+-- TO_DATE 文字列を日時データに変換 日時形式指定なし（NLS_DATE_FORMATに依存）
+INSERT INTO sample_table(sample_col) 
+  VALUES(TO_DATE('2023/01/01 00:00:00'));
+
 -- TO_CHAR 日付加工
 SELECT TO_CHAR(sample_date, 'YYYY/MM/DD') AS sampe_date FROM sample_table;
 
