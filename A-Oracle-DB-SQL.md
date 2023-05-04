@@ -32,18 +32,18 @@ SELECT SYSDATE FROM dual;
 ```
 
 ```sql
--- TO_DATE 文字列を日時データに変換
+-- TO_DATE 文字型を日時型に変換
 INSERT INTO sample_table(sample_col) 
   VALUES(TO_DATE('2023/01/01 00:00:00', 'YYYY/MM/DD HH244:MI:SS'));
 
--- TO_DATE 文字列を日時データに変換 日時形式指定なし（NLS_DATE_FORMATに依存）
+-- TO_DATE 文字型を日時型に変換 日時形式指定なし（NLS_DATE_FORMATに依存）
 INSERT INTO sample_table(sample_col) 
   VALUES(TO_DATE('2023/01/01 00:00:00'));
 
--- TO_TIMESTAMP 文字列をTIMESTAMPデータに変換
+-- TO_TIMESTAMP 文字型をTIMESTAMP型に変換
 
--- TO_CHAR 日付加工
-SELECT TO_CHAR(sample_date, 'YYYY/MM/DD') AS sampe_date FROM sample_table;
+-- TO_CHAR 数値型または日時型を文字型に変換
+SELECT TO_CHAR(sample_date, 'YYYY/MM/DD') AS sampe_date FROM sample_table; -- 日時型
 ```
 
 ```sql
