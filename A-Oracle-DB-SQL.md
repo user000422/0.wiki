@@ -13,7 +13,7 @@ SELECT * FROM sample_table WHERE ROWNUM <= 1
 
 ## 関数
 ```sql
--- TO_DATE
+-- TO_DATE 文字列を日時データに変換
 INSERT INTO sample_table(sample_col) 
   VALUES(TO_DATE('2023/01/01 00:00:00', 'YYYY/MM/DD HH244:MI:SS'));
 
