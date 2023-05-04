@@ -3,6 +3,7 @@
 -- ■SELECT
 -- DISTINCT 重複データの除外
 SELECT DISTINCT sample_col FROM sample_table;
+SELECT DISTINCT sample_col, sample_col2 FROM sample_table; -- 組み合わせの重複データの除外
 
 -- TRUNCATE 表の全てのレコードを削除
 TRUNCATE TABLE sample_table;
