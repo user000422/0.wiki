@@ -50,6 +50,9 @@ SELECT * FROM ORDER BY CONCAT(sample_col, sample_name) ASC; -- ORDER BY
 -- SUBSTR 文字抜き出し
 SELECT SUBSTR(sample_col, 2, 4) FROM sample_table; -- 対象, 何文字目から, 抜き出し文字数
 
+-- TRIM 文字列前後の指定文字を削除
+SELECT TRIM(sample_col) FROM sample_table; -- 文字指定なしの場合は「半角スペース」が削除される
+
 -- CURRENT_TIMESTAMP システム時刻取得
 SELECT CURRENT_TIMESTAMP FROM dual;
 
