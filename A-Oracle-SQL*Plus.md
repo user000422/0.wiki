@@ -57,7 +57,8 @@ SET LINESIZE 100
 SET HEADING OFF
 
 -- nullデータを別の文字に置換して表示
-SET NULL @
+-- デフォルトだと空で表示されNULLと分かりづらいため
+SET NULL NULL -- NULLの場合「NULL」と表示する
 ```
 
 ```sql
