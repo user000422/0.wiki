@@ -1,5 +1,9 @@
 # 基本
 ```sql
+-- ■SELECT
+-- DISTINCT 重複データの除外
+SELECT DISTINCT sample_col FROM sample_table;
+
 -- TRUNCATE 表の全てのレコードを削除
 TRUNCATE TABLE sample_table;
 ```
