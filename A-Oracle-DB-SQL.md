@@ -47,6 +47,9 @@ SELECT CONCAT(sample_col, 'sample_word') FROM sample_table; -- カラムの値�
 SELECT CONCAT(sample_col, sample_name) FROM sample_table; -- カラム同士を結合
 SELECT * FROM ORDER BY CONCAT(sample_col, sample_name) ASC; -- ORDER BY
 
+-- SUBSTR 文字抜き出し
+SELECT SUBSTR(sample_col, 2, 4) FROM sample_table; -- 対象, 何文字目から, 抜き出し文字数
+
 -- CURRENT_TIMESTAMP システム時刻取得
 SELECT CURRENT_TIMESTAMP FROM dual;
 
