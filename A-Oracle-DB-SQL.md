@@ -39,13 +39,16 @@ INSERT INTO sample_table(sample_col)
 
 -- TO_CHAR 日付加工
 SELECT TO_CHAR(sample_date, 'YYYY/MM/DD') AS sampe_date FROM sample_table;
+```
+
+```sql
+-- CONCAT 文字列結合
+SELECT CONCAT(sample_col, 'sample_word') FROM sample_table; -- カラムの値と文字列を結合
+SELECT CONCAT(sample_col, sample_name) FROM sample_table; -- カラム同士を結合
+SELECT * FROM ORDER BY CONCAT(sample_col, sample_name) ASC; -- ORDER BY
 
 -- CURRENT_TIMESTAMP システム時刻取得
 SELECT CURRENT_TIMESTAMP FROM dual;
-
--- CONCAT カラム連結
-SELECT CONCAT(sample_id, sample_name) FROM sample_table; -- 基本型
-SELECT * FROM ORDER BY CONCAT(sample_id, sample_name) ASC; -- ORDER BY
 
 -- REGEXP_LIKE 正規表現
 SELECT * FROM sample_table WHERE REGEXP_LIKE(sample_id, '[^0-9]'); -- 数値以外を条件に
