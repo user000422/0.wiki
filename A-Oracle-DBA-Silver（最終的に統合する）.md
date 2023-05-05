@@ -4,6 +4,7 @@
 「すべて選びなさい」は出題されない<br>
 「2～3つから選べ」が多い<br>
 公式のサンプル問題は20問しかないがかなり有用<br>
+https://blogs.oracle.com/oraclemaster/post/oracle-master-studyguide
 
 
 <br>
