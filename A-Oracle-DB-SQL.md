@@ -142,6 +142,7 @@ SELECT * FROM DUAL;
 ```sql
 -- CREATE TABLE
 CREATE TABLE sample_table(
+  id   NUMBER(4) CONSTRAINTS pk_sample PRIMARY KEY --主キー制約
   name varchar2(255)
 )
 ROW STORE COMPRESS BASIC; -- 表圧縮適用
