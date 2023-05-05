@@ -121,6 +121,7 @@ SELECT dbms_xdb_config.gethttpsport FROM DUAL;
 ```sql
 -- GRANT
 GRANT CREATE TABLE TO sample_user; -- CREATE TABLE 表作成権限付与
+GRANT CREATE SESSION, CREATE TABLE TO sample_user; -- 複数 ※未検証
 
 -- WITH ADMIN OPTION 他のユーザへの付与（削除）する権限も同時に付与
 GRANT CREATE TABLE TO sample_user WITH ADMIN OPTION; -- CREATE TABLE 表作成権限付与
