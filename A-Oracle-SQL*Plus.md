@@ -68,15 +68,6 @@ COLUMN name format a12 -- name列の表示設定（例:半角12）
 -- SHOW PARAMETERS 初期化パラメータの設定値を確認
 SHOW PARAMETERS
 
--- STARTUP インスタンスの起動 ※SYSDBA権限が必須
-STARTUP         -- STARTUP OPEN状態まで
-STARTUP NOMOUNT -- STARTUP NOMOUNT状態まで
-
--- SHUTDOWN インスタンスを停止
--- ※ログインしているユーザが存在するとSHUTDOWNが行われない
-SHUTDOWN
-SHUTDOWN IMMEDIATE -- IMMEDIATE（実行中のトランザクションをロールバック）
-
 -- テーブルの列定義を確認
 DESCRIBE sample_table
 
@@ -90,6 +81,18 @@ SELECT * FROM sample;
 SPOOL OFF
 
 SPOOL C:\log.txt APPEND -- 上書きせず追記
+```
+
+```sql
+-- STARTUP インスタンスの起動 ※SYSDBA権限が必須
+STARTUP         -- STARTUP OPEN状態まで
+STARTUP NOMOUNT -- STARTUP NOMOUNT状態まで
+
+-- SHUTDOWN インスタンスを停止
+-- ※ログインしているユーザが存在するとSHUTDOWNが行われない
+SHUTDOWN
+SHUTDOWN IMMEDIATE -- IMMEDIATE（実行中のトランザクションをロールバック）
+SHUTDOWN ABORT     -- ABORT 強制停止
 ```
 <br>
 
