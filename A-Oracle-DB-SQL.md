@@ -32,6 +32,9 @@ SELECT * FROM sample_table_a JOIN sample_table_b
 -- 結合条件（ON）を満たしていないデータも表示する
 SELECT * FROM sample_table_a LEFT OUTER JOIN sample_table_b
   ON sample_table_a.sample_col = sample_table_b.sample_col;
+
+-- UNION ALL
+-- ソートされない
 ```
 
 **ROWNUM** … 検索結果上限指定
