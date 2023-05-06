@@ -68,7 +68,7 @@ COLUMN name format a12 -- name列の表示設定（例:半角12）
 -- SHOW PARAMETERS 初期化パラメータの設定値を確認
 SHOW PARAMETERS
 
--- テーブルの列定義を確認
+-- テーブルの列定義を確認（列名、NULL許可の可否、データ型）
 DESCRIBE sample_table
 
 -- PROMPT メッセージ出力
