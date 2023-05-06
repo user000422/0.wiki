@@ -146,6 +146,9 @@ lsnctl start [リスナー名]    # 起動
 lsnctl stop [リスナー名]     # 停止
 lsnctl status [リスナー名]   # 状態を確認
 lsnctl services [リスナー名] # 詳細情報を確認
+
+# lsnctl 表示で分かること
+# 「status READY」は動的サービス登録、「status UNKNOWN」は静的サービス登録
 ```
 <br>
 
