@@ -133,6 +133,9 @@ GRANT CREATE TABLE TO sample_user WITH ADMIN OPTION; -- CREATE TABLE 表作成�
 
 ## INSERT
 ```sql
+-- 連番 INSERT時に連番を振る
+INSERT INTO sample_table(sample_col) VALUES(sample_seq.nextval);
+
 -- INSERT ALL 複数同時にINSERT
 -- 他のDBMSのようにVALUESに複数はできない
 INSERT ALL
