@@ -239,6 +239,23 @@ ALTER USER sample_user DEFAULT TABLESPACE sample_tablespace;
 ```
 <br>
 
+## ビュー
+```sql
+-- 作成
+CREATE VIEW sample_view
+  AS SELECT sample_col FROM sample_table WHERE sample_col > 10
+  WITH CHECK OPTION -- DML実行時にビューの「WHERE」を満たしているか検査 ※省略可
+;
+
+-- SELECT 参照
+SELECT * FROM sample_view;
+
+-- INSERT（ビューにINSERTすることが可能 参照先のテーブルに反映される）
+INSERT sample_view(sample_col) VALUE(100);
+```
+
+<br>
+
 ## ディレクトリオブジェクト
 ```sql
 -- [ディレクトリ名] AS [対応するOSのディレクトリパス]
