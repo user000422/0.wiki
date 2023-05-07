@@ -9,6 +9,9 @@ https://blogs.oracle.com/oraclemaster/post/oracle-master-studyguide
 UNDO（アンドゥー）<br>
 REDO（リドゥー）<br>
 
+メモ<br>
+オンラインで実行できる `ALTER DATABASE MOVE`<br>
+オフラインでないと実行できない `ALTER TABLESPACE sample_space RENAME`<br>
 
 <br>
 
