@@ -133,7 +133,8 @@ rem コマンドプロンプトからファイル名を指定してバッチを�
 @c:\sample_file.sql
 
 rem SQL*Plus起動とバッチ実行
-sqlplus sampleuser/samplepassword @c:\sample_file.sql
+rem ファイルがカレントディレクトリの場合はパスは必要ない（あってもよい）
+sqlplus sampleuser/samplepassword@orcl @c:\sample_file.sql
 
 rem 引数を指定して実行
 @c:\sample_file.sql 100
