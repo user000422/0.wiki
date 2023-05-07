@@ -81,6 +81,7 @@ WHERE句の条件によく指定される列は効果が大きい<br>
 | 属性 | 内容 |
 | --- | --- |
 | FAILED_LOGIN_ATTEMPTS | ログイン失敗制限 アカウントロック |
+| PASSWOD_LOCK_TIME | パスワード認証不正でロックされる日数 |
 | PASSWORD_LIFE_TIME | パスワード継続利用日数 |
 | PASSWORD_REUSE_TIME | 現在パスワードを再び使用するまでに必要な日数 |
 | PASSWORD_VEIFY_FUNCTION | パスワードの複雑さ検証スクリプト |
