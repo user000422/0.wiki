@@ -6,6 +6,9 @@
 公式のサンプル問題は20問しかないがかなり有用<br>
 https://blogs.oracle.com/oraclemaster/post/oracle-master-studyguide
 
+UNDO（アンドゥー）<br>
+REDO（リドゥー）<br>
+
 
 <br>
 
