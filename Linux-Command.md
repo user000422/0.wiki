@@ -62,10 +62,12 @@ grep -r sampleword sampleDir # rオプション ディレクトリ内のファ�
 tail sample.txt
 tail -n 10 sample.txt # -n 指定行数末尾から閲覧
 
-# zip unzip
+# zip
 zip -r sample.zip . # カレントディレクトリに作成
 
-unzip sample.zip # zipファイルを展開（カレントディレクトリに）
+# unzip zipファイルを展開
+unzip sample.zip # カレントディレクトリに展開
+unzip sample.zip -d /usr/local/src # 指定ディレクトリに展開
 
 # sed ファイル内文字操作
 sed -i 's/RED/BLUE/g' sample.txt # ファイル内（文字置換 例では「RED」を「BLUE」に置換）
