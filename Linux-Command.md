@@ -7,7 +7,7 @@
 
 <br>
 
-# ファイル ディレクトリ操作
+**■ファイル ディレクトリ操作**
 ```shell
 # ls … ファイル、ディレクトリの情報表示
 ls # 現在いるディレクトリのファイル、フォルダを表示
@@ -80,7 +80,7 @@ diff -s sample.txt after.txt # ファイル内容の差分を確認し一致し�
 ```
 <br>
 
-# 権限
+**■権限**
 ```shell
 # chmod 権限変更
 chmod 777 sample.txt # 777（パーミッション）
@@ -101,10 +101,10 @@ unlink sampleLink # 削除（参照先は削除しない）
 ```
 <br>
 
-**リダイレクト**
-```bash
-$ ls > sample_log.txt #ファイルに出力
-$ ls >> sample_log.txt #上書きせずに追加
+**■リダイレクト**
+```shell
+ls > sample_log.txt #ファイルに出力
+ls >> sample_log.txt #上書きせずに追加
 ```
 <br>
 
