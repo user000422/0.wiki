@@ -21,7 +21,7 @@ getconf LONG_BIT
 # ユーザ一覧確認 ※スペルは「passwd」で合っている
 cat /etc/passwd
 
-# ユーザIDを変更
+# UIDを変更
 usermod -u 999 sampleuser
 ```
 <br>
