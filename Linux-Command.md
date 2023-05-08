@@ -11,6 +11,9 @@
 ```shell
 # OSバージョン確認（Redhat）
 cat /etc/redhat-release
+
+# 環境変数設定ファイル確認
+cat ~/.bash_profile
 ```
 <br>
 
