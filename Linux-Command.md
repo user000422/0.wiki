@@ -7,6 +7,13 @@
 
 <br>
 
+**■システム**
+```shell
+# OSバージョン確認（Redhat）
+cat /etc/redhat-release
+```
+<br>
+
 **■ファイル ディレクトリ操作**
 ```shell
 # ls … ファイル、ディレクトリの情報表示
