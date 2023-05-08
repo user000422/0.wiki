@@ -14,6 +14,13 @@ cat /etc/redhat-release
 
 # 環境変数設定ファイル確認
 cat ~/.bash_profile
+
+# OS bit確認
+getconf LONG_BIT
+
+# ユーザ一覧確認
+# スペルは passwd で合ってる
+cat /etc/passwd
 ```
 <br>
 
@@ -151,17 +158,6 @@ su - oracle # Oracleユーザに切り替え
 
 sudo su # rootユーザに切り替え（パスワードは現在ユーザのパスワードでよい）
 sudo vi sample.txt # rootユーザでコマンド実行
-```
-<br>
-
-**その他**
-```bash
-# OS bit確認
-getconf LONG_BIT
-
-# ユーザ一覧確認
-# スペルは passwd で合ってる
-cat /etc/passwd
 ```
 <br>
 
