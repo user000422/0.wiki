@@ -17,7 +17,7 @@ systemctl start httpd
 ```
 <br>
 
-# .htaccess
+# httpd.conf
 ```shell
 <Directory />
   Require all denied  # 全て拒否
