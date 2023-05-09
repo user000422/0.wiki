@@ -5,6 +5,7 @@ CramMediaのオンライン問題集は試験と全く同じ問題やかなり�
 8資格持ち「SAAはAWSが推奨するサービス使用方法のベストプラクティスを理解することが大事」<br>
 743点「PingTだけで大丈夫。問題を解き、1問ずつ解説を読むの繰り返し。8割取れたら試験もいける」<br>
 846点「UdemyよりPing-tのほうが良い。**Ping-tの問題とほぼ同じ問題も数問出た。**」<bR>
+合格者「最強Web問題集の「Well-Architected Frameworkに基づいた設計」は必須！」<br>
 
 **■試験範囲**<br>
 https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/<br>
