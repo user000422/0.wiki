@@ -57,10 +57,13 @@ touch sample.txt
 touch -d "2023-01-01 23:59" sample.txt # -d タイムスタンプ変更
 
 # cp コピー
-cp sample.txt newdir #
-cp -r sampleDir newDir # ディレクトリごとコピー
-cp -p sample/sample.txt newdir # -p ディレクトリ構造ごとコピー（パーミッション属性保持）
+# rとRは同じ
+cp sample.txt newdir
 cp sample/sample.txt . # 現在位置にコピー
+cp -r sampleDir newDir # -r ディレクトリごとコピー
+cp -p sample/sample.txt newdir # -p ディレクトリ構造ごとコピー（パーミッション属性保持）
+cp -rp sample/sample.txt newdir # rとp
+
 
 # rm ファイル削除
 rm -i sample.txt # 確認して削除
