@@ -188,3 +188,6 @@ $ sh sample.sh 2021 # 引数を指定し、シェル実行
 openssl genrsa -out private.pem 2048
 ```
 <br>
+
+**viで日本語入力が文字化けする**<br>
+サーバ環境変数とteratermの漢字入力設定の文字コードを同一にする<br>
