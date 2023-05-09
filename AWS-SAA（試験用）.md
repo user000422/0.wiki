@@ -5,3 +5,4 @@ CramMediaのオンライン問題集は試験と全く同じ問題やかなり�
 8資格持ち「SAAはAWSが推奨するサービス使用方法のベストプラクティスを理解することが大事」<br>
 
 **■試験範囲**<br>
+https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/<br>
