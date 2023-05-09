@@ -17,6 +17,16 @@ systemctl start httpd
 ```
 <br>
 
+# .htaccess
+```shell
+<Directory />
+  Require all denied # 全て拒否
+</Directory>
+```
+<br>
+
+<br>
+
 **URLリダイレクト**<br>
 confファイルで「mod_rewrite.so」を読み込ませる必要がある<br>
 
