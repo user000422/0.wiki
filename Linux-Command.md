@@ -9,6 +9,9 @@
 
 **■システム**
 ```shell
+# ssh接続
+ssh root@000.000.000.000 # rootユーザで接続
+
 # OSバージョン確認（Redhat）
 cat /etc/redhat-release
 
