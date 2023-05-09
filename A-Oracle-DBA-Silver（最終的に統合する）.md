@@ -237,7 +237,9 @@ impdp sample_user/pass DUMPFILE=dmp_dir:expdat.dmp TABLES=emp, dept
 
 # SQL*Loader
 OSファイルシステム上データをOracleデータベースの表にロードするツール<br>
-SQL*Loader制御ファイルにロードする表や形式などを記述する<br>
+SQL*Loaderデータファイル … ロードするデータを記述 拡張子は「.csv」<br>
+SQL*Loader制御ファイル … ロード方法や場所や表や形式などを記述 拡張子は「.ctl」<br>
+ダイレクト・パス … データベース・バッファ・キャッシュを経由せずに直接データファイルに書き込むロード方法<br>
 コマンド`sqlldr`でSQL*Loaderを起動する<br>
 ```shell
 # control 制御ファイルの名称
