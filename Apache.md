@@ -20,7 +20,8 @@ systemctl start httpd
 # .htaccess
 ```shell
 <Directory />
-  Require all denied # 全て拒否
+  Require all denied  # 全て拒否
+  Require all granted # 全て許可
 </Directory>
 ```
 <br>
