@@ -21,7 +21,7 @@ CramMediaのオンライン問題集は試験と全く同じ問題やかなり�
 基本サービスは定番の「EC2」「RDS」「VPC」<br>
 
 **■勉強方法**<br>
-
+ping-t 序盤400問は各サービスについて軽く理解する程度でいい（1問1答形式は本番の形式ではないし）<br>
 
 **■試験範囲**<br>
 https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/<br>
