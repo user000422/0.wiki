@@ -6,6 +6,7 @@ AWS再受験無料プロモコード「AWSRETAKE」※5月31日までに受験�
 
 # 試験攻略
 Ping-t 無料で500問<br>
+公式模擬試験20問「AWS Certified Solutions Architect – Associate Official Practice Question Set」<br>
 Udemyが優秀すぎる<br>
 CramMediaのオンライン問題集は試験と全く同じ問題やかなり似ている問題ばかり<br>
 重箱の隅をつつくような問題はない<br>
@@ -17,6 +18,7 @@ CramMediaのオンライン問題集は試験と全く同じ問題やかなり�
 「Well-Architected Frameworkに基づいた設計」の演習を繰り返して慣れておくのがよいと思います。<br>
 長文問題になれておくこと。<br>
 短い問題文で単一のサービス名を問う問題は全くない。<br>
+公式の模擬試験は必ず行うこと<br>
 どうもping-tの「Well-Architected Frameworkに基づいた設計」の演習がめちゃくちゃ重要らしい おそらくこれが裏技<br>
 基本サービスは定番の「EC2」「RDS」「VPC」<br>
 
