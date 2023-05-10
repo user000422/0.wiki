@@ -20,5 +20,8 @@ CramMediaのオンライン問題集は試験と全く同じ問題やかなり�
 どうもping-tの「Well-Architected Frameworkに基づいた設計」の演習がめちゃくちゃ重要らしい おそらくこれが裏技<br>
 基本サービスは定番の「EC2」「RDS」「VPC」<br>
 
+**■勉強方法**<br>
+
+
 **■試験範囲**<br>
 https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/<br>
