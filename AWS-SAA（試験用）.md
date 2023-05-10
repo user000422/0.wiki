@@ -20,8 +20,10 @@ CramMediaのオンライン問題集は試験と全く同じ問題やかなり�
 短い問題文で単一のサービス名を問う問題は全くない。<br>
 公式の模擬試験は必ず行うこと<br>
 どうもping-tの「Well-Architected Frameworkに基づいた設計」の演習がめちゃくちゃ重要らしい おそらくこれが裏技<br>
-基本サービスは定番の「EC2」「RDS」「VPC」<br>
-その他サービスの問題も多く出題された「cloudfront」「S3」「ELB」「Autoscaling」<br>
+
+**■重要サービス（試験）**<br>
+基本「EC2」「RDS」「VPC」<br>
+その他頻出「cloudfront」「S3」「ELB」「Autoscaling」「SQS」「ECS」「EKS」<br>
 
 **■勉強方法**<br>
 ping-t 序盤400問は各サービスについて軽く理解する程度でいい（1問1答形式は本番の形式ではないし）<br>
