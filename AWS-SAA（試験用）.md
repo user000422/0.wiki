@@ -49,3 +49,8 @@ https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/
 ・ユーザー責任<br>
 ゲストOSへのセキュリティ対応<br>
 
+**■Well-Architected Frameworkにおける「一般的な設計原則」（6つ）**<br>
+・自動化によってアーキテクチャでの実験を容易にする<br>
+
+
+
