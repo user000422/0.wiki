@@ -46,5 +46,6 @@ https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/
 # 学習
 
 **■AWSの責任共有モデル**<br>
-
+・ユーザー責任<br>
+ゲストOSへのセキュリティ対応<br>
 
