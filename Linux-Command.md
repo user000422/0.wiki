@@ -99,7 +99,7 @@ zip -r sample.zip . # カレントディレクトリに作成
 
 # unzip zipファイルを展開
 unzip sample.zip # カレントディレクトリに展開
-unzip sample.zip -d /usr/local/src # 指定ディレクトリに展開
+unzip sample.zip -d targetDir # -d 指定ディレクトリに展開
 
 # sed ファイル内文字操作
 sed -i 's/RED/BLUE/g' sample.txt # ファイル内（文字置換 例では「RED」を「BLUE」に置換）
