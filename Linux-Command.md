@@ -26,6 +26,10 @@ cat /etc/passwd
 
 # UIDを変更
 usermod -u 999 sampleuser
+
+# shell
+sh sample.sh # シェル実行
+sh sample.sh 2021 # 引数を指定し、シェル実行
 ```
 <br>
 
@@ -181,12 +185,7 @@ crontab -e # 編集
 ```
 <br>
 
-**sh** … シェル
-```bash
-$ sh sample.sh # シェル実行
-$ sh sample.sh 2021 # 引数を指定し、シェル実行
-```
-<br>
+
 
 **openssl** … xxx<br>
 ```bash
