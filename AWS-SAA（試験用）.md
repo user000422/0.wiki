@@ -12,6 +12,7 @@ Ping-t 無料で500問<br>
 公式模擬試験20問「AWS Certified Solutions Architect – Associate Official Practice Question Set」<br>
 Udemyが優秀すぎる<br>
 Udemy【SAA-C03版】AWS 認定ソリューションアーキテクト アソシエイト模擬試験問題集（6回分390問）<br>
+上記 1900円（割引後）<br>
 CramMediaのオンライン問題集は試験と全く同じ問題やかなり似ている問題ばかり<br>
 重箱の隅をつつくような問題はない<br>
 8資格持ち「SAAはAWSが推奨するサービス使用方法のベストプラクティスを理解することが大事」<br>
