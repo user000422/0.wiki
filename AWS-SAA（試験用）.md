@@ -13,6 +13,7 @@ CramMediaのオンライン問題集は試験と全く同じ問題やかなり�
 短い問題文で単一のサービス名を問う問題は全くない。<br>
 合否通知 : 試験終了から3時間～7時間<br>
 どうもping-tの「Well-Architected Frameworkに基づいた設計」の演習がめちゃくちゃ重要らしい おそらくこれが裏技<br>
+基本サービスは定番の「EC2」「RDS」「VPC」<br>
 
 **■試験範囲**<br>
 https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/<br>
