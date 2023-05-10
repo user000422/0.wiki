@@ -193,5 +193,11 @@ openssl genrsa -out private.pem 2048
 ```
 <br>
 
+# 応用
+```shell
+# 特定の拡張子以外のファイルに対してgrep（find + grep）
+find targetDir -type f ! -name "*.log" -exec grep -Hn "sample_word" {} \;
+```
+
 **viで日本語入力が文字化けする**<br>
 サーバ環境変数とteratermの漢字入力設定の文字コードを同一にする<br>
