@@ -107,6 +107,20 @@ sed -i '$asample_word' sample.txt # ファイル内 行末に追記（$aの後�
 diff sample.txt after.txt # ファイル内容の差分を確認
 diff -s sample.txt after.txt # ファイル内容の差分を確認し一致していたら「同一」と表示
 ```
+
+```shell
+# tar
+# `v`オプション（メッセージ表示）は必須<br>
+# オプションコマンド先頭のハイフンは省略可（タイプ数減少目的に省略推奨）<br>
+# ※オプション`-c`と`-C`は意味が違う
+# アーカイブ作成（基本型）
+tar cvf sample.tar sample.txt # 1つ目がtarファイル、2つ目がアーカイブする対象ファイル
+tar cvf sample.tar /tmp sample # tmp下のsampleフォルダごとアーカイブ
+
+# アーカイブ展開（基本型）
+tar xvf /tmp/sample.tar
+tar xvzf /tmp/sample.tar.gz -C /tmp/targetDir # -C 指定ディレクトリに展開
+```
 <br>
 
 **■権限**
@@ -134,21 +148,6 @@ unlink sampleLink # 削除（参照先は削除しない）
 ```shell
 ls > sample_log.txt #ファイルに出力
 ls >> sample_log.txt #上書きせずに追加
-```
-<br>
-
-**tar** … アーカイブ<br>
-`v`オプション（メッセージ表示）は必須<br>
-オプションコマンド先頭のハイフンは省略可（タイプ数減少目的に省略推奨）<br>
-※オプション`-c`と`-C`は意味が違う
-```bash
-# アーカイブ作成（基本型）
-tar cvf sample.tar sample.txt # 1つ目がtarファイル、2つ目がアーカイブする対象ファイル
-tar cvf sample.tar /tmp sample # tmp下のsampleフォルダごとアーカイブ
-
-# アーカイブ展開（基本型）
-tar xvf /tmp/sample.tar
-tar xvzf /tmp/sample.tar.gz -C /tmp/targetDir # -C 指定ディレクトリに展開
 ```
 <br>
 
