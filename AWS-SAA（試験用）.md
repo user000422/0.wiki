@@ -40,3 +40,11 @@ Udemy<br>
 
 **■試験範囲**<br>
 https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/<br>
+
+<br>
+
+# 学習
+
+**■AWSの責任共有モデル**<br>
+
+
