@@ -52,6 +52,5 @@ https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/
 **■Well-Architected Frameworkにおける「一般的な設計原則」（6つ）**<br>
 ・自動化によってアーキテクチャでの実験を容易にする<br>
 
-**AWS Well-Architectedフレームワーク**<br>
 「運用上の優秀性」、「セキュリティ」、「信頼性」、「パフォーマンス効率」、「コスト最適化」<br>
 
