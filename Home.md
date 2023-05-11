@@ -1,5 +1,5 @@
 問２．SVOOとSVOCの違いについて、具体的な例文を用いて説明しなさい。<br>
-> ChatGPT<br>
+■ ChatGPT<br>
 S: 主語 (Subject)<br>
 V: 動詞 (Verb)<br>
 O: 目的語 (Object)<br>
