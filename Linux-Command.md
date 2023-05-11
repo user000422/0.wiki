@@ -105,6 +105,9 @@ zip -r sample.zip . # カレントディレクトリに作成
 unzip sample.zip # カレントディレクトリに展開
 unzip sample.zip -d targetDir # -d 指定ディレクトリに展開
 
+# du ディスク使用率（ファイルサイズ）
+du -sh sampleDir # ディレクトリのサイズ確認
+
 # sed ファイル内文字操作
 sed -i 's/RED/BLUE/g' sample.txt # ファイル内（文字置換 例では「RED」を「BLUE」に置換）
 sed -i -e 's/RED/BLUE/g' sample.txt # ファイル内 文字置換
