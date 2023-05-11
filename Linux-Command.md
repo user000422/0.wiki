@@ -144,7 +144,7 @@ chgrp samplegroup /tmp/sample.txt
 ```
 <br>
 
-**ln** … シンボリックリンク<br>
+**■シンボリックリンク**
 ```bash
 ln -s targetDir sampleLink # -s シンボリックリンク作成
 unlink sampleLink # 削除（参照先は削除しない）
@@ -186,6 +186,16 @@ crontab -e # 編集
 ```bash
 # 秘密鍵
 openssl genrsa -out private.pem 2048
+```
+<br>
+
+**■RHEL**
+```shell
+# yum
+yum install sample # インストール
+yum search sample # パッケージ検索
+yum list installed # インストール済みパッケージ一覧表示
+yum list installed | grep sample # インストール済みパッケージ一覧表示 応用
 ```
 <br>
 
