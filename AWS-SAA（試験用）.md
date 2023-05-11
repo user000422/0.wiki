@@ -56,3 +56,5 @@ https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/
 
 **■AWS SDK**<br>
 
+プレイスメントグループ<br>
+
