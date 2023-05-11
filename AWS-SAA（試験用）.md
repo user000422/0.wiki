@@ -54,3 +54,5 @@ https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/
 
 「運用上の優秀性」、「セキュリティ」、「信頼性」、「パフォーマンス効率」、「コスト最適化」<br>
 
+**■AWS SDK**<br>
+
