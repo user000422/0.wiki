@@ -107,6 +107,7 @@ unzip sample.zip -d targetDir # -d 指定ディレクトリに展開
 
 # du ディスク使用率（ファイルサイズ）
 du -sh sampleDir # ディレクトリのサイズ確認
+du -sh sampleDir/* # ディレクトリ配下のサイズ確認
 
 # df ディスク使用率
 df -h sampleDir # ディレクトリのディスク使用率を確認
