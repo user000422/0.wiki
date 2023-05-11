@@ -15,6 +15,11 @@
 # ssh接続
 ssh root@000.000.000.000 # rootユーザで接続
 
+# ユーザ切り替え
+su - oracle # Oracleユーザに切り替え
+sudo su # rootユーザに切り替え（パスワードは現在ユーザのパスワードでよい）
+sudo vi sample.txt # rootユーザでコマンド実行
+
 # OSバージョン確認（Redhat）
 cat /etc/redhat-release
 
@@ -165,15 +170,6 @@ ls >> sample_log.txt #上書きせずに追加
 | O（大文字） | 現在行の前の行で文字入力モード開始 |
 | 1G | ジャンプ機能 任意の数字+G |
 
-**ユーザ切り替え**
-```bash
-su - oracle # Oracleユーザに切り替え
-
-sudo su # rootユーザに切り替え（パスワードは現在ユーザのパスワードでよい）
-sudo vi sample.txt # rootユーザでコマンド実行
-```
-<br>
-
 **cron**<br>
 ログファイル `/var/log/cron`<br>
 ユーザによってcronは異なる
@@ -185,8 +181,6 @@ crontab -e # 編集
 */10 * * * * sample.sh # 10分ごとに実行
 ```
 <br>
-
-
 
 **openssl** … xxx<br>
 ```bash
