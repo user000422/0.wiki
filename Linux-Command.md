@@ -32,6 +32,10 @@ getconf LONG_BIT
 # ユーザ一覧確認 ※スペルは「passwd」で合っている
 cat /etc/passwd
 
+# ユーザ追加
+useradd -u 200 sampleuser         # -u UIDを指定
+useradd -g samplegroup sampleuser # -g グループを指定
+
 # UIDを変更
 usermod -u 999 sampleuser
 
