@@ -183,6 +183,7 @@ ls >> sample_log.txt #上書きせずに追加
 ```bash
 crontab -l # 確認
 crontab -e # 編集
+crontab -e -u sample_user # 編集 ユーザを指定
 
 # cron
 */10 * * * * sample.sh # 10分ごとに実行
