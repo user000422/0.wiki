@@ -56,5 +56,6 @@ https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/
 
 **■AWS SDK**<br>
 
-プレイスメントグループ<br>
+**■プレイスメントグループ**<br>
+複数のEC2インスタンスを論理的にグループ化し遅延を軽減できる機能<br>
 
