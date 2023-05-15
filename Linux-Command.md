@@ -104,7 +104,8 @@ tail sample.txt
 tail -n 10 sample.txt # -n 指定行数末尾から閲覧
 
 # zip
-zip -r sample.zip . # カレントディレクトリに作成
+# 出力先はカレントディレクトリ（第1引数にパスを指定することで出力先を変更）
+zip -r sample.zip sampleDir # r 再帰（ディレクトリの中のディレクトリやファイルも対象にする）
 
 # unzip zipファイルを展開
 unzip sample.zip # カレントディレクトリに展開
