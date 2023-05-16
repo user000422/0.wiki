@@ -217,13 +217,18 @@ tnsnames.oraファイルを自分で作成する場合は Oracle Net Configurati
 `impdp` … インポート用コマンドラインツール<br>
 `expdp`はデータベースサーバまたは、データベースサーバ以外のマシンで起動することも可能<br>
 コマンドラインツール以外にも「パラメータファイル」や「対話型」などの操作インターフェースがある<br>
-ダンプファイルの入出力先のディレクトリを事前に決めておく必要がある（「CREATE DIRECTORY」）<br>
+ダンプファイルの入出力先のディレクトリオブジェクトを事前に決めておく必要がある（「CREATE DIRECTORY」）<br>
+ディレクトリオブジェクト確認SQL `SELECT * FROM DBA_DIRECTORIES;`<br>
+ディレクトリオブジェクト作成SQL `CREATE OR REPLACE DIRECTORY sample_dir AS '/sample/dmp_sample_dir'`<br>
 動作モードを指定しなかった場合は接続したユーザのすべてのオブジェクトを対象とする<br>
 ```shell
-# expdp エクスポート スキーマモード（接続したユーザのすべてのオブジェクトをエクスポート）
+# expdp エクスポート
+# DUMPFILE=[ディレクトリ名]:[ダンプファイル名]
+
+# スキーマモード（接続したユーザのすべてのオブジェクトをエクスポート）
 expdp sample_user/pass SCHEMAS=sample_user DUMPFILE=dmp_dir:expdat.dmp
 
-# expdp エクスポート 表モード（指定テーブルのみエクスポート）
+# 表モード（指定テーブルのみエクスポート）
 expdp sample_user/pass DUMPFILE=dmp_dir:expdat.dmp TABLES=emp, dept
 ```
 ```shell
