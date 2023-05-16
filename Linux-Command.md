@@ -48,7 +48,7 @@ sh sample.sh 2021 # 引数を指定し、シェル実行
 
 **■ファイル ディレクトリ操作**
 ```shell
-# ls … ファイル、ディレクトリの情報表示
+# ls（list segments）ファイル、ディレクトリの情報表示
 ls # 現在いるディレクトリのファイル、フォルダを表示
 ls /home # 指定ディレクトリのファイル、フォルダを表示
 
@@ -60,12 +60,12 @@ ls -I "*sample.txt" # 特定のファイルを除外
 
 ll # 「ls -l」の省略記述
 
-# cd … ディレクトリ移動
+# cd（change directory）ディレクトリ移動
 cd /work/2021/ # ディレクトリ移動
 cd / # ルートディレクトリへ移動
 cd .. # 1つ上のディレクトリへ移動
 
-# cat ファイル閲覧
+# cat（concatenate） ファイル閲覧
 cat sample.txt # ファイル内容を出力（閲覧）
 cat sample.txt | grep 'word' # 応用 grepと組み合わせ
 
