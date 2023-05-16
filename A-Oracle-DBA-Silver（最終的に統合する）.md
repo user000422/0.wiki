@@ -225,7 +225,8 @@ expdp sample_user/pass SCHEMAS=sample_user DUMPFILE=dmp_dir:expdat.dmp
 
 # expdp エクスポート 表モード（指定テーブルのみエクスポート）
 expdp sample_user/pass DUMPFILE=dmp_dir:expdat.dmp TABLES=emp, dept
-
+```
+```shell
 # impdp インポート スキーマモード
 impdp sample_user/pass SCHEMAS=sample_user DUMPFILE=dmp_dir:expdat.dmp
 
