@@ -118,6 +118,9 @@ SELECT name FROM V$CONTROLFILE; -- name
 
 -- EM Express ポート番号取得
 SELECT dbms_xdb_config.gethttpsport FROM DUAL;
+
+-- DBA_DATAPUMP_JOBS DataPumpジョブ
+SELECT * FROM DBA_DATAPUMP_JOBS;
 ```
 <br>
 
