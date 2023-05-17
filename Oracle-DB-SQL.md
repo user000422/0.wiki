@@ -126,12 +126,16 @@ SELECT * FROM DBA_DATAPUMP_JOBS;
 
 # 権限
 ```sql
--- GRANT
+-- GRANT 権限を付与
 GRANT CREATE TABLE TO sample_user; -- CREATE TABLE 表作成権限付与
+GRANT DBA TO sample_user; -- ロールを付与
 GRANT CREATE SESSION, CREATE TABLE TO sample_user; -- 複数 ※未検証
 
 -- WITH ADMIN OPTION 他のユーザへの付与（削除）する権限も同時に付与
 GRANT CREATE TABLE TO sample_user WITH ADMIN OPTION; -- CREATE TABLE 表作成権限付与
+
+-- REVOKE 権限を削除
+REVOKE DBA FROM sample_user; -- ロールを削除
 ```
 <br>
 
