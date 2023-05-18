@@ -28,6 +28,11 @@ systemctl start httpd
 
 <br>
 
+# .htaccess
+HTTP（HTTPS）接続を制御する（SSHなどは制御しない）<br>
+
+<br>
+
 **URLリダイレクト**<br>
 confファイルで「mod_rewrite.so」を読み込ませる必要がある<br>
 
