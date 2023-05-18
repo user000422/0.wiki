@@ -82,6 +82,9 @@ cp -r sampleDir newDir # -r ディレクトリごとコピー
 cp -p sample/sample.txt newdir # -p ディレクトリ構造ごとコピー（パーミッション属性保持）
 cp -rp sample/sample.txt newdir # rとp
 
+# mv（move）ファイルやディレクトリ移動
+mv fromDir/sample.txt toDir/sample.txt
+
 # rm ファイル削除
 rm -i sample.txt # 確認して削除
 
