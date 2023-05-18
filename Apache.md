@@ -10,11 +10,19 @@
 service httpd restart
 ```
 ```shell
-# 設定反映（RHEL）
+# RHEL
+
+# 状態確認
+systemctl status httpd
+
+# 設定反映
 systemctl reload httpd
 
-# 起動（RHEL）
+# 起動
 systemctl start httpd
+
+# 停止
+systemctl stop httpd
 ```
 <br>
 
