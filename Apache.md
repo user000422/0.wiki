@@ -6,6 +6,12 @@
 
 
 ```shell
+# バージョン確認
+httpd -v
+```
+<br>
+
+```shell
 # 再起動
 service httpd restart
 ```
