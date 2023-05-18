@@ -39,6 +39,10 @@ systemctl stop httpd
 
 # .htaccess
 HTTP（HTTPS）接続を制御する（SSHなどは制御しない）<br>
+```shell
+# 接続許可（指定IP）
+Require ip 000.000.000.000
+```
 
 <br>
 
