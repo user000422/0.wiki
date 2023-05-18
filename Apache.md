@@ -8,11 +8,12 @@
 ```shell
 # 再起動
 service httpd restart
-
-# 設定反映（Red Hat）
+```
+```shell
+# 設定反映（RHEL）
 systemctl reload httpd
 
-# 起動（Red Hat）
+# 起動（RHEL）
 systemctl start httpd
 ```
 <br>
