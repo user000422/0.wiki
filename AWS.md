@@ -20,6 +20,7 @@
 <br>
 
 **インスタンス基本構成（Udemyより）** … `ELB` `Route53` `AutoScaling` `CloudFront`<br>
+**障害対策定番構成（PingTより）** … `ELB` + `Auto Scaling`<br>
 
 <br>
 
