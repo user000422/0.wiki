@@ -1,22 +1,4 @@
-## 基本
-**RDBMS（リレーショナルデータベース管理システム）**… 行、列、表でデータを管理するシステム<br>
 
-**DML（データ操作言語）**… SELECT INSERT UPDATE DELETE<br>
-**DDL（データ定義言語）**… CREATE DROP ALTER TRUNCATE<br>
-**DCL（データ制御言語）**… GRANT REVOKE<br>
-**トランザクション制御** … COMMIT ROLLBACK<br>
-
-**■環境変数**<br>
-ORACLE_BASE … xxxxx<br>
-ORACLE_HOME … Oracleソフトをインストールするディレクトリ<br>
-ORACLE_SID  … Oracleインスタンス名<br>
-
-**■データベースファイル**<br>
-データファイル … 表や索引を格納<br>
-REDOログファイル … DBの更新履歴を記録 障害復旧に使用される<br>
-制御ファイル … DBに関する様々な構成情報および管理情報を記録 多重化推奨<br>
-
-<br>
 
 # データベース（データベースファイル）
 
