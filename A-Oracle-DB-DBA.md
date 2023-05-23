@@ -176,8 +176,6 @@ REDOログバッファへ変更履歴を書き込む<br>
 <br>
 
 ## バックアップ
-**SQL Developerでバックアップ**<br>
-テーブルを選択 > 右クリック > エクスポート<br>
 
 **■稼働モード**
 |  | NOARCHIVELOGモード | ARCHIVELOGモード |
