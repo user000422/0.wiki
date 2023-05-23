@@ -4,6 +4,8 @@ Oracle Database Administration II 1Z0-083
 | --- | --- | --- | --- |
 | 120分 | 68問 | 57% | 34,300円（税抜） |
 
+演習問題理解度100%はマスト…<br>
+
 <br>
 
 ※下記はsilver<br>
