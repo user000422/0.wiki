@@ -267,7 +267,8 @@ sqlldr sample_user/sample_pass TABLE=sample_table
 <br>
 
 # SQL Developer
-xxx
+**■バックアップ**<br>
+テーブルを選択 > 右クリック > エクスポート<br>
 
 <br>
 
