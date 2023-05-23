@@ -33,10 +33,10 @@ CramMediaのオンライン問題集は試験と全く同じ問題やかなり�
 その他頻出「cloudfront」「S3」「ELB」「Autoscaling」「SQS」「ECS」「EKS」<br>
 
 **■勉強方法**<br>
-ping-t 序盤400問は各サービスについて軽く理解する程度でいい（1問1答形式は本番の形式ではないし）<br>
-ping-t 終盤<br>
-公式模擬試験<br>
-Udemy<br>
+1.ping-t 序盤400問は各サービスについて軽く理解する程度でいい（1問1答形式は本番の形式ではないし）<br>
+2.ping-t 終盤<br>
+3.公式模擬試験<br>
+4.Udemy アソシエイト模擬試験問題集（6回分390問）<br>
 
 **■試験範囲**<br>
 https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/<br>
