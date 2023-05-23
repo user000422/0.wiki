@@ -4,6 +4,8 @@ Oracle Database Administration II 1Z0-083
 | --- | --- | --- | --- |
 | 120分 | 68問 | 57% | 34,300円（税抜） |
 
+<br>
+
 ※下記はSileber
 出題割合「DBA:55%、SQL:45%」<br>
 「すべて選びなさい」は出題されない<br>
