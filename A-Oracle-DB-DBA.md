@@ -77,42 +77,6 @@ SELECT DBMS_XDB_CONFIG.GETHTTPSPORT FROM DUAL;
 アクションメニューで変更したい項目を選択<br>
 <br>
 
-## ネットワーク
-**Oracle Net** … クライアントがDB（DBサーバ）へアクセスするためのツール<br>
-クライアント/サーバ接続では、DBサーバとクライアントにOracle Netのインストールが必要<br>
-Webクライアント接続では、DBサーバとWebサーバにOracle Netのインストールが必要<br>
-
-サービス … クライアントがDBを判別する際に利用する<br>
-
-**tnsnames.ora** … DB接続情報（ファイルはクライアント側に配置）<br>
-tnsnames.oraファイルを自分で作成する場合は ` Oracle Net Configuration Assistant ` を使用する<br>
-手順 > ローカル・ネットサービス名構成 > 追加 > プロトコル「TCP」> ポート「1521」<br>
-
-**■ネーミングメソッド**<br>
-**ローカルネーミング** … 「tnsnames.ora」を利用し、ネットサービス名と接続記述子をマッピング<br>
-**xxxxxネーミング** … xxxxx<br>
-
-**接続記述子** … DBへの接続情報 listener.oraに記述されている情報など<br>
-**接続識別子（ネットサービス名）** … 接続記述子に付けた名前<br>
-接続記述子例
-```
-ネットサービス名 =
-  (DESCRIPTION =
-    (ADDRESS=LIST =
-      (ADRESS = (PROTOCOL = TCP)(HOST = ホスト名)(port = 1521)
-    )
-    (CONNECT_DATA =
-      (SERVICE_NAME = サービス名)
-    )
-```
-
-**接続文字列** … 「ユーザ名」、「パスワード」、「@」、「接続識別子」 で構成<br>
-接続識別子は「接続記述子」か「ネットサービス名」で指定<br>
-
-**Oracle Net Manager** … 「listener.ora」、「tnsnames.ora」を編集するツール<br>
-
-<br>
-
 ## インスタンス（Oracle インスタンス）
 
 システム識別子（SID） … インスタンスを区別 環境変数` ORACLE_SID `<br>
