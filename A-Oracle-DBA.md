@@ -68,7 +68,7 @@ PUBLICロール … PUBLICロールに権限を付与するとすべてのユー
 | 事前定義済みロール | 説明 | 所有権限 |
 | --- | --- | --- |
 | CONNECT | DB接続のためのシステム権限 | CREATE SESSION |
-| DBA | ほとんどの管理操作を行えるロール、SYSおよびSYSTEMユーザに付与される | |
+| DBA | ほとんどの管理操作を行える SYS、SYSTEMユーザ | |
 | SELECT_CATALOG_ROLE | データディクショナリビューへのSELECT権限 | |
 <br>
 
