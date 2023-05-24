@@ -59,6 +59,9 @@ SET HEADING OFF
 -- nullデータを別の文字に置換して表示
 -- デフォルトだと空で表示されNULLと分かりづらいため
 SET NULL NULL -- NULLの場合「NULL」と表示する
+
+-- LONG 結果の出力バイト数を設定（trigger_bodyなど長いSQLは初期値だと少ししか表示されないためLONGで対応）
+SET LONG 10000
 ```
 
 ```sql
