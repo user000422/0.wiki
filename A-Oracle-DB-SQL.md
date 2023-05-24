@@ -106,12 +106,16 @@ SELECT * FROM V$SQL ORDER BY FIRST_LOAD_TIME DESC; -- 並び替え（作成時�
 -- DBA_TABLESPACES 表領域の情報（表領域名、表領域ステータス、表領域内容）
 SELECT * FROM DBA_TABLESPACES;
 
--- DBA_SYS_PRIVS 付与権限確認（ユーザやロールに対する）
+-- DBA_SYS_PRIVS 付与されているシステム権限（ユーザやロールに対する）
 -- PRIVILEGE 付与権限
 SELECT * FROM DBA_SYS_PRIVS;
 SELECT * FROM DBA_SYS_PRIVS WHERE GRANTEE = 'sample_user'; -- ユーザ指定
 
--- DBA_ROLE_PRIVS ロール情報
+-- DBA_TAB_PRIVS 付与されているオブジェクト権限（ユーザやロールに対する）
+-- PRIVILEGE 付与権限
+SELECT PRIVILEGE FROM DBA_TAB_PRIVS WHERE GRANTEE = 'sample_user'; -- ユーザ指定
+
+-- DBA_ROLE_PRIVS 付与されているロール情報
 -- GRANTED_ROLE 付与権限
 SELECT GRANTED_ROLE FROM DBA_ROLE_PRIVS WHERE GRANTEE = 'sample_user';
 
