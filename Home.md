@@ -1,3 +1,36 @@
+```
+授業動画や教科書の内容を踏まえて、以下の設問に答えなさい。答えはすべて解答欄に記入すること。
+問１．日本語の意味に合うように、（　）に適切な語を入れなさい。
+（1）その答えが正しいはずはない。
+The answer（　　）（　　）right.
+（2）私は彼女にいくつか質問をしたが、彼女はどうしても答えようとしなかった。
+I asked her some questions, but she（　　）answer them.
+（3）その公園にはたくさんの美しい花があった。写真を撮っておくべきだったなぁ。
+There were a lot of beautiful flowers in the park. I（　　）（　　）taken some pictures.
+（4）彼は昨日、1日中サッカーをしたので、疲れているに違いない。
+He（　　）（　　）tired because he played soccer all day yesterday.
+
+問２．各組の英文がほぼ同じ意味になるように、（　）に適切な語を入れなさい。
+（1）（a）Let’s sing together.
+（b）（　　）（　　）sing?
+（2）（a）Must I do my homework before dinner?
+（b）（　　）I（　　）（　　）do my homework before dinner?
+（3）（a）You ought not to break your promise.
+（b）You（　　）（　　）break your promise.
+
+問３．（　）に入れるのに適切な語句を、それぞれ①〜④から選び、数字で答えなさい。
+（1）I（　　）often go traveling with my family when I was a child.
+① would				② will				③ should				④ shall
+（2）（　　）I hold your baggage?
+① Will					② Shall				③ Ought				④ Would
+（3）（　　）you lend me your bicycle?
+① May					② Shall				③ Will					④ Ought
+（4）He isn’t rich, so he（　　）bought such an expensive car.
+① may have			② should have	③ must have			④ cannot have
+
+```
+<br>
+
 **■AWS CDK**<br>
 期待されているサービス<br>
 
