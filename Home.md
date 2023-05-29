@@ -16,7 +16,7 @@ need/used to の用法
 （1）その答えが正しいはずはない。
 The answer（can't）（be）right.
 （2）私は彼女にいくつか質問をしたが、彼女はどうしても答えようとしなかった。
-I asked her some questions, but she（　　）answer them.
+I asked her some questions, but she（wouldn't）answer them.
 （3）その公園にはたくさんの美しい花があった。写真を撮っておくべきだったなぁ。
 There were a lot of beautiful flowers in the park. I（　　）（　　）taken some pictures.
 （4）彼は昨日、1日中サッカーをしたので、疲れているに違いない。
