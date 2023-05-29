@@ -20,7 +20,7 @@ I asked her some questions, but she（wouldn't）answer them.
 （3）その公園にはたくさんの美しい花があった。写真を撮っておくべきだったなぁ。
 There were a lot of beautiful flowers in the park. I（should）（have）taken some pictures.
 （4）彼は昨日、1日中サッカーをしたので、疲れているに違いない。
-He（　　）（　　）tired because he played soccer all day yesterday.
+He（must）（be）tired because he played soccer all day yesterday.
 
 問２．各組の英文がほぼ同じ意味になるように、（　）に適切な語を入れなさい。
 （1）（a）Let’s sing together.
