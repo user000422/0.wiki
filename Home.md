@@ -18,10 +18,10 @@ need/used to の用法
 （b）（Shall）（we）sing?
 （2）---
 （a）Must I do my homework before dinner?
-（b）（　　）I（　　）（　　）do my homework before dinner?
+（b）（Do）I（have）（to）do my homework before dinner?
 （3）---
 （a）You ought not to break your promise.
-（b）You（　　）（　　）break your promise.
+（b）You（should）（not）break your promise.
 
 問３．（　）に入れるのに適切な語句を、それぞれ①〜④から選び、数字で答えなさい。
 （1）I（　　）often go traveling with my family when I was a child.
