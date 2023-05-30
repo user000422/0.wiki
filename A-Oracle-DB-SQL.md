@@ -223,6 +223,9 @@ CREATE USER sample_user
 -- オブジェクトを所持しているユーザーを削除する場合は、`CASCADE`オプションが必要
 DROP USER sample_user CASCADE;
 
+-- ALTER USER（IDENTIFIED）パスワードの変更
+ALTER USER sample_user IDENTIFIED BY new_password;
+
 -- ALTER USER（ユーザ名以外の属性を変更可能）
 -- ロック
 ALTER USER sample_user ACCOUNT LOCK;   -- ロック
