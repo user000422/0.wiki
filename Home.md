@@ -13,11 +13,14 @@ need/used to の用法
 
 授業動画や教科書の内容を踏まえて、以下の設問に答えなさい。答えはすべて解答欄に記入すること。
 問２．各組の英文がほぼ同じ意味になるように、（　）に適切な語を入れなさい。
-（1）（a）Let’s sing together.
-（b）（　　）（　　）sing?
-（2）（a）Must I do my homework before dinner?
+（1）---
+（a）Let’s sing together.
+（b）（Shall）（we）sing?
+（2）---
+（a）Must I do my homework before dinner?
 （b）（　　）I（　　）（　　）do my homework before dinner?
-（3）（a）You ought not to break your promise.
+（3）---
+（a）You ought not to break your promise.
 （b）You（　　）（　　）break your promise.
 
 問３．（　）に入れるのに適切な語句を、それぞれ①〜④から選び、数字で答えなさい。
