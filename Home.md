@@ -12,17 +12,6 @@ need/used to の用法
 注意すべき受動態の表現
 
 授業動画や教科書の内容を踏まえて、以下の設問に答えなさい。答えはすべて解答欄に記入すること。
-問２．各組の英文がほぼ同じ意味になるように、（　）に適切な語を入れなさい。
-（1）---
-（a）Let’s sing together.
-（b）（Shall）（we）sing?
-（2）---
-（a）Must I do my homework before dinner?
-（b）（Do）I（have）（to）do my homework before dinner?
-（3）---
-（a）You ought not to break your promise.
-（b）You（should）（not）break your promise.
-
 問３．（　）に入れるのに適切な語句を、それぞれ①〜④から選び、数字で答えなさい。
 （1）I（　　）often go traveling with my family when I was a child.
 ① would				② will				③ should				④ shall
