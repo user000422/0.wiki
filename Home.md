@@ -32,7 +32,7 @@ need/used to の用法
 （1）彼は一生懸命勉強しなければならなかった。（5語）
 He had to study hard.
 （2）きみはそこへ行く必要はなかった。（6語）
-You didn't have to go there.
+You didn't need to go there.
 
 問６．（　）内の語句を使って、日本語の意味に合うように、英文を作りなさい。
 （1）このギターは約300年前に作られました。（about 300 years ago）
