@@ -15,7 +15,7 @@ need/used to の用法
 問３．（　）に入れるのに適切な語句を、それぞれ①〜④から選び、数字で答えなさい。
 （1）I（1）often go traveling with my family when I was a child.
 ① would				② will				③ should				④ shall
-（2）（　　）I hold your baggage?
+（2）（4）I hold your baggage?
 ① Will					② Shall				③ Ought				④ Would
 （3）（　　）you lend me your bicycle?
 ① May					② Shall				③ Will					④ Ought
