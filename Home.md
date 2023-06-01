@@ -12,28 +12,6 @@ need/used to の用法
 注意すべき受動態の表現
 
 授業動画や教科書の内容を踏まえて、以下の設問に答えなさい。答えはすべて解答欄に記入すること。
-問３．（　）に入れるのに適切な語句を、それぞれ①〜④から選び、数字で答えなさい。
-（1）I（1）often go traveling with my family when I was a child.
-① would		② will		③ should	④ shall
-（2）（4）I hold your baggage?
-① Will		② Shall		③ Ought	④ Would
-（3）（1）you lend me your bicycle?
-① May		② Shall		③ Will		④ Ought
-（4）He isn’t rich, so he（4）bought such an expensive car.
-① may have	② should have	③ must have	④ cannot have
-
-問４．次の英文を日本語にしなさい。
-（1）She may have been very busy last night.
-彼女は昨夜、とても忙しかったかもしれません。
-（2）We used to talk about our dreams for the future.
-私たちは以前、将来の夢について話し合っていました。
-
-問５．日本語の意味に合うように、（　）で指示された語数で英文を作りなさい。
-（1）彼は一生懸命勉強しなければならなかった。（5語）
-He had to study hard.
-（2）きみはそこへ行く必要はなかった。（6語）
-You didn't need to go there.
-
 問６．（　）内の語句を使って、日本語の意味に合うように、英文を作りなさい。
 （1）このギターは約300年前に作られました。（about 300 years ago）
 （2）この歌は多くのギタリストによって演奏されてきました。（many guitarists）
