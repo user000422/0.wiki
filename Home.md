@@ -24,7 +24,9 @@ need/used to の用法
 
 問４．次の英文を日本語にしなさい。
 （1）She may have been very busy last night.
+彼女は昨夜、とても忙しかったかもしれません。
 （2）We used to talk about our dreams for the future.
+私たちは以前、将来の夢について話し合っていました。
 
 問５．日本語の意味に合うように、（　）で指示された語数で英文を作りなさい。
 （1）彼は一生懸命勉強しなければならなかった。（5語）
