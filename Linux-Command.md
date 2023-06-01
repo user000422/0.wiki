@@ -102,6 +102,7 @@ mkdir -m 777 `date '+%Y%m%d'`sample # dateコマンドで日付利用したデ�
 find /home/abc.dat # ディレクトリを指定しファイルを検索
 find -name "*abc.dat" # ワイルドカードを使用し、ファイル名で検索
 find -name "*.dat" -o -name "*.sh" # or検索
+find /home -type l # type l ディレクトリ配下のシンボリックリンクを検索
 
 # grep 文字列検索
 grep sampleword sample.txt
