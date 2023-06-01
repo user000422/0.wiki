@@ -14,11 +14,11 @@ need/used to の用法
 授業動画や教科書の内容を踏まえて、以下の設問に答えなさい。答えはすべて解答欄に記入すること。
 問３．（　）に入れるのに適切な語句を、それぞれ①〜④から選び、数字で答えなさい。
 （1）I（1）often go traveling with my family when I was a child.
-① would				② will				③ should				④ shall
+① would		② will			③ should		④ shall
 （2）（4）I hold your baggage?
-① Will					② Shall				③ Ought				④ Would
-（3）（　　）you lend me your bicycle?
-① May					② Shall				③ Will					④ Ought
+① Will		② Shall		③ Ought			④ Would
+（3）（1）you lend me your bicycle?
+① May		② Shall			③ Will		④ Ought
 （4）He isn’t rich, so he（　　）bought such an expensive car.
 ① may have			② should have	③ must have			④ cannot have
 
