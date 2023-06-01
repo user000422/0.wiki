@@ -113,7 +113,8 @@ SELECT * FROM DBA_SYS_PRIVS WHERE GRANTEE = 'sample_user'; -- ユーザ指定
 
 -- DBA_TAB_PRIVS 付与されているオブジェクト権限（ユーザやロールに対する）
 -- PRIVILEGE 付与権限
-SELECT PRIVILEGE FROM DBA_TAB_PRIVS WHERE GRANTEE = 'sample_user'; -- ユーザ指定
+-- TABLE_NAME オブジェクト名
+SELECT PRIVILEGE, TABLE_NAME FROM DBA_TAB_PRIVS WHERE GRANTEE = 'sample_user'; -- ユーザ指定
 
 -- DBA_ROLE_PRIVS 付与されているロール情報
 -- GRANTED_ROLE 付与権限
