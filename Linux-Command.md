@@ -43,6 +43,10 @@ usermod -u 999 sampleuser
 # shell
 sh sample.sh # シェル実行
 sh sample.sh 2021 # 引数を指定し、シェル実行
+
+# メモリ キャッシュクリア
+sync; echo 1 > /proc/sys/vm/drop_caches # ページキャッシュのみ
+sync; echo 3 > /proc/sys/vm/drop_caches # ページキャッシュとdentry、inodes
 ```
 <br>
 
