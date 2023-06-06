@@ -93,3 +93,7 @@ $result = SAMPLE_DATA;
 {/literal}
 ```
 <br>
+
+**■PHPバージョンによる使用不可メソッド**<br>
+**eregi** … PHP7以降は使用不可<br>
+
