@@ -42,7 +42,7 @@ Lisa didn’t（）like（）anything.
 （7）私はパーティーでボブと話をして楽しみました。（at the party）
 （8）彼は日本語を話すのが上手です。（He is good）
 （9）朝食を食べないのは健康に良くありません。（for your health）
-```　
+```
 
 ```
 ポストは1階 入ってすぐ
