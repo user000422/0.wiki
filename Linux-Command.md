@@ -105,8 +105,8 @@ find -name "*.dat" -o -name "*.sh" # or検索
 find /home -type l # type l ディレクトリ配下のシンボリックリンクを検索
 
 # grep 文字列検索
-grep sampleword sample.txt
 grep -r sampleword sampleDir # rオプション ディレクトリ内のファイルも検索（なければディレクトリ内を検索できない）
+grep -r --include='*.php' sampleword sampleDir # include 検索対象の拡張子を指定
 
 # tail ファイル内末尾閲覧
 tail sample.txt
