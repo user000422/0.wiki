@@ -366,3 +366,12 @@ SELECT * FROM sampleTable
 AS OF TIMESTAMP TO_TIMESTAMP('2021-01-01 10:00:00'), ('YYYY-MM-DD HH24:MI:SS');
 ```
 <br>
+
+**■間違ってテーブルのデータをUPDATEしてしまった場合の対応**<br>
+10分前のテーブルを取得<br>
+```sql
+SELECT * FROM sample_table AS OF TIMESTAMP (SYSTIMESTAMP - INTERVAL '10' MINUTE);
+```
+<br>
+
+
