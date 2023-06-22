@@ -250,4 +250,8 @@ mkswap /var/swap
 
 Swapファイルを有効に
 swapon /var/swap
+
+次回以降の物理サーバの起動時にSwap領域を自動的に有効にするために、Swap領域の設定を追加します。
+vi /etc/fstab
+/var/swap swap swap defaults 0 0
 ```
