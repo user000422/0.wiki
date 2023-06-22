@@ -2,57 +2,44 @@
 7月24日～夏スク<br>
 https://hr.jtbcom.co.jp/wp-content/uploads/2020/08/%e3%82%b3%e3%83%a9%e3%83%a0%e5%9b%b31.jpg<br>
 ```
-授業動画や教科書の内容を踏まえて、以下の設問に答えなさい。答えはすべて解答欄に記入すること。
-不定詞の名詞的用法
-不定詞の形容詞的用法
-不定詞の副詞的用法
-SVO＋不定詞
-不定詞の意味上の主語否定の副詞の位置
-動名詞の働き
-動名詞の意味上の主語と否定語の位置
-動名詞のさまざまな形
-動名詞を使った重要表現
-動名詞と不定詞
+問１．［　］から適切な語句を選びなさい。（5点✖️3）
+（1）The early bird［catches / caught］the worm. <ことわざ>
+（2）He［belongs / is belonging］to the music club.
+（3）This train will stop when a typhoon［comes / will come］.
+（4）Tom［did / was doing］his homework when I entered his room.
+（5）My sister［has been / was］in Italy since last month.
 
-問１．［］から適切な語句を選びなさい。
-（1）Please remember［turn / turned / to turn］off the light.
-（2）He caught a bad cold, so he gave up［swim / to swim / swimming］in the sea.
-（3）Susan was worried about［be / being / her］late for the meeting.
-
-問２．日本語の意味に合うように、（）に適切な語を入れなさい。
-（1）私の両親は私に留学してほしいと思っている。
-My parents（）me（）（）abroad.
-（2）明日の午後に卓球をするのはどうですか。
-How（）（）table tennis tomorrow afternoon?
-（3）そんなことを言うなんて、彼は礼儀正しい。
-It（）（）（）him to say such a thing.
-（4）リサは何もする気になれなかった。
-Lisa didn’t（）like（）anything.
-
-問３．日本語の意味に合うように、［］の語句を並べ替えて全文を書きなさい。
-（1）窓を開けてもよろしいでしょうか。（1語不要）
-［the window / mind / would / open / opening / you / my］?
-（2）彼は車の運転に慣れている。
-［is / used / he / driving / to］.
-（3）彼が入学試験に合格することを、私は確信している。
-［of / passing / I’m / the entrance examination / his / sure］.
+問２．日本語の意味に合うように、（　）に適切な語を入れなさい。
+（1）（a）昨日は雨が降った。It（　　）yesterday.
+（b）そのとき、雨が降っていた。It（　　）（　　）then.
+（c）私が起きたとき、雨はすでに2時間近く降り続いていた。
+It（　　）（　　）（　　）for nearly two hours when I got up.
+（d）今、雨が激しく降っている。It（　　）（　　）hard now.
+（e）今朝から雨が降り続いている。It（　　）（　　）（　　）since this morning.
+（f）明日、雨が降るだろう。It（　　）（　　）tomorrow.
+（g）明日の今頃、雨が降っているだろう。It（　　）（　　）（　　）at this time tomorrow.
 
 
-問４．各組の英文がほぼ同じ意味になるように、（）に適切な語を入れなさい。
-（1）（a）No one knows what will happen next.
-（b）There is（）（）what will happen next.
+問４．各組の英文がほぼ同じ意味になるように、（　）に適切な語を入れなさい。
+（1）（a）Daisy came to Japan five years ago, and she still lives in Japan.
+（b）Daisy（　　）（　　）（　　）Japan for five years.
+（2）（a）This is my second visit to Hong Kong.
+（b）I（　　）（　　）Hog Kong twice.
+（3）（a）We have had no snow for two years.
+（b）（　　）（　　）snowed for two years.
+（4）（a）I have seen the movie three times, and I’ll see it again.
+（b）I（　　）（　　）（　　）the movie four times if I see it again.
+（5）（a）My brother became a math teacher three years ago.
+（b）My brother（　　）（　　）a math teacher for three years.
 
+問５．次の英文を日本語にしなさい。
+（1）What were you doing after school today?
+（2）What have you been doing since this morning?
+（3）Helen had lived in New York for five years before she moved to Tokyo.
 
-問５．（）内の語句を使って、日本語の意味に合うように、英文を作りなさい。
-（1）私と話をする時間はありますか。（with me）
-（2）私は通訳になるために一生懸命勉強しています。（I am studying hard）
-（3）私の姉は成長して翻訳家になりました。（a translator）
-（4）私はその知らせを聞いて、とてもうれしかった。（I was very happy）
-（5）5か国語を話すなんて、彼女は天才にちがいありません。（She must be a genius）
-（6）先生は私に、朝に勉強するように助言してくれました。（My teacher advised）
-（7）私はパーティーでボブと話をして楽しみました。（at the party）
-（8）彼は日本語を話すのが上手です。（He is good）
-（9）朝食を食べないのは健康に良くありません。（for your health）
+問６．不定詞の3用法について、具体的な例文を用いて説明しなさい。
+
+問7．動名詞の働きについて、具体的な例文を用いて説明しなさい。
 ```
 
 ```
