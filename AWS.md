@@ -239,6 +239,10 @@ EC2などの利用料金の見直しをチェック<br>
 **AWS CLI** … スクリプトを使用して複数のAWSサービスを管理<br>
 
 **■AWS CodeCommit** … Gitリポジトリ管理<br>
+ユーザIDとパスワードはIAMで管理（IAM > ユーザー > セキュリティ認証情報）<br>
+パスワードは発行後しか確認できないため再確認したい場合はパスワードリセットなど行うこと<br>
+
+<br>
 
 ## 請求
 | | Cost Explorer | AWS料金計算ツール | Pricing Calculator |
