@@ -14,3 +14,8 @@ https://chromedriver.chromium.org/downloads<br>
 https://www.selenium.dev/downloads/<br>
 「selenium-server-[最新バージョン].jar」をダウンロード<br>
 ダウンロードしたjarを格納 `C:\SeleniumServer\selenium-server-standalone-2.47.1.jar`<br>
+
+<br>
+
+# 起動
+
