@@ -7,6 +7,7 @@ Selenium3までは「Java8」、Selenium4からは「Java11」で動作する。
 https://chromedriver.chromium.org/downloads<br>
 ダウンロードしたChromeDriverを格納 公式より `C:\WebDriver\bin\chromedriver.exe`<br>
 環境変数を設定（PATH）`C:\WebDriver\bin`<br>
+コマンドプロンプトで `chromedriver.exe --version` 表示されたら成功<br>
 
 <br>
 
@@ -19,4 +20,7 @@ https://www.selenium.dev/downloads/<br>
 <br>
 
 # 起動
+
+
+
 
