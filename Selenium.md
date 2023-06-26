@@ -9,3 +9,4 @@ https://chromedriver.chromium.org/downloads<br>
 <br>
 
 **■（クライアント側）selenium-server-standalone**<br>
+https://www.selenium.dev/downloads/<br>
