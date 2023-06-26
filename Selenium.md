@@ -6,6 +6,7 @@ Selenium3までは「Java8」、Selenium4からは「Java11」で動作する。
 バージョンの最初だけ一致させること（例:114<br>
 https://chromedriver.chromium.org/downloads<br>
 ダウンロードしたChromeDriverを格納 公式より `C:\WebDriver\bin\chromedriver.exe`<br>
+環境変数を設定（PATH）`C:\WebDriver\bin`<br>
 
 <br>
 
