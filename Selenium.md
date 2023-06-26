@@ -5,6 +5,7 @@
 自身の使用しているChromeのバージョンと同じバージョンのChromeDriverをダウンロード<br>
 バージョンの最初だけ一致させること（例:114<br>
 https://chromedriver.chromium.org/downloads<br>
+ダウンロードしたChromeDriverを格納 `C:\SeleniumServer\chromedriver.exe`<br>
 
 <br>
 
