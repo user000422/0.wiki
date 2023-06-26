@@ -1,5 +1,5 @@
 # 導入
-
+Selenium3までは「Java8」、Selenium4からは「Java11」で動作する。
 
 **■（クライアント側）ChromeDriver**<br>
 自身の使用しているChromeのバージョンと同じバージョンのChromeDriverをダウンロード<br>
