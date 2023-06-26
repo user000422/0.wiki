@@ -9,7 +9,7 @@ https://chromedriver.chromium.org/downloads<br>
 
 <br>
 
-**■（クライアント側）selenium-server-standalone**<br>
+**■（クライアント側）Selenium Server（selenium-server-standalone）**<br>
 ※事前にJavaのインストールをしていない場合、Javaのインストールが必要（Java SE8 Development Kit 8）<br>
 https://www.selenium.dev/downloads/<br>
 「selenium-server-[最新バージョン].jar」をダウンロード<br>
