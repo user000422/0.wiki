@@ -3,41 +3,6 @@ IPA `magical001`/`magical001#`<br>
 7月24日～夏スク<br>
 https://hr.jtbcom.co.jp/wp-content/uploads/2020/08/%e3%82%b3%e3%83%a9%e3%83%a0%e5%9b%b31.jpg<br>
 ```
-問１．［　］から適切な語句を選びなさい。（5点✖️3）
-（1）The early bird［catches / caught］the worm. <ことわざ>
-（2）He［belongs / is belonging］to the music club.
-（3）This train will stop when a typhoon［comes / will come］.
-（4）Tom［did / was doing］his homework when I entered his room.
-（5）My sister［has been / was］in Italy since last month.
-
-問２．日本語の意味に合うように、（　）に適切な語を入れなさい。
-（1）（a）昨日は雨が降った。It（　　）yesterday.
-（b）そのとき、雨が降っていた。It（　　）（　　）then.
-（c）私が起きたとき、雨はすでに2時間近く降り続いていた。
-It（　　）（　　）（　　）for nearly two hours when I got up.
-（d）今、雨が激しく降っている。It（　　）（　　）hard now.
-（e）今朝から雨が降り続いている。It（　　）（　　）（　　）since this morning.
-（f）明日、雨が降るだろう。It（　　）（　　）tomorrow.
-（g）明日の今頃、雨が降っているだろう。It（　　）（　　）（　　）at this time tomorrow.
-
-
-問４．各組の英文がほぼ同じ意味になるように、（　）に適切な語を入れなさい。
-（1）（a）Daisy came to Japan five years ago, and she still lives in Japan.
-（b）Daisy（　　）（　　）（　　）Japan for five years.
-（2）（a）This is my second visit to Hong Kong.
-（b）I（　　）（　　）Hog Kong twice.
-（3）（a）We have had no snow for two years.
-（b）（　　）（　　）snowed for two years.
-（4）（a）I have seen the movie three times, and I’ll see it again.
-（b）I（　　）（　　）（　　）the movie four times if I see it again.
-（5）（a）My brother became a math teacher three years ago.
-（b）My brother（　　）（　　）a math teacher for three years.
-
-問５．次の英文を日本語にしなさい。
-（1）What were you doing after school today?
-（2）What have you been doing since this morning?
-（3）Helen had lived in New York for five years before she moved to Tokyo.
-
 問６．不定詞の3用法について、具体的な例文を用いて説明しなさい。
 
 問7．動名詞の働きについて、具体的な例文を用いて説明しなさい。
