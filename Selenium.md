@@ -20,6 +20,8 @@ https://www.selenium.dev/downloads/<br>
 <br>
 
 # 起動
+**■（クライアント）Selenium Server**<br>
+コマンドプロンプト `java -jar C:\SeleniumServer\selenium-server-4.10.0.jar standalone`<br>
 
 
 
