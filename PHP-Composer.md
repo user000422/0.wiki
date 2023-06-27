@@ -16,3 +16,14 @@ composer -V
 ```
 <br>
 
+# コマンド
+```shell
+# バージョン確認
+composer -V
+
+# パッケージ一覧確認
+composer show
+```
+
+
+
