@@ -5,6 +5,12 @@ Selenium3までは「Java8」、Selenium4からは「Java11」で動作する。
 ```
 ■GoogleChrome
 yum install https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm
+
+■ChromeDriver
+cd /usr/local/src
+wget https://chromedriver.storage.googleapis.com/114.0.5735.90/chromedriver_linux64.zip
+unzip chromedriver_linux64.zip
+mv chromedriver /usr/local/bin/
 ```
 
 <br>
