@@ -12,8 +12,6 @@
 
 <br>
 
-# 拡張機能
-
 | 拡張機能 | 説明 |
 | --- | --- |
 | Intelephense | PHPコード解析 |
@@ -21,8 +19,6 @@
 | Remote - SSH | SSH接続 左下に接続用緑ボタン |
 | Dev Containers | dockerr連携 ※旧名「Remote - Containers」|
 | Python（Microsoftの） | Python開発に必須 |
-
-<br>
 
 ## WSL 連携
 ■**前提**<br>
