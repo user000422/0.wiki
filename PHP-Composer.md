@@ -28,5 +28,9 @@ composer -V
 composer show
 ```
 
+<br>
+
+# パッケージのインストール
+`composer.json` にパッケージを記述してインストールする必要がある<br>
 
 
