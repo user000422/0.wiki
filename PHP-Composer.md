@@ -11,6 +11,9 @@ cd /usr/local/bin # 移動
 # ダウンロード
 curl -sS https://getcomposer.org/installer | php
 
+# リネーム
+mv /usr/local/bin/composer.phar /usr/local/bin/composer
+
 # バージョン確認
 composer -V
 ```
