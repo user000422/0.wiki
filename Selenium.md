@@ -1,6 +1,12 @@
 # 導入
 Selenium3までは「Java8」、Selenium4からは「Java11」で動作する。
 
+■すべてアプリケーションサーバで完結させる手順
+```
+■GoogleChrome
+yum install https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm
+```
+
 **■（クライアント側）ChromeDriver**<br>
 自身の使用しているChromeのバージョンと同じバージョンのChromeDriverをダウンロード<br>
 バージョンの最初だけ一致させること（例:114<br>
