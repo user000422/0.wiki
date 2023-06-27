@@ -13,18 +13,14 @@
 <br>
 
 # 拡張機能
-**■Intelephense**<br>
-PHPコード解析<br>
 
-**■Remote - WSL**<br>
-WSL連携<br>
-
-**■Remote - SSH**<br>
-SSH接続<br>
-左下に接続用緑ボタン<br>
-
-**■Python（Microsoftの）**<br>
-Python開発に必須<br>
+| 拡張機能 | 説明 |
+| --- | --- |
+| Intelephense | PHPコード解析 |
+| Remote - WSL | WSL連携 |
+| Remote - SSH | SSH接続 左下に接続用緑ボタン |
+| Dev Containers | dockerr連携 ※旧名「Remote - Containers」|
+| Python（Microsoftの） | Python開発に必須 |
 
 <br>
 
