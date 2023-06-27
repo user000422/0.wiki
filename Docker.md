@@ -1,3 +1,10 @@
+# 導入
+**■WSl2のインストール**<br>
+PowerShellを管理者で実行<br>
+コマンド `wsl --install`<br>
+
+<br>
+
 # 基本構成
 
 ```
