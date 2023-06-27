@@ -17,6 +17,11 @@ https://hr.jtbcom.co.jp/wp-content/uploads/2020/08/%e3%82%b3%e3%83%a9%e3%83%a0%e
 「to + 動詞の原形」が副詞のように機能しているもの。
 
 問7．動名詞の働きについて、具体的な例文を用いて説明しなさい。
+
+1.補語として機能する My hobby is [taking] pictures.（教科書）
+2.主語として機能する [Remembering] peoples names is difficult.（教科書）
+3.他動詞の目的語として機能する My grandfather enjoys [playing] golf.（教科書）
+4.前置詞の目的語として機能する She is good at [baking] cookies.（教科書）
 ```
 
 ```
