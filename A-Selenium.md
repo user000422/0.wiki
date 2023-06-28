@@ -76,6 +76,8 @@ driver.quit()
 # 要素の取得
 sample = driver.find_element(By.CLASS_NAME, "sample_class") # class名から
 
+# クリック
+sample_elment.click()
 ```
 <br>
 
