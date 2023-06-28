@@ -9,40 +9,37 @@
 <br>
 
 ■すべてアプリケーションサーバで完結させる手順
-```
-■GoogleChrome
+```shell
+# GoogleChrome
 yum install https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm
 
-■ChromeDriver
+# ChromeDriver
+# インストールしたGoogleChromeのバージョンと同じバージョンのChromeDriverをダウンロード
+# バージョンの最初だけ一致させること（例:114
+# URL https://chromedriver.chromium.org/downloads
 cd /usr/local/src
 wget https://chromedriver.storage.googleapis.com/114.0.5735.90/chromedriver_linux64.zip
 unzip chromedriver_linux64.zip
 mv chromedriver /usr/local/bin/
+
+# Python3（インストールされていない場合）
+yum install python3
+
+# Selenium Server
+pip3 install selenium
+
+# 日本語フォント
+yum install ipa-gothic-fonts ipa-mincho-fonts ipa-pgothic-fonts ipa-pmincho-fonts
+
+# composer
+cd /usr/local/bin
+curl -sS https://getcomposer.org/installer | php
+# 拡張子を削除
+mv /usr/local/bin/composer.phar /usr/local/bin/composer
 ```
 
 <br>
 
-**■（クライアント側）ChromeDriver**<br>
-自身の使用しているChromeのバージョンと同じバージョンのChromeDriverをダウンロード<br>
-バージョンの最初だけ一致させること（例:114<br>
-https://chromedriver.chromium.org/downloads<br>
-ダウンロードしたChromeDriverを格納 公式より `C:\WebDriver\bin\chromedriver.exe`<br>
-環境変数を設定（PATH）`C:\WebDriver\bin`<br>
-コマンドプロンプトで `chromedriver.exe --version` 表示されたら成功<br>
-
-<br>
-
-**■（クライアント側）Selenium Server（selenium-server-standalone）**<br>
-※事前にJavaのインストールをしていない場合、Javaのインストールが必要（Java 11）<br>
-https://www.selenium.dev/downloads/<br>
-「selenium-server-[最新バージョン].jar」をダウンロード<br>
-ダウンロードしたjarを格納 `C:\SeleniumServer\selenium-server-standalone-2.47.1.jar`<br>
-
-<br>
-
-# 起動
-**■（クライアント）Selenium Server**<br>
-コマンドプロンプト `java -jar C:\SeleniumServer\selenium-server-4.10.0.jar standalone`<br>
 
 
 
