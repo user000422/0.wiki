@@ -58,6 +58,7 @@ driver = webdriver.Chrome('/usr/local/bin/chromedriver', options=options)
 driver.get('https://google.com')
 
 # スクリーンショット
+# 引数:フルパス
 driver.save_screenshot('sample.png')
 
 # ブラウザを閉じる
