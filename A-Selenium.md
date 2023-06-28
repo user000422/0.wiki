@@ -68,6 +68,15 @@ driver.save_screenshot('sample.png')
 # ブラウザを閉じる
 driver.quit()
 ```
+
+■基本操作（Selenium4）
+```py
+# driver
+
+# 要素の取得
+sample = driver.find_element(By.CLASS_NAME, "sample_class") # class名から
+
+```
 <br>
 
 
