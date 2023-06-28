@@ -54,7 +54,7 @@ options.add_argument('--disable-dev-shm-usage')
 # ChromeのWebDriverを作成
 driver = webdriver.Chrome('/usr/local/bin/chromedriver', options=options)
 
-# ウェブサイトを開く
+# ブラウザを起動（指定URL）
 driver.get('https://google.com')
 
 # スクリーンショット
