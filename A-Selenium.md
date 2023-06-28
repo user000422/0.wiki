@@ -87,6 +87,11 @@ sample_elments[0].click() # 配列（ラジオボタンなど）
 
 # テキスト入力
 sample_elment.send_keys("hello")
+
+# セレクトボックス 特殊
+sample_select_element = driver.find_element(By.NAME, "sample_select")
+sample_select = Select(sample_select_element) # セレクトボックス用オブジェクトに変換
+sample_select.select_by_index(0) # セレクトボックス指定（インデックス）
 ```
 <br>
 
