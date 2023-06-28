@@ -45,6 +45,7 @@ mv /usr/local/bin/composer.phar /usr/local/bin/composer
 find_elements_by_*系は「Selenium4.3」で廃止された<Br>
 sample.py（テストスクリプト）
 ```py
+# from は 公式に準拠した記述
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 
