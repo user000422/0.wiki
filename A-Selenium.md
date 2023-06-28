@@ -46,6 +46,7 @@ find_elements_by_*系は「Selenium4.3」で廃止された<Br>
 sample.py（テストスクリプト）
 ```py
 from selenium import webdriver
+from selenium.webdriver.common.by import By
 
 # ヘッドレスでの実行が必要になるため、ヘッドレスで必要なオプションを追加します。
 options = webdriver.ChromeOptions()
