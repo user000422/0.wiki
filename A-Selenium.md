@@ -42,6 +42,7 @@ mv /usr/local/bin/composer.phar /usr/local/bin/composer
 <br>
 
 # 開発
+find_elements_by_*系は「Selenium4.3」で廃止された<Br>
 sample.py（テストスクリプト）
 ```py
 from selenium import webdriver
