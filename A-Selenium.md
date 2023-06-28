@@ -80,6 +80,9 @@ sample_elments = driver.find_elements(By.NAME, "sample_radio_btn") # name名か�
 # クリック
 sample_elment.click()
 sample_elments[0].click() # 配列（ラジオボタンなど）
+
+# テキスト入力
+sample_elment.send_keys("hello")
 ```
 <br>
 
