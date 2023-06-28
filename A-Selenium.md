@@ -72,6 +72,9 @@ driver.quit()
 
 ■基本操作（Selenium4）
 ```py
+# Selectを使用する際は必要
+from selenium.webdriver.support.select import Select
+
 # driver
 
 # 要素の取得
