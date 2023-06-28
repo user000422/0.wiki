@@ -1,10 +1,11 @@
 # 導入
 
-■Seleniumバージョン別動作環境
+**■Seleniumバージョン別動作環境**
 | ver | Java | Python |
 | --- | --- | --- |
 | Selenium3 | Java8 | |
 | Selenium4 | Java11 | Python3 |
+<br>
 
 ■すべてアプリケーションサーバで完結させる手順
 ```
