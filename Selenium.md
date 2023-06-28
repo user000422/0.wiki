@@ -43,6 +43,24 @@ mv /usr/local/bin/composer.phar /usr/local/bin/composer
 # 開発
 ```py
 from selenium import webdriver
+
+# ヘッドレスでの実行が必要になるため、ヘッドレスで必要なオプションを追加します。
+options = webdriver.ChromeOptions()
+options.add_argument('--headless')
+options.add_argument('--no-sandbox')
+options.add_argument('--disable-dev-shm-usage')
+
+# ChromeのWebDriverを作成
+driver = webdriver.Chrome('/usr/local/bin/chromedriver', options=options)
+
+# ウェブサイトを開く
+driver.get('https://google.com')
+
+# スクリーンショット
+driver.save_screenshot('sample.png')
+
+# ブラウザを閉じる
+driver.quit()
 ```
 <br>
 
