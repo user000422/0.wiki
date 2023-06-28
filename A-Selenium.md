@@ -47,7 +47,7 @@ from selenium import webdriver
 
 # ヘッドレスでの実行が必要になるため、ヘッドレスで必要なオプションを追加します。
 options = webdriver.ChromeOptions()
-options.add_argument('--headless')
+options.add_argument('--headless') # ヘッドレスモード（画面描画を行わない）
 options.add_argument('--no-sandbox')
 options.add_argument('--disable-dev-shm-usage')
 
