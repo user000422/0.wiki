@@ -2,7 +2,8 @@
 公式ドキュメント https://www.selenium.dev/ja/documentation<br>
 一般的にはアプリケーションサーバで完結させる。（クライアントのブラウザでキャプチャではない）<br>
 
-**■Seleniumバージョン別動作環境**
+**■Seleniumバージョン別動作環境**<br>
+Pythonがメジャー
 | ver | Java | Python |
 | --- | --- | --- |
 | Selenium3 | Java8 | |
