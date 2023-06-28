@@ -1,5 +1,9 @@
 # 導入
-Selenium3までは「Java8」、Selenium4からは「Java11」で動作する。
+
+| | Java | Python |
+| --- | --- | --- |
+| Selenium3 | 8 | |
+| Selenium4 | 11 | 3 |
 
 ■すべてアプリケーションサーバで完結させる手順
 ```
