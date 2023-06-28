@@ -1,6 +1,7 @@
 # 導入
 
-| | Java | Python |
+■Seleniumバージョン別動作環境
+| ver | Java | Python |
 | --- | --- | --- |
 | Selenium3 | 8 | |
 | Selenium4 | 11 | 3 |
