@@ -3,8 +3,8 @@
 ■Seleniumバージョン別動作環境
 | ver | Java | Python |
 | --- | --- | --- |
-| Selenium3 | 8 | |
-| Selenium4 | 11 | 3 |
+| Selenium3 | Java8 | |
+| Selenium4 | Java11 | Python3 |
 
 ■すべてアプリケーションサーバで完結させる手順
 ```
