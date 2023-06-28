@@ -74,10 +74,12 @@ driver.quit()
 # driver
 
 # 要素の取得
-sample = driver.find_element(By.CLASS_NAME, "sample_class") # class名から
+sample_elment = driver.find_element(By.CLASS_NAME, "sample_class") # class名から
+sample_elments = driver.find_elements(By.NAME, "sample_radio_btn") # name名から（ラジオボタン 配列）
 
 # クリック
 sample_elment.click()
+sample_elments[0].click() # 配列（ラジオボタンなど）
 ```
 <br>
 
