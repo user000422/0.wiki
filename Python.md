@@ -181,6 +181,14 @@ result = random.randint(1, 100)
 ```
 <br>
 
+**■SSH接続**<br>
+```python
+import paramiko
+
+client = paramiko.SSHClient()
+```
+<br>
+
 **■PostgreSQL（psycopg2）**<br>
 ```python
 import psycopg2
