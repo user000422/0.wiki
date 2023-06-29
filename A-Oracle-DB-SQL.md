@@ -124,7 +124,8 @@ SELECT GRANTED_ROLE FROM DBA_ROLE_PRIVS WHERE GRANTEE = 'sample_user';
 -- DBA_FREE_SPACE データファイルの空き領域
 SELECT * FROM DBA_FREE_SPACE;
 
--- DBA_USERS ユーザー情報
+-- DBA_USERS ユーザー（スキーマ）情報
+-- username ユーザ（スキーマ）名
 SELECT * FROM DBA_USERS;
 SELECT username FROM DBA_USERS;
 
