@@ -114,4 +114,19 @@ sample_select.select_by_index(0) # セレクトボックス指定（インデッ
 エクスポートしたpythonファイルを実行する想定<br>
 起動コマンド（コマンドプロンプト） `pytest C:\sample\export_test.py`<br>
 
+```py
+# エクスポート後に追記したもの
+from selenium.webdriver.chrome.service import Service
+from selenium.webdriver.chrome.options import Options
+
+# setup_methodの改造
+  def setup_method(self, method):
+    self.service = Service(executable_path='C:\WebDriver\bin\chromedriver.exe')
+    self.options = Options()
+    self.options.add_argument('--ignore-certificate-errors') ## ssl証明書が有効ではないサイト用（通常は必要ない）
+    self.driver = webdriver.Chrome(service=self.service, options=self.options)
+    self.vars = {}
+
+```
+<br>
 
