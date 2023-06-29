@@ -114,6 +114,10 @@ sample_select.select_by_index(0) # セレクトボックス指定（インデッ
 エクスポートしたpythonファイルを実行する想定<br>
 起動コマンド（コマンドプロンプト） `pytest C:\sample\export_test.py`<br>
 
+**Pytestルール**<br>
+ファイル名は「testXXX.py」<br>
+クラス名は「TestXXX」<br>
+
 ```py
 # エクスポート後に追記したもの
 from selenium.webdriver.chrome.service import Service
