@@ -2,7 +2,7 @@
 公式ドキュメント https://www.selenium.dev/ja/documentation<br>
 一般的にはアプリケーションサーバで完結させる。（クライアントのブラウザでキャプチャではない）<br>
 
-**Selenium IDE** … 「Google Chrome」Seleniumブラウザ拡張機能<br>
+**■Selenium IDE** … 「Google Chrome」Seleniumブラウザ拡張機能<br>
 <br>
 
 **■Seleniumバージョン別動作環境**<br>
