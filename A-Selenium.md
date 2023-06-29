@@ -98,5 +98,8 @@ sample_select.select_by_index(0) # セレクトボックス指定（インデッ
 ```
 <br>
 
+# Selenium IDE
+エクスポートしたpythonファイルを実行する想定<br>
+起動コマンド（コマンドプロンプト） `pytest C:\sample\export_test.py`<br>
 
 
