@@ -169,6 +169,15 @@ logging.basicConfig(filename='sample/sample.log')
 ```
 <br>
 
+**■乱数**<br>
+```python
+import random
+
+# 指定数値から生成する場合
+numbers = [1, 2, 3]
+result = random.choice(numbers)
+```
+<br>
 
 **■PostgreSQL（psycopg2）**<br>
 ```python
