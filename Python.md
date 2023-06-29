@@ -12,13 +12,12 @@ Unixコマンド<br>
 
 <br>
 
-## ライブラリ
-**psycopg2** … postgreSQL<br>
-`pip install psycopg2-binary` ※AWS Lambdaに対応している<br>
-`pip install psycopg2` ※AWS Lambdaに対応していない<br>
-
-**MSAL** … MSAL Python<br>
-`pip install msal`<br>
+**■ライブラリ**
+| ライブラリ | コマンド | 説明 |
+| --- | --- | --- |
+| psycopg2 | | postgreSQL |
+| MSAL | pip install msal | MSAL |
+| | | |
 
 <br>
 
