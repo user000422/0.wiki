@@ -176,6 +176,9 @@ import random
 # 指定数値から生成する場合
 numbers = [1, 2, 3]
 result = random.choice(numbers)
+
+# 指定範囲（整数）から生成する場合
+result = random.randint(1, 100)
 ```
 <br>
 
