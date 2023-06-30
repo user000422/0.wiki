@@ -210,6 +210,16 @@ target.connect(TARGET_SERVER_HOSTNAME, 22, TARGET_SERVER_USERNAME, TARGET_SERVER
 ```
 <br>
 
+**■Oracle**<br>
+```python
+
+# SQL
+cursor = conn.cursor()
+cursor.execute("SELECT * FROM sample_table") # SQL実行
+conn.close() # 閉じる
+```
+<br>
+
 **■PostgreSQL（psycopg2）**<br>
 ```python
 import psycopg2
