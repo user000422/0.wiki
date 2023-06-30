@@ -23,6 +23,9 @@ sudo vi sample.txt # rootユーザでコマンド実行
 # 現在のユーザ名
 whoami
 
+# 自身以外のユーザでコマンド実行
+sudo -u sample_user cd /tmp
+
 # OSバージョン確認（Redhat）
 cat /etc/redhat-release
 
