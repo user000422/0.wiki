@@ -189,24 +189,23 @@ client = paramiko.SSHClient()
 client.set_missing_host_key_policy(paramiko.AutoAddPolicy())
 client.connect('000.000.000.000', username='sample_user', password='sample_password')
 ```
-<br>
 
-**■SSH接続（踏み台経由の場合）**<br>
 ```python
+# SSH接続（踏み台経由の場合）
 import paramiko
-from sshtunnel import SSHTunnelForwarder
 
-with SSHTunnelForwarder(
-    ('000.000.000.000', 22),        # 踏み台サーバのホストと、ポート番号
-    ssh_username='sample_user',     # 踏み台サーバのユーザ名
-    ssh_password='sample_password', # 踏み台サーバのユーザ名
-    remote_bind_address=('000.000.000.001', 22) # 接続先サーバのホストと、ポート番号
-) as tunnel:
-    local_port = tunnel.local_bind_port
-    client = paramiko.SSHClient()
-    client.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-    client.connect('000.000.000.000', 22, 'sample_user', 'sample_password') # 接続先サーバ情報
-    stdin, stdout, stderr = client.exec_command('ls -l') # コマンド実行
+bastion = paramiko.SSHClient()
+bastion.set_missing_host_key_policy(paramiko.AutoAddPolicy())
+bastion.connect(JUMP_SERVER_HOSTNAME, 22, JUMP_SERVER_USERNAME, JUMP_SERVER_PASSWORD)
+
+transport = bastion.get_transport()
+dest_addr = (TARGET_SERVER_HOSTNAME, 22)
+local_addr = (JUMP_SERVER_HOSTNAME, 22)
+channel = transport.open_channel("direct-tcpip", dest_addr, local_addr)
+    
+target = paramiko.SSHClient()
+target.set_missing_host_key_policy(paramiko.AutoAddPolicy())
+target.connect(TARGET_SERVER_HOSTNAME, 22, TARGET_SERVER_USERNAME, TARGET_SERVER_PASSWORD, sock=channel)
 ```
 <br>
 
