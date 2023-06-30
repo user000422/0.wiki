@@ -160,6 +160,14 @@ result = str(sample_num)  # 数値を文字列型に変換
 ```
 <br>
 
+**■日時**<br>
+```python
+import datetime
+
+
+```
+<br>
+
 **■logging** … ログ<br>
 ```python
 import logging
