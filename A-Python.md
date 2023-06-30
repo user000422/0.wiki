@@ -15,6 +15,7 @@ Unixコマンド<br>
 **■ライブラリ**
 | ライブラリ | コマンド | 説明 |
 | --- | --- | --- |
+| cx_Oracle | pip install cx_Oracle | Oracle |
 | psycopg2 | | postgreSQL |
 | MSAL | pip install msal | MSAL |
 | paramiko | pip install paramiko | SSH接続 |
