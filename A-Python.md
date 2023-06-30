@@ -218,7 +218,12 @@ conn = cx_Oracle.connect('sample_user', 'sample_password', dsn)
 
 cursor = conn.cursor()
 cursor.execute("SELECT * FROM sample_table") # SQL発行
-conn.close() # 閉じる
+
+# 結果を1行ずつ取得（全て取得）
+row = cursor.fetchone()
+
+# カーソルを開放
+conn.close()
 ```
 <br>
 
