@@ -223,6 +223,7 @@ conn = cx_Oracle.connect('sample_user', 'sample_password', dsn)
 
 cursor = conn.cursor()
 cursor.execute("SELECT * FROM sample_table") # SQL発行
+cursor.execute("SELECT * FROM sample_table WHERE id=:id", id=100) # SQL発行 バインド
 
 # 結果を1行ずつ取得（全て取得）
 row = cursor.fetchone()
