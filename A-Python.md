@@ -158,9 +158,10 @@ result = str(sample_num)  # 数値を文字列型に変換
 
 **■日時**<br>
 ```python
-import datetime
+# datetimeのdatetimeを使用する（ややこしいがこれが一般的）
+from datetime import datetime
 
-
+result = datetime.now() # 現在データを取得
 ```
 <br>
 
