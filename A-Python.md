@@ -213,7 +213,9 @@ target.connect(TARGET_SERVER_HOSTNAME, 22, TARGET_SERVER_USERNAME, TARGET_SERVER
 **■Oracle**<br>
 ```python
 
-# SQL
+# connect（スキーマ名, スキーマパスワード, dsn）
+conn = cx_Oracle.connect('sample_user', 'sample_password', dsn)
+
 cursor = conn.cursor()
 cursor.execute("SELECT * FROM sample_table") # SQL実行
 conn.close() # 閉じる
