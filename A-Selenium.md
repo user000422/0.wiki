@@ -113,6 +113,7 @@ sample_select.select_by_index(0) # セレクトボックス指定（インデッ
 # Selenium IDE
 エクスポートしたpythonファイルを実行する想定<br>
 起動コマンド（コマンドプロンプト） `pytest C:\sample\export_test.py`<br>
+起動コマンド（コマンドプロンプト） `pytest -s C:\sample\export_test.py` ※print関数で出力したい場合「s」オプション<br>
 
 **Pytestルール**<br>
 ファイル名は「testXXX.py」<br>
