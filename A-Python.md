@@ -106,23 +106,19 @@ for value in sample_dict[0].values():
 ```
 <br>
 
-**■メソッド**<br>
-第一引数は`self`を設定すること（呼び出し側での第一引数の設定は必要なし）<br>
-辞書型引数は参照渡し<br>
+**■基本構文**<br>
 ```python
-def sample_method(self, data):
-    return True
-
-# 呼び出し側
-self.sample_method(sample_data)     # クラス内からはselfで呼びだす
-instance.sample_method(sample_data) # クラス外からはインスタンスで呼びだす
-```
-<br>
-
-**■クラス**<br>
-```python
+# クラス
 class SampleClass:
-    # innner
+    # メソッド
+    # 第一引数は`self`を設定すること（呼び出し側での第一引数の設定は必要なし）
+    # 辞書型引数は参照渡し
+    def sample_method(self, data):
+        return True
+
+    # メソッド（呼び出し側）
+    self.sample_method(sample_data)     # クラス内からはselfで呼びだす
+    instance.sample_method(sample_data) # クラス外からはインスタンスで呼びだす
 ```
 <br>
 
