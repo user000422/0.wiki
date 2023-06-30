@@ -20,6 +20,9 @@ su - oracle # Oracleユーザに切り替え
 sudo su # rootユーザに切り替え（パスワードは現在ユーザのパスワードでよい）
 sudo vi sample.txt # rootユーザでコマンド実行
 
+# 現在のユーザ名
+whoami
+
 # OSバージョン確認（Redhat）
 cat /etc/redhat-release
 
