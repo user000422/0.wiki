@@ -1,33 +1,11 @@
 覚醒しろ！！<br>
-IPA `magical001`/`magical001#`<br>
 7月24日～夏スク<br>
+
 https://hr.jtbcom.co.jp/wp-content/uploads/2020/08/%e3%82%b3%e3%83%a9%e3%83%a0%e5%9b%b31.jpg<br>
-```
-用法1
-不定詞の名詞的用法
-「to + 動詞の原形」が名詞として機能しているもの。
-
-用法2
-不定詞の形容詞的用法
-「to + 動詞の原形」が名詞を修飾しているもの。
-
-
-用法3
-不定詞の副詞的用法
-「to + 動詞の原形」が副詞のように機能しているもの。
-
-問7．動名詞の働きについて、具体的な例文を用いて説明しなさい。
-
-1.補語として機能する My hobby is [taking] pictures.（教科書）
-2.主語として機能する [Remembering] peoples names is difficult.（教科書）
-3.他動詞の目的語として機能する My grandfather enjoys [playing] golf.（教科書）
-4.前置詞の目的語として機能する She is good at [baking] cookies.（教科書）
-```
 
 ```
-ポストは1階 入ってすぐ
 日本大学通信教育部1号館 駅から3分～4分ほど歩く
-入りやすい建物
+入りやすい建物 ポストは1階入ってすぐ
 ```
 
 **■AWS CDK**<br>
@@ -46,10 +24,7 @@ https://www.ap-siken.com/apbbs.php<br>
 （回答）TAC : https://www.tac-school.co.jp/kouza_joho/sokuhou.html<br>
 （回答）ITEC : https://www.itec.co.jp/auto_mark/<br>
 （回答）大原 : https://www.o-hara.jp/course/joho/joh_answer_flash<br>
-インシデント発生時のサービス復旧時間<br>
-会計系業務システムのサービス時間<br>
-ネットワークから切り離す<br>
-
+<br>
 
 ■
 https://www.saisoncard.co.jp/credictionary/bussinesscard/soho-tax-payment.html
@@ -75,7 +50,6 @@ User.Read.All（委任）<br>
 ・導入予定のライブラリは環境に適合しているか（バージョンによってインストール不可）<br>
 ・設計書、DBテーブル定義書は更新されているか、存在しているか<br>
 ・画面数で考える（ファンクションポイント法）<br>
-・xxx<br>
 
 Java, C#<br>
 JavaScript ( Node.js ・ React)<br>
@@ -114,15 +88,6 @@ SELECT シーケンス名.nextval FROM DUAL; // 次の値を得る。
 開発リソース用シートを作成すると便利。パス、ファイル名、画面名、機能名などの<br>
 
 業務知識を叩き込むのは有用。お客様とスムーズなやり取り、信頼を得る。
-<br>
-
-
-『現代思想の教科書』112頁～117頁
-
-■文化の概念
-https://docs.microsoft.com/ja-jp/azure/active-directory/develop/scenario-daemon-acquire-token?tabs=python<br>
-https://dev.classmethod.jp/articles/microsoft-graph-python/<br>
-https://docs.microsoft.com/ja-jp/graph/api/message-get?view=graph-rest-1.0&tabs=http<br>
 
 <br>
 
