@@ -89,6 +89,7 @@ if 'A' in sample_text:
 <br>
 
 **■for in**<br>
+他言語のように繰り返しの停止条件等は指定できない（常に拡張forのイメージ）<br>
 Listか辞書か把握するのがとても大切<br>
 ```python
 # 配列を値でループ
