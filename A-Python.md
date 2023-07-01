@@ -4,8 +4,6 @@
 Pythonバージョン確認 コマンド（Unix）<br>
 ` python3 --verison `<br>
 
-公式配布パッケージはPythonインストール時に自動でインストールされる<br>
-
 **■サードパーティ製パッケージ インストール**<br>
 Unixコマンド<br>
 ` sudo apt install python3-pip `<br>
@@ -13,6 +11,7 @@ Unixコマンド<br>
 <br>
 
 **■ライブラリ**
+公式配布パッケージはPythonインストール時に自動でインストールされる<br>
 | ライブラリ | コマンド | 説明 |
 | --- | --- | --- |
 | cx_Oracle | pip install cx_Oracle | Oracle ※「c++ build」が必要な場合もある |
