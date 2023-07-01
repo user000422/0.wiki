@@ -1,4 +1,6 @@
 ## 概要
+試験レビュー　https://toniemon.com/qualification-python3-engineer-basic-exam/<br>
+
 インタプリタ言語<br>
 
 Pythonバージョン確認 コマンド（Unix）<br>
