@@ -3,7 +3,7 @@ AWS環境に向けてselenium実行すればいいだけでは<br>
 backlogの課題 サーバ構築 AP動作確認の未消化のものを調査してもらう<br>
 rsyncshを考慮することも伝える<br>
 
-覚醒しろ！！<br>
+覚醒 人を導く 誠実さ<br>
 7月24日～夏スク<br>
 
 https://hr.jtbcom.co.jp/wp-content/uploads/2020/08/%e3%82%b3%e3%83%a9%e3%83%a0%e5%9b%b31.jpg<br>
