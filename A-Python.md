@@ -45,17 +45,6 @@ SAMPLE_CONST = 100 # 定数
 ```
 <br>
 
-**■辞書**<br>
-```python
-sample_dict = {}
-sample_dict = {'りんご':100, 'めろん':300}
-
-sample_dict['りんご'] = 120 # 値を設定
-result = sample_dict['color']     # 値を取得（値が存在しない場合はエラー）
-result = sample_dict.get('color') # 値を取得（値が存在しない場合は「None」を返す）
-```
-<br>
-
 **■List**<br>
 ```python
 sample_list = []       # 宣言（空）
@@ -73,6 +62,17 @@ del sample_list[0] # 要素を削除（第一引数:インデックス）
 
 
 result = len(sample_list) # len 要素数を取得
+```
+<br>
+
+**■Dictionary**<br>
+```python
+sample_dict = {}
+sample_dict = {'Apple':100, 'Banana':300}
+
+sample_dict['りんご'] = 120 # 値を設定
+result = sample_dict['color']     # 値を取得（値が存在しない場合はエラー）
+result = sample_dict.get('color') # 値を取得（値が存在しない場合は「None」を返す）
 ```
 <br>
 
@@ -106,6 +106,10 @@ for value in sample_dict.values():
 # 多次元配列を値でループ
 for value in sample_dict[0].values():
     print(value)
+
+# items Dictionary等でキーと値を同時に取得
+for key, value in sample_dict.items():
+    print(key, value)
 ```
 <br>
 
