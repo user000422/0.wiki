@@ -63,7 +63,8 @@ sample_list = [10, 20] # 宣言（初期値）
 
 result = sample_list[0] # 取得
 
-sample_list.append(30) # append 末尾に要素を追加
+sample_list.append(30)           # append 末尾に要素を追加
+sample_list.extend(sample_list2) # extend 末尾にデータ（listなど）を追加
 
 result = len(sample_list) # len 要素数を取得
 ```
