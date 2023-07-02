@@ -109,11 +109,8 @@ class SampleClass:
     # メソッド
     # 第一引数は`self`を設定すること（呼び出し側での第一引数の設定は必要なし）
     # 辞書型引数は参照渡し
-    def sample_method(self, data):
-        return True
-
-    # メソッド 引数にデフォルト値を設定できる
-    def sample_method(self, data=10):
+    # 引数にデフォルト値を設定できる
+    def sample_method(self, data, color='white'):
         return True
 
     # メソッド（呼び出し側）
