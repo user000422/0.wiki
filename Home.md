@@ -1,3 +1,4 @@
+AWS環境に向けてselenium実行すればいいだけでは<br>
 backlogの課題 サーバ構築 AP動作確認の未消化のものを調査してもらう<br>
 rsyncshを考慮することも伝える<br>
 
