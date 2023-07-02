@@ -63,10 +63,14 @@ sample_list = [10, 20] # 宣言（初期値）
 
 result = sample_list[0] # 取得
 
-sample_list.append(10)    # append 末尾に値を追加
-sample_list.insert(1, 40) # insert index指定位置（引数1）に値（引数2）を追加
+sample_list.append(10)    # append 末尾に要素を追加
+sample_list.insert(1, 40) # insert index指定位置（引数1）に要素（引数2）を追加
 
 sample_list.extend(sample_list2) # extend 末尾にデータ（listなど）を追加
+
+sample_list.pop(0) # 要素を削除（第一引数:インデックス）
+del sample_list[0] # 要素を削除（第一引数:インデックス）
+
 
 result = len(sample_list) # len 要素数を取得
 ```
