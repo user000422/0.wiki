@@ -254,7 +254,12 @@ cursor.execute("SELECT * FROM sample_table WHERE id=:id", id=100) # SQL発行 �
 # 結果を1行ずつ取得（全て取得）
 row = cursor.fetchone()
 
-# カーソルを開放
+
+# INSERT
+cursor.execute('INSERT INTO sample_table(id) VALUES(:id)', id=100) # SQL発行 バインド
+conn.commit() # コミット（INSERTは必須）
+
+# カーソルを開放（必須）
 conn.close()
 ```
 <br>
