@@ -92,6 +92,10 @@ if not True:
 # 特定文字列が含まれるか
 if 'A' in sample_text:
    return
+
+# Noneを条件に（is None）（否定は is not None）
+if sample_value is None
+    return
 ```
 <br>
 
