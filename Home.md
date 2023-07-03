@@ -1,6 +1,7 @@
 Readmeとcsvと一緒にコミットする Readmeは総合テストの参考に<br>
 Pythonのコードレビューをお願いする<br>
 
+★integrity 良い単語<br>
 覚醒 人を導く 誠実さ 高潔<br>
 7月24日～夏スク<br>
 
