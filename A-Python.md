@@ -169,7 +169,16 @@ result = str(sample_num)  # 数値を文字列型に変換
 # datetimeのdatetimeを使用する（ややこしいがこれが一般的）
 from datetime import datetime
 
-result = datetime.now() # 現在データを取得
+# 最初に行うのが一般的
+dt_now = datetime.now() # 現在データを取得（形式 YYYY-MM-DD HH:MM:SS.xxxxxx）
+
+# 各フォーマットで取得（int型）
+dt_year  = dt_now.year  # 年を取得（YYYY）
+dt_month = dt_now.month # 月を取得（MM）
+
+# 各フォーマットで取得 strftime（文字列型）
+# 月のフォーマットで1桁月の際に頭に「0」をつけたいため使用した
+dt_month = .strftime("%m") # 月を取得（MM 必ず2桁（1桁の場合は頭に「0」））
 ```
 <br>
 
