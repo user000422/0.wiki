@@ -132,6 +132,10 @@ class SampleClass:
 
 **■文字列操作**<br>
 ```python
+# 連結
+result = 'ABC' + 'DEF'  # 文字列の場合
+result = 'ABC' + str(1) # int型の場合 キャストを使用
+
 # スライス（開始インデックスから終了インデックスまでの文字を取得）
 # 終了インデックスの文字は含まない
 # マイナスは末尾から開始
@@ -178,7 +182,8 @@ dt_month = dt_now.month # 月を取得（MM）
 
 # 各フォーマットで取得 strftime（文字列型）
 # 月のフォーマットで1桁月の際に頭に「0」をつけたいため使用した
-dt_month = .strftime("%m") # 月を取得（MM 必ず2桁（1桁の場合は頭に「0」））
+dt_month = dt_now.strftime("%m") # 月を取得（MM 必ず2桁（1桁の場合は頭に「0」））
+dt_day   = dt_now.strftime("%d") # 日を取得（dd 必ず2桁（1桁の場合は頭に「0」））
 ```
 <br>
 
