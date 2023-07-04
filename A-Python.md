@@ -1,4 +1,4 @@
-## 概要
+# 概要
 試験レビュー　https://toniemon.com/qualification-python3-engineer-basic-exam/<br>
 
 インタプリタ言語<br>
@@ -23,7 +23,7 @@ Unixコマンド<br>
 
 <br>
 
-## プログラミング
+# プログラミング
 文末のセミコロン（` ; `）は非推奨<br>
 インデントは 「半角スペース」4つ<br>
 
