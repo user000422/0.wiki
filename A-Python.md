@@ -34,6 +34,23 @@ Unixコマンド<br>
 ```
 <br>
 
+**■基本構文**<br>
+```python
+# クラス
+class SampleClass:
+    # メソッド
+    # 第一引数は`self`を設定すること（呼び出し側での第一引数の設定は必要なし）
+    # 辞書型引数は参照渡し
+    # 引数にデフォルト値を設定できる
+    def sample_method(self, data, color='white'):
+        return True
+
+    # メソッド（呼び出し側）
+    self.sample_method(sample_data)     # クラス内からはselfで呼びだす
+    instance.sample_method(sample_data) # クラス外からはインスタンスで呼びだす
+```
+<br>
+
 **■変数**<br>
 データ型の指定は不要<br>
 定数は存在しないため、変数名を大文字にすることで定数として扱う<br>
@@ -114,23 +131,6 @@ for value in sample_dict[0].values():
 # items Dictionary等でキーと値を同時に取得
 for key, value in sample_dict.items():
     print(key, value)
-```
-<br>
-
-**■基本構文**<br>
-```python
-# クラス
-class SampleClass:
-    # メソッド
-    # 第一引数は`self`を設定すること（呼び出し側での第一引数の設定は必要なし）
-    # 辞書型引数は参照渡し
-    # 引数にデフォルト値を設定できる
-    def sample_method(self, data, color='white'):
-        return True
-
-    # メソッド（呼び出し側）
-    self.sample_method(sample_data)     # クラス内からはselfで呼びだす
-    instance.sample_method(sample_data) # クラス外からはインスタンスで呼びだす
 ```
 <br>
 
