@@ -43,22 +43,20 @@ class SampleClass:
     # 辞書型引数は参照渡し
     # 引数にデフォルト値を設定できる
     def sample_method(self, data, color='white'):
+
+        # 変数
+        # データ型の指定は不要
+        sample_num = 10   # 数値
+        sample_str = 'OK' # 文字列
+
+        # 定数（定数は存在しないため、変数名を大文字にすることで定数として扱う）
+        SAMPLE_CONST = 100 # 定数
+
         return True
 
     # メソッド（呼び出し側）
     self.sample_method(sample_data)     # クラス内からはselfで呼びだす
     instance.sample_method(sample_data) # クラス外からはインスタンスで呼びだす
-```
-<br>
-
-**■変数**<br>
-データ型の指定は不要<br>
-定数は存在しないため、変数名を大文字にすることで定数として扱う<br>
-```python
-sample_num = 10   # 数値
-sample_str = 'OK' # 文字列
-
-SAMPLE_CONST = 100 # 定数
 ```
 <br>
 
