@@ -241,7 +241,6 @@ target.connect(TARGET_SERVER_HOSTNAME, 22, TARGET_SERVER_USERNAME, TARGET_SERVER
 
 **■Oracle**<br>
 ```python
-
 # connect（スキーマ名, スキーマパスワード, dsn）
 conn = cx_Oracle.connect('sample_user', 'sample_password', dsn)
 
@@ -251,7 +250,7 @@ cursor.execute("SELECT * FROM sample_table WHERE id=:id", id=100) # SQL発行 �
 
 # 結果を1行ずつ取得（全て取得）
 row = cursor.fetchone()
-
+result_col = row[0] # カラムの値を取得（インデックス = カラム何番目か）
 
 # INSERT
 cursor.execute('INSERT INTO sample_table(id) VALUES(:id)', id=100) # SQL発行 バインド
