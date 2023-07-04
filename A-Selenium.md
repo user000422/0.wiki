@@ -110,6 +110,9 @@ driver.find_element(By.NAME, "sample_class").send_keys("hello")
 sample_select_element = driver.find_element(By.NAME, "sample_select")
 sample_select = Select(sample_select_element) # セレクトボックス用オブジェクトに変換
 sample_select.select_by_index(0) # セレクトボックス指定（インデックス）
+
+# 新しく開いたタブに切り替える（インデックス）
+driver.switch_to.window(driver.window_handles[1])
 ```
 <br>
 
