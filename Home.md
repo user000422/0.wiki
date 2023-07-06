@@ -17,6 +17,10 @@ https://hr.jtbcom.co.jp/wp-content/uploads/2020/08/%e3%82%b3%e3%83%a9%e3%83%a0%e
 入りやすい建物 ポストは1階入ってすぐ
 ```
 
+プロジェクトに「PHPUnit」「Selenium」をゼロから一人で導入した実績。<br>
+プロジェクトに「EC2」「VPC」「Gitcommit」の開発環境をゼロから一人で構築した実績。<br>
+プロジェクトに「Docker」の開発環境をゼロから一人で構築した実績。<br>
+
 **■AWS CDK**<br>
 期待されているサービス<br>
 
