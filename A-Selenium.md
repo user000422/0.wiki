@@ -85,10 +85,13 @@ driver.save_screenshot('sample.png')
 driver.quit()
 ```
 
-■基本操作（Selenium4）
+**■基本操作（Selenium4）**
 ```py
 # Selectを使用する際は必要
 from selenium.webdriver.support.select import Select
+
+# 待機 第一引数:秒
+time.sleep(1)
 
 # driver
 
