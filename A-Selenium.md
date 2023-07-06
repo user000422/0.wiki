@@ -115,6 +115,17 @@ sample_select.select_by_index(0) # セレクトボックス指定（インデッ
 # 新しく開いたタブに切り替える（インデックス）
 driver.switch_to.window(driver.window_handles[1])
 ```
+
+```python
+# スマートフォン
+  def setup_method(self, method):
+    self.service = Service(executable_path=r"C:\WebDriver\bin\chromedriver.exe")
+    self.options = Options()
+    mobile_emulation = { "deviceName": "Galaxy S5" }
+    self.options.add_experimental_option("mobileEmulation", mobile_emulation)
+    self.driver = webdriver.Chrome(service=self.service, options=self.options)
+    self.vars = {}
+```
 <br>
 
 # Selenium IDE
