@@ -100,10 +100,8 @@ sample_elments = driver.find_elements(By.NAME, "sample_radio_btn") # name名か�
 sample_elment.click()
 sample_elments[0].click() # 配列（ラジオボタンなど）
 
-# テキスト入力
-sample_elment.send_keys("hello")
-
 # テキスト入力（要素の取得と同時に行う）（一般的）
+# 注意点 : すでに入力されている場合追記される
 driver.find_element(By.NAME, "sample_class").send_keys("hello")
 
 # セレクトボックス 特殊
