@@ -121,8 +121,8 @@ driver.switch_to.window(driver.window_handles[1])
   def setup_method(self, method):
     self.service = Service(executable_path=r"C:\WebDriver\bin\chromedriver.exe")
     self.options = Options()
-    mobile_emulation = { "deviceName": "Galaxy S5" }
-    self.options.add_experimental_option("mobileEmulation", mobile_emulation)
+    mobile_emulation = { "deviceName": "Galaxy S5" } # 端末指定
+    self.options.add_experimental_option("mobileEmulation", mobile_emulation) # スマートフォン設定
     self.driver = webdriver.Chrome(service=self.service, options=self.options)
     self.vars = {}
 ```
