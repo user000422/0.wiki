@@ -108,6 +108,10 @@ if not True:
 if 'A' in sample_text:
    return
 
+# 特定の数値が含まれるか（範囲指定）
+if sample_num in range(1, 10): # 数値 1～9
+   return
+
 # Noneを条件に（is None）（否定は is not None）
 if sample_value is None
     return
