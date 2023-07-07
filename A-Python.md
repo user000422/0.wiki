@@ -83,7 +83,11 @@ result = len(sample_list) # len 要素数を取得
 **■Dictionary**<br>
 ```python
 sample_dict = {}
-sample_dict = {'Apple':100, 'Banana':300}
+sample_dict = {
+    'Apple':100,
+    'Banana':300
+}
+
 
 sample_dict['りんご'] = 120 # 値を設定
 result = sample_dict['color']     # 値を取得（値が存在しない場合はエラー）
