@@ -189,6 +189,20 @@ dt_day   = dt_now.strftime("%d") # 日を取得（dd 必ず2桁（1桁の場合�
 ```
 <br>
 
+**■ファイル操作**<br>
+```python
+# ファイルを開く
+# Windowsで実行し相対パスを指定する場合は、Windowsのカレント判定は独特なため注意
+f = open('C:\sample\sample.txt', 'w') # 上書きモード
+
+# ファイルに書き込む
+f.write('Hello\n') # 「\n」で改行
+
+# ファイルを閉じる ※必須
+f.close()
+```
+<br>
+
 **■logging** … ログ<br>
 ```python
 import logging
