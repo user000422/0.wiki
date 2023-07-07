@@ -375,4 +375,21 @@ SELECT * FROM sample_table AS OF TIMESTAMP (SYSTIMESTAMP - INTERVAL '10' MINUTE)
 ```
 <br>
 
+**■シーケンスを進める**<br>
+```sql
+-- 調べる（シーケンスが進むことはない）
+SELECT sequence_name, last_number FROM user_sequences WHERE sequence_name = 'SAMPLE_SEQUENCE';
+
+-- PLSQL
+-- これで進める 例は100進める
+DECLARE 
+   dummy NUMBER;
+BEGIN
+   FOR i IN 1..100 LOOP
+      SELECT SAMPLE_SEQUENCE.NEXTVAL INTO dummy FROM dual;
+   END LOOP;
+END;
+/
+```
+<br>
 
