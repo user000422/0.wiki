@@ -212,17 +212,15 @@ from dateutil.relativedelta import relativedelta
 <br>
 
 **■ファイル操作**<br>
+withを用いる方法が一般的である（いかなる処理で抜ける場合も自動でcloseしてくれるから）<br>
 ```python
 # ファイルを開く
+# 第二引数でモードを設定（r:読み取り専用モード、w:上書きモード）
+# 第二引数を省略した場合は「r」
 # Windowsで実行し相対パスを指定する場合は、Windowsのカレント判定は独特なため注意
-f = open('C:\sample\sample.txt', 'r') # 読み取り専用モード（第二引数を省略した場合も）
-f = open('C:\sample\sample.txt', 'w') # 上書きモード
-
-# ファイルに書き込む
-f.write('Hello\n') # 「\n」で改行
-
-# ファイルを閉じる ※必須
-f.close()
+with open('C:\sample\sample.txt', 'r') as f:
+    # ファイルに書き込む
+    f.write('Hello\n') # 「\n」で改行
 ```
 <br>
 
