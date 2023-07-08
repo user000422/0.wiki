@@ -234,6 +234,9 @@ except ValueError:
 except:
     # すべてのエラーに対応（エラー内容が分からないため注意）
     print("予期せぬエラーです。")
+finally:
+    # try処理の完了後（エラーでも）必ず実行される
+    print("例外処理終了。")
 ```
 <br>
 
