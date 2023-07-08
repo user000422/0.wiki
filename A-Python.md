@@ -47,6 +47,11 @@ Unixコマンド<br>
 ```python
 # クラス
 class SampleClass:
+    # init（コンストラクタ）インスタンス生成時に自動で実行される
+    # 引数を持たせることでインスタンス生成時に値を連携できる
+    def __init__(self, word):
+        self.sample_word = word
+
     # メソッド
     # 第一引数は`self`を設定すること（呼び出し側での第一引数の設定は必要なし）
     # 辞書型引数は参照渡し
