@@ -215,6 +215,7 @@ from dateutil.relativedelta import relativedelta
 ```python
 # ファイルを開く
 # Windowsで実行し相対パスを指定する場合は、Windowsのカレント判定は独特なため注意
+f = open('C:\sample\sample.txt', 'r') # 読み取り専用モード（第二引数を省略した場合も）
 f = open('C:\sample\sample.txt', 'w') # 上書きモード
 
 # ファイルに書き込む
