@@ -224,6 +224,15 @@ with open('C:\sample\sample.txt', 'r') as f:
 ```
 <br>
 
+**■例外処理**<br>
+```python
+try:
+    # 処理
+except ValueError:
+    print("エラーです。")
+```
+<br>
+
 **■logging** … ログ<br>
 ```python
 import logging
