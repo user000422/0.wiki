@@ -2,6 +2,12 @@
 試験レビュー　https://toniemon.com/qualification-python3-engineer-basic-exam/<br>
 特におすすめサイト https://python-basic.com/ （模擬試験アプリ）<br>
 
+**捨てて良い章**<br>
+1章 1問<br>
+2章 1問<br>
+7章 1問<br>
+11章 - 16章 出題なし<br>
+
 インタプリタ言語<br>
 
 Pythonバージョン確認 コマンド（Unix）<br>
