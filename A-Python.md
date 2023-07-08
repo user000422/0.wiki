@@ -1,5 +1,6 @@
 # 概要
 試験レビュー　https://toniemon.com/qualification-python3-engineer-basic-exam/<br>
+特におすすめサイト https://python-basic.com/ （模擬試験アプリ）<br>
 
 インタプリタ言語<br>
 
