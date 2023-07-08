@@ -229,7 +229,11 @@ with open('C:\sample\sample.txt', 'r') as f:
 try:
     # 処理
 except ValueError:
+    # エラー指定
     print("エラーです。")
+except:
+    # すべてのエラーに対応（エラー内容が分からないため注意）
+    print("予期せぬエラーです。")
 ```
 <br>
 
