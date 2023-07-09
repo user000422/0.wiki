@@ -160,6 +160,9 @@ for key, value in sample_dict.items():
 result = 'ABC' + 'DEF'  # 文字列の場合
 result = 'ABC' + str(1) # int型の場合 キャストを使用
 
+# 文字を取得（インデックス指定）
+result = sample_str[0]
+
 # スライス（開始インデックスから終了インデックスまでの文字を取得）
 # 終了インデックスの文字は含まない
 # マイナスは末尾から開始
