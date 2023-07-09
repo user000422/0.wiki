@@ -1,4 +1,5 @@
 # 概要
+実践試験 https://qiita.com/y-vectorfield/items/acc103197165a8788c8c<br>
 ★ 特におすすめサイト https://python-basic.com/ （模擬試験アプリ）<br>
 
 インタプリタ言語<br>
