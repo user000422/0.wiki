@@ -44,6 +44,7 @@ Unixコマンド<br>
 <br>
 
 **■基本構文**<br>
+クラスにメソッドを作成する場合は第一引数に「self」を設定すること<br>
 ```python
 # クラス
 class SampleClass:
@@ -53,7 +54,7 @@ class SampleClass:
         self.sample_word = word
 
     # メソッド
-    # 第一引数は`self`を設定すること（呼び出し側での第一引数の設定は必要なし）
+    # 呼び出し側での第一引数「self」の設定は必要なし
     # 辞書型引数は参照渡し
     # 引数にデフォルト値を設定できる
     def sample_method(self, data, color='white'):
