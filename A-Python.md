@@ -156,6 +156,9 @@ for key, value in sample_dict.items():
 
 **■文字列操作**<br>
 ```python
+# 文字列と変数を使用
+print(f'Hello {sample_name}') # f 変数を組み込む
+
 # 連結
 result = 'ABC' + 'DEF'  # 文字列の場合
 result = 'ABC' + str(1) # int型の場合 キャストを使用
