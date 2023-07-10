@@ -232,6 +232,13 @@ with open('C:\sample\sample.txt', 'r') as f:
     # ファイルに書き込む
     f.write('Hello\n') # 「\n」で改行
 ```
+```python
+# os
+import os
+
+# ファイル名を変更
+os.rename('/sample/sample_old.txt', '/sample/sample_new.txt')
+```
 <br>
 
 **■例外処理**<br>
