@@ -23,6 +23,10 @@ Unixコマンド<br>
 | psycopg2 | | postgreSQL |
 | MSAL | pip install msal | MSAL |
 | paramiko | pip install paramiko | SSH接続 |
+<br>
+
+**■フレームワーク**<br>
+Djang（ジャンゴ）… 王道 最大勢力<br>
 
 <br>
 
