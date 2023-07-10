@@ -8,8 +8,7 @@
 Pythonバージョン確認 コマンド（Unix）<br>
 ` python3 --verison `<br>
 
-**■サードパーティ製パッケージ インストール**<br>
-Unixコマンド<br>
+**■（Ubuntu）pip導入**<br>
 ` sudo apt install python3-pip `<br>
 
 <br>
