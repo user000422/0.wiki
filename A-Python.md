@@ -16,12 +16,13 @@ Pythonバージョン確認 コマンド（Unix）<br>
 **■ライブラリ**<br>
 標準ライブラリ（公式配布パッケージ）はPythonインストール時に自動でインストールされる<br>
 外部ライブラリ（サードパーティパッケージ）は標準ライブラリ以外の機能を使用したい場合にインストール`pip`する<br>
-| ライブラリ | コマンド | 説明 |
+インストールコマンド `pip install sample_lib`<br>
+| ライブラリ | 説明 | 備考 |
 | --- | --- | --- |
-| cx_Oracle | pip install cx_Oracle | Oracle ※「c++ build」が必要な場合もある |
-| psycopg2 | | postgreSQL |
-| MSAL | pip install msal | MSAL |
-| paramiko | pip install paramiko | SSH接続 |
+| cx_Oracle | Oracle | Oracle ※「c++ build」が必要な場合もある |
+| psycopg2 | postgreSQL |  |
+| MSAL | MSAL |  |
+| paramiko | SSH接続 |  |
 <br>
 
 **■フレームワーク**<br>
