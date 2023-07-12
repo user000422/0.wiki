@@ -31,6 +31,7 @@ Djang（ジャンゴ）… 王道 最大勢力<br>
 <br>
 
 # プログラミング
+チュートリアル : https://docs.python.org/ja/3/tutorial/<br>
 コーディング規約（PEP8） : https://peps.python.org/pep-0008<br>
 
 文末のセミコロン（` ; `）は非推奨<br>
