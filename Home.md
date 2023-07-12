@@ -22,6 +22,9 @@ integrityにおいて「誰が正しいかよりも何が正しいかが重要�
 覚醒 人を導く 誠実さ 高潔<br>
 7月24日～夏スク<br>
 
+qiita 素敵な記事
+https://qiita.com/Yametaro/items/ca7016543cf01994f2b9
+
 https://hr.jtbcom.co.jp/wp-content/uploads/2020/08/%e3%82%b3%e3%83%a9%e3%83%a0%e5%9b%b31.jpg<br>
 
 ```
