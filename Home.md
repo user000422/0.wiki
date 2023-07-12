@@ -40,6 +40,8 @@ https://hr.jtbcom.co.jp/wp-content/uploads/2020/08/%e3%82%b3%e3%83%a9%e3%83%a0%e
 見られる、聞かれるではなく、「見させる」「聞かせる」という意識にしなさい<br>
 痛みで和らげることも大事<br>
 
+■自分の感情が何なのか見極めたくなったら「思考実験」が有効<br>
+
 ■令和5年春 午前結果 受験番号「AP206-0681」<br>
 **■応用情報過去問道場（掲示板**<br>
 システムアーキテクチャとシステム開発 自分は得意では？選択してもよさそう<br>
@@ -56,9 +58,8 @@ https://www.saisoncard.co.jp/credictionary/bussinesscard/soho-tax-payment.html
 
 **■正規**<br>
 ` sample@sample0588.onmicrosoft.com `<br>
-`ClientID : 56f52416-4163-4506-8163-bbfdfb8cae7d`<br>
-`Tenant : ae1e091e-60ca-4837-821b-60bb28273207`<br>
-
+`ClientID : xxx`<br>
+`Tenant : xxx`<br>
 
 **■アカウント**<br>
 https://www.microsoft.com/ja-jp/microsoft-365/enterprise/office-365-e3?activetab=pivot:overviewtab<br>
