@@ -5,6 +5,9 @@ https://nanmemo.com/python3_test_jissen#toc5<br>
 
 外部ライブラリは試験に出題されない（標準ライブラリのみ）<br>
 
+**出題されない章**<br>
+12章（確定）<br>
+
 <br>
 
 # 概要
