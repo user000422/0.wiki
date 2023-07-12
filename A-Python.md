@@ -246,6 +246,11 @@ withを用いる方法が一般的である（いかなる処理で抜ける場�
 # 第二引数を省略した場合は「r」
 # Windowsで実行し相対パスを指定する場合は、Windowsのカレント判定は独特なため注意
 with open('C:\sample\sample.txt', 'r') as f:
+    # ファイル1行ずつを読み込む
+    for data in f:
+        sample_data += data
+
+with open('C:\sample\sample.txt', 'w') as f:
     # ファイルに書き込む
     f.write('Hello\n') # 「\n」で改行
 ```
