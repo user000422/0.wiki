@@ -1,10 +1,13 @@
-#
-
-# 概要
-実践試験 https://qiita.com/y-vectorfield/items/acc103197165a8788c8c<br>
-実践試験 https://nanmemo.com/python3_test_jissen#toc5<br>
+# 実践試験
+https://qiita.com/y-vectorfield/items/acc103197165a8788c8c<br>
+https://nanmemo.com/python3_test_jissen#toc5<br>
 ★ 特におすすめサイト https://python-basic.com/ （模擬試験アプリ）<br>
 
+外部ライブラリは試験に出題されない（標準ライブラリのみ）<br>
+
+<br>
+
+# 概要
 インタプリタ言語<br>
 
 Pythonバージョン確認 コマンド（Unix）<br>
