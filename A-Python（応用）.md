@@ -4,3 +4,14 @@
 
 **■仮想環境の有効化**<br>
 OSによってコマンドが異なる<br>
+
+<br>
+
+# Flake8
+静的コード解析ツール<br>
+公式ドキュメント : https://flake8.pycqa.org/<br>
+PEP8に準拠しているか、不具合のもとになる箇所がないかを解析する。<br>
+インストール `pip install flake8`<br>
+
+■使用方法<br>
+コマンドラインで対象のPythonファイルを指定するだけ `flake8 /sample/target.py`<br>
