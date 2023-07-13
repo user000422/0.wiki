@@ -94,28 +94,27 @@ class SampleClass:
         return True
 
     # メソッド（呼び出し側）
-    self.sample_method(sample_data)     # クラス内からはselfで呼びだす
-    instance.sample_method(sample_data) # クラス外からはインスタンスで呼びだす
+    self.sample_method(sample_data)      # クラス内からはselfで呼びだす
+    instance.sample_method(sample_data)  # クラス外からはインスタンスで呼びだす
 ```
 <br>
 
 **■List**<br>
 ```python
-sample_list = []       # 宣言（空）
-sample_list = [10, 20] # 宣言（初期値）
+sample_list = []        # 宣言（空）
+sample_list = [10, 20]  # 宣言（初期値）
 
-result = sample_list[0] # 取得
+result = sample_list[0]  # 取得
 
-sample_list.append(10)    # append 末尾に要素を追加
-sample_list.insert(1, 40) # insert index指定位置（引数1）に要素（引数2）を追加
+sample_list.append(10)     # append 末尾に要素を追加
+sample_list.insert(1, 40)  # insert index指定位置（引数1）に要素（引数2）を追加
 
-sample_list.extend(sample_list2) # extend 末尾にデータ（listなど）を追加
+sample_list.extend(sample_list2)  # extend 末尾にデータ（listなど）を追加
 
-sample_list.pop(0) # 要素を削除（第一引数:インデックス）
-del sample_list[0] # 要素を削除（第一引数:インデックス）
+sample_list.pop(0)  # 要素を削除（第一引数:インデックス）
+del sample_list[0]  # 要素を削除（第一引数:インデックス）
 
-
-result = len(sample_list) # len 要素数を取得
+result = len(sample_list)  # len 要素数を取得
 ```
 <br>
 
@@ -127,10 +126,9 @@ sample_dict = {
     'Banana':300
 }
 
-
-sample_dict['りんご'] = 120 # 値を設定
-result = sample_dict['color']     # 値を取得（値が存在しない場合はエラー）
-result = sample_dict.get('color') # 値を取得（値が存在しない場合は「None」を返す）
+sample_dict['りんご'] = 120  # 値を設定
+result = sample_dict['color']      # 値を取得（値が存在しない場合はエラー）
+result = sample_dict.get('color')  # 値を取得（値が存在しない場合は「None」を返す）
 ```
 <br>
 
@@ -182,11 +180,11 @@ for key, value in sample_dict.items():
 **■文字列操作**<br>
 ```python
 # 文字列と変数を使用
-print(f'Hello {sample_name}') # f 変数を組み込む
+print(f'Hello {sample_name}')  # f 変数を組み込む
 
 # 連結
-result = 'ABC' + 'DEF'  # 文字列の場合
-result = 'ABC' + str(1) # int型の場合 キャストを使用
+result = 'ABC' + 'DEF'   # 文字列の場合
+result = 'ABC' + str(1)  # int型の場合 キャストを使用
 
 # 文字を取得（インデックス指定）
 result = sample_str[0]
@@ -194,10 +192,10 @@ result = sample_str[0]
 # スライス（開始インデックスから終了インデックスまでの文字を取得）
 # ★★★ 終了インデックスの文字は含まない ★★★
 # マイナスは末尾から開始
-result = sample_str[0:2] # 基本型 [開始:終了]
-result = sample_str[:2]  # 開始インデックス省略（インデックス「0」が指定される）
-result = sample_str[2:]  # 終了インデックス省略（最終文字のインデックスが指定される）
-result = sample_str[-1:] # 終了インデックス省略（末尾）
+result = sample_str[0:2]  # 基本型 [開始:終了]
+result = sample_str[:2]   # 開始インデックス省略（インデックス「0」が指定される）
+result = sample_str[2:]   # 終了インデックス省略（最終文字のインデックスが指定される）
+result = sample_str[-1:]  # 終了インデックス省略（末尾）
 
 # len 文字列の長さを取得
 result = len(sample_str)
