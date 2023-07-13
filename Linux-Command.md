@@ -97,6 +97,8 @@ mv fromDir/sample.txt toDir/sample.txt
 
 # rm ファイル削除
 rm -i sample.txt # 確認して削除
+rm -f sample.txt # 強制削除
+rm -r /sample    # ディレクトリごと削除
 
 # mkdir ディレクトリ作成
 mkdir /tmp/sample
