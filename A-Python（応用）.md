@@ -3,7 +3,7 @@
 | 種別 | ライブラリ |
 | --- | --- |
 | 標準 | os, time, json, random, datetime |
-| サードパーティー | cx_Oracle, paramiko, sshtunnel, pytest, dateutil |
+| サードパーティー | cx_Oracle, paramiko, sshtunnel, pytest, dateutil, flake8 |
 
 <br>
 
