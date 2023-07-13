@@ -2,7 +2,7 @@
 
 | 種別 | ライブラリ |
 | --- | --- |
-| 標準 | os, time, json, random |
+| 標準 | os, time, json, random, datetime |
 | サードパーティー | cx_Oracle, paramiko, pytest |
 
 <br>
