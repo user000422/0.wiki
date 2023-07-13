@@ -23,10 +23,15 @@ OSによってコマンドが異なる<br>
 公式ドキュメント : https://flake8.pycqa.org/<br>
 PEP8に準拠しているか、不具合のもとになる箇所がないかを解析する。<br>
 インストール `pip install flake8`<br>
+これは…コードレビューに使える…！<br>
 
 ■使用方法<br>
-コマンドラインで対象のPythonファイルを指定するだけ `flake8 /sample/target.py`<br>
+```shell
+# コマンドラインで対象のPythonファイルを指定するだけ
+flake8 /sample/target.py # 基本コマンド
+flake8 --ignore=E203 /sample/target.py # ignore 特定のエラーを無視
+```
 
-これは…コードレビューに使える…！<br>
+
 
 
