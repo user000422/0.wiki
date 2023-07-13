@@ -2,7 +2,7 @@
 
 | 種別 | ライブラリ |
 | --- | --- |
-| 標準 | os, time, json |
+| 標準 | os, time, json, random |
 | サードパーティー | pytest |
 
 <br>
