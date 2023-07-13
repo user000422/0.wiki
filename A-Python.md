@@ -271,6 +271,7 @@ os.rename('/sample/sample_old.txt', '/sample/sample_new.txt')
 <br>
 
 **■例外処理**<br>
+try範囲が大きくなると可読性が下がる<br>
 ```python
 try:
     # 処理
