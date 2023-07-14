@@ -31,6 +31,10 @@ sudo -u sample_user cd /tmp
 # OSバージョン確認（Redhat）
 cat /etc/redhat-release
 
+# コマンド履歴
+history
+history > /tmp/sample.txt # 結果をファイルに出力
+
 # 環境変数設定ファイル確認
 cat ~/.bash_profile
 
