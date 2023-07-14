@@ -96,6 +96,7 @@ cp -rp sample/sample.txt newdir # rとp
 mv fromDir/sample.txt toDir/sample.txt
 
 # rm ファイル削除
+# 「r」オプションが本当に必要か考えること ディレクトリ対象のオプションですよ！
 rm -i sample.txt # 確認して削除
 rm -f sample.txt # 強制削除
 rm -r /sample    # ディレクトリごと削除
