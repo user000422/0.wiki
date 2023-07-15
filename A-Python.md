@@ -174,6 +174,10 @@ for value in sample_dict[0].values():
 # items Dictionary等でキーと値を同時に取得
 for key, value in sample_dict.items():
     print(key, value)
+
+# enumerate listのインデックスと値を同時に取得
+for i, value in enumerate(sample_list):
+    print(f'{i}番目 = {value}')
 ```
 <br>
 
