@@ -1,4 +1,5 @@
 ```
+・受注締め処理 回避策考察（処理が行おうとしていることをSQL手動で行う）
 ・Selenium サーバに送信するデータを減らすためファイル等はローカルで一時生成する
 ・selenium DBconnectを「with」に修正
 ・AWS codecommit truncなどを削除してルートからecのリポジトリを作成したい
