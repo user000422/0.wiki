@@ -1,4 +1,5 @@
 ```
+・selenium DBconnectを「with」に修正
 ・AWS codecommit truncなどを削除してルートからecのリポジトリを作成したい
 ・ログファイルがなくてエラーが出てるから格納しよう（バッチサーバー）
 
