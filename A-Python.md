@@ -96,6 +96,10 @@ class SampleClass:
     # メソッド（呼び出し側）
     self.sample_method(sample_data)      # クラス内からはselfで呼びだす
     instance.sample_method(sample_data)  # クラス外からはインスタンスで呼びだす
+
+# クラス インスタンス化
+# from import でインポートしておくこと
+sample = SampleClass('hello')
 ```
 <br>
 
