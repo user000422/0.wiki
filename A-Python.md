@@ -338,25 +338,23 @@ target.connect(TARGET_SERVER_HOSTNAME, 22, TARGET_SERVER_USERNAME, TARGET_SERVER
 <br>
 
 **■Oracle**<br>
+with推奨（closeの必要がなくなる）<br>
 バインドをSQLに使用する場合は文字型などのクォーテーションは必要ない ※「\':word\'」のような処理が必要ない<br>
 ```python
 # connect（スキーマ名, スキーマパスワード, dsn）
-conn = cx_Oracle.connect('sample_user', 'sample_password', dsn)
+with cx_Oracle.connect('sample_user', 'sample_password', dsn) as conn:
 
-cursor = conn.cursor()
-cursor.execute("SELECT * FROM sample_table") # SQL発行
-cursor.execute("SELECT * FROM sample_table WHERE id=:id", id=100) # SQL発行 バインド
+    cursor = conn.cursor()
+    cursor.execute("SELECT * FROM sample_table") # SQL発行
+    cursor.execute("SELECT * FROM sample_table WHERE id=:id", id=100) # SQL発行 バインド
 
-# 結果を1行ずつ取得（全て取得）
-row = cursor.fetchone()
-result_col = row[0] # カラムの値を取得（インデックス = カラム何番目か）
+    # 結果を1行ずつ取得（全て取得）
+    row = cursor.fetchone()
+    result_col = row[0] # カラムの値を取得（インデックス = カラム何番目か）
 
-# INSERT
-cursor.execute('INSERT INTO sample_table(id) VALUES(:id)', id=100) # SQL発行 バインド
-conn.commit() # コミット（INSERTは必須）
-
-# カーソルを開放（必須）
-conn.close()
+    # INSERT
+    cursor.execute('INSERT INTO sample_table(id) VALUES(:id)', id=100) # SQL発行 バインド
+    conn.commit() # コミット（INSERTは必須）
 ```
 <br>
 
