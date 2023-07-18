@@ -100,6 +100,10 @@ class SampleClass:
 # クラス インスタンス化
 # from import でインポートしておくこと
 sample = SampleClass('hello')
+
+# 子クラス（継承）
+class SubClass(SampleClass):
+    pass
 ```
 <br>
 
