@@ -1,6 +1,7 @@
 ```
 言語は文句を言っても変わらない！ だから環境（git docker aws）などをモダンに！
 
+・Selenium 受注締め処理 ECメニュー URL直接化
 ・AWS cline SSLスクリプト
 ・Cronのテスト（コメント解除
 ・現行バッチサーバー1号機の取得したzipを新基盤tmpに展開してfindで構成取得 比較
