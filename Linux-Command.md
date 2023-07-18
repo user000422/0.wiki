@@ -253,6 +253,11 @@ yum list installed | grep sample # インストール済みパッケージ一覧
 find targetDir -type f ! -name "*.log" -exec grep -Hn "sample_word" {} \;
 ```
 
+**■ディレクトリ構成、ファイル一覧を取得し出力**
+```shell
+find /target_dir -print > /tmp/result.txt
+```
+
 **viで日本語入力が文字化けする**<br>
 サーバ環境変数とteratermの漢字入力設定の文字コードを同一にする<br>
 
