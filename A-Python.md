@@ -308,6 +308,14 @@ logging.basicConfig(filename='sample/sample.log')
 ```
 <br>
 
+**■終了**<br>
+```python
+import sys
+
+sys.exit(1)  # 正常は「0」、エラーは「1」
+```
+<br>
+
 **■乱数**<br>
 ```python
 import random
