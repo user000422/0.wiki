@@ -274,7 +274,6 @@ with open('C:\sample\sample.txt', 'w') as f:
     f.write('Hello\n') # 「\n」で改行
 ```
 ```python
-# os
 import os
 
 # ファイル名を変更
