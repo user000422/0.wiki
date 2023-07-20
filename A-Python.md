@@ -279,6 +279,9 @@ import os
 
 # ファイル名を変更
 os.rename('/sample/sample_old.txt', '/sample/sample_new.txt')
+
+# ファイルを削除
+os.remove('/sample/sample.txt')
 ```
 <br>
 
