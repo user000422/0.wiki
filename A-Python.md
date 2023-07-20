@@ -15,6 +15,8 @@ https://www.pythonic-exam.com/exam/jissen<br>
 重要な章 : 3、4、6、9、16<br>
 出題なし（本の章対応） : 7、12、15、19<br>
 
+4章のDataclassの理解が浅い<br>
+
 <br>
 
 # 概要
