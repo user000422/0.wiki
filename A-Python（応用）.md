@@ -34,7 +34,8 @@ flake8 --ignore=E203 /sample/target.py # ignore 特定のエラーを無視
 
 <br>
 
-**■PostgreSQL（psycopg2）**<br>
+#PostgreSQL（psycopg2）
+
 ```python
 import psycopg2
 
