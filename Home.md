@@ -16,6 +16,7 @@
 ・selenium DBconnectを「with」に修正
 ・AWS codecommit truncなどを削除してルートからecのリポジトリを作成したい
   ※あれ？シンボリックリンクで対応できるかも？ httpd内にecなどのリンク
+  優先案 : 特定のディレクトリのみclone「sparse-checkout」
 ・ログファイルがなくてエラーが出てるから格納しよう（バッチサーバー）
 
 昼用イヤホンと音楽再生機器
