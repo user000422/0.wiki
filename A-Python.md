@@ -68,6 +68,8 @@ Pythonにおいて、「Null」は「None」です。
 import os
 
 import numpy
+
+from samplefile import SampleClass  # form ファイル名 import クラス名
 ```
 <br>
 
