@@ -199,6 +199,7 @@ for key, value in sample_dict.items():
     print(key, value)
 
 # enumerate listのインデックスと値を同時に取得
+# 1週目に行いたい操作がある場合にも使用推奨
 for i, value in enumerate(sample_list):
     print(f'{i}番目 = {value}')
 ```
