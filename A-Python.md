@@ -69,7 +69,7 @@ import os
 
 import numpy
 
-from samplefile import SampleClass  # form ファイル名 import クラス名
+from samplefile import SampleClass  # from ファイル名 import クラス名
 ```
 <br>
 
