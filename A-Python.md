@@ -175,6 +175,10 @@ if sample_num in range(1, 10): # 数値 1～9
 # Noneを条件に（is None）（否定は is not None）
 if sample_value is None:
     return
+
+# 型判定（第一引数「対象」、第二引数「型」）
+is not isinstance(sample_list, list):
+    pass
 ```
 <br>
 
