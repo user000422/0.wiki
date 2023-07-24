@@ -5,7 +5,7 @@
 | 種別 | ライブラリ |
 | --- | --- |
 | 標準 | os, time, json, random, datetime |
-| サードパーティー | cx_Oracle, paramiko, sshtunnel, pytest, dateutil, flake8 |
+| サードパーティー | cx_Oracle, paramiko, openpyxl, sshtunnel, pytest, dateutil, flake8 |
 
 <br>
 
