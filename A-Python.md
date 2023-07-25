@@ -92,6 +92,8 @@ class SampleClass:
     def sample_method(self, data, color='white'):
         """目的や機能
         呼び出し規約や副作用
+
+        @param data: サンプルデータ
         """
 
         # 変数
