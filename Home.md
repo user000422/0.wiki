@@ -11,6 +11,7 @@ Reactの自習
 
 言語は文句を言っても変わらない！ だから環境（git docker aws）などをモダンに！
 
+・設定ファイルの
 ・バッチサーバ1号機 新基盤構築用zipの構成と比較
 ・Selenium 受注締め処理 ECメニュー URL直接化
 ・AWS cline SSLスクリプト
