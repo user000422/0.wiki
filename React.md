@@ -5,3 +5,5 @@ Reactは段階的に導入することが可能である。<br>
 小規模のみ導入や大規模に導入することが可能である。<br>
 
 軸となるキーワード「SPA（Single Page Application）」<br>
+
+処理速度はVueより速い<br>
