@@ -226,6 +226,7 @@ crontab -e # 編集
 crontab -e -u sample_user # 編集 ユーザを指定
 
 # cron
+* * * * * sample.sh    # 1分ごとに実行
 */10 * * * * sample.sh # 10分ごとに実行
 ```
 <br>
