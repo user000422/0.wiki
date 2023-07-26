@@ -18,7 +18,6 @@ Reactの自習
 ・バッチサーバ1号機 新基盤構築用zipの構成と比較
 ・Selenium 受注締め処理 ECメニュー URL直接化
 ・AWS cline SSLスクリプト
-・Cronのテスト 毎分メールを飛ばすような（その他でもいい）処理を1つ見る
 ・現行バッチサーバー1号機の取得したzipを新基盤tmpに展開してfindで構成取得 比較
 ・selenium DBconnectを「with」に修正
 ・AWS codecommit truncなどを削除してルートからecのリポジトリを作成したい
