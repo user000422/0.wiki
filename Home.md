@@ -74,6 +74,7 @@ integrityにおいて「誰が正しいかよりも何が正しいかが重要�
 **■夏季休暇**<br>
 8月14日(月)～8月16日(水)<br>
 
+9月23日(土)～24日(日)<br>
 
 qiita 素敵な記事
 https://qiita.com/Yametaro/items/ca7016543cf01994f2b9
