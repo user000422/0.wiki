@@ -137,10 +137,10 @@ SELECT dbms_xdb_config.gethttpsport FROM DUAL;
 
 -- DBA_DATAPUMP_JOBS DataPumpジョブ
 SELECT * FROM DBA_DATAPUMP_JOBS;
-```
 
 -- V$process 実行中プロセス数
 SELECT COUNT(*) FROM V$process;
+```
 <br>
 
 # 権限
