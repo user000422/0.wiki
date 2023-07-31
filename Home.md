@@ -18,7 +18,6 @@ Reactの自習
 ・性能試験
 ・本番移行時の設定ファイルの修正対象洗い出し
 ・バッチサーバ1号機 新基盤構築用zipの構成と比較
-・Selenium 受注締め処理 ECメニュー URL直接化
 ・AWS cline SSLスクリプト
 ・現行バッチサーバー1号機の取得したzipを新基盤tmpに展開してfindで構成取得 比較
 ・selenium DBconnectを「with」に修正
