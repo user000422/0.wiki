@@ -25,7 +25,7 @@ https://jdk.java.net/java-se-ri/11
 
 # 操作
 **起動**<br>
-`apache-jmeter-5.6.2\bin\jmeter.bat`
+`apache-jmeter-5.6.2\bin\jmeter.bat`<br>
 
 **■要素の名前変更**<br>
 要素をクリック > 右側のパネルで名前を変更<br>
