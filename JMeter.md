@@ -45,7 +45,6 @@ Do you wish to save before exiting?<br>
 set HEAP=-Xms1g -Xmx1g -XX:MaxMetaspaceSize=256m
 ```
 
-**■修正**<br>
 
 
 
