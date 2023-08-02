@@ -39,6 +39,12 @@ Do you wish to save before exiting?<br>
 同時に実行するユーザ数を設定<br>
 `スレッドグループ` > `Number of Threads(users)` > 任意のスレッド数<br>
 
+**■Java ヒープ値変更**<br>
+`apache-jmeter-5.6.2\bin\jmeter.bat` をテキストエディタで開く<br>
+```
+set HEAP=-Xms1g -Xmx1g -XX:MaxMetaspaceSize=256m
+```
+
 **■修正**<br>
 
 
