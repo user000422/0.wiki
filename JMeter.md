@@ -41,10 +41,10 @@ Do you wish to save before exiting?<br>
 
 **■Java ヒープ値変更**<br>
 `apache-jmeter-5.6.2\bin\jmeter.bat` をテキストエディタで開く<br>
-```
+```bat
 set HEAP=-Xms1g -Xmx1g -XX:MaxMetaspaceSize=256m
 ```
-
+<br>
 
 
 
