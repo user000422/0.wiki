@@ -52,7 +52,7 @@ Pythonにおいて、「Null」は「None」です。
 ```
 <br>
 
-**import**<br>
+**■import**<br>
 順番は上から「標準ライブラリ」、「サードパーティライブラリ」、「ローカルのライブラリ」で空行で分ける<br>
 ```python
 import os
