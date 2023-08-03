@@ -7,6 +7,16 @@
 | 標準 | os, time, json, random, datetime |
 | サードパーティー | cx_Oracle, paramiko, openpyxl, sshtunnel, pytest, dateutil, flake8 |
 
+**■ライブラリ**<br>
+
+| ライブラリ | 説明 | 備考 |
+| --- | --- | --- |
+| cx_Oracle | Oracle | 「c++ build」が必要な場合もある |
+| psycopg2 | postgreSQL |  |
+| MSAL | MSAL |  |
+| paramiko | SSH接続 |  |
+<br>
+
 <br>
 
 # venv
