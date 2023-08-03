@@ -30,16 +30,6 @@ Pythonバージョン確認 コマンド（Unix）<br>
 
 <br>
 
-**■ライブラリ**<br>
-
-| ライブラリ | 説明 | 備考 |
-| --- | --- | --- |
-| cx_Oracle | Oracle | 「c++ build」が必要な場合もある |
-| psycopg2 | postgreSQL |  |
-| MSAL | MSAL |  |
-| paramiko | SSH接続 |  |
-<br>
-
 **■フレームワーク**<br>
 Djang（ジャンゴ）… 王道 最大勢力<br>
 
