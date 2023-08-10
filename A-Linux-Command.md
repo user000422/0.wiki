@@ -171,6 +171,10 @@ tar cvf sample.tar /tmp sample # tmp下のsampleフォルダごとアーカイ�
 # アーカイブ展開（基本型）
 tar xvf /tmp/sample.tar
 tar xvzf /tmp/sample.tar.gz -C /tmp/targetDir # -C 指定ディレクトリに展開
+
+# gzip（.gzを扱う）
+# 展開
+gzip -d /tmp/sample.gz
 ```
 <br>
 
