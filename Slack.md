@@ -6,4 +6,4 @@ Slackbotのチャットにて記述
 
 ・指定日時<br>
 `/remind me on July 10 at 9:00am "会議"`<br>
-9:September<br>
+9 : September<br>
