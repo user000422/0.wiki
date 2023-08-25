@@ -60,4 +60,14 @@ confファイルで「mod_rewrite.so」を読み込ませる必要がある<br>
 RewriteEngine on
 RewriteRule from.html to.html
 ```
+
+```shell
+# 特定のIP以外は404にリダイレクト
+RewriteEngine on
+
+# このIPのみ404にはリダイレクトしない
+RewriteCond %{REMOTE_ADDR} !^111.1111.111.1111$
+RewriteRule ^.*$ - [NC,R=404,L]
+```
+
 <br>
