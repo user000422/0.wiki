@@ -7,7 +7,7 @@ Order … 新規申し込み<br>
 Operation … 管理（閲覧、追加、編集など）<br>
 
 **■Managed Firewall**<br>
-コンフィグ … Address Objectなど管理できる（IP制限）<br>
+コンフィグ … 「Address Object」など管理できる（IP制限）<br>
 
 **■セキュリティグループ**<br>
 xxx<br>
