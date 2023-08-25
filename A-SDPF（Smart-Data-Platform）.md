@@ -1,5 +1,5 @@
 マニュアル https://sdpf.ntt.com/quick-start-guide/<br>
 
-**■Cloud Management Platform**<br>
+**■xxxx**<br>
 xxx<br>
 
