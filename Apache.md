@@ -56,7 +56,6 @@ Require ip 000.000.000.000
 **URLリダイレクト**<br>
 confファイルで「mod_rewrite.so」を読み込ませる必要がある<br>
 
-.htaccess
 ```shell
 RewriteEngine on
 RewriteRule from.html to.html
