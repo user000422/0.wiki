@@ -236,6 +236,12 @@ crontab -e -u sample_user # 編集 ユーザを指定
 ```
 <br>
 
+**mount**<br>
+```bash
+mount -a # /etc/fstab の全てをマウントする
+```
+<br>
+
 **openssl** … xxx<br>
 ```bash
 # 秘密鍵
