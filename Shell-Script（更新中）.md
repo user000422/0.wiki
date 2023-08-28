@@ -8,7 +8,7 @@
 
 **Shebang（#!/bin/sh）** … ※ソース最上部に記述する
 ```sh
-#!/bin/sh
+#!/bin/bash
 echo Hello
 ```
 <br>
