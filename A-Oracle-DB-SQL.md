@@ -313,7 +313,7 @@ END
 <br>
 
 **CASE** … 分岐<br>
-WHEN … 条件式、THEN … 結果<br>
+WHEN … 条件式、THEN … 処理文<br>
 単純CASE式では複雑な条件が指定できない<br>
 IFより簡潔に記述できる<br>
 ORDER BYに対しても使える<br>
