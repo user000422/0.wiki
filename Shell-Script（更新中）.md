@@ -18,6 +18,15 @@ sh /tmp/sample.sh
 ```
 <br>
 
+構文例<br>
+```sh
+#!/bin/bash
+
+# cpコマンド
+cp /tmp/sample.txt /work/sample.txt
+```
+<br>
+
 **変数**<br>
 変数名には、英数字と「_」のみ使用可能<br>
 ```sh
