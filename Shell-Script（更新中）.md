@@ -53,3 +53,14 @@ _result=`echo ${_sample} | cut -b 2` #変数から切り出した文字を変数
 array=("red" "blue" "green") … #配列作成（初期値を指定し作成）
 ```
 <br>
+
+**■文字列操作**<br>
+```sh
+# 変数と文字列を結合
+# クォーテーションとダブルクォーテーションは意味が異なる
+SAMPLE_CONST=Hello
+echo "${SAMPLE_CONST} World!!"
+```
+<br>
+
+
