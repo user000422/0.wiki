@@ -24,6 +24,9 @@ sh /tmp/sample.sh
 
 # cpコマンド
 cp /tmp/sample.txt /work/sample.txt
+
+# ログ出力
+echo 'Hello' > /tmp/sample.log
 ```
 <br>
 
