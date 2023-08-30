@@ -65,3 +65,8 @@ GPSのついていないPC等の端末でも、Wi-FiアクセスポイントやI
 **XMLHttpRequest** … JavaScriptでHTTP通信を実現するAPI Ajaxで使われる 画面遷移を伴わずHTTP通信を行う<br>
 **WebSocket API** … JavaScriptでWebSocketプロトコル通信を実現するAPI 双方向通信を実現（ブラウザとサーバ間）<br>
 **WebRTC** … リアルタイムコミュニケーションを実現する仕組み。ビデオチャット。カメラ、マイク機能。<br>
+
+**■SPA（Single Page Applicaton）**<br>
+HTMLファイルは1つでJavaScriptで動的に画面を変更する。従来は動作ごとにバックエンドがhtmlを切り替えていた<br>
+
+
