@@ -8,6 +8,9 @@
 ```shell
 # バージョン確認
 httpd -v
+
+# 色んな情報（VirtualHostの確認に使用した）
+httpd -S
 ```
 <br>
 
