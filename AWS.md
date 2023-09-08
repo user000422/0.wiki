@@ -237,7 +237,7 @@ EC2などの利用料金の見直しをチェック<br>
 **■AWS Organizations** … AWSアカウントの権限を管理<br>
 
 **■AWS CLI** … スクリプトを使用して複数のAWSサービスを管理<br>
-コマンドラインでAWSSDKを使用するツール<br>
+コマンド実行時に内部でBoto3（PythonのAWS SDK）が利用される<br>
 pip（Python）でインストール可能。<br>
 
 **■AWS CodeCommit** … Gitリポジトリ管理<br>
