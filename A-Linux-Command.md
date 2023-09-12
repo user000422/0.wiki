@@ -124,6 +124,7 @@ find /home -type l # type l ディレクトリ配下のシンボリックリン�
 grep -r sampleword sampleDir # rオプション ディレクトリ内のファイルも検索（なければディレクトリ内を検索できない）
 grep -r --include='*.php' sampleword sampleDir # include 検索対象の拡張子を指定
 grep -r --exclude='*.html' sampleword sampleDir # exclude 指定拡張子のファイルを検索対象から除外
+grep -r --exclude='*.html' --exclude='*.css' sampleword sampleDir # exclude 指定拡張子のファイルを検索対象から除外（複数）
 
 # tail ファイル内末尾閲覧
 tail sample.txt
