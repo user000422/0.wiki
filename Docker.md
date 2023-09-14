@@ -23,6 +23,10 @@ projectdir
 
 # コマンド
 ```shell
+# image
+docker image pull ubuntu  # イメージをDockerHubから取得
+
+# container
 ```
 
 <br>
