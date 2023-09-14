@@ -27,6 +27,7 @@ projectdir
 docker image pull sample  # イメージをDockerHubから取得
 
 # container
+docker container run sample  # イメージからコンテナを作成し起動
 ```
 
 <br>
