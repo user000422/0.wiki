@@ -1,4 +1,5 @@
 HP 250 G7 Notebook PC 15.6インチ<br>
+povo契約とタブレット購入<br>
 21日退勤時にPC持ち帰り 22日からリモート<br>
 水 丸太割り<br>
 Movable Type
