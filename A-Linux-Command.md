@@ -168,6 +168,8 @@ rsync -avz /home/from_dir /home/to_dir # ローカル同期（差分のみ同期
 # アーカイブ作成（基本型）
 tar cvf sample.tar sample.txt # 1つ目がtarファイル、2つ目がアーカイブする対象ファイル
 tar cvf sample.tar /tmp sample # tmp下のsampleフォルダごとアーカイブ
+# 実務実績有り まとめてアーカイブ作成（「/tmp/sample_1 配下」と「/tmp/sample_2 配下」）
+tar -czvf sample.tgz /tmp/sample_1 p/sample_2
 
 # アーカイブ展開（基本型）
 tar xvf /tmp/sample.tar
