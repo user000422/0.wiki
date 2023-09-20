@@ -74,3 +74,11 @@ RewriteRule ^.*$ - [NC,R=404,L]
 ```
 
 <br>
+
+# logrotate.d
+ログローテーション設定 `/etc/logrotate.d`
+
+```shell
+```
+
+<br>
