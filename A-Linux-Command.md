@@ -122,6 +122,8 @@ find /home/abc.dat # ディレクトリを指定しファイルを検索
 find -name "*abc.dat" # ワイルドカードを使用し、ファイル名で検索
 find -name "*.dat" -o -name "*.sh" # or検索
 find /home -type l # type l ディレクトリ配下のシンボリックリンクを検索
+# 実践（なんか↑の全部変じゃない？）
+find /home -name 'sample.php' # /home配下でファイルを検索
 
 # grep 文字列検索
 grep -r sampleword sampleDir # rオプション ディレクトリ内のファイルも検索（なければディレクトリ内を検索できない）
