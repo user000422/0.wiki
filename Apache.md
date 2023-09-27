@@ -94,6 +94,7 @@ require valid-user
 ```
 
 `.htpasswd` に下記を追記する。<br>
+パスワードは http://www.htaccesseditor.com/#a_basic で生成したものを記述。
 ```shell
 # ユーザー:パスワード
 test:pass
