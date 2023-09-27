@@ -84,6 +84,9 @@ RewriteRule ^.*$ - [NC,R=404,L]
 <br>
 
 # （応用）ベーシック認証
-ドキュメントルートに `.htaccess` を作成する<br>
+ドキュメントルートに `.htaccess` と `.htpasswd` を作成する<br>
+`.htaccess` に下記を追記する。<br>
+```shell
+```
 
 
