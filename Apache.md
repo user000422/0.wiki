@@ -87,6 +87,18 @@ RewriteRule ^.*$ - [NC,R=404,L]
 ドキュメントルートに `.htaccess` と `.htpasswd` を作成する<br>
 `.htaccess` に下記を追記する。<br>
 ```shell
+AuthUserFile /var/www/html/.htpasswd # .htpasswdを作成したパス
+AuthName “Please enter your ID and password”
+AuthType Basic
+require valid-user 
 ```
+
+`.htpasswd` に下記を追記する。<br>
+```shell
+# ユーザー:パスワード
+test:pass
+```
+
+<br>
 
 
