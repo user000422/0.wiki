@@ -63,4 +63,14 @@ echo "${SAMPLE_CONST} World!!"
 ```
 <br>
 
+**if**
+```sh
+# ファイルの存在確認
+if [ -e /tmp/sample.txt ]
+  echo "ファイルが存在します。"
+fi
+```
+<br>
+
+
 
