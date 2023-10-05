@@ -256,7 +256,7 @@ IE10以上でしか対応していないので、対策が必須（スクリプ�
 <br>
 
 **table**<br>
-`border="1"` で枠線表示、`border=""` で枠線非表示（1か空の二択）<br>
+`border="1"` で枠線表示、`border=""` で枠線非表示（1か空の二択）※「living standard」でborder廃止。<br>
 `<th>`要素に`rowspan="0"`を指定すると、そのセル以降のセルが1つのセルとしてまとまる<br>
 `<caption>`要素は `<table>`要素の開始タグ直後に記述しなければならない<br>
 `border-collapse: collapse;`にしていると`border-radius`が無効化される<br>
