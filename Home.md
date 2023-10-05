@@ -1,3 +1,11 @@
+```
+■応用メモ
+
+■DB
+出題されるSQL一覧
+https://pyming.info/2022/09/16/ipa_databasesql/
+```
+
 github アカウント作成、プライベートリポジトリで開発<br>
 
 HP 250 G7 Notebook PC 15.6インチ（スマホ2個と半分のサイズ 2 + 0.5）<br>
