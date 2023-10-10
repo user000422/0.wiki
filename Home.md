@@ -65,9 +65,6 @@ integrityにおいて「誰が正しいかよりも何が正しいかが重要�
 
 覚醒 人を導く 誠実さ 高潔<br>
 
-**■本番リリース**<br>
-9月23日(土)～24日(日)<br>
-
 qiita 素敵な記事
 https://qiita.com/Yametaro/items/ca7016543cf01994f2b9
 
@@ -78,7 +75,9 @@ https://hr.jtbcom.co.jp/wp-content/uploads/2020/08/%e3%82%b3%e3%83%a9%e3%83%a0%e
 入りやすい建物 ポストは1階入ってすぐ
 ```
 
-プロジェクトに「PHPUnit」「Selenium」をゼロから一人で導入した実績。<br>
+ゼロから本番環境のアプリケーションサーバ基盤更改実績。<br>
+ゼロからお客さんと共用のSTG環境アプリケーションサーバをゼロから構築<br>
+プロジェクトに「PHPUnit」「Selenium」をゼロから一人で導入した実績。（生産性向上）<br>
 プロジェクトに「EC2」「VPC」「Gitcommit」の開発環境をゼロから一人で構築した実績。<br>
 プロジェクトに「Docker」の開発環境をゼロから一人で構築した実績。<br>
 
@@ -99,7 +98,6 @@ https://hr.jtbcom.co.jp/wp-content/uploads/2020/08/%e3%82%b3%e3%83%a9%e3%83%a0%e
 
 ■令和5年春 午前結果 受験番号「AP206-0681」<br>
 **■応用情報過去問道場（掲示板**<br>
-システムアーキテクチャとシステム開発 自分は得意では？選択してもよさそう<br>
 https://www.ap-siken.com/apbbs.php<br>
 （回答）SEplus : https://www.seplus.jp/it-exam-guide/guide/news_flash_ans_ap_pm/r05s/<br>
 （回答）社内SE : https://syanaise-soudan.com/2023r05ap-answer-spring/#<br>
@@ -131,11 +129,6 @@ User.Read.All（委任）<br>
 ・導入予定のライブラリは環境に適合しているか（バージョンによってインストール不可）<br>
 ・設計書、DBテーブル定義書は更新されているか、存在しているか<br>
 ・画面数で考える（ファンクションポイント法）<br>
-
-Java, C#<br>
-JavaScript ( Node.js ・ React)<br>
-Javascriptに関しては、フロントエンド用と割り切って勉強するのがいい<br>
-Node.js（バックエンド）用としての勉強の優先度は落とす<br>
 
 CaschBusting ブラウザキャッシュ対策<br>
 
