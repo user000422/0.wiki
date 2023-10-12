@@ -134,6 +134,7 @@ grep -r --exclude='*.html' --exclude='*.css' sampleword sampleDir # exclude 指�
 # tail ファイル内末尾閲覧
 tail sample.txt
 tail -n 10 sample.txt # -n 指定行数末尾から閲覧
+tail -f sample.txt # -f ファイル終端監視（ctrl + nで抜けるまで監視）
 
 # zip
 # 出力先はカレントディレクトリ（第1引数にパスを指定することで出力先を変更）
