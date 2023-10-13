@@ -8,7 +8,6 @@ Larabel スタンダード構成<br>
 
 github アカウント作成、プライベートリポジトリで開発<br>
 
-HP 250 G7 Notebook PC 15.6インチ（スマホ2個と半分のサイズ 2 + 0.5）<br>
 Movable Type<br>
 
 GitHubリポジトリを整備する<br>
