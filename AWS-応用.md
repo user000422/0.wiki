@@ -1,6 +1,5 @@
-**■EC2インスタンスを自動起動**<br>
-・Event Bridge<br>
-まとまらなかったため未記載<br>
+
+**■EventBridgeでLambdaを定期実行**<br>
 
 <br>
 
