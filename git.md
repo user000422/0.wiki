@@ -127,5 +127,11 @@ cd sample_dir
 # 複製元をミラーcloneする
 git clone --mirror https://[複製元リポジトリ]
 
-# xx
+# 複製したGitに移動
+cd [リポジトリ名].git
+
+# 複製先のリポジトリにpush
+git push --mirror https://[複製先リポジトリ]
+
+# 作業リポジトリを削除して完了
 ```
