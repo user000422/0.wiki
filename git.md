@@ -116,3 +116,8 @@ git remote add origin https://sample.com/userName/repositorieName.git
 git push -u origin "ブランチ名"
 ```
 <br>
+
+リポジトリを複製する<br>
+```shell
+# 複製先のリポジトリを作成しておく
+```
