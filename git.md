@@ -124,5 +124,8 @@ git push -u origin "ブランチ名"
 # コマンドプロンプトで作業用フォルダに移動
 cd sample_dir
 
-# xxx
+# 複製元をミラーcloneする
+git clone --mirror https://[複製元リポジトリ]
+
+# xx
 ```
