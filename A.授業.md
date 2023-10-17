@@ -7,8 +7,7 @@
 
 ・3 John Ruskin
 
-・4
-「John Tenniel」「John Waterhouse」「John Everett Millais」
+・4 John Everett Millais
 
 ・5 aestheticism
 
