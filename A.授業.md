@@ -16,7 +16,7 @@
 
 ・8 19
 
-・9「刹那主義」
+・9　カルペディエム
 
 ・10
 「John Everett Millais」「John Ruskin」「John Waterhouse」「John Tenniel」
