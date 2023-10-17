@@ -1,4 +1,21 @@
 # 基本情報
+https://qiita.com/y-vectorfield/items/acc103197165a8788c8c<br>
+https://nanmemo.com/python3_test_jissen#toc5<br>
+★ 特におすすめサイト https://python-basic.com/ （模擬試験アプリ）<br>
+
+外部ライブラリは試験に出題されない（標準ライブラリのみ）<br>
+
+**出題されない章**<br>
+twitterなどで合格証画像から出題傾向を把握すること<br>
+02 : 17章デバッグ ※出典qiita合格証<br>
+12 : 11章ファイルとディレクトリへのアクセス ※出典qiita合格証<br>
+
+本当か分からないが公式で出題を出している<br>
+https://www.pythonic-exam.com/exam/jissen<br>
+重要な章 : 3、4、6、9、16<br>
+出題なし（本の章対応） : 7、12、15、19<br>
+
+4章のDataclassの理解が浅い<br>
 
 <br>
 
