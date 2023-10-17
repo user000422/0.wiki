@@ -16,8 +16,7 @@
 
 ・8 19
 
-・9
-「唯美主義」「カルぺ・ディエム」「刹那主義」「デカダンス」
+・9「刹那主義」
 
 ・10
 「John Everett Millais」「John Ruskin」「John Waterhouse」「John Tenniel」
