@@ -270,7 +270,11 @@ os.remove('/sample/sample.txt')
 ```python
 import re
 
-xxx
+# search 文字列がマッチするか（位置は問わない）
+re.search('h...o', 'hello')
+
+# match 文字列の先頭がマッチするか
+re.match('....o', 'hello')
 ```
 <br>
 
