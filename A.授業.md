@@ -1,25 +1,64 @@
 ```
 ■回答
-・1 地下鉄
+・1
+Salome
+The Importance of Being Earnest
+The Patience
+The Renaissance
 
-・2 ミシン
+・2
+Comedy of Manners
+Romantic Comedy
+Comedy of Errors
+King of Comedy
 
-・3 John Ruskin
+・3
+Alfred Tennyson
+Alfred Dunhill
+Alfred Douglas
+Alfred Hitchcock
 
-・4 John Everett Millais
+・4
+Salome
+An Ideal Husband
+The Water-Babies
+A House of Pomegranates
 
-・5 aestheticism
+・5
+宝石を失った
+金箔を失った
+美を失った
+両目を失った
 
-・6 文学
+・6
+a seamstress
+a governess
+a prostitute
+a match seller
 
-・7「ダーウィンの『種の起源』」
+・7
+a seamstress
+a governess
+a prostitute
+a match seller
 
-・8 19
+・8
+The Song of Innocence
+The Song of Experience
+The Song of the Shirt
+The Song of the Lady
 
-・9　カルペディエム
+・9
+Augustus Edwin Mulready
+William Holman Hunt
+Edward Burn-Jones
+Richard Redgrave
 
 ・10
-「John Everett Millais」「John Ruskin」「John Waterhouse」「John Tenniel」
+女王
+芸術家
+国王
+神
 ```
 
 ```
