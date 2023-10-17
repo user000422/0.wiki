@@ -15,6 +15,7 @@ https://www.pythonic-exam.com/exam/jissen<br>
 
 **■理解が浅い**<br>
 3章 : 内包表記、ジェネレーター式<br>
+3章 : デコレーター<br>
 4章 : Dataclass<br>
 
 <br>
