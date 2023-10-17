@@ -266,6 +266,14 @@ os.remove('/sample/sample.txt')
 ```
 <br>
 
+**■re 正規表現操作**<br>
+```python
+import re
+
+xxx
+```
+<br>
+
 **■例外処理**<br>
 try範囲が大きくなると可読性が下がる<br>
 ```python
