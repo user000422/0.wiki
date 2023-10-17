@@ -235,7 +235,6 @@ dt_day   = dt_now.strftime("%d") # 日を取得（dd 必ず2桁（1桁の場合�
 # 年月週などに対し相対の日時を取得する場合は「relativedelta」を使用する（他の方法だと面倒）
 from dateutil.relativedelta import relativedelta
 
-
 ```
 <br>
 
@@ -267,6 +266,8 @@ os.remove('/sample/sample.txt')
 <br>
 
 **■re 正規表現操作**<br>
+「.」… 任意の1文字<br>
+「+」… 1文字以上の繰り返し<br>
 ```python
 import re
 
