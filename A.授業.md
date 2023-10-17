@@ -4,7 +4,7 @@
 「海底トンネル」「○ 地下鉄」「モノレール」「自動車」
 
 ・2
-「自動車」「自転車」「ミシン」「電子機織り機」
+「自動車」「自転車」「○ChatGPT ミシン」「電子機織り機」
 
 ・3
 「John Tenniel」「John Waterhouse」「John Everett Millais」「John Ruskin」
