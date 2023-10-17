@@ -25,13 +25,10 @@
 「１７」「１８」「１９」「２０」
 
 ・9
-唯美主義 カルぺ・ディエム 刹那主義 デカダンス
+「唯美主義」「カルぺ・ディエム」「刹那主義」「デカダンス」
 
 ・10
-John Everett Millais
-John Ruskin
-John Waterhouse
-John Tenniel
+「John Everett Millais」「John Ruskin」「John Waterhouse」「John Tenniel」
 ```
 
 ```
