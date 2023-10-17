@@ -13,13 +13,10 @@
 「John Tenniel」「John Waterhouse」「John Everett Millais」「John Ruskin」
 
 ・5
-Decadence
-aestheticism
-art for art's sake
-Romanticism
+「Decadence」「aestheticism」「art for art's sake」「Romanticism」
 
 ・6
-音楽 文学 舞踊 写真
+「音楽」「文学」「舞踊」「写真」
 
 ・7
 ミルの『自由論』
