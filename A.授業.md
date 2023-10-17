@@ -6,14 +6,12 @@
 ・2
 「自動車」「自転車」「○ChatGPT ミシン」「電子機織り機」
 
-・3
-John Ruskin
+・3 John Ruskin
 
 ・4
 「John Tenniel」「John Waterhouse」「John Everett Millais」「John Ruskin」
 
-・5
-「Decadence」「aestheticism」「art for art's sake」「Romanticism」
+・5 aestheticism
 
 ・6
 「音楽」「文学」「舞踊」「写真」
