@@ -1,7 +1,9 @@
 # 基本情報
 https://qiita.com/y-vectorfield/items/acc103197165a8788c8c<br>
 https://nanmemo.com/python3_test_jissen#toc5<br>
+
 ★ 特におすすめサイト https://python-basic.com/ （模擬試験アプリ）<br>
+上級の問題は本番試験のレベルと同じぐらいかやや簡単ぐらいのレベル感でした。<br>
 
 外部ライブラリは試験に出題されない（標準ライブラリのみ）<br>
 
