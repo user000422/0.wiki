@@ -10,11 +10,6 @@ https://www.pythonic-exam.com/exam/jissen<br>
 重要な章 : 3、4、6、9、16<br>
 出題なし（本の章対応） : 7、12、15、19<br>
 
-**出題されない章**<br>
-twitterなどで合格証画像から出題傾向を把握すること<br>
-02 : 17章デバッグ ※出典qiita合格証<br>
-12 : 11章ファイルとディレクトリへのアクセス ※出典qiita合格証<br>
-
 4章のDataclassの理解が浅い<br>
 
 <br>
