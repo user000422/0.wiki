@@ -10,11 +10,7 @@ The Renaissance … 文化を復興しようとする運動、再生
 ○ Comedy of Manners … 風俗喜劇 社会階級風刺
 Comedy of Errors … シェイクスピアの戯曲 短い茶番劇
 
-・3
-Alfred Tennyson
-Alfred Dunhill
-Alfred Douglas
-Alfred Hitchcock
+・3　Alfred Douglas
 
 ・4
 Salome
