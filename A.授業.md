@@ -12,9 +12,7 @@ Comedy of Errors … シェイクスピアの戯曲 短い茶番劇
 
 ・3　Alfred Douglas
 
-・4
-× Salome
-○ A House of Pomegranates
+・4  A House of Pomegranates
 
 ・5
 × 宝石を失った
