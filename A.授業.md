@@ -1,18 +1,13 @@
 ```
 ■回答
 ・1
-○ Salome
-○ The Importance of Being Earnest
-The Patience
-The Renaissance
-
-Salome … オスカーワイルドの戯曲
-The Importance of Being Earnest … 風習喜劇「真面目が肝心」
+○ Salome … オスカーワイルドの戯曲
+○ The Importance of Being Earnest … 風習喜劇「真面目が肝心」
 The Patience … 忍耐、辛抱
 The Renaissance … 文化を復興しようとする運動、再生
 
 ・2
-Comedy of Manners … 風俗喜劇 社会階級風刺
+○ Comedy of Manners … 風俗喜劇 社会階級風刺
 Comedy of Errors … シェイクスピアの戯曲 短い茶番劇
 
 ・3
