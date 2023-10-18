@@ -5,7 +5,6 @@
 
 ・2
 ○ Comedy of Manners … 風俗喜劇 社会階級風刺
-Comedy of Errors … シェイクスピアの戯曲 短い茶番劇
 
 ・3　Alfred Douglas
 
