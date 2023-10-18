@@ -26,17 +26,16 @@ a match seller … マッチ売りの少女
 a seamstress … 針子 裁縫師
 a governess … 家庭教師
 
-・8 1843年
+・8 1843年 詩
 × The Song of Innocence … 1794年 無垢と経験の歌 彩色印刷による詩作品
 × The Song of Experience … 1794年 経験の歌 無垢の歌と同時に刊行 彩色印刷による詩作品
 ○ The Song of the Shirt … 1843年 xxxの歌 トーマスウッド作 悲惨な状況の未亡人で裁縫師である夫人に敬意を表して書かれました。
-× The Song of the Lady … 年
 
-・9
-Augustus Edwin Mulready
-William Holman Hunt
-Edward Burn-Jones
-Richard Redgrave
+・9 画家
+Augustus Edwin Mulready … イギリスの画家
+William Holman Hunt … イギリスの画家
+Edward Burn-Jones … 
+Richard Redgrave … 
 
 ・10
 女王 芸術家 国王 神
@@ -92,5 +91,5 @@ Richard Redgrave
 その美しさを判断できるのは（10 ）だけである。
 童話であっても自身の描きたいことを描くのだと語ったワイルドに若き日の三島由紀夫は大きな共感を寄せたが、
 「幸福な王子」を通してワイルドが子供たちに伝えたかったものはやはり美であったのではないか。
-だが、それは皮肉にも（１ ）で揶揄されるような外見の美だけではなかったようだ
+だが、それは皮肉にも（１ ）で揶揄されるような外見の美だけではなかったようだ。
 ```
