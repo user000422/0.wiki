@@ -17,10 +17,10 @@ Comedy of Errors … シェイクスピアの戯曲 短い茶番劇
 ○ A House of Pomegranates
 
 ・5
-宝石を失った
+× 宝石を失った
 × 金箔を失った
 × 美を失った
-両目を失った
+○ 両目を失った
 
 ・6
 a seamstress
