@@ -7,6 +7,7 @@
 <br>
 
 # Wine
-導入参考（公式） https://wiki.winehq.org/Ubuntu
+Unix系OSでWindowsアプリケーションを動かすことを目的としたソフトウェア<br>
+導入参考（公式） https://wiki.winehq.org/Ubuntu<br>
 
 <br>
