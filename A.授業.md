@@ -1,39 +1,115 @@
 ```
 ■回答
 ・1
-○ The Importance of Being Earnest … 風習喜劇「真面目が肝心」
+馬小屋
+屋根裏部屋
+納屋
+地下室
 
 ・2
-○ Comedy of Manners … 風俗喜劇 社会階級風刺
+a bunch of withered roses
+a bouquet of dried orchids
+a bunch of withered violets
+a bouquet of dried roses
 
-・3　Alfred Douglas
+・3
+Henry Moore
+Henry Wallis
+Henry James
+Henry Ford
 
-・4  A House of Pomegranates
+・4
+Thomas Chatterton
+Thomas Verner
+Thomas Kid
+Thomas More
 
-・5  両目を失った
+・5
+古代の詩
+ルネサンス期の詩
+ギリシア時代の詩
+中世の詩
 
 ・6
-○ a seamstress … 針子 裁縫師
-× a governess … 家庭教師
-× a prostitute … 売春婦
-× a match seller … マッチ売りの少女
+猜疑心
+忠誠心
+信仰心
+自尊心
 
 ・7
-a governess … 家庭教師
+薪
+マッチ
+蠟燭
+松明
 
-・8 1843年 詩
-× The Song of Innocence … 1794年 無垢と経験の歌 彩色印刷による詩作品
-× The Song of Experience … 1794年 経験の歌 無垢の歌と同時に刊行 彩色印刷による詩作品
-○ The Song of the Shirt … 1843年 xxxの歌 トーマスウッド作 悲惨な状況の未亡人で裁縫師である夫人に敬意を表して書かれました。
+・8
+写実主義の小説家
+古典主義の詩人
+自然主義の小説家
+ロマン派の詩人
 
-・9 画家
-Augustus Edwin Mulready … イギリスの画家
-William Holman Hunt … イギリスの画家
-Edward Burn-Jones … イギリスの美術家
-Richard Redgrave … 
+・9
+Shelley
+Wordsworth
+Keats
+Byron
 
 ・10
-女王 芸術家 国王 神
+花売りの少女
+新聞売りの少年
+マッチ売りの少女
+靴墨売りの少年
+
+・11
+『エミール』
+『ノートル＝ダム・ド・パリ』
+『レ・ミゼラブル』
+『マノン・レスコー』
+
+12
+信仰心
+想像力
+単純さ
+教訓臭さ
+
+13
+Black Beauty
+Mary Poppins
+Three Blind Mice
+Alice's Adventures in Wonderland
+
+Victorian Suits
+Aesthetic Suits
+Edwardian Suits
+Fauntleroy Suits
+
+Pear's Soap
+Little Fauntleroy
+Little Prince
+Bubbles
+
+・16
+４
+５
+６
+７
+
+Augustus Edwin Mulready
+John Everett Millais
+Henry Wallis
+William Morris
+
+中等教育法
+児童労働禁止法
+児童救貧院法
+初等教育法
+
+・19
+1890
+1895
+1885
+1901
+
 ```
 
 ```
