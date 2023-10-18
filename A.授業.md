@@ -1,8 +1,8 @@
 ```
 ■回答
 ・1
-Salome
-The Importance of Being Earnest
+○ Salome
+○ The Importance of Being Earnest
 The Patience
 The Renaissance
 
