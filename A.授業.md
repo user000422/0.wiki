@@ -29,7 +29,7 @@ a governess … 家庭教師
 ・8
 The Song of Innocence … 1794年 無垢と経験の歌 彩色印刷による詩作品
 The Song of Experience … 1794年 経験の歌 無垢の歌と同時に刊行 彩色印刷による詩作品
-The Song of the Shirt … 年
+The Song of the Shirt … 1843年 xxxの歌 トーマスウッド作
 The Song of the Lady … 年
 
 ・9
