@@ -34,7 +34,7 @@ a governess … 家庭教師
 ・9 画家
 Augustus Edwin Mulready … イギリスの画家
 William Holman Hunt … イギリスの画家
-Edward Burn-Jones … 
+Edward Burn-Jones … イギリスの美術家
 Richard Redgrave … 
 
 ・10
