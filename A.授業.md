@@ -17,16 +17,16 @@ Comedy of Errors … シェイクスピアの戯曲 短い茶番劇
 ・5  両目を失った
 
 ・6
-a seamstress
-a governess
-a prostitute
-a match seller
+a seamstress … 針子 裁縫師
+a governess … 家庭教師
+a prostitute … 売春婦
+a match seller … マッチ売りの少女
 
 ・7
-a seamstress
-a governess
-a prostitute
-a match seller
+a seamstress … 針子 裁縫師
+a governess … 家庭教師
+a prostitute … 売春婦
+a match seller … マッチ売りの少女
 
 ・8
 The Song of Innocence
