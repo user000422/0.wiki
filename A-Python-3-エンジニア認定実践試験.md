@@ -22,4 +22,10 @@ https://www.pythonic-exam.com/exam/jissen<br>
 
 <br>
 
-# xxx
+# 3章
+**■位置引数**<br>
+
+
+<br>
+
+
