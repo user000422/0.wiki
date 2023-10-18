@@ -12,10 +12,9 @@ The Patience … 忍耐、辛抱
 The Renaissance … 文化を復興しようとする運動、再生
 
 ・2
-Comedy of Manners
-Romantic Comedy
-Comedy of Errors
-King of Comedy
+Comedy of Manners … 風俗喜劇 社会階級風刺
+Romantic Comedy … 恋愛をテーマにしたコメディ
+Comedy of Errors … シェイクスピアの戯曲 短い茶番劇
 
 ・3
 Alfred Tennyson
