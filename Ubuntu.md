@@ -5,3 +5,8 @@
 | 22.04 | ○ |
 
 <br>
+
+# Wine
+導入参考（公式） https://wiki.winehq.org/Ubuntu
+
+<br>
