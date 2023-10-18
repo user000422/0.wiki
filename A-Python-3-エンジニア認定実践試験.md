@@ -23,7 +23,7 @@ https://www.pythonic-exam.com/exam/jissen<br>
 <br>
 
 # 3章
-**■位置引数**<br>
+**■位置引数** … 関数呼び出し時の引数の順番が関数の引数の順番に対応する。<br>
 
 
 <br>
