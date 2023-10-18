@@ -25,10 +25,7 @@ The Water-Babies
 A House of Pomegranates
 
 ・5
-宝石を失った
-金箔を失った
-美を失った
-両目を失った
+宝石を失った 金箔を失った 美を失った 両目を失った
 
 ・6
 a seamstress
@@ -55,10 +52,7 @@ Edward Burn-Jones
 Richard Redgrave
 
 ・10
-女王
-芸術家
-国王
-神
+女王 芸術家 国王 神
 ```
 
 ```
