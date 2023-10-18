@@ -19,7 +19,6 @@
 × a match seller … マッチ売りの少女
 
 ・7
-a seamstress … 針子 裁縫師
 a governess … 家庭教師
 
 ・8 1843年 詩
