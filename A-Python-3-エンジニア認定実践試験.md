@@ -24,7 +24,18 @@ https://www.pythonic-exam.com/exam/jissen<br>
 
 # 3章
 **■位置引数** … 関数呼び出し時の引数の順番が関数の引数の順番に対応する。<br>
+**■キーワード引数** … 関数呼び出し時に「引数名=値」の形で関数の引数に対応する。引数の順番は問わない。<br>
 
+```python
+def sample_func(color, num):
+    pass
+
+# 位置引数
+sample_func('red', 10)
+
+# キーワード引数
+sample_func(num=10, color='red')
+```
 
 <br>
 
