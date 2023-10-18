@@ -13,13 +13,14 @@
 ・5  両目を失った
 
 ・6
-a seamstress … 針子 裁縫師
-a governess … 家庭教師
-a prostitute … 売春婦
-a match seller … マッチ売りの少女
+○ a seamstress … 針子 裁縫師
+× a governess … 家庭教師
+× a prostitute … 売春婦
+× a match seller … マッチ売りの少女
 
 ・7
 a seamstress … 針子 裁縫師
+a governess … 家庭教師
 
 ・8 1843年 詩
 × The Song of Innocence … 1794年 無垢と経験の歌 彩色印刷による詩作品
