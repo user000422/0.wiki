@@ -13,10 +13,8 @@ Comedy of Errors … シェイクスピアの戯曲 短い茶番劇
 ・3　Alfred Douglas
 
 ・4
-Salome
-An Ideal Husband
-The Water-Babies
-A House of Pomegranates
+× Salome
+○ A House of Pomegranates
 
 ・5
 宝石を失った 金箔を失った 美を失った 両目を失った
