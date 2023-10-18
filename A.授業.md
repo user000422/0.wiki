@@ -13,7 +13,6 @@ The Renaissance … 文化を復興しようとする運動、再生
 
 ・2
 Comedy of Manners … 風俗喜劇 社会階級風刺
-Romantic Comedy … 恋愛をテーマにしたコメディ
 Comedy of Errors … シェイクスピアの戯曲 短い茶番劇
 
 ・3
