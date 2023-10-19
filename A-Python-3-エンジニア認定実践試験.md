@@ -1,4 +1,6 @@
 # 基本情報
+試験会場 : ICTテストセンター町屋校（予約ほとんど空 土日17:00頃の枠がある 学割額で振り込むこと）<br>
+
 https://qiita.com/y-vectorfield/items/acc103197165a8788c8c<br>
 https://nanmemo.com/python3_test_jissen#toc5<br>
 
