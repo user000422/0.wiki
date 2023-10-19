@@ -40,6 +40,7 @@ from samplefile import SampleClass  # from ファイル名 import クラス名
 **■基本構文**<br>
 クラスにメソッドを作成する場合は第一引数に「self」を設定すること<br>
 デフォルト値を設定した引数の後続の引数はデフォルト値の設定が必須 `def sample_func(self, color='white', num=10)`<br>
+デフォルト値に「None」を設定することも多い（実践編）<br>
 ```python
 # ----------
 # クラス（PEP8 クラスの上には2行の空行が必要）
