@@ -3,10 +3,10 @@
 ・1 ○ 屋根裏部屋
 
 ・2
-a bunch of withered roses
-a bouquet of dried orchids
-a bunch of withered violets
-a bouquet of dried roses
+a bunch of withered roses … 枯れたバラの束
+a bouquet of dried orchids … ランの花束（ドライフラワー）
+a bunch of withered violets … 枯れたスミレの束
+a bouquet of dried roses … バラの花束（ドライフラワー）
 
 ・3
 Henry Moore
