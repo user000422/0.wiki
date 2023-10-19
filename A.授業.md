@@ -1,12 +1,9 @@
 ```
 ■回答
-・1 ○ 屋根裏部屋
+・1 屋根裏部屋
 
 ・2 劇作家を志している青年がファンから貰って大事にしているもの
-a bunch of withered roses … 枯れたバラの束
-a bouquet of dried orchids … ランの花束（ドライフラワー）
 a bunch of withered violets … 枯れたスミレの束
-a bouquet of dried roses … バラの花束（ドライフラワー）
 
 ・3
 Henry Moore
