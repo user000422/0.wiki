@@ -6,10 +6,8 @@
 a bunch of withered violets … 枯れたスミレの束
 
 ・3 ラファエル前派の画家
-Henry Moore
-Henry Wallis
-Henry James
-Henry Ford
+× Henry Moore … イギリス彫刻家
+○ Henry Wallis … イギリス画家（ラファエル前派の画家）
 
 ・4
 Thomas Chatterton
