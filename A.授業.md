@@ -40,11 +40,7 @@ Byron … ロマン派の詩人（イギリス）George Gordon Byron
 
 ・13 Alice's Adventures in Wonderland
 
-・14 窮屈、動きにくい、子供の晴れ着にもなった
-Victorian Suits
-Aesthetic Suits
-Edwardian Suits
-Fauntleroy Suits
+・14 Fauntleroy Suits
 
 ・15
 Pear's Soap
