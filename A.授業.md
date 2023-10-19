@@ -31,11 +31,7 @@ Wordsworth … ロマン派の詩人（イギリス）William Wordsworth
 Keats … ロマン派の詩人（イギリス）John Keats
 Byron … ロマン派の詩人（イギリス）George Gordon Byron
 
-・10
-花売りの少女
-新聞売りの少年
-マッチ売りの少女
-靴墨売りの少年
+・10 マッチ売りの少女
 
 ・11 エミール
 
