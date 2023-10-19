@@ -26,10 +26,10 @@ Thomas Chatterton … イギリス詩人
 ・8 ロマン派の詩人
 
 ・9 ロマン派の詩人名
-Shelley
-Wordsworth
-Keats
-Byron
+Shelley … ロマン派の詩人（イギリス）
+Wordsworth … 
+Keats … 
+Byron … 
 
 ・10
 花売りの少女
