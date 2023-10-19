@@ -38,11 +38,7 @@ Byron … ロマン派の詩人（イギリス）George Gordon Byron
 単純さ
 教訓臭さ
 
-・13 1861年
-Black Beauty … 1877年
-Mary Poppins … 1934年 オーストラリア
-Three Blind Mice
-Alice's Adventures in Wonderland
+・13 Alice's Adventures in Wonderland
 
 ・14
 Victorian Suits
