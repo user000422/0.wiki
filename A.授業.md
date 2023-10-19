@@ -35,23 +35,25 @@ Byron … ロマン派の詩人（イギリス）George Gordon Byron
 
 ・11 エミール
 
-12 従来の児童文学につきものであったもの
+・12 従来の児童文学につきものであったもの
 信仰心
 想像力
 単純さ
 教訓臭さ
 
-13
+・13
 Black Beauty
 Mary Poppins
 Three Blind Mice
 Alice's Adventures in Wonderland
 
+・14
 Victorian Suits
 Aesthetic Suits
 Edwardian Suits
 Fauntleroy Suits
 
+・15
 Pear's Soap
 Little Fauntleroy
 Little Prince
@@ -63,11 +65,13 @@ Bubbles
 ６
 ７
 
+・17
 Augustus Edwin Mulready
 John Everett Millais
 Henry Wallis
 William Morris
 
+・18
 中等教育法
 児童労働禁止法
 児童救貧院法
