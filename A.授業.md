@@ -42,11 +42,7 @@ Byron … ロマン派の詩人（イギリス）George Gordon Byron
 
 ・14 Fauntleroy Suits
 
-・15
-Pear's Soap
-Little Fauntleroy
-Little Prince
-Bubbles
+・15 Bubbles
 
 ・16
 ４
