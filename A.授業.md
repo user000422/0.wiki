@@ -2,14 +2,11 @@
 ■回答
 ・1 屋根裏部屋
 
-・2 劇作家を志している青年がファンから貰って大事にしているもの
-a bunch of withered violets … 枯れたスミレの束
+・2 a bunch of withered violets … 枯れたスミレの束
 
-・3 ラファエル前派の画家
-Henry Wallis … イギリス画家（ラファエル前派の画家）
+・3 Henry Wallis … イギリス画家（ラファエル前派の画家）
 
-・4
-Thomas Chatterton … イギリス詩人
+・4 Thomas Chatterton … イギリス詩人
 
 ・5 中世の詩
 
