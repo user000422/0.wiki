@@ -5,7 +5,7 @@
 ・2 劇作家を志している青年がファンから貰って大事にしているもの
 a bunch of withered violets … 枯れたスミレの束
 
-・3
+・3 ラファエル前派の画家
 Henry Moore
 Henry Wallis
 Henry James
