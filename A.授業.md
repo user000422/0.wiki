@@ -25,7 +25,7 @@ Thomas Chatterton … イギリス詩人
 
 ・8 ロマン派の詩人
 
-・9
+・9 ロマン派の詩人名
 Shelley
 Wordsworth
 Keats
