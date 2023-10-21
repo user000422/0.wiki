@@ -34,9 +34,6 @@
 
 ・17
 Augustus Edwin Mulready
-John Everett Millais
-Henry Wallis
-William Morris
 
 ・18
 中等教育法
