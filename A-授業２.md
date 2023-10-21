@@ -20,11 +20,7 @@
 
 http://img-cdn.jg.jugem.jp/e1e/7521/20120611_2519469.jpg
 
-14
-『妖精女王』（Faerie Queene）
-『アモレッティ』（Amoretti）
-『ニュー・アトランティス』（New Atlantis）
-『ユートピア』（Utopia）
+14『妖精女王』（Faerie Queene）
 
 15
 アルフレッド・ダグラス
