@@ -16,11 +16,7 @@
 
 ・8 ロマン派の詩人
 
-・9 ロマン派の詩人名
-Shelley … ロマン派の詩人（イギリス）
-Wordsworth … ロマン派の詩人（イギリス）William Wordsworth
-Keats … ロマン派の詩人（イギリス）John Keats
-Byron … ロマン派の詩人（イギリス）George Gordon Byron
+・9 Keats … ロマン派の詩人（イギリス）John Keats
 
 ・10 マッチ売りの少女
 
