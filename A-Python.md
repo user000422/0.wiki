@@ -196,7 +196,8 @@ result = sample_str[-1:]  # 終了インデックス省略（末尾）
 # len 文字列の長さを取得
 result = len(sample_str)
 
-# split 引数に指定した文字で分割（戻り値:配列）
+# split 引数に指定した文字で分割（戻り値:list）
+result = sample_str.split()  # 指定なし（半角スペース、全角スペース）
 result = sample_str.split(',')
 
 # replace 置換（第1引数「置換対象」、第2引数「この文字列に置換」）
