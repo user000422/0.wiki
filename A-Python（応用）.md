@@ -23,7 +23,9 @@
 データ格納用のクラスに使用するのが一般的。（普通のクラスには使用しない）<br>
 コンストラクタを記述する必要がなくなる。<br>
 ```python
-@dataclass
+from dataclasses import dataclass
+
+@dataclass  # デコレーター必須
 class Sample():
     name: str = 'taro'  # 宣言とデフォルト値設定
 ```
