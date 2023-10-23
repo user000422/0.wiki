@@ -205,6 +205,12 @@ result = sample_text.replace('red', 'blue')
 # lower 小文字に変換
 result = sample_text.lower()
 ```
+```python
+# 文字列のチェックメソッド（主にifで使用）
+
+# islower 文字列がすべて小文字の場合True
+result = 'hello'.islower()
+```
 <br>
 
 **■型**<br>
