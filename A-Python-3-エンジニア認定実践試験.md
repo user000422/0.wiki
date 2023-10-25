@@ -16,6 +16,7 @@ https://www.pythonic-exam.com/exam/jissen<br>
 重要な章 : 3、4、6、9、16<br>
 出題なし（本の章対応） : 7、12、15、19<br>
 出題なし章内別（本の章対応） : 5章（mypy）<br>
+出題なし章内別（本の章対応） : 8章（dateutil）<br>
 
 **■理解が浅い**<br>
 ★ジェネレーターは捨てる<br>
