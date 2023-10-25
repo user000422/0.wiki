@@ -274,7 +274,7 @@ os.remove('/sample/sample.txt')
 ```
 <br>
 
-**■re 正規表現操作**<br>
+**■re 正規表現操作（よく使われる）**<br>
 「.」… 任意の1文字<br>
 「+」… 1文字以上の繰り返し<br>
 ```python
