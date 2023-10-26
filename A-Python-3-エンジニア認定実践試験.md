@@ -49,17 +49,21 @@ sample_func(num=10, color='red')
 <br>
 
 # 9章
-**■sorted 並び替え**<br>
-戻り値はリスト型<br>
-文字列と数値を同時に並び替えることはできない。<br>
-辞書型の場合はキーを並び替える<br>
+**■並び替え**<br>
 ```python
-num_seq = [2, 0, 1] # 並び替えようリスト（数値）
-str_seq = ["red", "green", "blue"] # 並び替えようリスト（文字列）
-
-result = sorted(num_seq)               # sorted ※結果 [0, 1, 2]
-result = sorted(num_seq, reverse=True) # sorted 降順 ※結果 [2, 1, 0]
-result = sorted(str_seq)               # sorted ※結果 ["blue", "green", "red"]
+# sorted
+# 戻り値はリスト型
+# 文字列と数値を同時に並び替えることはできない
+# 辞書型の場合はキーを並び替える
+result = sorted([2, 0, 1])                # sorted ※結果 [0, 1, 2]
+result = sorted([2, 0, 1], reverse=True)  # sorted 降順 ※結果 [2, 1, 0]
+result = sorted(["red", "green", "blue"]) # sorted ※結果 ["blue", "green", "red"]
+```
+```python
+# list.sort
+# リストのデータを並び替える（破壊）
+sample_seq = [2, 0, 1]
+sample_seq.sort()  # 並び替え ※結果 [0, 1, 2]
 ```
 
 <br>
