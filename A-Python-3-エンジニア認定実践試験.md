@@ -50,11 +50,14 @@ sample_func(num=10, color='red')
 
 # 9章
 **■sorted 並び替え**<br>
+文字列と数値を同時に並び替えることはできない。<br>
 ```python
-smaple_seq = [2, 0, 1] # 並び替えようリスト
+num_seq = [2, 0, 1] # 並び替えようリスト（数値）
+str_seq = ["red", "green", "blue"] # 並び替えようリスト（文字列）
 
-result = sorted(seq)               # sorted ※結果 [0, 1, 2]
-result = sorted(seq, reverse=True) # sorted 降順 ※結果 [2, 1, 0]
+result = sorted(num_seq)               # sorted ※結果 [0, 1, 2]
+result = sorted(num_seq, reverse=True) # sorted 降順 ※結果 [2, 1, 0]
+result = sorted(str_seq)               # sorted ※結果 ["blue", "green", "red"]
 ```
 
 <br>
