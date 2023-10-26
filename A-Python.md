@@ -224,7 +224,11 @@ result = str(sample_num)  # 数値を文字列型に変換
 ```
 <br>
 
-**■日時**<br>
+**■datetime 日付、時刻**<br>
+```python
+# date 日付（年月日）
+from datetime import date
+```
 ```python
 # datetimeのdatetimeを使用する（ややこしいがこれが一般的）
 from datetime import datetime
