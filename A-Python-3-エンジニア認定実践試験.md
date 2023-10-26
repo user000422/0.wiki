@@ -13,6 +13,9 @@ https://nanmemo.com/python3_test_jissen#toc5<br>
 
 外部ライブラリは試験に出題されない（標準ライブラリのみ）<br>
 
+ディープロ模擬試験 https://diver.diveintocode.jp/dive_into_exam/36<br>
+PW : e55eee<br>
+
 本当か分からないが公式で出題を出している<br>
 https://www.pythonic-exam.com/exam/jissen<br>
 重要な章 : 3、4、5、6、9、16<br>
