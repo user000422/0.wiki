@@ -50,6 +50,7 @@ sample_func(num=10, color='red')
 
 # 9章
 **■並び替え**<br>
+リストの並び替えの場合 `sorted` と `list.sort` どちらを使うべきか … `sorted` はメモリ消費が大きい、`sort`は破壊的操作<br>
 ```python
 # sorted
 # 戻り値はリスト型
@@ -61,7 +62,7 @@ result = sorted(["red", "green", "blue"]) # sorted ※結果 ["blue", "green", "
 ```
 ```python
 # list.sort
-# リストのデータを並び替える（破壊）
+# リストのデータを並び替える（破壊的操作）
 sample_seq = [2, 0, 1]
 sample_seq.sort()              # 並び替え ※結果 [0, 1, 2]
 sample_seq.sort(reverse=True)  # 並び替え（降順） ※結果 [2, 1, 0]
