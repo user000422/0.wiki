@@ -50,7 +50,9 @@ sample_func(num=10, color='red')
 
 # 9章
 **■sorted 並び替え**<br>
+戻り値はリスト型<br>
 文字列と数値を同時に並び替えることはできない。<br>
+辞書型の場合はキーを並び替える<br>
 ```python
 num_seq = [2, 0, 1] # 並び替えようリスト（数値）
 str_seq = ["red", "green", "blue"] # 並び替えようリスト（文字列）
