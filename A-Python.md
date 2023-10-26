@@ -225,6 +225,7 @@ result = str(sample_num)  # 数値を文字列型に変換
 <br>
 
 **■datetime 日付、時刻**<br>
+UNIX時間を扱いたい場合は `time` を使うこと<br>
 ```python
 # datetimeのdatetimeを使用する（ややこしいがこれが一般的）
 from datetime import datetime
