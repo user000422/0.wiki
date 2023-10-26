@@ -24,6 +24,9 @@ Movable Type<br>
 
 GitHubリポジトリを整備する<br>
 
+Selenium 所有者変更をコマンドから`os.chown`に変更<br>
+色々なコマンドをosモジュールの操作に変更できるかも<br>
+
 codecommitプルリクエストするために 開発者用ブランチを作成（プロジェクトブランチの子）<br>
 
 ```
