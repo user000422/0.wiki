@@ -237,7 +237,9 @@ dt_year  = dt_now.year  # 年を取得（YYYY）
 dt_month = dt_now.month # 月を取得（MM）
 
 # strftime 各フォーマットで取得（文字列型）
-result = dt_now.strftime('%Y/m/%d') # スラッシュ区切り（2023/01/01）
+# 「%Y = YYYY（世紀あり年）」、「%y = YY（世紀なし年）」 、「%m = 01（0埋めした月）」
+result = dt_now.strftime('%Y/m/%d') # スラッシュ区切り（YYYY/mm/dd）
+
 # 月のフォーマットで1桁月の際に頭に「0」をつけたいため使用した
 dt_month = dt_now.strftime("%m") # 月を取得（MM 必ず2桁（1桁の場合は頭に「0」））
 dt_day   = dt_now.strftime("%d") # 日を取得（dd 必ず2桁（1桁の場合は頭に「0」））
