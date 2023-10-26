@@ -13,7 +13,7 @@ https://nanmemo.com/python3_test_jissen#toc5<br>
 
 本当か分からないが公式で出題を出している<br>
 https://www.pythonic-exam.com/exam/jissen<br>
-重要な章 : 3、4、6、9、16<br>
+重要な章 : 3、4、5、6、9、16<br>
 出題なし（本の章対応） : 7、12、15、19<br>
 出題なし章内別（本の章対応） : 5章（mypy）<br>
 出題なし章内別（本の章対応） : 8章（dateutil）<br>
