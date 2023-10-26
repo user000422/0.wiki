@@ -275,6 +275,9 @@ os.rename('/sample/sample_old.txt', '/sample/sample_new.txt')
 
 # ファイルを削除
 os.remove('/sample/sample.txt')
+
+# chown ファイルまたはディレクトリの所有者を変更 ※未検証
+os.chown('/sample/sample.txt', uid, gid)
 ```
 <br>
 
