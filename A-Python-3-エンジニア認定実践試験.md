@@ -48,4 +48,14 @@ sample_func(num=10, color='red')
 
 <br>
 
+# 9章
+**■sorted 並び替え**<br>
+```python
+smaple_seq = [2, 0, 1] # 並び替えようリスト
+
+result = sorted(seq) # sorted 並び替え
+# 結果 [0, 1, 2]
+```
+
+<br>
 
