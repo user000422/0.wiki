@@ -279,6 +279,10 @@ os.remove('/sample/sample.txt')
 # chown ファイルまたはディレクトリの所有者を変更 ※未検証
 os.chown('/sample/sample.txt', uid, gid)
 ```
+```python
+from pathlib import path
+# osで同じことができるため要確認
+```
 <br>
 
 **■re 正規表現操作（よく使われる）**<br>
