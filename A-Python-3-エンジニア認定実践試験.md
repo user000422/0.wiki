@@ -53,8 +53,8 @@ sample_func(num=10, color='red')
 ```python
 smaple_seq = [2, 0, 1] # 並び替えようリスト
 
-result = sorted(seq) # sorted 並び替え
-# 結果 [0, 1, 2]
+result = sorted(seq)               # sorted ※結果 [0, 1, 2]
+result = sorted(seq, reverse=True) # sorted 降順 ※結果 [0, 1, 2]
 ```
 
 <br>
