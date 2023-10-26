@@ -226,10 +226,6 @@ result = str(sample_num)  # 数値を文字列型に変換
 
 **■datetime 日付、時刻**<br>
 ```python
-# date 日付（年月日）
-from datetime import date
-```
-```python
 # datetimeのdatetimeを使用する（ややこしいがこれが一般的）
 from datetime import datetime
 
@@ -240,14 +236,15 @@ dt_now = datetime.now() # 現在データを取得（形式 YYYY-MM-DD HH:MM:SS.
 dt_year  = dt_now.year  # 年を取得（YYYY）
 dt_month = dt_now.month # 月を取得（MM）
 
-# 各フォーマットで取得 strftime（文字列型）
+# strftime 各フォーマットで取得（文字列型）
+result = dt_now.strftime('%Y/m/%d') # スラッシュ区切り（2023/01/01）
 # 月のフォーマットで1桁月の際に頭に「0」をつけたいため使用した
 dt_month = dt_now.strftime("%m") # 月を取得（MM 必ず2桁（1桁の場合は頭に「0」））
 dt_day   = dt_now.strftime("%d") # 日を取得（dd 必ず2桁（1桁の場合は頭に「0」））
-
+```
+```python
 # 年月週などに対し相対の日時を取得する場合は「relativedelta」を使用する（他の方法だと面倒）
 from dateutil.relativedelta import relativedelta
-
 ```
 <br>
 
