@@ -27,6 +27,7 @@ https://www.pythonic-exam.com/exam/jissen<br>
 3章 : デコレーター<br>
 4章 : Dataclass<br>
 5章 : 型ヒント<br>
+9章 : itertools<br>
 
 <br>
 
