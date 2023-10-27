@@ -88,7 +88,9 @@ class SampleTest(unittest.TestCase):
         actual = sample(1, 1)  # 戻り値を取得
 
         expected = 2 # 期待値
-        self.assertEqual(actual, expected)
+
+        # assertEqual 他にも比較用のアサーションメソッドは色々ある
+        self.assertEqual(actual, expected)  
 
 if __name__ == '__main__':
     unittest.main()
