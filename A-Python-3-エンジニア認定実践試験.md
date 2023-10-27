@@ -112,6 +112,11 @@ def sample(a, b):
 
     # テストコードの処理と戻り値
     return a + b
+
+# 下記はテンプレート（このまま固定でよい）
+if __name__ == "__main__":
+    import doctest
+    doctest.testmethod()
 ```
 
 
