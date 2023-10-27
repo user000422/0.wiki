@@ -77,6 +77,7 @@ flake8 --ignore=E203 /sample/target.py # ignore 特定のエラーを無視
 # unittest
 お手軽。pytestのようにライブラリのインストールは不要。<br>
 JUnitやPHPUnitと似ている。<br>
+よくあるエラー1「テストファイルと同じディレクトリに__init__.pyが存在しない」<br>
 ```python
 # 基本型
 import unittest
