@@ -30,6 +30,7 @@ https://www.pythonic-exam.com/exam/jissen<br>
 | 13 | configparser, PyYAML, openpyxl, Pillow |
 | 14 | Requests, email |
 | 16 | pytest, pydoc |
+| 17 | traceback |
 
 **■理解が浅い**<br>
 ★ジェネレーターは捨てる<br>
