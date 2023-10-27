@@ -76,6 +76,7 @@ flake8 --ignore=E203 /sample/target.py # ignore 特定のエラーを無視
 
 # unittest
 お手軽。pytestのようにライブラリのインストールは不要。<br>
+JUnitやPHPUnitと似ている。<br>
 ```python
 import unittest
 from sample import sample
