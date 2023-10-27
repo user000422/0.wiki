@@ -21,10 +21,13 @@ https://www.pythonic-exam.com/exam/jissen<br>
 重要な章 : 3、4、5、6、9、16<br>
 1問しか出題されない章 : 1、18<br>
 出題なし（本の章対応） : 7、12、15、19<br>
-出題なし章内別（本の章対応） : 5章（mypy）<br>
-出題なし章内別（本の章対応） : 8章（dateutil）<br>
-出題なし章内別（本の章対応） : 9章（bisect, pprint）<br>
-出題なし章内別（本の章対応） : 13章（configparser, PyYAML, openpyxl, Pillow）<br>
+
+| 章 | 出題されない |
+| --- | --- |
+| 5 | mypy |
+| 8 | dateutil |
+| 9 | bisect, pprint |
+| 13 | configparser, PyYAML, openpyxl, Pillow |
 
 **■理解が浅い**<br>
 ★ジェネレーターは捨てる<br>
