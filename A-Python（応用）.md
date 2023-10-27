@@ -95,6 +95,22 @@ class SampleTest(unittest.TestCase):
 if __name__ == '__main__':
     unittest.main()
 ```
+```python
+# 省略
+# 1つのテストメソッドのなかで複数のアサーションを実行したいときはsubTestメソッドを使う
+    def test_xxx(self):
+        patterns = [
+            [1, 1, 2], # 検証したいパターンA
+            [0, 1, 1], # 検証したいパターンB
+        ]
+        for idx, pattern in enumrate(patterns):
+            a, b, expected = pattern # 3つの値を設定
+
+            # withを使用する
+            with self.subTest(f'{a} + {b} = {expected}', idx=idx):
+                self.assertEqual(sample(a, b), expected)
+# 省略
+```
 
 <br>
 
