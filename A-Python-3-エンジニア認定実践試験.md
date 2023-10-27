@@ -28,6 +28,7 @@ https://www.pythonic-exam.com/exam/jissen<br>
 | 8 | dateutil |
 | 9 | bisect, pprint |
 | 13 | configparser, PyYAML, openpyxl, Pillow |
+| 14 | Requests, email |
 
 **■理解が浅い**<br>
 ★ジェネレーターは捨てる<br>
