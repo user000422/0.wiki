@@ -78,3 +78,17 @@ sample_seq.sort(reverse=True)  # 並び替え（降順） ※結果 [2, 1, 0]
 
 <br>
 
+# 13章
+**■csv**
+```python
+# ファイル読み込み
+with open('sample.txt', mode='r') as f:
+    reader = csv.reader(f) # 読み込み
+    # ひな形 ファイル全行読み込み
+    for row in reader:
+        print(row)
+```
+
+<br>
+
+
