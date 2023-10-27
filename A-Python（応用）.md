@@ -82,7 +82,7 @@ JUnitやPHPUnitと似ている。<br>
 import unittest
 from sample import sample
 
-class SampleTest():
+class SampleTest(unittest.TestCase):
     def xxx(self):
         """sample関数のテストコード"""
         actual = sample(1, 1)  # 戻り値を取得
