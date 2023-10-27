@@ -22,7 +22,7 @@
 # 例外一覧
 | 例外 | 説明 |
 | --- | --- |
-| TypeError | |
+| TypeError | データ型の不一致 |
 | KeyError | 存在しないキーを参照（辞書等） |
 | FileNotFoundError | 存在しないファイルに対してアクセス |
 | | |
