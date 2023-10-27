@@ -69,4 +69,9 @@ GPSのついていないPC等の端末でも、Wi-FiアクセスポイントやI
 **■SPA（Single Page Applicaton）**<br>
 HTMLファイルは1つでJavaScriptで動的に画面を変更する。従来は動作ごとにバックエンドがhtmlを切り替えていた<br>
 
+**■入出力フォーマット（ファイル）**<br>
+JSON … XMLに比べて軽量で多くの言語でサポートされている。<br>
+csv … xxx<br>
+XML … xxx<br>
+
 
