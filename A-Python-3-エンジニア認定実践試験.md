@@ -29,6 +29,7 @@ https://www.pythonic-exam.com/exam/jissen<br>
 | 9 | bisect, pprint |
 | 13 | configparser, PyYAML, openpyxl, Pillow |
 | 14 | Requests, email |
+| 16 | pytest, pydoc |
 
 **■理解が浅い**<br>
 ★ジェネレーターは捨てる<br>
