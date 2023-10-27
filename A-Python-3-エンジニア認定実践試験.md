@@ -79,7 +79,8 @@ sample_seq.sort(reverse=True)  # 並び替え（降順） ※結果 [2, 1, 0]
 <br>
 
 # 13章
-**■csv**
+**■csv**<br>
+writerのデフォルト改行コードは「/r/n」のため改行コードの指定は明示的に行うようにすること。<br>
 ```python
 import csv
 
