@@ -321,13 +321,16 @@ finally:
 ```python
 import logging
 
-# フォーマット設定
+# フォーマット設定（任意で属性を設定すること）
 logformat = '%(asctime)s %(levelname)s %(message)s'
 
-# basicConfig
-# filename 出力先
-# format フォーマット
+# basicConfig logging設定変更メソッド
+# （filename 出力先）
+# （format フォーマット）
 logging.basicConfig(filename='sample/sample.log', format=logformat)
+
+# logging
+logging.info('hello info message')
 ```
 <br>
 
