@@ -76,6 +76,18 @@ flake8 --ignore=E203 /sample/target.py # ignore 特定のエラーを無視
 
 # unittest
 お手軽。pytestのようにライブラリのインストールは不要。<br>
+```python
+import unittest
+from sample import sample
+
+class SampleTest():
+    def xxx(self):
+        """sample関数のテストコード"""
+        # code
+
+if __name__ == '__main__':
+    unittest.main()
+```
 
 <br>
 
