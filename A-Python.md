@@ -326,7 +326,15 @@ logger = logging.getLogger(__name__) # 名称設定
 logger.setLevel(logging.INFO) # 出力レベル設定（設定値以上が出力される）※色々バグがあるため設定必須
 
 handler = logging.FileHandler('sample/sample.log') # ハンドラー 出力先設定
-handler.setLevel(logging.INFO) # 出力レベル設定
+handler.setLevel(logging.INFO) # ハンドラー 出力レベル設定
+
+formatter = loggin.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s') # フォーマット設定
+handler.setFormatter(formatter) # ハンドラー フォーマット設定
+
+logger.addHandler(handler) # logger ハンドラー設定
+
+# ログ出力
+logger.debug('test message')
 ```
 <br>
 
