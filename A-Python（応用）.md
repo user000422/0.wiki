@@ -74,6 +74,11 @@ flake8 --ignore=E203 /sample/target.py # ignore 特定のエラーを無視
 
 <br>
 
+# unittest
+お手軽。pytestのようにライブラリのインストールは不要。<br>
+
+<br>
+
 # PostgreSQL（psycopg2）
 
 ```python
