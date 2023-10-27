@@ -83,7 +83,11 @@ import unittest
 from sample import sample
 
 class SampleTest(unittest.TestCase):
-    def xxx(self):
+    # setUp テスト実行直前に実行されるメソッド
+    def setUp(self):
+        print('setUp実行')
+
+    def test_xxx(self):
         """sample関数のテストコード"""
         actual = sample(1, 1)  # 戻り値を取得
 
