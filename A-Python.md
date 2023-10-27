@@ -321,8 +321,13 @@ finally:
 ```python
 import logging
 
-# basicConfig 出力設定
-logging.basicConfig(filename='sample/sample.log')
+# フォーマット設定
+logformat = '%(asctime)s %(levelname)s %(message)s'
+
+# basicConfig
+# filename 出力先
+# format フォーマット
+logging.basicConfig(filename='sample/sample.log', format=logformat)
 ```
 <br>
 
