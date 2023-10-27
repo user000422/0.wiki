@@ -318,19 +318,15 @@ finally:
 <br>
 
 **■logging** … ログ<br>
+色々なlogging方法があるが下記でよい<br>
 ```python
 import logging
 
-# フォーマット設定（任意で属性を設定すること）
-logformat = '%(asctime)s %(levelname)s %(message)s'
+logger = logging.getLogger(__name__) # 名称設定
+logger.setLevel(logging.INFO) # 出力レベル設定（設定値以上が出力される）※色々バグがあるため設定必須
 
-# basicConfig logging設定変更メソッド
-# （filename 出力先）
-# （format フォーマット）
-logging.basicConfig(filename='sample/sample.log', format=logformat)
-
-# logging
-logging.info('hello info message')
+handler = logging.FileHandler('sample/sample.log') # ハンドラー 出力先設定
+handler.setLevel(logging.INFO) # 出力レベル設定
 ```
 <br>
 
