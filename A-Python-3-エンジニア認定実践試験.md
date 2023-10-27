@@ -41,6 +41,7 @@ https://www.pythonic-exam.com/exam/jissen<br>
 5章 : 型ヒント<br>
 9章 : itertools（ページ数多い、理解しづらい）<br>
 14章 : urllib<br>
+16章 : mock<br>
 
 <br>
 
