@@ -100,4 +100,18 @@ with open('sample.txt', mode='r') as f:
 
 <br>
 
+# 16章
+**■doctest**<br>
+コメントが重要（重要というよりテストそのもの）<br>
+```python
+def sample(a, b):
+    """
+    # >>> … 入力値
+    # >>>の下 … 期待値
+    """
+
+    # テストコードの処理と戻り値
+    return a + b
+```
+
 
