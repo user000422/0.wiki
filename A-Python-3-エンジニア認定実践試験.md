@@ -48,6 +48,7 @@ https://www.pythonic-exam.com/exam/jissen<br>
 3章 : アンパック（アスタリスクの数）<br>
 3章 : ジェネレーター<br>
 3章 : デコレーター<br>
+8章 : 日付フォーマット<br>
 
 <br>
 
