@@ -6,6 +6,7 @@ https://qiita.com/y-vectorfield/items/acc103197165a8788c8c<br>
 https://nanmemo.com/python3_test_jissen#toc5<br>
 
 合格者 https://www.pythonic-exam.com/archives/6480<br>
+合格者 https://www.pythonic-exam.com/archives/6535<br>
 
 ★ 特におすすめサイト https://python-basic.com/ （模擬試験アプリ）<br>
 上級の問題は本番試験のレベルと同じぐらいかやや簡単ぐらいのレベル感でした。<br>
