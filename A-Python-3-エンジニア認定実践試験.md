@@ -44,6 +44,9 @@ https://www.pythonic-exam.com/exam/jissen<br>
 14章 : urllib<br>
 16章 : mock<br>
 
+**■模擬試験後理解が浅い**<br>
+3章 : アンパック<br>
+
 <br>
 
 # 3章
