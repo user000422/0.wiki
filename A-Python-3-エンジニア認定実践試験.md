@@ -49,6 +49,7 @@ https://www.pythonic-exam.com/exam/jissen<br>
 3章 : ジェネレーター<br>
 3章 : デコレーター<br>
 8章 : 日付フォーマット<br>
+8章 : collections<br>
 
 <br>
 
