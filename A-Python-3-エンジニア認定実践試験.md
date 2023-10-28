@@ -47,6 +47,7 @@ https://www.pythonic-exam.com/exam/jissen<br>
 **■模擬試験後理解が浅い**<br>
 3章 : アンパック（アスタリスクの数）<br>
 3章 : ジェネレーター<br>
+3章 : デコレーター<br>
 
 <br>
 
