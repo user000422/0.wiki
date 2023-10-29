@@ -347,6 +347,14 @@ sys.exit(1)  # 正常は「0」、エラーは「1」
 <br>
 
 **■乱数**<br>
+`random`モジュールは規則が簡単なため予測が容易。`secrets`モジュールは予測が困難。<br>
+```python
+import secrets
+import string # よく組み合わせて使用する
+
+# アルファベットと英数字
+alpha_num = string.ascii_letters + string.digits
+```
 ```python
 import random
 
