@@ -18,6 +18,8 @@ if4sf11 / 182e4E45<br>
 ディープロ模擬試験 https://diver.diveintocode.jp/dive_into_exam/36<br>
 PW : e55eee<br>
 
+予約 : ICTテストセンター 町屋校（受講27時間前必須）<br>
+
 本当か分からないが公式で出題を出している<br>
 https://www.pythonic-exam.com/exam/jissen<br>
 重要な章 : 3、4、5、6、9、16<br>
