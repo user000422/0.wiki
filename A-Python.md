@@ -352,8 +352,9 @@ sys.exit(1)  # 正常は「0」、エラーは「1」
 import secrets
 import string # よく組み合わせて使用する
 
-# アルファベットと英数字
+# パスワード生成（アルファベットと英数字）
 alpha_num = string.ascii_letters + string.digits
+password = ''.join(secrets.choice(alpha_num) for i in range(8))
 ```
 ```python
 import random
