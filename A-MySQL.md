@@ -20,6 +20,8 @@ mysql -hlocalhost  -u sample_user -p -D sample_db
 
 <br>
 
+# 旧メモ
+
 **コマンドプロント基本操作**
 ```sql
 mysql -u root -p -- ログイン
