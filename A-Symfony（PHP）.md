@@ -38,6 +38,7 @@ class SampleController
 <br>
 
 # ルーティング
+ルート … アドレスと処理との関連付け<br>
 `routes.yaml`<br>
 
 <br>
