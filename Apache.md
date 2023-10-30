@@ -23,12 +23,14 @@ service httpd restart
 
 # 状態確認
 systemctl status httpd
+service httpd status
 
 # 設定反映
 systemctl reload httpd
 
 # 起動
 systemctl start httpd
+service httpd start
 
 # 停止
 systemctl stop httpd
