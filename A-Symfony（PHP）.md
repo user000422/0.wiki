@@ -5,5 +5,6 @@ Webアプリケーション開発に必要な機能は全て備えている。<b
 2018年時点のメジャーバージョンは「4」である。<br>
 `CakePHP` `Laravel`と比較し`Symfony`は古いフレームワークである。<br>
 `CakePHP` `Laravel`も`Symfony`を基に作られている。<br>
+`Mojavi`の影響を強く受けている<br>
 
 <br>
