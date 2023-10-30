@@ -37,5 +37,9 @@ class SampleController
 
 <br>
 
+# ルーティング
+`routes.yaml`<br>
+
+<br>
 
 
