@@ -18,7 +18,7 @@ Webアプリケーション開発に必要な機能は全て備えている。<b
 ダウンロードした`composer.phar`を`/usr/local/bin/composer`に移動する。<br>
 権限を変更する。`chmod a+x /usr/local/bin/composer`<br>
 
-# プログラミング
+# Controller
 **■命名**<br>
 `SampleController.php` が一般的。<br>
 
