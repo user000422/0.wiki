@@ -27,7 +27,7 @@ Webアプリケーション開発に必要な機能は全て備えている。<b
 ```php
 namespace App/Controller;
 
-class xxx
+class SampleController
 {
     public function XXX()
     {
