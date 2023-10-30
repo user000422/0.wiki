@@ -31,7 +31,7 @@ class xxx
 {
     public function XXX()
     {
-        return (Response);
+        return new Response('Hello');
     }
 }
 ```
