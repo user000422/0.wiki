@@ -14,3 +14,4 @@ Webアプリケーション開発に必要な機能は全て備えている。<b
 # 導入
 **■Composer**<br>
 公式サイト : https://getcomposer.org/download<br>
+公式サイトの `Command-line installation` を参考にしながらインストール<br>
