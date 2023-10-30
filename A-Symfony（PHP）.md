@@ -39,7 +39,7 @@ class SampleController
 
 # ルーティング
 ルート … アドレスと処理との関連付け<br>
-`config/routes.yaml`<br>
+ルート設定ファイル `config/routes.yaml`<br>
 
 <br>
 
