@@ -18,7 +18,7 @@ Oracleは文字列を示す場合はシングルクォーテーションで囲�
 mysql -hlocalhost  -u sample_user -p -D sample_db
 ```
 
-```
+```shell
 # ■接続後
 
 # テーブル一覧表示
