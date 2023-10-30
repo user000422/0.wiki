@@ -41,9 +41,9 @@ class SampleController
 ルート … アドレスと処理との関連付け<br>
 ルート設定ファイル `config/routes.yaml`<br>
 ```shell
-hello:
-  path: xxx
-  controller: xxx
+sample:
+  path: /sample
+  controller: App/Controller/SampleController::index
 ```
 
 <br>
