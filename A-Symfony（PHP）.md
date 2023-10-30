@@ -41,6 +41,8 @@ class SampleController
 ルート … アドレスと処理との関連付け<br>
 ルート設定ファイル `config/routes.yaml`<br>
 ```shell
+# path : パスの指定
+# controller: コントローラーとアクションの指定
 sample:
   path: /sample
   controller: App/Controller/SampleController::index
