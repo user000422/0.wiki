@@ -18,6 +18,13 @@ Oracleは文字列を示す場合はシングルクォーテーションで囲�
 mysql -hlocalhost  -u sample_user -p -D sample_db
 ```
 
+```
+# ■接続後
+
+# テーブル一覧表示
+show tables;
+```
+
 <br>
 
 # 旧メモ
