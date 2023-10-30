@@ -15,3 +15,5 @@ Webアプリケーション開発に必要な機能は全て備えている。<b
 **■Composer**<br>
 公式サイト : https://getcomposer.org/download<br>
 公式サイトの `Command-line installation` を参考にしながらインストール<br>
+ダウンロードした`composer.phar`を`/usr/local/bin/composer`に移動する。<br>
+権限を変更する。`chmod a+x /usr/local/bin/composer`<br>
