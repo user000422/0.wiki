@@ -32,6 +32,9 @@ sudo -u sample_user cd /tmp
 # OSバージョン確認（Redhat）
 cat /etc/redhat-release
 
+# OSビット確認
+getconf LONG_BIT
+
 # コマンド履歴
 history
 history > /tmp/sample.txt # 結果をファイルに出力
