@@ -30,7 +30,10 @@ show tables;
 CREATE DATABASE sample_db;
 
 # ユーザの作成
-CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';
+CREATE USER 'sample_user'@'localhost' IDENTIFIED BY 'password';
+
+# データベースの操作権限をユーザに付与
+GRANT ALL PRIVILEGES ON sample_db.* TO 'sample_user'@'localhost';
 ```
 
 <br>
