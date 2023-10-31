@@ -25,6 +25,11 @@ mysql -hlocalhost  -u sample_user -p -D sample_db
 show tables;
 ```
 
+```shell
+# データベースの作成
+
+```
+
 <br>
 
 # 旧メモ
