@@ -23,7 +23,7 @@ MVCアーキテクチャに基づいて設計されている。<br>
 **■命名**<br>
 `SampleController.php` が一般的。<br>
 
-**■基本型**
+**■基本型**<br>
 アノテーションによるルート … `@Route([URLでアクセスするパス部分], name=[割り当てる名称])`<br>
 ```php
 namespace App/Controller;
