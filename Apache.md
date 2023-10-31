@@ -39,6 +39,9 @@ systemctl stop httpd
 
 # httpd.conf
 ```shell
+# エラーログに記録されるレベルを設定
+LogLevel notice
+
 <Directory />
   Require all denied  # 全て拒否
   Require all granted # 全て許可
