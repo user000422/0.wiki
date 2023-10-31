@@ -7,7 +7,7 @@ MVCアーキテクチャに基づいて設計されている。<br>
 `CakePHP` `Laravel`も`Symfony`を基に作られている。<br>
 `Mojavi`の影響を強く受けている<br>
 
-https://symfony.com/releases
+Symfonyバージョンについて（公式） https://symfony.com/releases
 | バージョン | サポート終了 | PHP条件 | 長期サポート版 |
 | --- | --- | --- | --- |
 | 4.4 | 2023/11 | 7.1 以上 | ○ |
