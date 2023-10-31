@@ -25,7 +25,7 @@ mysql -hlocalhost  -u sample_user -p -D sample_db
 show tables;
 ```
 
-```shell
+```mysql
 # データベースの作成
 CREATE DATABASE sample_db;
 ```
