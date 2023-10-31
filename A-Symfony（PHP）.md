@@ -28,7 +28,10 @@ namespace App/Controller;
 
 class SampleController
 {
-    public function XXX()
+    /**
+     * @Route("/sample", name="sample")
+     */
+    public function index()
     {
         return new Response('Hello');
     }
