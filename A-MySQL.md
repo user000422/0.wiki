@@ -27,7 +27,7 @@ show tables;
 
 ```shell
 # データベースの作成
-
+CREATE DATABASE sample_db;
 ```
 
 <br>
