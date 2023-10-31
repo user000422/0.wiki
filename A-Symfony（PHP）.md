@@ -60,4 +60,8 @@ sample:
 
 <br>
 
+# クラス
+標準でSymfonyに用意されているクラス。<br>
+`JsonResponse` … JSONとデータ連携<br>
+
 
