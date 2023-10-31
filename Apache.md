@@ -42,6 +42,8 @@ systemctl stop httpd
 <Directory />
   Require all denied  # 全て拒否
   Require all granted # 全て許可
+
+  Deny from all  # 全て拒否
 </Directory>
 ```
 <br>
