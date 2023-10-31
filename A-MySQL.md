@@ -28,6 +28,9 @@ show tables;
 ```mysql
 # データベースの作成
 CREATE DATABASE sample_db;
+
+# ユーザの作成
+CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';
 ```
 
 <br>
