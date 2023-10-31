@@ -23,6 +23,7 @@ MVCアーキテクチャに基づいて設計されている。<br>
 **■命名**<br>
 `SampleController.php` が一般的。<br>
 
+**■例**
 ```php
 namespace App/Controller;
 
