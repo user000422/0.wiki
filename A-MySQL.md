@@ -37,6 +37,14 @@ CREATE USER 'sample_user'@'localhost' IDENTIFIED BY 'password';
 
 # データベースの操作権限をユーザに付与
 GRANT ALL PRIVILEGES ON sample_db.* TO 'sample_user'@'localhost';
+
+# テーブル作成
+# オプションはスペース区切り
+# サンプルとしてすべてのオプション例
+CREATE TABLE m_car_model(
+  sample_col varchar(10) COLLATE ujis_japanese_ci NOT NULL PRIMARY KEY DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  sample_num int(5) DEFAULT 0
+);
 ```
 
 <br>
