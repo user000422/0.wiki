@@ -69,8 +69,6 @@ flush privxxxxxxxx -- メモはここまで
 <br>
 
 ```sql
-show tables; -- テーブル一覧表示（ 存在しない場合は Empty set ）
-
 desc テーブル名; -- テーブル定義確認
 
 drop table テーブル名; -- テーブル削除
