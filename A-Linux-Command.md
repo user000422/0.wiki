@@ -285,6 +285,9 @@ find /target_dir -print > /tmp/result.txt
 ```
 <br>
 
+**■ブラウザからhttpsで接続できない**<br>
+ローカル（サーバ自身）から接続できるか確認するコマンド `curl -k https://localhost/`<br>
+
 **viで日本語入力が文字化けする**<br>
 サーバ環境変数とteratermの漢字入力設定の文字コードを同一にする<br>
 
