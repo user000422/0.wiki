@@ -12,7 +12,7 @@ Oracleは文字列を示す場合はシングルクォーテーションで囲�
 <br>
 
 # 操作（Unix）
-```shell
+```mysql
 # 接続
 # -h : ホスト, -u : ユーザ, -p パスワード, -D データベース名
 mysql -hlocalhost  -u sample_user -p -D sample_db
