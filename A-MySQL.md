@@ -23,12 +23,12 @@ mysql -hlocalhost  -u sample_user -p -D sample_db
 
 # テーブル一覧表示
 show tables;
-
-# ユーザ一覧表示（カラム数が多いため下記のように絞ること）
-SELECT user, host FROM mysql.user;
 ```
 
 ```mysql
+# ユーザ一覧表示（カラム数が多いため下記のように絞ること）
+SELECT user, host FROM mysql.user;
+
 # データベースの作成
 CREATE DATABASE sample_db;
 
