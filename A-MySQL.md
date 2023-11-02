@@ -45,6 +45,9 @@ CREATE TABLE m_car_model(
   sample_col varchar(10) COLLATE ujis_japanese_ci NOT NULL PRIMARY KEY DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   sample_num int(5) DEFAULT 0
 );
+
+# テーブル定義確認
+SHOW FULL COLUMNS FROM sample_table;
 ```
 
 <br>
