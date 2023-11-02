@@ -52,6 +52,14 @@ SHOW FULL COLUMNS FROM sample_table;
 
 <br>
 
+**■ダンプ**
+```shell
+# mysqlコマンドではなく Unixコマンド（mysqlから抜けておく）
+mysqldump -u sample_user -p -h localhost sample_db sample_table > /tmp/sample_table_dump.sql
+```
+
+<br>
+
 # 旧メモ
 
 **コマンドプロント基本操作**
