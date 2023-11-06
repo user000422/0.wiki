@@ -18,6 +18,9 @@ Oracleは文字列を示す場合はシングルクォーテーションで囲�
 # ステータス確認（RHEL8）
 systemctl status mysqld
 
+# 起動（RHEL8）
+systemctl status mysqld
+
 # 接続
 # -h : ホスト, -u : ユーザ, -p パスワード, -D データベース名
 mysql -hlocalhost  -u sample_user -p -D sample_db
