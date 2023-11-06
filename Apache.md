@@ -48,6 +48,9 @@ LogLevel notice
 
   Deny from all  # 全て拒否
   Allow from all # 全て許可
+
+  AllowOverride All  # .htaccessを全て有効
+  AllowOverride None # .htaccessを全て無効
 </Directory>
 ```
 <br>
