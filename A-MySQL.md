@@ -15,6 +15,9 @@ Oracleは文字列を示す場合はシングルクォーテーションで囲�
 **■設定ファイル（RHEL）**… `/etc/my.cnf`<br>
 
 ```shell
+# ステータス確認（RHEL8）
+systemctl status mysqld
+
 # 接続
 # -h : ホスト, -u : ユーザ, -p パスワード, -D データベース名
 mysql -hlocalhost  -u sample_user -p -D sample_db
