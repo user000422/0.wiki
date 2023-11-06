@@ -32,6 +32,9 @@ mysql -hlocalhost  -u sample_user -p -D sample_db
 ```mysql
 # ■接続後
 
+# 文字コード確認
+SHOW VARIABLES LIKE 'char%';
+
 # テーブル一覧表示
 show tables;
 ```
