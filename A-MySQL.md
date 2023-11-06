@@ -12,7 +12,7 @@ Oracleは文字列を示す場合はシングルクォーテーションで囲�
 <br>
 
 # 操作（Unix）
-**■設定ファイル（RHEL）**… `/etc/my.cnf`<br>
+**■設定ファイル（RHEL6）（RHEL8）**… `/etc/my.cnf`<br>
 
 ```shell
 # ステータス確認（RHEL8）
