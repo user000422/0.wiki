@@ -11,6 +11,15 @@ composer require --dev phpstan/phpstan
 
 <br>
 
+# 操作
+```shell
+# 基本型
+# -l オプション ルールレベル指定
+vendor/bin/phpstan analyse -l 4 /sample/sample.php
+```
+
+<br>
+
 # ルールレベル
 
 | レベル | 説明 |
