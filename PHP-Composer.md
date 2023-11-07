@@ -17,6 +17,10 @@ mv /usr/local/bin/composer.phar /usr/local/bin/composer
 # バージョン確認
 composer -V
 ```
+```shell
+# 2023.11 実務で導入した際の手順（RHEL8 PHP8.2）
+php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+```
 <br>
 
 # コマンド
