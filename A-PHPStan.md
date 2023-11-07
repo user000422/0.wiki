@@ -2,6 +2,15 @@
 
 <br>
 
+# 導入
+composer必須。
+```shell
+# 導入（RHEL8）
+composer require --dev phpstan/phpstan
+```
+
+<br>
+
 # ルールレベル
 
 | レベル | 説明 |
