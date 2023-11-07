@@ -20,6 +20,7 @@ composer -V
 ```shell
 # 2023.11 実務で導入した際の手順（RHEL8 PHP8.2）
 php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+php composer-setup.php --install-dir=/usr/local/bin --filename=composer
 ```
 <br>
 
