@@ -53,9 +53,9 @@ Alias / "/xampp/htdocs/laravelapp/public"
 
 | ディレクトリ名 | 説明 |
 | --- | --- |
-| app | アプリのプログラム 開発したソースを格納 |
+| app | アプリのプログラム `Controller` `Model` 開発したソースを格納 |
 | bootstrap | アプリ実行時に最初に行われるプログラム |
-| | |
+| config | 設定関連 |
 | | |
 | | |
 | | |
