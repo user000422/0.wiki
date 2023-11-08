@@ -64,6 +64,11 @@ Alias / "/xampp/htdocs/laravelapp/public"
 | tests | `PHPUnit` |
 | vendor | Laravelの機能 基本手動では変更しない？ |
 
+| ディレクトリ名 | 説明 |
+| --- | --- |
+| app/Http | ★ アプリのプログラム `Controllers` `Requests` |
+| | |
+
 <br>
 
 # ルーティング
