@@ -53,13 +53,13 @@ Alias / "/xampp/htdocs/laravelapp/public"
 綺麗にまとめた。
 | ディレクトリ名 | 説明 |
 | --- | --- |
-| app | 主 アプリのプログラム `Controller` `Model` 開発したソースを格納 |
+| app | ★ アプリのプログラム `Controller` `Model` 開発したソースを格納 |
 | bootstrap | アプリ実行時に最初に行われるプログラム 基本的に変更しない |
 | config | 設定関連 |
 | database | DB関連 |
 | public | 外部公開用 `JavaScript` `css` `画像` |
 | resources | コンパイル前の外部公開用 `html（テンプレート）` `JavaScript` `css` `画像` |
-| routes | ルート関連 `web.php` |
+| routes | ★ ルート関連 `web.php` |
 | storage | ファイル保存 `logs` エラーログ |
 | tests | `PHPUnit` |
 | vendor | Laravelの機能 基本手動では変更しない？ |
