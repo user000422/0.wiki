@@ -92,10 +92,7 @@ Route::get('sample/{sample_data?}', [SampleController::class, 'index']);
 ```
 <br>
 
-## 【MVC】MVC
-`ルーティング` > `コントローラー` > `テンプレート`<br>
-
-## 【MVC】コントローラー  … モデルとビューを制御
+# コントローラー
 **コマンドプロンプトでコントローラ（スクリプトファイル）を作成**<br>
 移動 ` cd プロジェクト配置場所\プロジェクト名 `<br>
 作成 ` php artisan make:controller SampleController `<br>
