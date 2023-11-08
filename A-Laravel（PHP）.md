@@ -81,8 +81,7 @@ laravelのバージョンによりルーティングの記述が異なる<br>
 ```php
 // routes/web.php
 
-// 基本型（Laravel 7 以前）
-Route::get('/', 'SampleController@index');
+// ※右記はLaravel7構文 Route::get('/', 'SampleController@index');
 
 // 基本型（Laravel 8）
 use App\Http\Controllers\SampleController; // useも指定しなければならない
