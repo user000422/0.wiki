@@ -50,7 +50,7 @@ Alias / "/xampp/htdocs/laravelapp/public"
 <br>
 
 # ディレクトリ解説（どのプロジェクトでも共通）
-
+綺麗にまとめた。
 | ディレクトリ名 | 説明 |
 | --- | --- |
 | app | アプリのプログラム `Controller` `Model` 開発したソースを格納 |
@@ -58,7 +58,7 @@ Alias / "/xampp/htdocs/laravelapp/public"
 | config | 設定関連 |
 | database | DB関連 |
 | public | 外部公開用 `JavaScript` `css` `画像` |
-| | |
+| resources | コンパイル前の外部公開用 `html` `JavaScript` `css` `画像` |
 | | |
 | | |
 | | |
