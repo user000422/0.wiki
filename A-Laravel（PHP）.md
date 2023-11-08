@@ -75,10 +75,9 @@ Alias / "/xampp/htdocs/laravelapp/public"
 特定のアドレスにアクセスした際にどの処理を実行するか割り当てる。<br>
 「web.php」以外は使用しない。<br>
 Webサービスでは基本的に「web.php」にルートを定義します。（現役エンジニアより）<br>
-routesフォルダパス ` laravelプロジェクト\routes `<br>
-web.php … 一般的なルーティング<br>
 laravelのバージョンによりルーティングの記述が異なる<br>
 ` Route::get(アドレス, 呼び出すコントロールとアクション); `
+
 ```php
 // 基本型（Laravel 7 以前）
 Route::get('/', 'SampleController@index');
