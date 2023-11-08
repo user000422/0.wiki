@@ -139,17 +139,18 @@ Bladeテンプレートフォルダパス … ` resources\views `<br>
 Bladeテンプレートファイル名 … `sample.blade.php` （[名].blade.php）<br>
 
 ```html
-<html>
-<!-- Bladeテンプレート resources/views/sample/sample_view.blade.php -->
+<html> <!-- Bladeテンプレート resources/views/sample/sample_view.blade.php -->
+<body>
 
-<!-- 変数をテンプレートに埋め込む（二重かっこで変数名を囲む）-->
-<p>{{$sample}}</p>
+  <!-- 変数をテンプレートに埋め込む（二重かっこで変数名を囲む）-->
+  <p>{{$sample}}</p>
 
-<!-- actionでコントローラーを実行 -->
-<form method="POST" action="/sample_post">
-  @csrf <!-- Laravelでは「CSRF対策」が必須のためformには「@csrf」の記述が必ず必要 -->
-</form>
+  <!-- actionでコントローラーを実行 -->
+  <form method="POST" action="/sample_post">
+    @csrf <!-- Laravelでは「CSRF対策」が必須のためformには「@csrf」の記述が必ず必要 -->
+  </form>
 
+</body>
 </html>
 ```
 <br>
