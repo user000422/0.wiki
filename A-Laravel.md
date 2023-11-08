@@ -4,8 +4,9 @@
 | 8 | 7.3以降 | 2023/01 |
 | 9 | 8.0以降 | 2024/02 |
 | 10 | 8.1以降 | 2025/02（伸びる可能性有） |
+<br>
 
-## 導入
+# 導入
 **Composer（PHPパッケージ管理プログラム）を利用する必要がある**<br>
 ` https://getcomposer.org/ ` > ` Download ` > WindowsInstaller > ` Composer-Setup.exe `<br>
 
