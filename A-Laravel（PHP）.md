@@ -60,10 +60,9 @@ Alias / "/xampp/htdocs/laravelapp/public"
 | public | 外部公開用 `JavaScript` `css` `画像` |
 | resources | コンパイル前の外部公開用 `html（テンプレート）` `JavaScript` `css` `画像` |
 | routes | ルート関連 `web.php` |
-| | |
-| | |
-| | |
-| | |
+| storage | ファイル保存 `logs` エラーログ |
+| tests | `PHPUnit` |
+| vendor | Laravelの機能 基本手動では変更しない？ |
 
 <br>
 
