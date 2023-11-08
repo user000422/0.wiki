@@ -59,6 +59,8 @@ Alias / "/xampp/htdocs/laravelapp/public"
 | database | DB関連 |
 | public | 外部公開用 `JavaScript` `css` `画像` |
 | resources | コンパイル前の外部公開用 `html（テンプレート）` `JavaScript` `css` `画像` |
+| routes | ルート関連 `web.php` |
+| | |
 | | |
 | | |
 | | |
@@ -67,6 +69,7 @@ Alias / "/xampp/htdocs/laravelapp/public"
 
 # ルーティング
 特定のアドレスにアクセスした際にどの処理を実行するか割り当てる。<br>
+Webサービスでは基本的に「web.php」にルートを定義します。（現役エンジニアより）<br>
 routesフォルダパス ` laravelプロジェクト\routes `<br>
 web.php … 一般的なルーティング<br>
 laravelのバージョンによりルーティングの記述が異なる<br>
