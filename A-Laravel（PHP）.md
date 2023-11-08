@@ -50,7 +50,7 @@ Alias / "/xampp/htdocs/laravelapp/public"
 <br>
 
 # ルーティング
-アクセス割当<br>
+特定のアドレスにアクセスした際にどの処理を実行するか割り当てる。<br>
 routesフォルダパス ` laravelプロジェクト\routes `<br>
 web.php … 一般的なルーティング<br>
 laravelのバージョンによりルーティングの記述が異なる<br>
