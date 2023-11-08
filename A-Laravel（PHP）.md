@@ -79,7 +79,7 @@ laravelのバージョンによりルーティングの記述が異なる<br>
 ` Route::get(アドレス, 呼び出すコントロールとアクション); `
 
 ```php
-// web.php
+// routes/web.php
 
 // 基本型（Laravel 7 以前）
 Route::get('/', 'SampleController@index');
