@@ -7,6 +7,11 @@
 | 10 | 8.1以降 | 2025/02（伸びる可能性有） |
 <br>
 
+**■構成例**<br>
+https://github.com/nirav-gajera/laravel-crud-using-repository<br>
+
+<br>
+
 # 導入
 **Composer（PHPパッケージ管理プログラム）を利用する必要がある**<br>
 ` https://getcomposer.org/ ` > ` Download ` > WindowsInstaller > ` Composer-Setup.exe `<br>
