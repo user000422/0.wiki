@@ -56,7 +56,8 @@ Alias / "/xampp/htdocs/laravelapp/public"
 | app | アプリのプログラム `Controller` `Model` 開発したソースを格納 |
 | bootstrap | アプリ実行時に最初に行われるプログラム 基本的に変更しない |
 | config | 設定関連 |
-| | |
+| database | DB関連 |
+| public | 外部公開用 `JavaScript` `css` `画像` |
 | | |
 | | |
 | | |
