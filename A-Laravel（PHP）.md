@@ -119,10 +119,11 @@ class SampleController extends Controller
 
 **viewメソッド** … アクションメソッドからテンプレートを呼び出す
 ```php
-// 第一引数（テンプレート名 + ファイル名）
+// 第一引数: [テンプレートフォルダパス].[テンプレートファイル名]
+// テンプレートフォルダパスは「resources/views」がカレント
 return view('sample.index');
 
-// 第一引数（テンプレート名 + ファイル名）、第二引数（連想配列）
+// 第二引数: 連想配列
 return view('sample.index', $data);
 ```
 <br>
@@ -132,18 +133,6 @@ return view('sample.index', $data);
 
 **テンプレートファイルを作成** … ` resources/views/sample/sample_view.php `<br>
 テンプレートは、コントロールフォルダを作成し、コントロールごとに分けるのが一般的<br>
-
-**ルーティング**<br>
-```php
-// web.php
-Route::get('sample', function() {
-
-  // viewメソッド [テンプレートフォルダパス].[テンプレートファイル名]
-  // テンプレートフォルダパスは「resources/views」がカレント
-  return view('sample.index');
-});
-```
-<br>
 
 **Blade** … Laravelテンプレートエンジンの1つ<br>
 Bladeテンプレートフォルダパス … ` resources\views `<br>
