@@ -150,6 +150,8 @@ Bladeテンプレートファイル名 … `sample.blade.php` （[名].blade.php
     @csrf <!-- Laravelでは「CSRF対策」が必須のためformには「@csrf」の記述が必ず必要 -->
   </form>
 
+  <!-- if ディレクティブ -->
+
 </body>
 </html>
 ```
