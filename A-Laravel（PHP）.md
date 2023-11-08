@@ -49,7 +49,8 @@ Alias / "/xampp/htdocs/laravelapp/public"
 ```
 <br>
 
-## ルーティング … アクセス割当
+# ルーティング
+アクセス割当<br>
 routesフォルダパス ` laravelプロジェクト\routes `<br>
 web.php … 一般的なルーティング<br>
 laravelのバージョンによりルーティングの記述が異なる<br>
