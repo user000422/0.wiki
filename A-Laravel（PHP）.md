@@ -67,7 +67,7 @@ Alias / "/xampp/htdocs/laravelapp/public"
 | ディレクトリ名 | 説明 |
 | --- | --- |
 | app/Http | ★ アプリのプログラム `Controllers` `Requests` |
-| resources/view | ★ テンプレート |
+| resources/views | ★ テンプレート |
 
 <br>
 
@@ -127,18 +127,19 @@ return view('sample.index', $data);
 ```
 <br>
 
-## 【MVC】ビュー  … 画面表示
+# ビュー
 **Laravelのビュー基本** … `テンプレート` > `レンダリング` > `表示（クライアント）`<br>
 
-**テンプレートファイルを作成**<br>
-テンプレートフォルダパス … ` resources\views `<br>
+**テンプレートファイルを作成** … ` resources/views/sample/sample_view.php `<br>
 テンプレートは、コントロールフォルダを作成し、コントロールごとに分けるのが一般的<br>
 
 **ルーティング**<br>
 ```php
-/*-- web.php --*/
+// web.php
 Route::get('sample', function() {
-  // viewメソッド テンプレートフォルダパスと、テンプレートファイル名を連結
+
+  // viewメソッド [テンプレートフォルダパス].[テンプレートファイル名]
+  // テンプレートフォルダパスは「resources/views」がカレント
   return view('sample.index');
 });
 ```
