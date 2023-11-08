@@ -128,7 +128,7 @@ return view('sample.index', $data);
 ```
 <br>
 
-# ビュー
+# テンプレート
 **Laravelのビュー基本** … `テンプレート` > `レンダリング` > `表示（クライアント）`<br>
 
 **テンプレートファイルを作成** … ` resources/views/sample/sample_view.php `<br>
@@ -139,6 +139,8 @@ Bladeテンプレートフォルダパス … ` resources\views `<br>
 Bladeテンプレートファイル名 … `sample.blade.php` （[名].blade.php）<br>
 
 ```php
+// テンプレート resources/views/sample/sample_view.php
+
 // 変数をテンプレートに埋め込む
 {{$sample}}
 ```
