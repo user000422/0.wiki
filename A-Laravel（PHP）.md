@@ -58,7 +58,7 @@ Alias / "/xampp/htdocs/laravelapp/public"
 | config | 設定関連 |
 | database | DB関連 |
 | public | 外部公開用 `JavaScript` `css` `画像` |
-| resources | コンパイル前の外部公開用 `html（テンプレート）` `JavaScript` `css` `画像` |
+| resources | ★ コンパイル前の外部公開用 `html（テンプレート）` `JavaScript` `css` `画像` |
 | routes | ★ ルート関連 `web.php` |
 | storage | ファイル保存 `logs` エラーログ |
 | tests | `PHPUnit` |
