@@ -8,6 +8,7 @@
 <br>
 
 **■構成例**<br>
+（きれいに作られたCRM） https://github.com/monicahq/monica<br>
 https://github.com/nirav-gajera/laravel-crud-using-repository<br>
 
 <br>
