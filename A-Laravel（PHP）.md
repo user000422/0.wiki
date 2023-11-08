@@ -49,7 +49,7 @@ Alias / "/xampp/htdocs/laravelapp/public"
 ```
 <br>
 
-# 構成
+# ディレクトリ解説（どのプロジェクトでも共通）
 
 | ディレクトリ名 | 説明 |
 | --- | --- |
