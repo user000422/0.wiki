@@ -67,7 +67,7 @@ Alias / "/xampp/htdocs/laravelapp/public"
 | ディレクトリ名 | 説明 |
 | --- | --- |
 | app/Http | ★ アプリのプログラム `Controllers` `Requests` |
-| | |
+| resources/view | ★ テンプレート |
 
 <br>
 
