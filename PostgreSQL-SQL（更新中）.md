@@ -50,6 +50,11 @@ psql -h 000.000.000.000 -p 5432 -U postgres -d sample_db;
 \i sampleDir/sample.sql # ファイル実行
 ```
 
+```shell
+# テーブル定義を確認
+\d sample_table
+```
+
 ```bash
 # COPY 絶対パスしか許容しない
 # テーブルのデータをcsv形式で出力
