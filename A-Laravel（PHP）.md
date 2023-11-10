@@ -2,7 +2,7 @@
 学習コストが低い。<br>
 
 Laravel バージョン https://laravelversions.com/ja<br>
-下記必要PHPバージョンはGithub等からも担保されてる正確な一覧
+下記必要PHPバージョンはGithub等からも担保されてる正確なもの
 | Laravel | PHP | セキュリティサポート |
 | ---- | ---- | ---- |
 | 8 | 7.3以降 | 2023/01 |
