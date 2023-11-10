@@ -1,7 +1,7 @@
 # 概要
 学習コストが低い。<br>
 
-https://laravelversions.com/ja
+Laravel バージョン https://laravelversions.com/ja
 | Laravel | PHP | セキュリティサポート |
 | ---- | ---- | ---- |
 | 8 | 7.3以降 | 2023/01 |
