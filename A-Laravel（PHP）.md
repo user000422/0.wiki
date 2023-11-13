@@ -124,6 +124,10 @@ Bladeテンプレートファイル名 … `sample.blade.php` （[名].blade.php
   <p> Hello blue </p>
 @endif
 
+<!-- for ディレクティブ 繰り返し -->
+@foreach ($sample_array as $item)
+  <p> {{$item}} </p>
+@endforeach
 </body>
 </html>
 ```
