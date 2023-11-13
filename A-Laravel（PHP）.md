@@ -142,7 +142,7 @@ Bladeテンプレートファイル名 … `sample.blade.php` （[名].blade.php
 <br>
 
 ```html
-<html> <!-- ベーステンプレートの例 -->
+<html> <!-- ベースレイアウトの例 views/layouts/sample.blade.php -->
 <head>
   <!-- @yield 指定セクションを埋め込む -->
   <title>@yield('sample_section_name')</title>
@@ -152,4 +152,13 @@ Bladeテンプレートファイル名 … `sample.blade.php` （[名].blade.php
 </html>
 ```
 <br>
+
+```php
+// ベースレイアウトを継承するテンプレート これが個別になる
+
+// @extends ベースレイアウトを継承する
+@extends('layouts.sample')
+```
+<br>
+
 
