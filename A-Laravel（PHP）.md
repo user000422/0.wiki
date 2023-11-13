@@ -16,41 +16,6 @@ Laravel バージョン https://laravelversions.com/ja<br>
 
 <br>
 
-# 導入
-**Composer（PHPパッケージ管理プログラム）を利用する必要がある**<br>
-` https://getcomposer.org/ ` > ` Download ` > WindowsInstaller > ` Composer-Setup.exe `<br>
-
-**Laravelインストール**<br>
-コマンドプロンプト > コマンド ` composer global require laravel/installer `<br>
-環境変数 > ` C:\Users\[ユーザ名]\AppData\Roaming\Composer\vendor\bin `<br>
-
-**Laravelプロジェクト作成**<br>
-コマンドプロンプト > コマンド ` cd プロジェクト配置場所 ` > ` laravel new laravelapp `<br>
-※laravelappはプロジェクト名
-
-**Laravelプロジェクト起動**<br>
-まずcomposerのアップデート > コマンドプロンプト > コマンド ` composer update `<br>
-次に暗号化キーを設定 > コマンドプロンプト > コマンド ` cd プロジェクト配置場所\laravelapp ` > ` php artisan key:generate `<br>
-コマンドプロンプト > コマンド ` cd プロジェクト配置場所\laravelapp ` > ` php artisan serve `<br>
-
-**接続確認** … ` http://localhost:8000/ `<br>
-
-**XAMPPにデプロイ**<br>
-Laravelプロジェクトを配置 ` C:\xampp\htdocs `<br>
-アドレス変更のため設定 ` C:\xampp\apache\conf\httpd.conf `<br>
-下記を末尾に記述
-```
-Alias / "/xampp/htdocs/laravelapp/public"
-
-<Directory "/xampp/htdocs/laravelapp/public/">
-  Options Indexes FollowSymLinks MultiViews
-  AllowOverride all
-  Order allow,deny
-  Allow from all
-</Directory>
-```
-<br>
-
 # ディレクトリ解説（どのプロジェクトでも共通）
 綺麗にまとめた。
 | ディレクトリ名 | 説明 |
