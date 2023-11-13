@@ -126,8 +126,13 @@ Bladeテンプレートファイル名 … `sample.blade.php` （[名].blade.php
 
 <!-- for ディレクティブ 繰り返し -->
 @foreach ($sample_array as $item)
+  <!-- loop 繰り返しディレクティブ用変数 -->
+  <!-- loop->index ループ回数を「0」からカウントする -->
+@if (9 > $loop->index)
   <p> {{$item}} </p>
+@endif
 @endforeach
+
 </body>
 </html>
 ```
