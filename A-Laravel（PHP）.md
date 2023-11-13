@@ -144,6 +144,7 @@ Bladeテンプレートファイル名 … `sample.blade.php` （[名].blade.php
 ```html
 <html> <!-- ベーステンプレートの例 -->
 <head>
+  <!-- @yield 指定セクションを埋め込む -->
   <title>@yield('sample_section_name')</title>
 </head>
 <body>
