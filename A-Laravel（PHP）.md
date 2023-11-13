@@ -140,3 +140,16 @@ Bladeテンプレートファイル名 … `sample.blade.php` （[名].blade.php
 </html>
 ```
 <br>
+
+```hrml
+<!-- ベーステンプレートの例 -->
+<html>
+<head>
+  <title>@yield('sample_section_name')</title>
+</head>
+<body>
+</body>
+</html>
+```
+<br>
+
