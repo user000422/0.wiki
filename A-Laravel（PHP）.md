@@ -158,6 +158,9 @@ Bladeテンプレートファイル名 … `sample.blade.php` （[名].blade.php
 
 // @extends ベースレイアウトを継承する
 @extends('layouts.sample')
+
+// @section 第1引数:セクション名, 第2引数:設定値
+@section('sample_section_name', 'sample_value')
 ```
 <br>
 
