@@ -142,8 +142,7 @@ Bladeテンプレートファイル名 … `sample.blade.php` （[名].blade.php
 <br>
 
 ```hrml
-<!-- ベーステンプレートの例 -->
-<html>
+<html> <!-- ベーステンプレートの例 -->
 <head>
   <title>@yield('sample_section_name')</title>
 </head>
