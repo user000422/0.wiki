@@ -160,14 +160,13 @@ Bladeテンプレートファイル命名規約 … `sample.blade.php` （[名].
 // @section 第1引数:セクション名, 第2引数:設定値
 @section('sample_section_name', 'sample_value')
 
-// コンポーネント読み込み
-@component('sample_component')
-@endcomponent
+// コンポーネント読み込み x-[コンポーネント名]
+<x-sample_component />
 ```
 
-```php
-// コンポーネント views/components/sample_component.blade.php
-  <p>{{$sample_val}}</p>
+```html
+<!-- コンポーネント views/components/sample_component.blade.php -->
+  <p>hello</p>
 ```
 <br>
 
