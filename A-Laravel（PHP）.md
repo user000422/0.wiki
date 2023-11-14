@@ -105,7 +105,7 @@ Bladeテンプレートファイル命名規約 … `sample.blade.php` （[名].
 
 継承 … 共通で使用したいテンプレートを継承する機能<br>
 セクション … テンプレートページ内の区画（要素）<br>
-コンポーネント … さらに部品を独立させたもの<br>
+コンポーネント … さらに部品を独立させたもの ※Ver.7で記述方法が変わった。<br>
 
 ```html
 <html> <!-- Bladeテンプレート resources/views/sample/sample_view.blade.php -->
