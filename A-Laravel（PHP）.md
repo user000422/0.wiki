@@ -95,18 +95,17 @@ return view('sample.index', $data);
 ```
 <br>
 
-# テンプレート
+# テンプレート（Blade テンプレートエンジン）
 **Laravelのビュー基本** … `テンプレート` > `レンダリング` > `表示（クライアント）`<br>
 
 **テンプレートファイルを作成** … ` resources/views/sample/sample_view.php `<br>
 テンプレートは、コントロールフォルダを作成し、コントロールごとに分けるのが一般的<br>
 
-**Blade** … Laravelテンプレートエンジンの1つ<br>
-Bladeテンプレートフォルダパス … ` resources\views `<br>
-Bladeテンプレートファイル名 … `sample.blade.php` （[名].blade.php）<br>
+Bladeテンプレートファイル命名規約 … `sample.blade.php` （[名].blade.php）<br>
 
 継承 … 共通で使用したいテンプレートを継承する機能<br>
 セクション … テンプレートページ内の区画（要素）<br>
+コンポーネント … さらに部品を独立させたもの<br>
 
 ```html
 <html> <!-- Bladeテンプレート resources/views/sample/sample_view.blade.php -->
