@@ -71,11 +71,12 @@ RUN apt update \
 version: '2'
 
 service:
-  ap: // コンテナ
-    container_name: ap // コンテナ表示名
+  ap: # コンテナ
+    container_name: ap # コンテナ表示名
+    build: ./sample # DockerFileが格納されているディレクトリ
     ports:
       - 80:80
-    restart: always // 毎回起動
+    restart: always # 毎回起動
     volumes:
       - ./sampleDir/sample.txt:/sampleDir/sample.txt
 ```
