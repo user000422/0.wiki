@@ -40,9 +40,9 @@ Laravel バージョン https://laravelversions.com/ja<br>
 
 | ディレクトリ名 | 説明 |
 | --- | --- |
-| app/Http | ★ アプリのプログラム `Controllers` `Requests` |
-| resources/views | ★ テンプレート |
-| storage/logs/laravel.log | ログ |
+| `app/Http` | ★ アプリのプログラム `Controllers` `Requests` |
+| `resources/views` | ★ テンプレート |
+| `storage/logs/laravel.log` | ログ |
 | `config/logging.php` | ログ設定 |
 
 <br>
