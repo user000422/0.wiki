@@ -83,17 +83,6 @@ mysqldump -u sample_user -p -h localhost sample_db sample_table > /tmp/sample_ta
 
 # 旧メモ
 
-**コマンドプロント基本操作**
-```sql
-mysql -u root -p -- ログイン
-mysql -- パスワード入力
-show databases; -- データベース一覧を表示
-
-[binまでのパス]/mysqld; -- MySQL開始
-[binまでのパス]/mysqld stop; -- MySQL停止
-```
-<br>
-
 **■zip版導入手順**<br>
 解凍したファイルを「C直下」に配置<br>
 rootユーザーにpasswordを設定する必要がある<br>
