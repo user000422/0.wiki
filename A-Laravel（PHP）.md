@@ -11,7 +11,7 @@ Laravel バージョン https://laravelversions.com/ja<br>
 <br>
 
 **■経験者談**<br>
-書くのはほとんど`View`と`Controller`<br>
+書くのはほとんど `View` と `Controller`<br>
 
 **■構成例**<br>
 （きれいに作られたCRM） https://github.com/monicahq/monica<br>
