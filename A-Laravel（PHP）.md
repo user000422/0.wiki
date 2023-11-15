@@ -10,6 +10,9 @@ Laravel バージョン https://laravelversions.com/ja<br>
 | 10 | 8.1以降 | 2025/02（伸びる可能性有） |
 <br>
 
+**■経験者談**<br>
+書くのはほとんど`View`と`Controller`<br>
+
 **■構成例**<br>
 （きれいに作られたCRM） https://github.com/monicahq/monica<br>
 （素に近い）https://github.com/nirav-gajera/laravel-crud-using-repository<br>
