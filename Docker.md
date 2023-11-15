@@ -70,7 +70,7 @@ RUN apt update \
 ```yml
 version: '2'
 
-service:
+services:
   ap: # コンテナ
     container_name: ap # コンテナ表示名
     build: ./sample # DockerFileが格納されているディレクトリ
