@@ -265,7 +265,8 @@ openssl genrsa -out private.pem 2048
 **■RHEL**
 ```shell
 # yum
-yum install sample # インストール
+yum install sample    # インストール
+yum -y install sample # インストール -y すべて「Yes」
 yum search sample # パッケージ検索
 yum list installed # インストール済みパッケージ一覧表示
 yum list installed | grep sample # インストール済みパッケージ一覧表示 応用
