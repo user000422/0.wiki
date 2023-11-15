@@ -92,14 +92,3 @@ update mysql use xxxxx -- メモはここまで
 flush privxxxxxxxx -- メモはここまで
 ```
 <br>
-
-```sql
-desc テーブル名; -- テーブル定義確認
-
-drop table テーブル名; -- テーブル削除
-
--- テーブル データ登録
-INSERT INTO テーブル名(フィールド1, フィールド2)
-VALUES(フィールド1のデータ, フィールド2のデータ);
-```
-<br>
