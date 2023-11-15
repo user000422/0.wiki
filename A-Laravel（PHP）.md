@@ -48,7 +48,7 @@ Laravel バージョン https://laravelversions.com/ja<br>
 # artisan
 ```shell
 # アプリケーションのディレクトリでコマンドを実行すること
-# サービスプロバイダを作成
+# make:provider サービスプロバイダを作成
 php artisan make:provider SampleServiceProvider
 ```
 
