@@ -4,9 +4,7 @@
 <br>
 
 # 導入
-**■WSl2のインストール**<br>
-PowerShellを管理者で実行<br>
-コマンド `wsl --install`<br>
+WSL前提。
 
 <br>
 
