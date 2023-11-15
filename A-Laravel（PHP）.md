@@ -43,7 +43,7 @@ Laravel バージョン https://laravelversions.com/ja<br>
 | app/Http | ★ アプリのプログラム `Controllers` `Requests` |
 | resources/views | ★ テンプレート |
 | storage/logs/laravel.log | ログ |
-| config/logging.php | ログ設定 |
+| `config/logging.php` | ログ設定 |
 
 <br>
 
