@@ -39,7 +39,8 @@ mysql -hlocalhost  -u sample_user -p -D sample_db
 SHOW VARIABLES LIKE 'char%';
 
 # 一覧表示
-show tables; # テーブル一覧表示
+show databases; # データベース一覧
+show tables;    # テーブル一覧
 
 # 使用するデータベースを設定
 use sample_db;
