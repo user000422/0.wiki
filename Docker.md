@@ -31,7 +31,8 @@ docker container run sample  # イメージからコンテナを作成し起動
 <br>
 
 ## Dockerfile
-Dockerコンテナの構成情報
+Dockerコンテナの構成情報<br>
+新規構築時はRUNを複数にしたほうがよい（RUN単位でキャッシュされるため再ビルド短縮できる）<br>
 ```sh
 # Dockerベースイメージ
 FROM ubuntu:22.04
