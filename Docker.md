@@ -73,7 +73,11 @@ version: '2'
 services:
   ap: # コンテナ
     container_name: ap # コンテナ表示名
-    build: ./sample # DockerFileが格納されているディレクトリ
+
+    # DockerFileが格納されているディレクトリ
+    # ※ディレクトリを記述すること！ファイルまで記述して3時間ハマった
+    build: ./sample
+
     ports:
       - 80:80
     restart: always # 毎回起動
