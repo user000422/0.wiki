@@ -44,6 +44,7 @@ Laravel バージョン https://laravelversions.com/ja<br>
 | `resources/views` | ★ テンプレート |
 | `storage/logs/laravel.log` | ログ |
 | `config/logging.php` | ログ設定 |
+| `config/app.php` | サービスプロバイダ登録 |
 
 <br>
 
@@ -196,6 +197,7 @@ Bladeテンプレートファイル命名規約 … `sample.blade.php` （[名].
 <br>
 
 # サービスプロバイダー
+サービスプロバイダはアプリケーションに登録しないと動作しない（`config/app.php`）<br>
 ```php
 // サービスプロバイダ
 namespace App/Providers;
