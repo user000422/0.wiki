@@ -1,6 +1,8 @@
 # 概要
-学習コストが低い。<br>
-実行速度は遅い。<br>
+
+| 学習コスト | 実行速度 |
+| --- | --- |
+| 低い | 遅い |
 
 Laravel バージョン https://laravelversions.com/ja<br>
 下記必要PHPバージョンはGithub等からも担保されてる正確なもの
