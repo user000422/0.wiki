@@ -42,6 +42,7 @@ Laravel バージョン https://laravelversions.com/ja<br>
 | --- | --- |
 | app/Http | ★ アプリのプログラム `Controllers` `Requests` |
 | resources/views | ★ テンプレート |
+| storage/logs/laravel.log | ログ |
 
 <br>
 
