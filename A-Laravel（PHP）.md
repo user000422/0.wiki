@@ -47,6 +47,9 @@ Laravel バージョン https://laravelversions.com/ja<br>
 
 # artisanコマンド
 ```shell
+# Laravelバージョン確認
+php artisan -V
+
 # アプリケーションのディレクトリでコマンドを実行すること
 
 # make:provider コントローラーを作成
