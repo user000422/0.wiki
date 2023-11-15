@@ -197,14 +197,19 @@ Bladeテンプレートファイル命名規約 … `sample.blade.php` （[名].
 
 # サービスプロバイダー
 ```php
+// サービスプロバイダ
 namespace App/Providers;
-use  Illuminate/Support/ServiceProvider;
+
+use Illuminate/Support/ServiceProvider;
+use Illuminate/Support/Facades/View; // ビューコンポーザ用
 
 class SampleServiceProvider extends ServiceProvider
 {
+    // boot アプリ起動時処理
     public function boot()
     {
-        // sample
+        // ビューコンポーザ 第一引数:ビュー名、第二引数:関数（またはクラス）
+        View::composer('sample_view', 'xxx/xxx');
     }
 }
 ```
