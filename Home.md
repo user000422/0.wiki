@@ -120,14 +120,6 @@ https://hr.jtbcom.co.jp/wp-content/uploads/2020/08/%e3%82%b3%e3%83%a9%e3%83%a0%e
 ■自分の感情が何なのか見極めたくなったら「思考実験」が有効<br>
 
 ■令和5年春 午前結果 受験番号「AP206-0681」<br>
-**■応用情報過去問道場（掲示板**<br>
-https://www.ap-siken.com/apbbs.php<br>
-（回答）SEplus : https://www.seplus.jp/it-exam-guide/guide/news_flash_ans_ap_pm/r05s/<br>
-（回答）社内SE : https://syanaise-soudan.com/2023r05ap-answer-spring/#<br>
-（回答）TAC : https://www.tac-school.co.jp/kouza_joho/sokuhou.html<br>
-（回答）ITEC : https://www.itec.co.jp/auto_mark/<br>
-（回答）大原 : https://www.o-hara.jp/course/joho/joh_answer_flash<br>
-<br>
 
 ■
 https://www.saisoncard.co.jp/credictionary/bussinesscard/soho-tax-payment.html
