@@ -38,8 +38,11 @@ mysql -hlocalhost  -u sample_user -p -D sample_db
 # 文字コード確認
 SHOW VARIABLES LIKE 'char%';
 
-# テーブル一覧表示
-show tables;
+# 一覧表示
+show tables; # テーブル一覧表示
+
+# 使用するデータベースを設定
+use sample_db;
 ```
 
 ```mysql
@@ -84,10 +87,6 @@ mysqldump -u sample_user -p -h localhost sample_db sample_table > /tmp/sample_ta
 mysql -u root -p -- ログイン
 mysql -- パスワード入力
 show databases; -- データベース一覧を表示
-drop database データベース名; -- データベース削除
-use データベース名; -- 使用するデータベースを決定
-
-show variables like 'char%'; -- 文字コード確認
 
 [binまでのパス]/mysqld; -- MySQL開始
 [binまでのパス]/mysqld stop; -- MySQL停止
