@@ -48,6 +48,10 @@ Laravel バージョン https://laravelversions.com/ja<br>
 # artisanコマンド
 ```shell
 # アプリケーションのディレクトリでコマンドを実行すること
+
+# make:provider コントローラーを作成
+php artisan make:controller SampleController
+
 # make:provider サービスプロバイダを作成
 php artisan make:provider SampleServiceProvider
 ```
