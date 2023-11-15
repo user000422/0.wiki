@@ -45,6 +45,15 @@ Laravel バージョン https://laravelversions.com/ja<br>
 
 <br>
 
+# artisan
+```shell
+# アプリケーションのディレクトリでコマンドを実行すること
+# サービスプロバイダを作成
+php artisan make:provider SampleServiceProvider
+```
+
+<br>
+
 # ルーティング
 特定のアドレスにアクセスした際にどの処理を実行するか割り当てる。<br>
 「web.php」以外は使用しない。<br>
