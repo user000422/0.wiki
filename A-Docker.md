@@ -28,6 +28,7 @@ docker image pull sample  # イメージをDockerHubから取得
 docker container run sample  # イメージからコンテナを作成し起動
 
 # compose 「docker-compose.yml」でDockerを起動
+# -d バックグラウンド起動
 # --build コンテナ未作成の場合コンテナを作成する
 docker compose -f "/home/sample/docker-compose.yml" up -d --build
 ```
