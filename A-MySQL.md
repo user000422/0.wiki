@@ -84,5 +84,9 @@ mysqldump -u sample_user -p -h localhost sample_db sample_table > /tmp/sample_ta
 # 設定ファイル
 `/etc/my.cnf`<br>
 ```
-[]
+[mysqld]
+datadir=
+user=mysql
+
+[client]
 ```
