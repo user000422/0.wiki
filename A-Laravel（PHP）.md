@@ -96,6 +96,8 @@ laravelのバージョンによりルーティングの記述が異なる<br>
 
 // 基本型（Laravel 8）
 use App\Http\Controllers\SampleController; // useも指定しなければならない
+
+# get URL, [コントローラー::class, 'メソッド名']
 Route::get('/', [SampleController::class, 'index']);
 
 // ルートパラメータを渡す（アクションメソッドの引数をテンプレートへ渡す）
