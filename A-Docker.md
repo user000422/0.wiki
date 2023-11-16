@@ -4,7 +4,7 @@
 <br>
 
 # 導入
-WSL前提。
+Aパターン : `Docker` + `WSL` + `VSCode`<br>
 
 <br>
 
