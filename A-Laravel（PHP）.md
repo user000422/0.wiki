@@ -87,6 +87,7 @@ Webサービスでは基本的に ` routes/web.php ` にルートを定義しま
 ` routes/web.php ` 以外は使用しない。<br>
 laravelのバージョンによりルーティングの記述が異なる<br>
 ` Route::get(アドレス, 呼び出すコントロールとアクション); `
+実用github参考 https://github.com/monicahq/monica/blob/main/routes/web.php<br>
 
 ```php
 // routes/web.php
