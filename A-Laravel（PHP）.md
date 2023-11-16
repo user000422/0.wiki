@@ -99,6 +99,9 @@ Route::get('/', [SampleController::class, 'index']);
 
 // ルートパラメータを渡す（アクションメソッドの引数をテンプレートへ渡す）
 Route::get('sample/{sample_data?}', [SampleController::class, 'index']);
+
+// redirect
+Route::redirect('/old-url', '/new-url');
 ```
 <br>
 
