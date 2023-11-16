@@ -1,4 +1,4 @@
-**雛形（更新中）**
+# 雛形
 ```html
 <!DOCTYPE html>
 <html lang="ja">
@@ -6,20 +6,24 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ここにタイトル</title>
+  <title>sample-title</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 </html>
 ```
 <br>
 
-**<要素名 属性="値">○○○</要素名>**<br>
+# 概要
+<要素名 属性="値">○○○</要素名><br>
 
 インデントはスペース2つ（タブは禁止）<br>
 HTML5で開始タグ終了タグを省略できる要素 … `<html>` `<head>` `<body>` `<colgroup>` `<tbody>`<br>
 HTML5.2でユーザが画面を拡大することを妨げることをしてはいけないと勧告されている<br>
 空要素（終了タグがない要素`<br>`など）のタグ終了直前に ` / ` は必要ない（あっても問題はない）<br>
 
+<br>
+
+# 構文
 **script**<br>
 JavaScriptファイルは `</body>` 直前に指定すること<br>
 HTML内に直接JavaScriptを記述する場合はtype属性を省略可能<br>
