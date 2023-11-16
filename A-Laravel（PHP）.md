@@ -30,6 +30,10 @@ Laravel バージョン https://laravelversions.com/ja<br>
 curl -sS https://getcomposer.org/installer | php
 mv composer.phar /usr/local/bin/composer
 chmod +x /usr/local/bin/composer
+cd /var/www/html
+
+# Laravelプロジェクト作成
+composer create-project laravel/laravel sample-app
 ```
 
 <br>
