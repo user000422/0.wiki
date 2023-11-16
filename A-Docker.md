@@ -92,7 +92,8 @@ services:
 <br>
 
 ## devcontainer.json（VSCode用）
-コンテナ上のVSCodeに拡張機能を設定
+コンテナ上のVSCodeに拡張機能を設定<br>
+起動の仕方によっては必要ではない（コンテナに拡張機能を設定したい時用？）<br>
 ```
 {
     // コンテナ起動に使用するDockerfileパスを記述
