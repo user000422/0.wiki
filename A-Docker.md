@@ -31,6 +31,9 @@ docker container run sample  # イメージからコンテナを作成し起動
 # -d バックグラウンド起動
 # --build コンテナ未作成の場合コンテナを作成する
 docker compose -f "/home/sample/docker-compose.yml" up -d --build
+
+# cp コンテナからホストへコピー（ディレクトリも可）
+docker cp xxxxx:/tmp/sample.txt /sample/sample.txt
 ```
 
 <br>
