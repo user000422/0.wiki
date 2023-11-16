@@ -81,14 +81,8 @@ mysqldump -u sample_user -p -h localhost sample_db sample_table > /tmp/sample_ta
 
 <br>
 
-# 旧メモ
-
-**■zip版導入手順**<br>
-解凍したファイルを「C直下」に配置<br>
-rootユーザーにpasswordを設定する必要がある<br>
-```sql
-mysql -u root
-update mysql use xxxxx -- メモはここまで
-flush privxxxxxxxx -- メモはここまで
+# 設定ファイル
+`/etc/my.cnf`<br>
 ```
-<br>
+[]
+```
