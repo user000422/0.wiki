@@ -23,6 +23,17 @@ Laravel バージョン https://laravelversions.com/ja<br>
 
 <br>
 
+# 導入
+**■RHEL8**
+```shell
+# 一般的
+curl -sS https://getcomposer.org/installer | php
+mv composer.phar /usr/local/bin/composer
+chmod +x /usr/local/bin/composer
+```
+
+<br>
+
 # ディレクトリ解説（どのプロジェクトでも共通）
 綺麗にまとめた。
 | ディレクトリ名 | 説明 |
