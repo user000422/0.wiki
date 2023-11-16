@@ -83,8 +83,8 @@ php artisan make:provider SampleServiceProvider
 
 # ルーティング
 特定のアドレスにアクセスした際にどの処理を実行するか割り当てる。<br>
-「web.php」以外は使用しない。<br>
-Webサービスでは基本的に「web.php」にルートを定義します。（現役エンジニアより）<br>
+Webサービスでは基本的に ` routes/web.php ` にルートを定義します。（現役エンジニアより）<br>
+` routes/web.php ` 以外は使用しない。<br>
 laravelのバージョンによりルーティングの記述が異なる<br>
 ` Route::get(アドレス, 呼び出すコントロールとアクション); `
 
