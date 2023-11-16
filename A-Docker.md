@@ -33,6 +33,7 @@ docker container run sample  # イメージからコンテナを作成し起動
 docker compose -f "/home/sample/docker-compose.yml" up -d --build
 
 # cp コンテナからホストへコピー（ディレクトリも可）
+# xxxxx = コンテナID
 docker cp xxxxx:/tmp/sample.txt /sample/sample.txt
 ```
 
