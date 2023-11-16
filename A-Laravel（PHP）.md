@@ -189,7 +189,9 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 <br>
 
 ```html
-<html> <!-- ベースレイアウトの例 views/layouts/sample.blade.php -->
+<!-- ベースレイアウトの例 views/layouts/app.blade.php -->
+<!-- 名称「app.blade.php」は、公式とmonicaで使用されているため確定にしてもよさそう -->
+<html>
 <head>
   <!-- @yield 指定セクションを埋め込む -->
   <title>@yield('sample_section_name')</title>
