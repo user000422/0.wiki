@@ -86,6 +86,8 @@ services:
     ports:
       - 80:80
     restart: always # 毎回起動
+
+    # volumes ローカルとコンテナのファイル（ディレクトリ）をマウント
     volumes:
       - ./sampleDir/sample.txt:/sampleDir/sample.txt
 ```
