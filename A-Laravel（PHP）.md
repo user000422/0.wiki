@@ -33,6 +33,7 @@ chmod +x /usr/local/bin/composer
 cd /var/www/html
 
 # Laravelプロジェクト作成
+# カレントディレクトリにプロジェクトのディレクトリが作成される（配下にLaravelディレクトリ一式）
 composer create-project laravel/laravel sample-app
 ```
 
