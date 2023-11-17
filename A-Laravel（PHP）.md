@@ -75,6 +75,7 @@ php artisan -V
 
 # make:provider コントローラーを作成
 php artisan make:controller SampleController
+php artisan make:controller Sample/SampleController  # ディレクトリ指定の場合
 
 # make:provider サービスプロバイダを作成
 php artisan make:provider SampleServiceProvider
