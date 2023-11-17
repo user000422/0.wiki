@@ -319,6 +319,7 @@ keyframesの`0%`は`from`、`100%`は`to`と書くこともできる<br>
 .flex .grid {
   display: flex;
   justify-content: center; /* 左右中央寄せ */
+  justify-content: start; /* 左寄せ */
   justify-content: space-between; /* 左右両端に分離 */
   align-items: center; /* 上下中央寄せ */
   flex-direction: column; /* 縦並び */
