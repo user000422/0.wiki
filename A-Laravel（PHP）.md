@@ -19,7 +19,7 @@ Laravel バージョン https://laravelversions.com/ja<br>
 
 **■構成例**<br>
 （きれいに作られたCRM） https://github.com/monicahq/monica<br>
-（素に近い）https://github.com/nirav-gajera/laravel-crud-using-repository<br>
+（よくできてる）https://github.com/nirav-gajera/laravel-crud-using-repository<br>
 （開発時によく使うコマンド一覧）https://dev.to/ericchapman/my-beloved-laravel-cheat-sheet-3l73<br>
 
 <br>
