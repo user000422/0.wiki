@@ -62,6 +62,7 @@ composer create-project laravel/laravel sample-app
 | `storage/logs/laravel.log` | ログ |
 | `config/logging.php` | ログ設定 |
 | `config/app.php` | サービスプロバイダ登録 |
+| `public/img` | 表示用画像格納 |
 
 <br>
 
