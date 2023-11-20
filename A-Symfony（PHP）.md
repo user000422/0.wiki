@@ -44,8 +44,6 @@ composer create-project symfony/website-skeleton sample-project
 | translations | | 国際化対応関連 |
 | var | | ログ キャッシュ |
 | vendor | | |
-| | | |
-| | | |
 
 <br>
 
