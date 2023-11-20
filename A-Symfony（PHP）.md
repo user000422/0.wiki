@@ -37,8 +37,8 @@ composer create-project symfony/website-skeleton sample-project
 | --- | --- |
 | bin | |
 | config | 設定 |
-| public | |
-| src | |
+| public | ルート |
+| src | プログラム ソースコード |
 | templates | テンプレート |
 | tests | テスト関連 |
 | translations | 国際化対応関連 |
