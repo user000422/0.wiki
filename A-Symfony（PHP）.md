@@ -31,19 +31,21 @@ composer create-project symfony/website-skeleton sample-project
 
 <br>
 
-# ディレクトリ解説（どのプロジェクトでも共通）
+# ディレクトリ（ファイル）解説
 
-| ディレクトリ名 | 説明 |
-| --- | --- |
-| bin | |
-| config | 設定 |
-| public | ルート |
-| src | プログラム ソースコード |
-| templates | テンプレート |
-| tests | テスト関連 |
-| translations | 国際化対応関連 |
-| var | ログ キャッシュ |
-| vendor | |
+| ディレクトリ名 | 重要 | 説明 |
+| --- | --- | --- |
+| bin | | |
+| config | | 設定 |
+| public | ○ | ルート |
+| src | ○ | プログラム ソースコード |
+| templates | ○ | テンプレート |
+| tests | | テスト関連 |
+| translations | | 国際化対応関連 |
+| var | | ログ キャッシュ |
+| vendor | | |
+| | | |
+| | | |
 
 <br>
 
