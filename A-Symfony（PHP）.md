@@ -118,5 +118,6 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 | クラス名 | 説明 |
 | --- | --- |
 | JsonResponse | JSONとデータ連携 |
+| `use Psr/Log/LoggerInterface` | ログ操作 |
 
 
