@@ -130,6 +130,22 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 
 <br>
 
+# 応用
+**■Symfony Forms**<br>
+Form支援機能<br>
+
+```php
+// Controller 関数外コード省略
+public function index()
+{
+    return $this->render('sample/index.html.twig', [
+        'form' => $form->createView(),
+    ]);
+}
+```
+
+<br>
+
 # クラス
 標準でSymfonyに用意されているクラス。<br>
 
