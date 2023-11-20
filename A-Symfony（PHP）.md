@@ -31,6 +31,14 @@ composer create-project symfony/website-skeleton sample-project
 
 <br>
 
+# ディレクトリ解説（どのプロジェクトでも共通）
+
+| h | v |
+| --- | --- |
+| | |
+
+<br>
+
 # Controller
 **■命名**<br>
 `SampleController.php` が一般的。<br>
