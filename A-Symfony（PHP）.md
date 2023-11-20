@@ -33,7 +33,7 @@ composer create-project symfony/website-skeleton sample-project
 
 # ディレクトリ解説（どのプロジェクトでも共通）
 
-| h | v |
+| ディレクトリ名 | 説明 |
 | --- | --- |
 | | |
 
