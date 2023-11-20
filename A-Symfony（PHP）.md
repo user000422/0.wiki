@@ -138,7 +138,7 @@ Form支援機能<br>
 // Controller 関数外コード省略
 public function index()
 {
-    // createFormBuilder FormBuilderを作成
+    // createFormBuilder FormBuilderを作成 ※このようなメソッドチェーン記述が一般的
     $form = $this->createFormBuilder()
         // add Form要素を定義
         ->add('name', TextType::class) // textbox定義
