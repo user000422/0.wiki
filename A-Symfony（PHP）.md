@@ -57,6 +57,9 @@ composer create-project symfony/website-skeleton sample-project
 # アプリケーション起動 プロジェクトのディレクトリで行うこと
 symfony server:start
 
+# バージョン確認 プロジェクトのディレクトリで行うこと
+bin/console -V
+
 # Controller作成（Symfony4構文）
 # テンプレートも作成される
 php bin/console make:controller SampleController
