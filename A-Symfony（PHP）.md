@@ -81,14 +81,18 @@ AbstractControllerの継承 … 継承するのが一般的、便利な機能を
 namespace App\Controller;
 
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
+use Symfony\Component\HttpFoundation\Request;
 
 class SampleController extends AbstractController
 {
     // ルーティング Symfony6構文
     #[Route('/sample', name: 'app_sample')]
-    public function index()
+    public function index(Request $request)
     {
-        // render テンプレートを読み込む
+        // request->get POST値を取得
+        $sample_value = $request->request->get('sample_value');
+
+        // render テンプレートを読み込む ※よく使う
         // 第一引数: テンプレートパス（テンプレートパスは「templates/」をカレント）
         // 第二引数: テンプレートへ値を渡す
         return $this->render('sample/index.html.twig', [
