@@ -28,6 +28,7 @@ https://pm-rasinban.com/rd-write<br>
 
 ```
 // ■実務経験
+基本設計からテストまで自走できます。
 「PHP」、「Java」、「C#」の開発経験。
 基本設計、詳細設計の経験。
 ゼロから本番環境のアプリケーションサーバ基盤更改実績。（「PHP」「Oracle」「Apache」）
