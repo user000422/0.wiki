@@ -32,11 +32,13 @@ composer create-project symfony/website-skeleton sample-project
 <br>
 
 # ディレクトリ（ファイル）解説
+Symfony 6.1
 
 | ディレクトリ | 重要 | 説明 |
 | --- | --- | --- |
 | bin | | |
 | config | | 設定 |
+| migrations | ※昔はなかった？ |
 | public | ○ | ルート |
 | src | ○ | プログラム ソースコード |
 | templates | ○ | テンプレート |
