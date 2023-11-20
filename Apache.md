@@ -1,3 +1,10 @@
+# 導入
+| RHEL6 | RHEL8 | RHEL9 |
+| --- | --- | --- |
+| yum install httpd | dnf install httpd | |
+
+<br>
+
 **バーチャルホスト一覧を確認**<br>
 ```shell
 /usr/sbin/httpd -t -D DUMP_VHOSTS
