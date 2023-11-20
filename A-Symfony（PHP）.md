@@ -83,7 +83,11 @@ class SampleController extends AbstractController
      */
     public function index()
     {
-        return new Response('Hello');
+        // render 第一引数:テンプレートパス
+        // テンプレートパスは「templates/」をカレントとする
+        return $this->render('sample/index.html.twig', [
+            'controller_name' => 'SampleController',
+        ]);
     }
 }
 ```
@@ -107,7 +111,7 @@ sample:
 <br>
 
 # テンプレートエンジン（Twig）
-Symfony標準のテンプレートエンジン。非常に分かりやすいシンプルな構文。
+Symfony標準のテンプレートエンジン。非常に分かりやすいシンプルな構文。<br>
 **レンダリング** … 表示する画面の特定の箇所に動的に値を設定する。<br>
 
 <br>
