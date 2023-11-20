@@ -23,8 +23,8 @@ chmod +x /usr/local/bin/composer
 cd /var/www/html
 
 # Symfonyプロジェクトを作成
-# website-skeleton フルパッケージで構成
-# skeleton 必要最小限で構成
+# website-skeleton フルパッケージで構成 ※基本的にこちらを使用
+# skeleton 必要最小限で構成 ※基本的にこちらは使用しない
 composer create-project symfony/website-skeleton sample-project
 # composer create-project symfony/skeleton sample-project
 ```
