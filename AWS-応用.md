@@ -1,5 +1,6 @@
 **■EventBridgeでLambdaを定期実行**<br>
-まずはLambdaで処理を作成<br>
+・まずはLambdaで処理を作成<br>
+単純な設定のみ > `lambda_function`でコード編集<br>
 
 ・EventBridgeターゲットの選択<br>
 `すべてのAPI` > `AWS Lambda` > `Invoke`<br>
