@@ -53,6 +53,7 @@ composer create-project symfony/website-skeleton sample-project
 symfony server:start
 
 # Controller作成（Symfony4構文）
+# テンプレートも作成される
 php bin/console make:controller SampleController
 ```
 
