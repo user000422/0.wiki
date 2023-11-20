@@ -83,8 +83,8 @@ class SampleController extends AbstractController
      */
     public function index()
     {
-        // render 第一引数:テンプレートパス
-        // テンプレートパスは「templates/」をカレントとする
+        // render テンプレートを読み込む
+        // 第一引数:テンプレートパス（テンプレートパスは「templates/」をカレント）
         return $this->render('sample/index.html.twig', [
             'controller_name' => 'SampleController',
         ]);
