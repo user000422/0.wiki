@@ -33,7 +33,7 @@ composer create-project symfony/website-skeleton sample-project
 
 # ディレクトリ（ファイル）解説
 
-| ディレクトリ名 | 重要 | 説明 |
+| ディレクトリ | 重要 | 説明 |
 | --- | --- | --- |
 | bin | | |
 | config | | 設定 |
@@ -44,6 +44,10 @@ composer create-project symfony/website-skeleton sample-project
 | translations | | 国際化対応関連 |
 | var | | ログ キャッシュ |
 | vendor | | |
+
+| ディレクトリ | 説明 |
+| `src/Controller` | Controller |
+| | |
 
 <br>
 
