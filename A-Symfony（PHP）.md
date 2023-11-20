@@ -69,7 +69,7 @@ AbstractControllerの継承 … 継承するのが一般的、便利な機能を
 ```php
 namespace App/Controller;
 
-use XXXXX/Controller/AbstractController;
+use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 
 class SampleController extends AbstractController
 {
