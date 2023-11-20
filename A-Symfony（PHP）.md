@@ -38,7 +38,7 @@ Symfony 6.1
 | --- | --- | --- |
 | bin | | |
 | config | | 設定 |
-| migrations | ※昔はなかった？ |
+| migrations | | ※昔はなかった？ |
 | public | ○ | ルート |
 | src | ○ | プログラム ソースコード |
 | templates | ○ | テンプレート |
