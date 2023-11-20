@@ -51,6 +51,9 @@ composer create-project symfony/website-skeleton sample-project
 ```shell
 # アプリケーション起動 プロジェクトのディレクトリで行うこと
 symfony server:start
+
+# Controller作成（Symfony4構文）
+php bin/console make:controller SampleController
 ```
 
 <br>
