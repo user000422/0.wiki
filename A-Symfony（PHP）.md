@@ -132,6 +132,7 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 
 # 応用
 **■Symfony Forms**<br>
+https://symfony.com/doc/current/forms.html<br>
 Form支援機能<br>
 
 ```php
@@ -146,9 +147,19 @@ public function index()
         ->getForm();
 
     return $this->render('sample/index.html.twig', [
+        // createView ビューの生成
         'form' => $form->createView(),
     ]);
 }
+```
+
+```html
+<!-- テンプレート formを埋め込む（受け取って表示） -->
+<body>
+  {{form_start(form)}} <!-- Form 開始 <form> -->
+  {{form_widget(form)}} <!-- Form コントロールの生成 -->
+  {{form_end(form)}} <!-- Form 終了 </form> -->
+</body>
 ```
 
 <br>
