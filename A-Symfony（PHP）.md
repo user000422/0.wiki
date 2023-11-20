@@ -78,7 +78,7 @@ php bin/console make:controller SampleController
 アノテーションによるルート … `@Route([URLでアクセスするパス部分], name=[割り当てる名称])`<br>
 AbstractControllerの継承 … 継承するのが一般的、便利な機能を備えている。<br>
 ```php
-namespace App/Controller;
+namespace App\Controller;
 
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 
