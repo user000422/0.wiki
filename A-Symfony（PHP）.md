@@ -39,10 +39,10 @@ composer create-project symfony/website-skeleton sample-project
 | config | 設定 |
 | public | |
 | src | |
-| templates | |
-| tests | |
-| translations | |
-| var | |
+| templates | テンプレート |
+| tests | テスト関連 |
+| translations | 国際化対応関連 |
+| var | ログ キャッシュ |
 | vendor | |
 
 <br>
