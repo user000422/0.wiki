@@ -84,9 +84,8 @@ use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 
 class SampleController extends AbstractController
 {
-    /**
-     * @Route("/sample", name="sample")
-     */
+    // ルーティング Symfony6構文
+    #[Route('/sample', name: 'app_sample')]
     public function index()
     {
         // render テンプレートを読み込む
