@@ -121,7 +121,7 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 
 ```html
 <!-- 値の埋め込み -->
-<p> {{ sample_value }} </p>
+<p> {{sample_value}} </p>
 ```
 
 <br>
