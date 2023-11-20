@@ -55,7 +55,8 @@ composer create-project symfony/website-skeleton sample-project
 # コマンド
 ```shell
 # アプリケーション起動 プロジェクトのディレクトリで行うこと
-symfony server:start
+php -S localhost:8080 -t public # 2023/11/20 RHEL9 Symfony6
+symfony server:start # 2023/11/20 RHEL9 Symfony6 なぜか使えなかった
 
 # バージョン確認 プロジェクトのディレクトリで行うこと
 bin/console -V
