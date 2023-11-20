@@ -1,7 +1,7 @@
 # 導入
 | RHEL6 | RHEL8 | RHEL9 |
 | --- | --- | --- |
-| yum install httpd | dnf install httpd | |
+| `yum install httpd` | `dnf install httpd` | |
 
 <br>
 
