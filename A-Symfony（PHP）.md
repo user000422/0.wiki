@@ -22,7 +22,9 @@ mv composer.phar /usr/local/bin/composer
 chmod +x /usr/local/bin/composer
 cd /var/www/html
 
-# xxx
+# Symfonyプロジェクトを作成
+# skeleton 必要最小限で構成
+composer create-project symfony/skeleton sample-project
 ```
 
 <br>
