@@ -46,6 +46,7 @@ composer create-project symfony/website-skeleton sample-project
 | vendor | | |
 
 | ディレクトリ | 説明 |
+| --- | --- |
 | `src/Controller` | Controller |
 | | |
 
