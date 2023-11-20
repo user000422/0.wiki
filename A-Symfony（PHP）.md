@@ -138,6 +138,13 @@ Form支援機能<br>
 // Controller 関数外コード省略
 public function index()
 {
+    // createFormBuilder FormBuilderを作成
+    $form = $this->createFormBuilder()
+        // add Form要素を定義
+        ->add('name', TextType::class) // textbox定義
+        ->add('save', SubmitType::class, ['label' => 'Click']) // submit定義
+        ->getForm();
+
     return $this->render('sample/index.html.twig', [
         'form' => $form->createView(),
     ]);
