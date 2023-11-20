@@ -36,7 +36,7 @@ composer create-project symfony/website-skeleton sample-project
 | ディレクトリ名 | 説明 |
 | --- | --- |
 | bin | |
-| config | |
+| config | 設定 |
 | public | |
 | src | |
 | templates | |
