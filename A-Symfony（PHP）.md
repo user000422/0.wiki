@@ -15,11 +15,15 @@ Symfonyバージョンについて（公式） https://symfony.com/releases
 <br>
 
 # 導入
-**■Composer**<br>
-公式サイト : https://getcomposer.org/download<br>
-公式サイトの `Command-line installation` を参考にしながらインストール<br>
-ダウンロードした`composer.phar`を`/usr/local/bin/composer`に移動する。<br>
-権限を変更する。`chmod a+x /usr/local/bin/composer`<br>
+```shell
+# 一般的
+curl -sS https://getcomposer.org/installer | php
+mv composer.phar /usr/local/bin/composer
+chmod +x /usr/local/bin/composer
+cd /var/www/html
+
+# xxx
+```
 
 <br>
 
