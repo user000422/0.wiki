@@ -47,6 +47,14 @@ composer create-project symfony/website-skeleton sample-project
 
 <br>
 
+# コマンド
+```shell
+# アプリケーション起動 プロジェクトのディレクトリで行うこと
+symfony server:start
+```
+
+<br>
+
 # Controller
 **■命名**<br>
 `SampleController.php` が一般的。<br>
