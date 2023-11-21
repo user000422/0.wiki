@@ -159,8 +159,16 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 **■エンティティの作成**<br>
 ※テーブル作成後に行うこと<br>
 ```shell
-# エンティティ作成コマンド
+# エンティティ作成コマンド（Symfony4～6 共通コマンド）
 php bin/console make:entity
+
+# ここからウィザードごとに解説
+
+# Class name of the entity to create or update:
+sample_table # テーブル名
+
+# New property name (press <return> to stop adding fields):
+sample_id # カラム名
 ```
 
 <br>
