@@ -48,6 +48,7 @@ Symfony 6.1
 
 | ディレクトリ | 説明 |
 | --- | --- |
+| `.env` | DB設定 |
 | `src/Controller` | Controller |
 | `src/Entity` | データ管理クラス（DTOのような） |
 
@@ -151,6 +152,11 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 <span> Hello </span>
 {% endif %} <!-- if 終了 -->
 ```
+<br>
+
+# Model（基本的にデータベースアクセスのみ）
+データベースの設定は `.env`<br>
+
 <br>
 
 # Symfony Forms
