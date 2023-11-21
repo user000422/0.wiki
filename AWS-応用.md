@@ -18,5 +18,6 @@ CloudFormation StackSetでテンプレートをアップロード。<br>
 **■AWS CLI アップデート**<br>
 前提 : windowsサーバ、PythonによるCLI管理<br>
 バージョン確認（PowerShell） `aws --version`<br>
+バージョンアップコ（PowerShell） `pip install --upgrade awscli`<br>
 
 
