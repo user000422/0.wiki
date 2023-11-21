@@ -40,7 +40,7 @@ Symfony 6.1
 | migrations | | ※昔はなかった？ |
 | public | ○ | ルート |
 | src | ○ | プログラム ソースコード |
-| templates | ○ | テンプレート |
+| templates | ○ | テンプレート twig |
 | tests | | テスト関連 |
 | translations | | 国際化対応関連 |
 | var | | ログ キャッシュ |
