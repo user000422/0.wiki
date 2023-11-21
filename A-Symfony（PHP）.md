@@ -124,13 +124,24 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 `<form>` は直接記述しないこと（「Symfony Forms」機能の利用を推奨）<br>
 
 ```html
-<!-- 継承 -->
+<!-- extends 別のテンプレートを継承する -->
 {% extends 'base.html.twig' %}
 
-<!-- 値の埋め込み -->
+<!-- block ベーステンプレートの定義に対応しHTMLを定義 -->
+{% block sample %}
+<!-- 値を埋め込む -->
 <p> {{sample_value}} </p>
+{% endblock %}
+<!-- /block -->
 ```
 
+```
+<!-- ベーステンプレート base.html.twig -->
+
+<!-- block ベーステンプレートを継承するテンプレートが定義する区画 -->
+{% block sample %}
+{% endblock %}
+```
 <br>
 
 # Symfony Forms
