@@ -20,6 +20,7 @@ projectdir
 <br>
 
 # コマンド
+RHEL9 … OSの仕様で `docker` コマンドが廃止。<br>
 ```shell
 # image
 docker image pull sample  # イメージをDockerHubから取得
