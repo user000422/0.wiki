@@ -130,10 +130,10 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 
 <br>
 
-# 応用
-**■Symfony Forms**<br>
-https://symfony.com/doc/current/forms.html<br>
+# Symfony Forms
 Form支援機能<br>
+https://symfony.com/doc/current/forms.html<br>
+`コントローラー（Form制御）` + `テンプレート（Form表示）` + `データ管理クラス（DTO）`<br>
 
 ```php
 // Controller 関数外コード省略
@@ -170,6 +170,19 @@ public function sample()
 </body>
 ```
 
+```php
+// データ管理クラス
+class Sample
+{
+    protected $name;
+
+    public function getName()
+    {
+        return $this->name;
+    }
+    // setter 割愛
+}
+```
 <br>
 
 # クラス
