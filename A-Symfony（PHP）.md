@@ -125,6 +125,14 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 タグ … `{% %}`<br>
 
 ```html
+<!-- ベーステンプレート base.html.twig -->
+
+<!-- block ベーステンプレートを継承するテンプレートが定義する区画 -->
+{% block sample %}
+{% endblock %}
+```
+
+```html
 <!-- extends 別のテンプレートを継承する -->
 {% extends 'base.html.twig' %}
 
@@ -132,16 +140,12 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 {% block sample %}
 <!-- 値を埋め込む -->
 <p> {{sample_value}} </p>
-{% endblock %}
-<!-- /block -->
-```
+{% endblock %} <!-- block 終了 -->
 
-```
-<!-- ベーステンプレート base.html.twig -->
-
-<!-- block ベーステンプレートを継承するテンプレートが定義する区画 -->
-{% block sample %}
-{% endblock %}
+<!-- if -->
+{% if flg %} <!-- 例では変数「flg」の真偽を検査 -->
+<span> Hello </span>
+{% endif %} <!-- if 終了 -->
 ```
 <br>
 
