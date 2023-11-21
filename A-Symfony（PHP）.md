@@ -158,12 +158,15 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 
 **■エンティティファイルの作成**<br>
 ※テーブル作成後に行うこと<br>
-`php bin/console make:entity`<br>
+`php bin/console make:entity` （Symfony4～6 コマンド）<br>
 公式参考 : https://symfony.com/doc/current/doctrine.html#creating-an-entity-class<br>
 
 **■マイグレーションファイルの作成**<br>
-`php bin/console make:migration`<br>
+`php bin/console make:migration` （Symfony4～6 コマンド）<br>
 公式参考 : https://symfony.com/doc/current/doctrine.html#migrations-creating-the-database-tables-schema<br>
+
+**■マイグレーションの適用**<br>
+`php bin/console doctrine:migrations:migrate` （Symfony4～6 コマンド）<br>
 
 <br>
 
