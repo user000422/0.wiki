@@ -162,13 +162,14 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 # エンティティ作成コマンド（Symfony4～6 共通コマンド）
 php bin/console make:entity
 
-# ここからウィザードごとに解説
-
-# Class name of the entity to create or update:
+# ここからウィザードごとに回答のみ記載
+# 参考 : https://symfony.com/doc/current/doctrine.html#creating-an-entity-class
 sample_table # テーブル名
-
-# New property name (press <return> to stop adding fields):
-sample_id # カラム名
+sample_id    # カラム名
+int          # データ型
+10           # 文字数
+no           # Null許可（Not Null）
+# 次にEnter押下でカラム設定終了 まだカラムが存在する場合はカラム名から繰り返す
 ```
 
 <br>
