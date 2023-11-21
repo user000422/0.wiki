@@ -156,21 +156,14 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 # Model（基本的にデータベースアクセスのみ）
 データベースの設定は `.env`<br>
 
-**■エンティティの作成**<br>
+**■エンティティファイルの作成**<br>
 ※テーブル作成後に行うこと<br>
-```shell
-# エンティティ作成コマンド（Symfony4～6 共通コマンド）
-php bin/console make:entity
+`php bin/console make:entity`<br>
+公式参考 : https://symfony.com/doc/current/doctrine.html#creating-an-entity-class<br>
 
-# ここからウィザードごとに回答のみ記載
-# 参考 : https://symfony.com/doc/current/doctrine.html#creating-an-entity-class
-sample_table # テーブル名
-sample_id    # カラム名
-int          # データ型
-10           # 文字数
-no           # Null許可（Not Null）
-# 次にEnter押下でカラム設定終了 まだカラムが存在する場合はカラム名から繰り返す
-```
+**■マイグレーションファイルの作成**<br>
+`php bin/console make:migration`<br>
+公式参考 : https://symfony.com/doc/current/doctrine.html#migrations-creating-the-database-tables-schema<br>
 
 <br>
 
