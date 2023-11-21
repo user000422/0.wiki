@@ -33,7 +33,7 @@ composer create-project symfony/website-skeleton sample-project
 # ディレクトリ（ファイル）解説
 Symfony 6.1
 
-| ディレクトリ | 重要 | 説明 |
+| パス | 重要 | 説明 |
 | --- | --- | --- |
 | bin | | |
 | config | | 設定 |
@@ -46,7 +46,7 @@ Symfony 6.1
 | var | | ログ キャッシュ |
 | vendor | | |
 
-| ディレクトリ | 説明 |
+| パス | 説明 |
 | --- | --- |
 | `.env` | 環境設定（DB） |
 | `src/Controller` | Controller |
