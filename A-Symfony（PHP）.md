@@ -153,6 +153,7 @@ public function index()
 // Form受け取り側
 public function sample()
 {
+    // handleRequest Form情報をハンドリング
     $form->handleRequest($request);
 }
 ```
