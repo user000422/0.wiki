@@ -155,6 +155,7 @@ public function sample()
 {
     // handleRequest Form情報をハンドリング
     $form->handleRequest($request);
+    $obj = $form->getData(); // Formハンドルから情報を取得（オブジェクト化）
 }
 ```
 
