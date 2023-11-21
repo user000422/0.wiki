@@ -35,6 +35,11 @@ docker compose -f "/home/sample/docker-compose.yml" up -d --build
 # cp コンテナからホストへコピー（ディレクトリも可）
 # xxxxx = コンテナID
 docker cp xxxxx:/tmp/sample.txt /sample/sample.txt
+
+# 再ビルド
+# カレント docker-compose.ymlのあるディレクトリ
+# docker-compose.ymlのサービス名を指定
+docker-compose build --no-cache sample-service
 ```
 
 <br>
