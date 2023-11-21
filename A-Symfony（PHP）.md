@@ -120,6 +120,7 @@ sample:
 <br>
 
 # テンプレートエンジン（Twig）
+構成 : `ベーステンプレート` + `部品テンプレート` + `メインテンプレート（画面ごとの）`<br>
 Symfony標準のテンプレートエンジン。非常に分かりやすいシンプルな構文。<br>
 `<form>` は直接記述しないこと（「Symfony Forms」機能の利用を推奨）<br>
 タグ … `{% %}`<br>
@@ -135,6 +136,9 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 ```html
 <!-- extends 別のテンプレートを継承する -->
 {% extends 'base.html.twig' %}
+
+<!-- include 部品の継承（ベースほど大きくないテンプレートの継承） -->
+{% include '/sample/sample.html.twig' %}
 
 <!-- block ベーステンプレートの定義に対応しHTMLを定義 -->
 {% block sample %}
