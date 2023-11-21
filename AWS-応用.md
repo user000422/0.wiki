@@ -15,3 +15,7 @@ CloudFormation StackSetでテンプレートをアップロード。<br>
 **■インスタンスタイプ変更**<br>
 インスタンスを停止。<br>
 
+**■AWS CLI アップデート**<br>
+前提 : windowsサーバ、PythonによるCLI管理<br>
+
+
