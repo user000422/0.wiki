@@ -124,6 +124,9 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 `<form>` は直接記述しないこと（「Symfony Forms」機能の利用を推奨）<br>
 
 ```html
+<!-- 継承 -->
+{% extends 'base.html.twig' %}
+
 <!-- 値の埋め込み -->
 <p> {{sample_value}} </p>
 ```
