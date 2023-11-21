@@ -101,6 +101,15 @@ class SampleController extends AbstractController
 }
 ```
 
+```php
+// Model連携
+public function index(Request $request)
+{
+    // Doctrine オブジェクトを取得
+    // getRepository リポジトリを取得 第一引数 : エンティティ
+    $repository = $this->getDoctrine()->getRepository(Sample::class);
+}
+```
 <br>
 
 # ルーティング
