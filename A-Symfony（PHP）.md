@@ -133,14 +133,18 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 # Symfony Forms
 Form支援機能<br>
 https://symfony.com/doc/current/forms.html<br>
-`コントローラー（Form制御）` + `テンプレート（Form表示）` + `データ管理クラス（DTO）`<br>
+必須セット : `コントローラー（Form制御）` + `テンプレート（Form表示）` + `データ管理クラス（DTO）`<br>
 
 ```php
 // Controller 関数外コード省略
 public function index()
 {
+    // データ管理クラス インスタンス化
+    $sample = new Sample();
+
     // createFormBuilder FormBuilderを作成 ※このようなメソッドチェーン記述が一般的
-    $form = $this->createFormBuilder()
+    // add項目はデータ管理クラスのパラメータと同一にすること
+    $form = $this->createFormBuilder($sample)
         // add Form要素を定義
         ->add('name', TextType::class) // textbox定義
         ->add('save', SubmitType::class, ['label' => 'Click']) // submit定義
