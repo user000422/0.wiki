@@ -180,7 +180,11 @@ class Sample
     {
         return $this->name;
     }
-    // setter 割愛
+    public function setName($name)
+    {
+        $this->name = $name;
+        return $this;
+    }
 }
 ```
 <br>
