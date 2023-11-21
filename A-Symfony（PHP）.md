@@ -193,12 +193,28 @@ class Sample
 ```
 <br>
 
-# クラス
+# 応用
 標準でSymfonyに用意されているクラス。<br>
 
 | クラス名 | 説明 |
 | --- | --- |
 | JsonResponse | JSONとデータ連携 |
 | `use Psr/Log/LoggerInterface` | ログ操作 |
+
+<br>
+
+**■Session**<br>
+```php
+// 引数の「SessionInterface」が必須
+public function index(SessionInterface $session)
+{
+    // remove 指定sessionを削除
+    $session->remove('sample');
+}
+```
+<br>
+
+
+
 
 
