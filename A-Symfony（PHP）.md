@@ -47,7 +47,7 @@ Symfony 6.1
 | ディレクトリ | 説明 |
 | --- | --- |
 | `src/Controller` | Controller |
-| | |
+| `src/Entity` | データ管理クラス（DTOのような） |
 
 <br>
 
