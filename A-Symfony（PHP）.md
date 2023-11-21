@@ -25,7 +25,6 @@ cd /var/www/html
 # website-skeleton フルパッケージで構成 ※基本的にこちらを使用
 # skeleton 必要最小限で構成 ※基本的にこちらは使用しない
 composer create-project symfony/website-skeleton sample-project
-# composer create-project symfony/skeleton sample-project
 ```
 
 <br>
@@ -156,6 +155,13 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 
 # Model（基本的にデータベースアクセスのみ）
 データベースの設定は `.env`<br>
+
+**■エンティティの作成**<br>
+※テーブル作成後に行うこと<br>
+```shell
+# エンティティ作成コマンド
+php bin/console make:entity
+```
 
 <br>
 
