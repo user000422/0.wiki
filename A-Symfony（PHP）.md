@@ -48,7 +48,7 @@ Symfony 6.1
 
 | ディレクトリ | 説明 |
 | --- | --- |
-| `.env` | DB設定 |
+| `.env` | 環境設定（DB） |
 | `src/Controller` | Controller |
 | `src/Entity` | データ管理クラス（DTOのような） |
 
