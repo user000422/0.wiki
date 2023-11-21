@@ -149,6 +149,12 @@ public function index()
         'form' => $form->createView(),
     ]);
 }
+
+// Form受け取り側
+public function sample()
+{
+    $form->handleRequest($request);
+}
 ```
 
 ```html
