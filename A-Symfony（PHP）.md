@@ -70,9 +70,6 @@ php bin/console make:controller SampleController
 <br>
 
 # Controller
-**■命名**<br>
-`SampleController.php` が一般的。<br>
-
 **■基本型**<br>
 アノテーションによるルート … `@Route([URLでアクセスするパス部分], name=[割り当てる名称])`<br>
 AbstractControllerの継承 … 継承するのが一般的、便利な機能を備えている。<br>
