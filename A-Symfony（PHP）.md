@@ -12,6 +12,9 @@ Symfonyバージョンについて（公式） https://symfony.com/releases
 公式 SymfonyBook 日本語有（超参考になる）https://symfony.com/book<br>
 公式 ドキュメント（特に参考になる）https://symfony.com/doc/current/index.html<br>
 
+2015年Symfonyエンジニア「Symfony公式ドキュメントの中で、The Symfony Bookと並んで重要なのがSymfony Best Practicesです。」<br>
+2015年Symfonyエンジニア「Symfony Best Practicesは、Symfony Wayを強制するものではありませんが、Symfonyらしい設計・実装方法のヒントになります。」<br>
+
 構成公開 https://github.com/ttskch/symfony-example-app/tree/tagged<br>
 
 <br>
