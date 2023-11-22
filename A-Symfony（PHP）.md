@@ -119,18 +119,16 @@ public function index(Request $request)
     $result = $repository->findall();
 }
 
-// find
+// find 指定IDのエンティティを取得
+// 「指定IDのエンティティを取得」は最もよく使われる
+// 下記はエンティティの自動フェッチ（DBに関する記述を必要としない アノテーションで管理）
+// Routeの{id}がエンティティのIDと連携する
 /**
- * @Route("/sample/{id}", name="find")
+ * @Route("/find/{id}", name="find")
  * /
-public function find(Request $request)
+public function find(Request $request, Person $person)
 {
-    // find用にIDを取得
-    $form->$handleRequest($request)
-    $findstr = $form->getData()->getFind();
-
-    // find 指定IDのエンティティを取得 第一引数:ID
-    $result = $repository->find($findstr);
+    return xxx;
 }
 ```
 <br>
