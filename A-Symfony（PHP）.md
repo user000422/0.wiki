@@ -243,12 +243,16 @@ class Sample
 // Controllerからは「$repository->findByName($sample_value);」のような形で呼び出す。
 
 // エンティティクラス（[エンティティ]Repository）でQueryBuilderを定義
-public function findByName($value)
+public function findByMultipleConditions($value1, $value2)
 {
     // createQueryBuilder 基本的にメソッドチェーン
+    // where: プレースホルダー（位置パラメータ） ※「:1」でもよい
+    // setParameter: whereの「?」に対応
     return $this->createQueryBuilder('p') // p : テーブルのエイリアス
-        ->where('p.name = ?1') // プレースホルダー（位置パラメータ） ※「:1」でもよい
-        ->setParameter(1, $value) // setParameter whereの「?」に対応
+        ->where('p.name = ?1')     // 基本検索
+        ->andWhere('p.color like ?1') // あいまい検索
+        ->setParameter(1, $value1) // 基本検索パラメータ
+        ->setParameter(2, '%' . $value2 . '%') // あいまい検索パラメータ
         ->getQuery()
         ->getResult();
 }
