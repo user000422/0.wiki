@@ -237,6 +237,22 @@ class Sample
 
 # DB関連
 リポジトリ … DB操作ユーティリティ<br>
+
+**■SELECT（QueryBuilder）**<br>
+```php
+// エンティティクラスでQueryBuilderを定義
+public function findByName($value)
+{
+    // createQueryBuilder 基本的にメソッドチェーン
+    return $this->createQueryBuilder('p') // p : テーブルのエイリアス
+        ->where('p.name = ?1') // where
+        ->setParameter(1, $value) // setParameter whereの「?」に対応
+        ->getQuery()
+        ->getResult();
+}
+
+```
+
 ```php
 public function index(Request $request)
 {
