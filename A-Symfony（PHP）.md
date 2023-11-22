@@ -260,6 +260,7 @@ public function findByMultipleConditions($value)
         ->andWhere($buider->expr()->like('p.name', '?2')) // like: あいまい検索
         ->setParameter(1, $arr[0]) // 基本検索パラメータ
         ->setParameter(2, '%' . $arr[1] . '%') // あいまい検索パラメータ
+        ->orderBy('p.name', 'DESC') // orderBy: ソート
         ->getQuery()
         ->getResult();
 }
