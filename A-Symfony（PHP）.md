@@ -324,7 +324,20 @@ public function create(Request $request)
     $manager->flush();
 }
 ```
+
 <br>
+
+# バリデーションチェック
+エンティティ（またはデータ管理クラス）にてアノテーション（@Assert）で定義<br>
+```php
+// エンティティクラス
+/**
+ * @ORM xxxxx
+ * @Assert\NotBlank() // Null、空のテキストを禁止。
+ * @Assert\Type(type="string") // データ型指定。
+ */
+private sample;
+```
 
 <br>
 
