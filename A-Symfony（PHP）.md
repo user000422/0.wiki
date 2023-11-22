@@ -107,12 +107,19 @@ class SampleController extends AbstractController
 // リポジトリ … DB操作ユーティリティ
 public function index(Request $request)
 {
-    // Doctrine オブジェクトを取得
+    // Doctrine オブジェクトを取得（共通 基本型）
     // getRepository リポジトリを取得 第一引数 : エンティティ
     $repository = $this->getDoctrine()->getRepository(Sample::class);
 
-    // findall 全レコード取得
-    $data = $repository->findall();
+    // findall 全レコードのエンティティを取得
+    $result = $repository->findall();
+
+    // find用にIDを取得
+    $form->$handleRequest($request)
+    $findstr = $form->getData()->getFind();
+
+    // find 指定IDのエンティティを取得 第一引数:ID
+    $result = $repository->find($findstr);
 }
 ```
 <br>
