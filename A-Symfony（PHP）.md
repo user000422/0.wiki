@@ -105,6 +105,7 @@ class SampleController extends AbstractController
 ```php
 // Model（DB）連携
 // リポジトリ … DB操作ユーティリティ
+
 public function index(Request $request)
 {
     // Doctrine オブジェクトを取得（共通 基本型）
@@ -120,6 +121,15 @@ public function index(Request $request)
 
     // find 指定IDのエンティティを取得 第一引数:ID
     $result = $repository->find($findstr);
+}
+
+// find
+/**
+ * @Route("/sample/{id}", name="find")
+ * /
+public function find(Request $request)
+{
+    //
 }
 ```
 <br>
