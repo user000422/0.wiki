@@ -17,6 +17,8 @@ Symfonyバージョンについて（公式） https://symfony.com/releases
 
 構成公開 https://github.com/ttskch/symfony-example-app/tree/tagged<br>
 
+Formでやり取りするデータはデータ管理クラス（DTO）に設定すべきで、データ管理クラスはバリデーションチェックの設定が可能<br>
+
 <br>
 
 # 導入
