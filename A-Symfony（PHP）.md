@@ -260,7 +260,7 @@ public function find(Request $request, Person $person)
     return xxx;
 }
 
-// find by : 条件付き検索
+// find by（WHERE sample = 'value'）
 /**
  * @Route("/find", name="name")
  * /
