@@ -130,6 +130,25 @@ public function find(Request $request, Person $person)
 {
     return xxx;
 }
+
+// Create（Insert）
+/**
+ * @Route("/create", name="create")
+ * /
+public function create(Request $request)
+{
+    $form->handleRequest($request);
+    $person = $form->getData();
+
+    // getManager Managerを取得
+    $manager = $this->getDoctrine()->getManager();
+
+    // persist インスタンスの保存（Insertデータの保存）
+    $manager->persist($person);
+
+    // flush 反映（Insert実行）
+    $manager->flush();
+}
 ```
 <br>
 
