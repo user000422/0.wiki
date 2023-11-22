@@ -114,13 +114,6 @@ public function index(Request $request)
 
     // findall 全レコードのエンティティを取得
     $result = $repository->findall();
-
-    // find用にIDを取得
-    $form->$handleRequest($request)
-    $findstr = $form->getData()->getFind();
-
-    // find 指定IDのエンティティを取得 第一引数:ID
-    $result = $repository->find($findstr);
 }
 
 // find
@@ -129,7 +122,12 @@ public function index(Request $request)
  * /
 public function find(Request $request)
 {
-    //
+    // find用にIDを取得
+    $form->$handleRequest($request)
+    $findstr = $form->getData()->getFind();
+
+    // find 指定IDのエンティティを取得 第一引数:ID
+    $result = $repository->find($findstr);
 }
 ```
 <br>
