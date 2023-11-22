@@ -103,12 +103,16 @@ class SampleController extends AbstractController
 ```
 
 ```php
-// Model連携
+// Model（DB）連携
+// リポジトリ … DB操作ユーティリティ
 public function index(Request $request)
 {
     // Doctrine オブジェクトを取得
     // getRepository リポジトリを取得 第一引数 : エンティティ
     $repository = $this->getDoctrine()->getRepository(Sample::class);
+
+    // findall 全レコード取得
+    $data = $repository->findall();
 }
 ```
 <br>
