@@ -328,15 +328,31 @@ public function create(Request $request)
 <br>
 
 # バリデーションチェック
-エンティティ（またはデータ管理クラス）にてアノテーション（@Assert）で定義<br>
+`Entity` + `Controller`<br>
+エンティティ（またはデータ管理クラス）にて、アノテーション（@Assert）で定義。<br>
 ```php
 // エンティティクラス
 /**
  * @ORM xxxxx
  * @Assert\NotBlank() // Null、空のテキストを禁止。
  * @Assert\Type(type="string") // データ型指定。
+ * @Assert\Length(min = 1, max = 10) // 文字数
  */
 private sample;
+```
+
+```php
+// Controller
+public function sample(Request $request, ValidatorInterface $validator)
+{
+    $sample = $form->getData();
+
+    // validate バリデーションチェック
+    // 戻り値: エラーデータの配列
+    $errors = $validator->validate($sample);
+
+    if (count($errors) == 0){ /* エラーなしの場合 */ }
+}
 ```
 
 <br>
