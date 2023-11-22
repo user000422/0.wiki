@@ -240,6 +240,8 @@ class Sample
 
 **■SELECT（QueryBuilder）**<br>
 ```php
+// Controllerからは「$repository->findByName($sample_value);」のような形で呼び出す。
+
 // エンティティクラスでQueryBuilderを定義
 public function findByName($value)
 {
@@ -250,6 +252,7 @@ public function findByName($value)
         ->getQuery()
         ->getResult();
 }
+
 
 ```
 
