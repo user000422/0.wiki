@@ -247,13 +247,11 @@ public function findByName($value)
 {
     // createQueryBuilder 基本的にメソッドチェーン
     return $this->createQueryBuilder('p') // p : テーブルのエイリアス
-        ->where('p.name = ?1') // where
+        ->where('p.name = ?1') // プレースホルダー（位置パラメータ） ※「:1」でもよい
         ->setParameter(1, $value) // setParameter whereの「?」に対応
         ->getQuery()
         ->getResult();
 }
-
-
 ```
 
 ```php
