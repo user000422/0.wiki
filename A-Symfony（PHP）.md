@@ -329,6 +329,7 @@ public function create(Request $request)
 
 # バリデーションチェック
 `Entity` + `Controller`<br>
+Formで定義する方法もあるが、時間がないため割愛。<br>
 エンティティ（またはデータ管理クラス）にて、アノテーション（@Assert）で定義。<br>
 ```php
 // エンティティクラス
@@ -341,13 +342,14 @@ public function create(Request $request)
 private sample;
 ```
 
+コントローラーにて、バリデーションチェック
 ```php
 // Controller
 public function sample(Request $request, ValidatorInterface $validator)
 {
     $sample = $form->getData();
 
-    // validate バリデーションチェック
+    // validate バリデーションチェック 引数: エンティティ
     // 戻り値: エラーデータの配列
     $errors = $validator->validate($sample);
 
