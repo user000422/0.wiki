@@ -105,53 +105,6 @@ class SampleController extends AbstractController
 }
 ```
 
-```php
-// Model（DB）連携
-// リポジトリ … DB操作ユーティリティ
-
-public function index(Request $request)
-{
-    // Doctrine オブジェクトを取得（共通 基本型）
-    // getRepository リポジトリを取得 第一引数 : エンティティ
-    $repository = $this->getDoctrine()->getRepository(Sample::class);
-
-    // findall 全レコードのエンティティを取得
-    $result = $repository->findall();
-}
-
-// find 指定IDのエンティティを取得
-// 「指定IDのエンティティを取得」は最もよく使われる
-// 下記はエンティティの自動フェッチ（DBに関する記述を必要としない アノテーションで管理）
-// Routeの{id}がエンティティのIDと連携する
-/**
- * @Route("/find/{id}", name="find")
- * /
-public function find(Request $request, Person $person)
-{
-    return xxx;
-}
-
-// Create（Insert）
-/**
- * @Route("/create", name="create")
- * /
-public function create(Request $request)
-{
-    $form->handleRequest($request);
-    $person = $form->getData();
-
-    // getManager Managerを取得
-    $manager = $this->getDoctrine()->getManager();
-
-    // persist インスタンスの保存（Insertデータの保存）
-    $manager->persist($person);
-
-    // flush 反映（Insert実行）
-    $manager->flush();
-}
-```
-<br>
-
 # ルーティング
 ルート … アドレスと処理との関連付け<br>
 アノテーションによるルーティングと、ルート設定ファイルによるルーティングの2種類ある。<br>
@@ -280,6 +233,68 @@ class Sample
     }
 }
 ```
+<br>
+
+# DB関連
+リポジトリ … DB操作ユーティリティ<br>
+```php
+public function index(Request $request)
+{
+    // Doctrine オブジェクトを取得（共通 基本型）
+    // getRepository リポジトリを取得 第一引数 : エンティティ
+    $repository = $this->getDoctrine()->getRepository(Sample::class);
+
+    // findall 全レコードのエンティティを取得
+    $result = $repository->findall();
+}
+
+// find 指定IDのエンティティを取得
+// 「指定IDのエンティティを取得」は最もよく使われる
+// 下記はエンティティの自動フェッチ（DBに関する記述を必要としない アノテーションで管理）
+// Routeの{id}がエンティティのIDと連携する
+/**
+ * @Route("/find/{id}", name="find")
+ * /
+public function find(Request $request, Person $person)
+{
+    return xxx;
+}
+
+// find by : 条件付き検索
+/**
+ * @Route("/find", name="name")
+ * /
+public function find(Request $request, Person $person)
+{
+    $form->handleRequest($request);
+    $findstr = $form->getData()->getfind(); // Form入力値の取得
+    $repository = $this->getDoctrine()->getRepository(Sample::class); // repositoryの取得
+
+    // findBy 一致するレコードを検索 ['カラム' => '条件値']
+    $result = $repository->findBy(['name' => $findstr]);
+}
+
+// Create（Insert）
+/**
+ * @Route("/create", name="create")
+ * /
+public function create(Request $request)
+{
+    $form->handleRequest($request);
+    $person = $form->getData();
+
+    // getManager Managerを取得
+    $manager = $this->getDoctrine()->getManager();
+
+    // persist インスタンスの保存（Insertデータの保存）
+    $manager->persist($person);
+
+    // flush 反映（Insert実行）
+    $manager->flush();
+}
+```
+<br>
+
 <br>
 
 # 応用
