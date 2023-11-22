@@ -249,12 +249,15 @@ public function findByMultipleConditions($value)
     // 条件複数対応のため引数は配列前提で考えることが多い？
     $arr = explode(',', $value);
 
-    // createQueryBuilder 基本的にメソッドチェーン
+    // インスタンス生成
+    $buider = $this->createQueryBuilder('p'); // p : テーブルのエイリアス
+
+    // expr
     // where: プレースホルダー（位置パラメータ） ※「:1」でもよい
     // setParameter: whereの「?」に対応
-    return $this->createQueryBuilder('p') // p : テーブルのエイリアス
-        ->where('p.name = ?1')     // 基本検索
-        ->andWhere('p.color like ?1') // あいまい検索
+    return $buider
+        ->where($buider->expr()->eq('p.name', '?1'))      // eq: 一致検索
+        ->andWhere($buider->expr()->like('p.name', '?2')) // like: あいまい検索
         ->setParameter(1, $arr[0]) // 基本検索パラメータ
         ->setParameter(2, '%' . $arr[1] . '%') // あいまい検索パラメータ
         ->getQuery()
