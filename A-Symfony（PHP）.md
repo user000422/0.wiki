@@ -9,9 +9,8 @@ Symfonyバージョンについて（公式） https://symfony.com/releases
 | 5.4 | 2025/11 | 7.2 以上 | ○ |
 | 6.4 | 2027/11 | 8.1 以上 | ○ |
 
-■公式<br>
-SymfonyBook 日本語有（超参考になる）https://symfony.com/book<br>
-ドキュメント（特に参考になる）https://symfony.com/doc/current/index.html<br>
+公式 SymfonyBook 日本語有（超参考になる）https://symfony.com/book<br>
+公式 ドキュメント（特に参考になる）https://symfony.com/doc/current/index.html<br>
 
 構成公開 https://github.com/ttskch/symfony-example-app/tree/tagged<br>
 
