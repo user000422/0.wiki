@@ -242,7 +242,7 @@ class Sample
 ```php
 // Controllerからは「$repository->findByName($sample_value);」のような形で呼び出す。
 
-// エンティティクラスでQueryBuilderを定義
+// エンティティクラス（[エンティティ]Repository）でQueryBuilderを定義
 public function findByName($value)
 {
     // createQueryBuilder 基本的にメソッドチェーン
