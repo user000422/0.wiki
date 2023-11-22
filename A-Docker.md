@@ -101,6 +101,10 @@ services:
     # volumes ローカルとコンテナのファイル（ディレクトリ）をマウント
     volumes:
       - ./sampleDir/sample.txt:/sampleDir/sample.txt
+
+# コンテナ間で連携（AP - DB）する場合は「networks」が必要
+networks:
+  sample-net:
 ```
 <br>
 
