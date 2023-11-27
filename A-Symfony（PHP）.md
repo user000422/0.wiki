@@ -239,6 +239,7 @@ class Sample
 <br>
 
 # DB関連
+エンティティ … DBと連携するため、テーブルの内容をPHPのクラスで定義したもの（表したもの）<br>
 リポジトリ … DB操作ユーティリティ<br>
 
 **■SELECT（QueryBuilder）**<br>
