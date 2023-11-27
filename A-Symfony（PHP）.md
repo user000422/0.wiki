@@ -381,7 +381,9 @@ public function index(SessionInterface $session)
 ```
 <br>
 
-
+# エラー対応
+**■ResourceNotFoundException（No Root）**<br>
+Controllerの中に定義の怪しいものがある。<br>
 
 
 
