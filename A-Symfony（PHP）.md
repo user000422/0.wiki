@@ -96,7 +96,12 @@ class SampleController extends AbstractController
     public function index(Request $request)
     {
         // request->get POST値を取得
-        $sample_value = $request->request->get('sample_value');
+        $sample_name = $request->request->get('sample_name');
+
+        // request->get->has POST値の存在チェック
+        if($request->request->has('sample_name')){
+            // POST値が存在する
+        }
 
         // render テンプレートを読み込む ※よく使う
         // 第一引数: テンプレートパス（テンプレートパスは「templates/」をカレント）
