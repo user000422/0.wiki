@@ -112,7 +112,6 @@ class SampleController extends AbstractController
 ルート … アドレスと処理との関連付け<br>
 アノテーションによるルーティングと、ルート設定ファイルによるルーティングの2種類ある。<br>
 アノテーションによるルーティングがベストプラクティスとされている（Symfony2より）<br>
-アノテーションによるルートはコメントを複数行にしなければエラー<br>
 ルート設定ファイル `config/routes.yaml`<br>
 ```shell
 # path : パスの指定（URLのドメインより後ろのパス）
