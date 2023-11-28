@@ -170,20 +170,16 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 
 **■エンティティファイルの作成**<br>
 ※`php-mysqlnd.x86_64`のインストールが必須<br>
-`php bin/console make:entity` （Symfony4～6 コマンド）<br>
+下記コマンドはSymfony4～6対応コマンド<br>
+エンティティファイルの作成 … `php bin/console make:entity`<br>
 公式参考 : https://symfony.com/doc/current/doctrine.html#creating-an-entity-class<br>
 「Class name of the entity to create or update」… エンティティクラス名（テーブル名をもとにした名前にすること）<br>
-
-**■マイグレーションファイルの作成**<br>
-`php bin/console make:migration` （Symfony4～6 コマンド）<br>
-公式参考 : https://symfony.com/doc/current/doctrine.html#migrations-creating-the-database-tables-schema<br>
-
-**■マイグレーションの適用**<br>
-`php bin/console doctrine:migrations:migrate` （Symfony4～6 コマンド）<br>
+マイグレーションファイルの作成 … `php bin/console make:migration`<br>
+マイグレーションの適用 … `php bin/console doctrine:migrations:migrate`<br>
 
 **■エンティティの削除方法**<br>
 エンティティクラスを削除 `rm src/Entity/SampleEntity.php`<br>
-マイグレーションの作成 … `php bin/console make:migration`<br>
+マイグレーションファイルの作成 … `php bin/console make:migration`<br>
 マイグレーションの適用 … `php bin/console doctrine:migrations:migrate`<br>
 
 <br>
