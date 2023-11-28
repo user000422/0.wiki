@@ -181,6 +181,11 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 **■マイグレーションの適用**<br>
 `php bin/console doctrine:migrations:migrate` （Symfony4～6 コマンド）<br>
 
+**■エンティティの削除方法**<br>
+エンティティクラスを削除 `rm src/Entity/SampleEntity.php`<br>
+マイグレーションの作成 … `php bin/console make:migration`<br>
+マイグレーションの適用 … `php bin/console doctrine:migrations:migrate`<br>
+
 <br>
 
 # Symfony Forms
