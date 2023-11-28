@@ -187,6 +187,7 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 事前に `composer require doctrine/annotations`<br>
 移動 … `cd [プロジェクトディレクトリ]`<br>
 エンティティファイルの作成 … `php bin/console doctrine:mapping:convert --from-database annotation ./src/Entity`<br>
+作成したエンティティクラスを手動で編集 「namespace App\Entity;」を上部に記述する<br>
 getter/setter等を追加 … `php bin/console make:entity --regenerate App`<br>
 
 <br>
