@@ -169,6 +169,7 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 ※テーブル作成後に行うこと<br>
 `php bin/console make:entity` （Symfony4～6 コマンド）<br>
 公式参考 : https://symfony.com/doc/current/doctrine.html#creating-an-entity-class<br>
+「Class name of the entity to create or update」… テーブル名<br>
 
 **■マイグレーションファイルの作成**<br>
 `php bin/console make:migration` （Symfony4～6 コマンド）<br>
