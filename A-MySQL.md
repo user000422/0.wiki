@@ -55,6 +55,8 @@ CREATE DATABASE sample_db;
 
 # ユーザの作成
 CREATE USER 'sample_user'@'localhost' IDENTIFIED BY 'password';
+# ユーザの削除
+DROP USER sample_user@localhost;
 
 # データベースの操作権限をユーザに付与
 GRANT ALL PRIVILEGES ON sample_db.* TO 'sample_user'@'localhost';
