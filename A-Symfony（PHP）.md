@@ -163,10 +163,11 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 <br>
 
 # Model データの管理（基本的にデータベースアクセスのみ）
+順序 `エンティティ作成` → `マイグレーション作成` → `マイグレーションの適用`<br>
+※エンティティを作成しマイグレーションを行うと既存のDBは更新されます（確実に意図しない構成になります）<br>
 データベースの設定は `.env`<br>
 
 **■エンティティファイルの作成**<br>
-※テーブル作成後に行うこと<br>
 ※`php-mysqlnd.x86_64`のインストールが必須<br>
 `php bin/console make:entity` （Symfony4～6 コマンド）<br>
 公式参考 : https://symfony.com/doc/current/doctrine.html#creating-an-entity-class<br>
