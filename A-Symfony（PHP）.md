@@ -260,7 +260,7 @@ class Sample
 リポジトリ … DB操作ユーティリティ<br>
 
 ■実践用（実際に動かしたコード Symfony6）<br>
-```
+```php
 // Controller
 use App\Entity\Person;
 
