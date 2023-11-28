@@ -259,6 +259,19 @@ class Sample
 エンティティ … DBと連携するため、テーブルの内容をPHPのクラスで定義したもの（表したもの）<br>
 リポジトリ … DB操作ユーティリティ<br>
 
+■実践用（実際に動かしたコード Symfony6）<br>
+```
+// Controller
+use App\Entity\Person;
+
+// 割愛
+
+public function index()
+{
+    //
+}
+```
+
 **■SELECT（QueryBuilder）**<br>
 ```php
 // Controllerからは「$repository->findByName($sample_value);」のような形で呼び出す。
