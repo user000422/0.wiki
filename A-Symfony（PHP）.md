@@ -296,7 +296,7 @@ class ProductController extends AbstractController
     }
 }
 ```
-```
+```php
 // 参考 : https://symfony.com/doc/current/doctrine.html#doctrine-queries
 // src/Repository/PersonRepository.php
 class SampleRepository extends ServiceEntityRepository
