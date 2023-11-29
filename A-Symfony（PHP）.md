@@ -191,8 +191,18 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 **■エンティティクラスの修正（デフォルト値を設定）**<br>
 エンティティクラスファイル 下記例<br>
 ```php
+// デフォルト値「0」を設定する例
 #[ORM\Column(type: Types::SMALLINT, options:['default' => 0])]
 private ?int $sample_flg = 0;
+
+// 現在時刻を設定する例
+#[ORM\Column(type: Types::DATETIME_MUTABLE, options: ["default" => "CURRENT_TIMESTAMP"])]
+private ?\DateTimeInterface $update_date;
+
+public function __construct()
+{
+    $this->update_date = new \DateTimeImmutable();
+}
 ```
 マイグレーションファイルの作成、マイグレーションの適用<br>
 
