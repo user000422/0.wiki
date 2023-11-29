@@ -287,6 +287,9 @@ class ProductController extends AbstractController
             'color' => 'red',
         ]);
 
+        // findall SELECT文 全てのレコードを取得
+        $person = $repository->findAll();
+
         // get 取得結果から指定カラムの値を取得
         $result = $person->getName();
     }
