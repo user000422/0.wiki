@@ -315,6 +315,7 @@ class ProductController extends AbstractController
 class SampleRepository extends ServiceEntityRepository
 {
     // 自由にメソッドを定義する
+    // （公式例）findAllGreaterThanPrice
     public function findXxxxx()
     {
         // createQueryBuilder インスタンス生成 チェーンにしてもよさそう
