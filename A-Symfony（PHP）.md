@@ -160,6 +160,11 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 {% if flg %} <!-- 例では変数「flg」の真偽を検査 -->
 <span> Hello </span>
 {% endif %} <!-- if 終了 -->
+
+<!-- for -->
+{% for item in data %}
+<p> {{item.name}} </p>
+{% end for %}
 ```
 <br>
 
