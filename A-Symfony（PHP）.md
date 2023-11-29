@@ -59,7 +59,7 @@ Symfony 6.1
 | `.env` | 環境設定（DB） |
 | `src/Controller` | Controller |
 | `src/Entity` | データ管理クラス（DTOのような） |
-| `assets/css` | css ※デフォルトでは作成されない |
+| `assets` | css ※`composer require symfony/webpack-encore-bundle` で導入 |
 
 <br>
 
