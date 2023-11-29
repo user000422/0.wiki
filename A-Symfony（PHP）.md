@@ -31,7 +31,7 @@ chmod +x /usr/local/bin/composer
 cd /var/www/html
 
 # Symfonyプロジェクトを作成
-composer create-project symfony/webapp-pack sample-symfony-app
+composer create-project symfony/webapp-pack sample-symfony-app # 検証は行っていない
 # 下記のような「website-skeleton」と「skeleton」は旧コマンド 
 # composer create-project symfony/website-skeleton sample-project
 ```
