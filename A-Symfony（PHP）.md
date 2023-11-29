@@ -292,8 +292,15 @@ class ProductController extends AbstractController
         // findall SELECT文 全てのレコードを取得
         $person = $repository->findAll();
 
-        // get 取得結果から指定カラムの値を取得
-        $result = $person->getName();
+        /*
+         * 取得したデータの加工
+         * Entityオブジェクトのためまず分割しなければならない
+         */
+        foreach($person as $row){
+            // get 取得結果から指定カラムの値を取得
+            $data[$i] = $person->getName();
+            $i++;
+        }
     }
 }
 ```
