@@ -184,7 +184,12 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 マイグレーションファイルの作成 … `php bin/console make:migration`<br>
 マイグレーションの適用 … `php bin/console doctrine:migrations:migrate`<br>
 
-**■既存テーブルからエンティティを作成**<br>
+**■エンティティクラスの修正（テーブル名の変更）**<br>
+エンティティクラスファイルの`class Sample`の上に`#[ORM\Table(name: "after_table_name")]`を追加。<br>
+マイグレーションファイルの作成 … `php bin/console make:migration`<br>
+マイグレーションの適用 … `php bin/console doctrine:migrations:migrate`<br>
+
+**■既存テーブルからエンティティを作成（要確認 要注意）**<br>
 事前に `composer require doctrine/annotations`<br>
 移動 … `cd [プロジェクトディレクトリ]`<br>
 エンティティファイルの作成 … `php bin/console doctrine:mapping:convert --from-database annotation ./src/Entity`<br>
