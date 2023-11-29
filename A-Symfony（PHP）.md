@@ -186,8 +186,15 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 
 **■エンティティクラスの修正（テーブル名の変更）**<br>
 エンティティクラスファイルの`class Sample`の上に`#[ORM\Table(name: "after_table_name")]`を追加。<br>
-マイグレーションファイルの作成 … `php bin/console make:migration`<br>
-マイグレーションの適用 … `php bin/console doctrine:migrations:migrate`<br>
+マイグレーションファイルの作成、マイグレーションの適用<br>
+
+**■エンティティクラスの修正（デフォルト値を設定）**<br>
+エンティティクラスファイル 下記例<br>
+```php
+#[ORM\Column(type: Types::SMALLINT, options:['default' => 0])]
+private ?int $sample_flg = 0;
+```
+マイグレーションファイルの作成、マイグレーションの適用<br>
 
 **■既存テーブルからエンティティを作成（要確認 要注意）**<br>
 事前に `composer require doctrine/annotations`<br>
