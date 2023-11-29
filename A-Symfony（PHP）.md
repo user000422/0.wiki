@@ -259,6 +259,7 @@ class Sample
 エンティティ … DBと連携するため、テーブルの内容をPHPのクラスで定義したもの（表したもの）<br>
 リポジトリ … DB操作ユーティリティ<br>
 命名（公式）関数名:SQL … show:SELECT、create:INSERT<br>
+簡単な操作は`Controller`で行う。複雑な操作は`Repositoryクラス`で行う。<br>
 
 ■実践用（実際に動かしたコード Symfony6）<br>
 ```php
@@ -295,6 +296,28 @@ class ProductController extends AbstractController
     }
 }
 ```
+```
+// 参考 : https://symfony.com/doc/current/doctrine.html#doctrine-queries
+// src/Repository/PersonRepository.php
+class SampleRepository extends ServiceEntityRepository
+{
+    // 自由にメソッドを定義する
+    public function findXxxxx()
+    {
+        // createQueryBuilder インスタンス生成 チェーンにしてもよさそう
+        $qb = $this->createQueryBuilder('p');
+
+        // 下記コードブロックで解説 割愛 統合させたい
+
+        $query = $qb->getQuery();
+
+        // return
+        return $query->execute();
+    }
+}
+```
+
+<br>
 
 **■SELECT（QueryBuilder）**<br>
 ```php
