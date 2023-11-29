@@ -59,6 +59,7 @@ Symfony 6.1
 | `.env` | 環境設定（DB） |
 | `src/Controller` | Controller |
 | `src/Entity` | データ管理クラス（DTOのような） |
+| `assets/css` | css ※デフォルトでは作成されない |
 
 <br>
 
