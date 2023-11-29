@@ -258,17 +258,26 @@ class Sample
 # DB関連
 エンティティ … DBと連携するため、テーブルの内容をPHPのクラスで定義したもの（表したもの）<br>
 リポジトリ … DB操作ユーティリティ<br>
+命名（公式）関数名:SQL … show:SELECT、create:INSERT<br>
 
 ■実践用（実際に動かしたコード Symfony6）<br>
 ```php
-// Controller
+// src/Controller/SampleController.php
 use App\Entity\Person;
+use Doctrine\ORM\EntityManagerInterface;
 
 // 割愛
 
-public function index()
+class ProductController extends AbstractController
 {
-    //
+    public function show(EntityManagerInterface $entityManager): Response
+    {
+        // find SELECT文 第一引数:カラム「id」の条件
+        $person = $entityManager->getRepository(Person::class)->find(10);
+
+        // get 取得結果から指定カラムの値を取得
+        $result = $person->getName();
+    }
 }
 ```
 
