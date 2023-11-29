@@ -164,7 +164,7 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 <!-- for -->
 {% for item in data %}
 <p> {{item.name}} </p>
-{% end for %}
+{% endfor %}
 ```
 <br>
 
