@@ -272,8 +272,20 @@ class ProductController extends AbstractController
 {
     public function show(EntityManagerInterface $entityManager): Response
     {
+        // getRepository リポジトリを取得 第一引数:エンティティクラス
+        $repository = $entityManager->getRepository(Person::class);
+
         // find SELECT文 第一引数:カラム「id」の条件
-        $person = $entityManager->getRepository(Person::class)->find(10);
+        $person = $repository->find(10); // カラム「id」が「10」のレコードを取得
+
+        // findOneBy SELECT文 第一引数:指定カラムの条件（1つの場合）
+        $person = $repository->findOneBy(['name' => 'yamada']); // カラム「name」が「yamada」のレコードを取得
+
+        // findOneBy SELECT文 第一引数:指定カラムの条件（複数の場合）
+        $person = $repository->findOneBy([
+            'name' => 'yamada',
+            'color' => 'red',
+        ]);
 
         // get 取得結果から指定カラムの値を取得
         $result = $person->getName();
