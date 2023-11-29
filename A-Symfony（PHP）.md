@@ -336,9 +336,14 @@ class SampleRepository extends ServiceEntityRepository
     public function findXxxxx()
     {
         // createQueryBuilder インスタンス生成 チェーンにしてもよさそう
-        $qb = $this->createQueryBuilder('p');
+        $qb = $this->createQueryBuilder('s') // エイリアスはテーブル名から
+            ->select('s.id')
+            ->where('s.color = :color')
+            ->setParameter('color', 'red')
+            ->groupBy('s.id')
+            ->orderBy('s.id', 'ASC');
 
-        // 下記コードブロックで解説 割愛 統合させたい
+        // 下記コードブロックでも解説 割愛 統合させたい
 
         $query = $qb->getQuery();
 
