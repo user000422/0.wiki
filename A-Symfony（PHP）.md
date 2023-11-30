@@ -98,6 +98,7 @@ class SampleController extends AbstractController
     {
         // request->get POST値を取得
         $sample_name = $request->request->get('sample_name');
+        $sample_name = $request->request->get('sample_name', 'default_value'); // 空の場合のデフォルト値を設定
 
         // request->get->has POST値の存在チェック
         if($request->request->has('sample_name')){
