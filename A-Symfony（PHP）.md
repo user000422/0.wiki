@@ -502,6 +502,9 @@ yarn install
 yarn build
 ```
 
+・CSSの追加
+`assets/app.js`<br>
+
 <br>
 
 **■Session**<br>
