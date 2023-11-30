@@ -169,6 +169,11 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 <!-- 変数 -->
 {% set result = 'hello' %} <!-- 文字列を設定する場合 -->
 {% set result = sample_value %} <!-- 変数を設定する場合 -->
+
+<!-- 画像関連 -->
+<!-- asset publicをカレントとする -->
+<img src="{{ asset('images/sample.jpg') }}" alt="">
+<img src="{{ asset('images/' ~ sample_val ~ '.jpg') }}" alt=""> <!-- 変数を組み込む場合 「~」が文字結合 -->
 ```
 <br>
 
