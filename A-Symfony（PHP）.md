@@ -489,6 +489,21 @@ public function sample(Request $request, ValidatorInterface $validator)
 
 <br>
 
+**■twigでcssを扱いたい（Webpack Encore）**<br>
+```shell
+# RHEL9
+
+composer require symfony/webpack-encore-bundle
+
+# yarnの導入
+curl --silent --location https://dl.yarnpkg.com/rpm/yarn.repo | tee /etc/yum.repos.d/yarn.repo
+yum install yarn
+yarn install
+yarn build
+```
+
+<br>
+
 **■Session**<br>
 ```php
 // 引数の「SessionInterface」が必須
