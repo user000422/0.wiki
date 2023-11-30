@@ -165,6 +165,10 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 {% for item in data %}
 <p> {{item.name}} </p>
 {% endfor %}
+
+<!-- 変数 -->
+{ set result = 'hello' } <!-- 文字列を設定する場合 -->
+{ set result = sample_value } <!-- 変数を設定する場合 -->
 ```
 <br>
 
