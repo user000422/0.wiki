@@ -356,7 +356,8 @@ class SampleRepository extends ServiceEntityRepository
             ->where('s.color = :color')
             ->setParameter('color', 'red')
             ->groupBy('s.id')
-            ->orderBy('s.id', 'ASC');
+            ->orderBy('s.id', 'ASC')
+            ->addOrderBy('s.color', 'ASC');
 
         // 下記コードブロックでも解説 割愛 統合させたい
 
