@@ -143,6 +143,6 @@ AuthDigestProvider file
 require sample-user
 ```
 
-記載後、下記コマンド（htdigest -c [パス] [AuthName] [requireユーザ]）
+記載後、下記コマンド（htdigest -c [パス] [AuthName] [requireユーザ]）<br>
 `htdigest -c /etc/httpd/.digest "sample" sample-user`
 <br>
