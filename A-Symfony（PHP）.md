@@ -232,6 +232,7 @@ getter/setter等を追加 … `php bin/console make:entity --regenerate App`<br>
 
 # Service Container
 パス : `src/Service`<br>
+構成 : `Service` + `Controller` + `services.yaml`<br>
 Service … ビジネスロジックをまとめたクラス<br>
 Service Container … サービスをインスタンス化するときに、必要とする定数や他のサービスのオブジェクトを注入したりと、依存関係を解決する役割を担ってくれます。<br>
 https://symfony.com/doc/current/service_container.html<br>
@@ -257,7 +258,15 @@ public function new(SampleService $sampleService): Response
     $result = $sampleService->getSample();
 }
 ```
-
+```yml
+# config/services.yaml
+# サービス設定
+services:
+    App\:
+        resource: '../src/'
+        exclude:
+            - '../src/DependencyInjection/'
+```
 <br>
 
 # Symfony Forms
