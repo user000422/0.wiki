@@ -342,15 +342,17 @@ class ProductController extends AbstractController
 }
 ```
 ```php
+// 実践 QueryBuilder Repository
+// SQL操作を行いたいテーブルのエンティティクラスに対応したRepositoryクラスを使用
 // 参考 : https://symfony.com/doc/current/doctrine.html#doctrine-queries
-// src/Repository/PersonRepository.php
+// src/Repository/SampleRepository.php
 class SampleRepository extends ServiceEntityRepository
 {
     // 自由にメソッドを定義する
     // （公式例）findAllGreaterThanPrice
-    public function findXxxxx()
+    public function findSample()
     {
-        // createQueryBuilder インスタンス生成 チェーンにしてもよさそう
+        // createQueryBuilder
         $qb = $this->createQueryBuilder('s') // エイリアスはテーブル名から
             ->select('s.id')
             ->where('s.color = :color')
@@ -359,45 +361,17 @@ class SampleRepository extends ServiceEntityRepository
             ->orderBy('s.id', 'ASC')
             ->addOrderBy('s.color', 'ASC');
 
-        // 下記コードブロックでも解説 割愛 統合させたい
-
         $query = $qb->getQuery();
 
         // return
         return $query->execute();
+        // $query->getResult() を使用する人もいる
+        // return $query->getResult()
     }
 }
 ```
 
 <br>
-
-**■SELECT（QueryBuilder）**<br>
-```php
-// Controllerからは「$repository->findByName($sample_value);」のような形で呼び出す。
-
-// エンティティクラス（[エンティティ]Repository）でQueryBuilderを定義
-public function findByMultipleConditions($value)
-{
-
-    // 条件複数対応のため引数は配列前提で考えることが多い？
-    $arr = explode(',', $value);
-
-    // インスタンス生成
-    $buider = $this->createQueryBuilder('p'); // p : テーブルのエイリアス
-
-    // expr
-    // where: プレースホルダー（位置パラメータ） ※「:1」でもよい
-    // setParameter: whereの「?」に対応
-    return $buider
-        ->where($buider->expr()->eq('p.name', '?1'))      // eq: 一致検索
-        ->andWhere($buider->expr()->like('p.name', '?2')) // like: あいまい検索
-        ->setParameter(1, $arr[0]) // 基本検索パラメータ
-        ->setParameter(2, '%' . $arr[1] . '%') // あいまい検索パラメータ
-        ->orderBy('p.name', 'DESC') // orderBy: ソート
-        ->getQuery()
-        ->getResult();
-}
-```
 
 ```php
 public function index(Request $request)
