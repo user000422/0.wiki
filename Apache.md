@@ -1,3 +1,15 @@
+# ノウハウ
+```shell
+# httpd.conf
+
+# セキュリティ的にこれは確定でよい
+<Directory />
+    AllowOverride none # すべて拒否
+</Directory>
+```
+
+<br>
+
 # 導入
 | RHEL6 | RHEL8 | RHEL9 |
 | --- | --- | --- |
