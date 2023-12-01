@@ -2,7 +2,6 @@
 
 | Ver | セキュリティサポート | （RHEL別）セキュリティサポート | 備考 |
 | ---- | ---- | ---- | --- |
-| 4.4 | | | |
 | 5.6 | 2019/01 | RHEL7 2024/06 ？要確認 | |
 | 7.4 | 2022/11 | RHEL8 2029/05 | |
 | 8.2 | 2025/12 | RHEL9 20xx/xx| |
@@ -139,7 +138,11 @@ foreach ($array as $value) { /* innner */ } // foreach（配列）
 
 **■function（関数）**<br>
 ```php
-function sampleMethod($data) { return true; }  // 基本型
+// 基本型 PHP6まで
+function sampleMethod($data) { return true; }
+
+// 基本型 PHP7型（引数の型、戻り値の型）
+function sampleMethod(string $data): string { return True; }
 
 function sampleMethod(&$data) { return true; } // 引数で参照渡し（引数の先頭に「&」）
 function sampleMethod($data, $num=10) { return true; }  // 引数にデフォルト値設定（メソッドを呼び出す際に引数を省略可能に）
