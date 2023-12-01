@@ -26,6 +26,7 @@
 **iniファイルで管理者設定をする手順** ` xampp\xampp-control.ini ` > ` プロパティ ` > ` セキュリティ ` > Everyone フルコントロール設定<br>
 
 ## 基本
+コーディング規約 : https://www.php-fig.org/psr<br>
 **インデント** … 半角スペース4つ（パーフェクトPHPより）<br>
 
 **スクリプティングデリミタ（PHPタグ）** … ` <?php ～ ?> `<br>
