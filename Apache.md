@@ -134,6 +134,15 @@ test:pass
 <br>
 
 # （応用）Digest認証
+`.htaccess` に下記を追記する。（要検証 検証したのはxxx.conf）<br>
+```shell
+AuthType Digest
+AuthUserFile /etc/httpd/.htdigest # .htdigestを作成する予定のパス
+AuthName “sample”
+AuthDigestProvider file
+require sample-user
+```
 
-
+記載後、下記コマンド（htdigest -c [パス] [AuthName] [requireユーザ]）
+`htdigest -c /etc/httpd/.digest "sample" sample-user`
 <br>
