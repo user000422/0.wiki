@@ -260,12 +260,7 @@ public function new(SampleService $sampleService): Response
 ```
 ```yml
 # config/services.yaml
-# サービス設定
-services:
-    App\:
-        resource: '../src/'
-        exclude:
-            - '../src/DependencyInjection/'
+# デフォルトでサービス自動登録が有効になっている。
 ```
 <br>
 
