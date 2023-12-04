@@ -1,3 +1,7 @@
+**■EC2 ユーザーデータ**<br>
+`sudo`は使用しないこと。<br>
+ログ `/var/log/cloud-init-output.log`<br>
+
 **■EventBridgeでLambdaを定期実行**<br>
 ・まずはLambdaで処理を作成<br>
 単純な設定のみ > `lambda_function`でコード編集<br>
