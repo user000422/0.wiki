@@ -178,6 +178,9 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 <!-- asset publicをカレントとする -->
 <img src="{{ asset('images/sample.jpg') }}" alt="">
 <img src="{{ asset('images/' ~ sample_val ~ '.jpg') }}" alt=""> <!-- 変数を組み込む場合 「~」が文字結合 -->
+
+<!-- HTMLタグとして扱う -->
+{{ sample_tab|raw }} <!-- 変数には何かしらのHTMLタグ文字列が代入されている -->
 ```
 <br>
 
