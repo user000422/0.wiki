@@ -541,5 +541,8 @@ public function index(SessionInterface $session)
 **■ResourceNotFoundException（No Root）**<br>
 Controllerの中に定義の怪しいものがある。<br>
 
+**■Compile Error: Cannot declare class Sample, because the name is already in use**<br>
+namespaceが不正。<br>
+
 
 
