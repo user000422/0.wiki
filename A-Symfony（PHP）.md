@@ -388,7 +388,7 @@ class SampleRepository extends ServiceEntityRepository
     {
         // createQueryBuilder
         $qb = $this->createQueryBuilder('s') // エイリアスはテーブル名から
-            ->select('s.id')
+            ->select('s.id') // SELECTはSQLべた書きのイメージ
             ->where('s.color = :color')
             ->setParameter('color', 'red')
             ->groupBy('s.id')
