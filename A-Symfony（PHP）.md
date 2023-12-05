@@ -72,6 +72,9 @@ symfony server:start # 2023/11/20 RHEL9 Symfony6 なぜか使えなかった
 # バージョン確認 プロジェクトのディレクトリで行うこと
 bin/console -V
 
+# キャッシュを削除
+php bin/console cache:clear
+
 # Controller作成（Symfony4構文）
 # テンプレートも作成される
 php bin/console make:controller SampleController
