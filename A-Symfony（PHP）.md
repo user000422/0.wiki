@@ -550,10 +550,11 @@ public function index(SessionInterface $session)
 参考 : https://symfony.com/doc/current/doctrine/associations.html<br>
 フィールドとゲッターセッターを定義する<br>
 ```php
-// sampleとsubのエンティティリレーション
+// SampleTableとSubTableのエンティティリレーション
 
-#[ORM\OneToOne(targetEntity: Sub::class, mappedBy: 'sample')]
-private $sub;
+// mappedByは先頭小文字
+#[ORM\OneToOne(targetEntity: Sub::class, mappedBy: 'sampleTable')]
+private $subTable;
 ```
 <br>
 
