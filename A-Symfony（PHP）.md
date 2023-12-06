@@ -546,6 +546,20 @@ public function index(SessionInterface $session)
 ```
 <br>
 
+# DB関連 テーブル連携（SELECT * FROM a_table, b_table）
+参考 : https://symfony.com/doc/current/doctrine/associations.html<br>
+```shell
+# 2つ目のテーブルのEntityを作成
+php bin/console make:entity
+
+# 入力ウィザードの「New property name~」で作成済みのEntityを指定
+sample
+
+# 入力ウィザードの「Field type~」で作成済みの「relation」を指定
+relation
+```
+<br>
+
 # エラー対応
 **■ResourceNotFoundException（No Root）**<br>
 Controllerの中に定義の怪しいものがある。<br>
