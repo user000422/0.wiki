@@ -553,9 +553,18 @@ public function index(SessionInterface $session)
 // SampleTableとSubTableのエンティティリレーション
 use App\Entity\SubTable;
 
-// mappedByは先頭小文字
+// OneToOneの例
 #[ORM\OneToOne(targetEntity: SubTable::class)]
 private $subTable;
+
+// get set 忘れずに
+```
+```php
+// querybuilderの例
+$qb = $this->createQueryBuilder('a')
+    ->select('a.id, b.name')
+    // テーブルaで定義した他テーブルを呼び出す, エイリアス, WITH（ON句）, ON句の内容
+    ->join('a.subTable', 'b', 'WITH', 'a.id = b.id');
 ```
 <br>
 
