@@ -551,9 +551,10 @@ public function index(SessionInterface $session)
 フィールドとゲッターセッターを定義する<br>
 ```php
 // SampleTableとSubTableのエンティティリレーション
+use App\Entity\SubTable;
 
 // mappedByは先頭小文字
-#[ORM\OneToOne(targetEntity: Sub::class, mappedBy: 'sampleTable')]
+#[ORM\OneToOne(targetEntity: Sub::class)]
 private $subTable;
 ```
 <br>
