@@ -548,15 +548,12 @@ public function index(SessionInterface $session)
 
 # DB関連 テーブル連携（SELECT * FROM a_table, b_table）
 参考 : https://symfony.com/doc/current/doctrine/associations.html<br>
-```shell
-# 2つ目のテーブルのEntityを作成
-php bin/console make:entity
+フィールドとゲッターセッターを定義する<br>
+```php
+// sampleとsubのエンティティリレーション
 
-# 入力ウィザードの「New property name~」で作成済みのEntityを指定
-sample
-
-# 入力ウィザードの「Field type~」で作成済みの「relation」を指定
-relation
+#[ORM\OneToOne(targetEntity: Sub::class, mappedBy: 'sample')]
+private $sub;
 ```
 <br>
 
