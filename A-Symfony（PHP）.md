@@ -554,7 +554,7 @@ public function index(SessionInterface $session)
 use App\Entity\SubTable;
 
 // mappedByは先頭小文字
-#[ORM\OneToOne(targetEntity: Sub::class)]
+#[ORM\OneToOne(targetEntity: SubTable::class)]
 private $subTable;
 ```
 <br>
