@@ -208,20 +208,21 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 マイグレーションファイルの作成 … `php bin/console make:migration`<br>
 マイグレーションの適用 … `php bin/console doctrine:migrations:migrate`<br>
 
-**■エンティティクラスの修正（テーブル名の変更）**<br>
-エンティティクラスファイルの`class Sample`の上に`#[ORM\Table(name: "after_table_name")]`を追加。<br>
-マイグレーションファイルの作成、マイグレーションの適用<br>
 
-**■エンティティクラスの修正（デフォルト値を設定）**<br>
-エンティティクラスファイル 下記例<br>
+**■エンティティクラスの構成例（色々なテクニックを紹介）**<br>
 ```php
-// デフォルト値「0」を設定する例
-#[ORM\Column(type: Types::SMALLINT, options:['default' => 0])]
-private ?int $sample_flg = 0;
+#[ORM\Entity(repositoryClass: SampleTableRepository::class)]
+#[ORM\Table(name: "sample_table")] // テーブル名の設定
+class SampleTable
+{
+    // デフォルト値「0」を設定する例
+    #[ORM\Column(type: Types::SMALLINT, options:['default' => 0])]
+    private ?int $sample_flg = 0;
 
-// デフォルト値「現在時刻」を設定する例 : CURRENT_TIMESTAMP
-#[ORM\Column(type: Types::DATETIME_MUTABLE, options: ["default" => "CURRENT_TIMESTAMP"])]
-private ?\DateTimeInterface $update_date;
+    // デフォルト値「現在時刻」を設定する例 : CURRENT_TIMESTAMP
+    #[ORM\Column(type: Types::DATETIME_MUTABLE, options: ["default" => "CURRENT_TIMESTAMP"])]
+    private ?\DateTimeInterface $update_date;
+}
 ```
 マイグレーションファイルの作成、マイグレーションの適用<br>
 
