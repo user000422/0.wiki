@@ -219,6 +219,7 @@ https://symfony.com/doc/current/doctrine.html#creating-an-entity-class<br>
 ```php
 #[ORM\Entity(repositoryClass: SampleTableRepository::class)]
 #[ORM\Table(name: "sample_table")] // テーブル名の設定
+#[ORM\Index(name: "sample_idx", fields: ["sample_id", "sample_date"])] // インデックスの設定（複数カラム指定はカンマ区切り）
 class SampleTable
 {
     // デフォルト値「0」を設定する例
