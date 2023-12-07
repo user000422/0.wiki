@@ -72,6 +72,9 @@ CREATE TABLE m_car_model(
 
 # テーブル定義確認
 SHOW FULL COLUMNS FROM sample_table;
+
+# 外部キーを削除
+ALTER TABLE sample_table DROP FOREIGN KEY sample_key;
 ```
 
 <br>
