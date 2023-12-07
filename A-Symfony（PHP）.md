@@ -195,13 +195,19 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 非推奨コマンド `doctrine:mapping:import` ※2019年より<br>
 
 **■エンティティファイルの作成**<br>
-※`php-mysqlnd.x86_64`のインストールが必須<br>
+`php-mysqlnd.x86_64`のインストールが必須<br>
+エンティティクラス名はテーブル名をもとにした名前にすること<br>
+
 下記コマンドはSymfony4～6対応コマンド<br>
-エンティティファイルの作成 … `php bin/console make:entity`<br>
-公式参考 : https://symfony.com/doc/current/doctrine.html#creating-an-entity-class<br>
-「Class name of the entity to create or update」… エンティティクラス名（テーブル名をもとにした名前にすること）<br>
-マイグレーションファイルの作成 … `php bin/console make:migration`<br>
-マイグレーションの適用 … `php bin/console doctrine:migrations:migrate`<br>
+| 項目 | コマンド |
+| --- | --- |
+| エンティティファイルの作成 | `php bin/console make:entity` |
+| マイグレーションファイルの作成 | `php bin/console make:migration` |
+| マイグレーションの適用 | `php bin/console doctrine:migrations:migrate` |
+<br>
+
+エンティティファイル作成時のウィザード回答は下記公式を参考<br>
+https://symfony.com/doc/current/doctrine.html#creating-an-entity-class<br>
 
 **■エンティティの削除方法**<br>
 エンティティクラスを削除 `rm src/Entity/SampleEntity.php`<br>
@@ -222,9 +228,13 @@ class SampleTable
     // デフォルト値「現在時刻」を設定する例 : CURRENT_TIMESTAMP
     #[ORM\Column(type: Types::DATETIME_MUTABLE, options: ["default" => "CURRENT_TIMESTAMP"])]
     private ?\DateTimeInterface $update_date;
+
+    // 主キーにする場合 [ORM\Id]
+    // 複数カラムに対して設定可
+    #[ORM\Id]
+    private ?int $sample_col = null;
 }
 ```
-マイグレーションファイルの作成、マイグレーションの適用<br>
 
 **■既存テーブルからエンティティを作成（要確認 要注意）**<br>
 事前に `composer require doctrine/annotations`<br>
