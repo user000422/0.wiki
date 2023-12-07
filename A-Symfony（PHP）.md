@@ -219,14 +219,9 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 #[ORM\Column(type: Types::SMALLINT, options:['default' => 0])]
 private ?int $sample_flg = 0;
 
-// 現在時刻を設定する例
+// デフォルト値「現在時刻」を設定する例 : CURRENT_TIMESTAMP
 #[ORM\Column(type: Types::DATETIME_MUTABLE, options: ["default" => "CURRENT_TIMESTAMP"])]
 private ?\DateTimeInterface $update_date;
-
-public function __construct()
-{
-    $this->update_date = new \DateTimeImmutable();
-}
 ```
 マイグレーションファイルの作成、マイグレーションの適用<br>
 
