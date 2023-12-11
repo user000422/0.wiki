@@ -7,6 +7,7 @@ Echo Stone
 Grenbelna
 
 ■火、水、木、金
+21:00 - 23:00
 Tefuduin
 
 ■Echo Stone
