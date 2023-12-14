@@ -234,6 +234,13 @@ class SampleTable
     // 複数カラムに対して設定可
     #[ORM\Id]
     private ?int $sample_col = null;
+
+    // 外部キー
+    // JoinColumn name:このテーブルの外部キーを設定するカラム
+    // JoinColumn referencedColumnName:参照先のカラム
+    #[ORM\ManyToOne(targetEntity: TestTable::class)]
+    #[ORM\JoinColumn(name: "sample_col", referencedColumnName: "test_col")]
+    private $testCol;
 }
 ```
 
