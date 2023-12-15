@@ -1,4 +1,5 @@
-# sample
+# 基本
+読み方 RHEL … れる<br>
 
 **■vsftpd**<br>
 FTPサーバ<br>
