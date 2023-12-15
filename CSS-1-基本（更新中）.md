@@ -20,6 +20,8 @@ table { border-collapse: collapse; }
 ```
 <br>
 
+デジタル庁サイトのデザイン変遷の面白さ https://qiita.com/mu_tomoya/items/14cd7c7ca4c6d1af96ca<br>
+
 **インデントはスペース2つ（Tabキーによるインデントは禁止）**<br>
 要素名にスタイルを指定しない（ h1等にスタイルを指定する場合はクラスを付けて指定する ）<br>
 ID名とクラス名はハイフンで区切ること（ #h1-red ）<br>
