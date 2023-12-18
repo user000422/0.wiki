@@ -30,7 +30,7 @@ CloudFormation StackSetでテンプレートをアップロード。<br>
 
 # AWS SAM（Serverless Application Model）
 **■AWS SAM テンプレート**<br>
-「CloudFormation」と密接な関係にある<br>
+「CloudFormation」と密接な関係にある。<br>
 
 
 **■AWS SAM CLI**<br>
