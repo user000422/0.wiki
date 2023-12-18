@@ -128,4 +128,5 @@ networks:
 **■ERROR [コンテナ名 internal] load metadata for docker.io**<br>
 ビルド時やcomposeup時に発生。<br>
 Dockerをアップデートすることで解消。<br>
+2023/12 「Docker hub」でアカウント作成、ローカルのコマンドプロンプトで「docker login」でログイン<br>
 
