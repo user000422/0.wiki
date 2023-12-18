@@ -29,6 +29,7 @@ CloudFormation StackSetでテンプレートをアップロード。<br>
 <br>
 
 # AWS SAM（Serverless Application Model）
+2019年には話題になっている。<br>
 **■AWS SAM テンプレート**<br>
 「CloudFormation」と密接な関係にある。<br>
 CloudFormation構文、SAM構文のどちらも使用可能。<br>
