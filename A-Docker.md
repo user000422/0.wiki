@@ -125,7 +125,7 @@ networks:
 <br>
 
 # Error
-**■ERROR [ap internal] load metadata for docker.io**<br>
+**■ERROR [コンテナ名 internal] load metadata for docker.io**<br>
 ビルド時やcomposeup時に発生。<br>
 Dockerをアップデートすることで解消。<br>
 
