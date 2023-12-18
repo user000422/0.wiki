@@ -30,6 +30,7 @@ CloudFormation StackSetでテンプレートをアップロード。<br>
 
 # AWS SAM（Serverless Application Model）
 サーバレスアプリケーション構築用フレームワーク。<br>
+CloudFormationの拡張機能。<br>
 2019年には話題になっている。<br>
 
 **■AWS SAM テンプレート**<br>
