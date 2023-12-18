@@ -41,6 +41,7 @@ CloudFormation構文、SAM構文のどちらも使用可能。<br>
 
 
 **■AWS SAM CLI**<br>
+テンプレートを用いて構築するツール。<br>
 
 <br>
 
