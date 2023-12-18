@@ -28,7 +28,7 @@ CloudFormation StackSetでテンプレートをアップロード。<br>
 
 <br>
 
-# AWS SAM（Server Less App Model）
+# AWS SAM（Serverless Application Model）
 
 
 
