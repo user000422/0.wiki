@@ -26,6 +26,9 @@ CloudFormation StackSetでテンプレートをアップロード。<br>
 バージョン確認（PowerShell） `aws --version`<br>
 バージョンアップコ（PowerShell） `pip install --upgrade awscli`<br>
 
-# AWS SAM（Server Less）
+<br>
+
+# AWS SAM（Server Less App Model）
+
 
 
