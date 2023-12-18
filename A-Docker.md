@@ -6,6 +6,8 @@
 # 導入
 Aパターン : `Docker` + `WSL` + `VSCode`<br>
 
+構築ファイルとしては `docker-compose.yml` + `Dockerfile` で構築可能。<br>
+
 <br>
 
 # 基本構成
