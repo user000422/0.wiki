@@ -34,7 +34,8 @@ CloudFormationの拡張機能。<br>
 2019年には話題になっている。<br>
 
 **■AWS SAM テンプレート**<br>
-アプリケーションを定義。<br>
+アプリケーション（Lambda等）を定義。<br>
+JSON/YAMLで記述。<br>
 CloudFormationテンプレートの拡張機能。
 「CloudFormation」と密接な関係にある。<br>
 CloudFormation構文、SAM構文のどちらも使用可能。<br>
@@ -42,6 +43,8 @@ CloudFormation構文、SAM構文のどちらも使用可能。<br>
 
 **■AWS SAM CLI**<br>
 テンプレートを用いて構築するツール。<br>
+SAM関連のコマンドを扱う。<br>
+SAMテンプレートで定義されたリソースのデプロイ。
 
 <br>
 
