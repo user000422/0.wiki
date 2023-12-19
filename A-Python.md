@@ -5,8 +5,9 @@
 Pythonバージョン確認 コマンド（Unix）<br>
 ` python3 --verison `<br>
 
-**■（Ubuntu）pip導入**<br>
-` sudo apt install python3-pip `<br>
+**■pipインストール**<br>
+` sudo apt install python3-pip ` ※Ubuntu<br>
+` dnf install python3-pip ` ※RHEL9<br>
 
 <br>
 
