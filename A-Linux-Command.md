@@ -169,6 +169,10 @@ diff -s sample.txt after.txt # ファイル内容の差分を確認し一致し�
 # rsync
 # リモートとローカルのファイルとディレクトリの同期
 rsync -avz /home/from_dir /home/to_dir # ローカル同期（差分のみ同期できるためcpと差別化
+
+# curl
+# ファイルのダウンロード
+curl -OL http://sample/sample.zip
 ```
 
 ```shell
