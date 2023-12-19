@@ -124,6 +124,24 @@ networks:
 ```
 <br>
 
+**■（応用）Ubuntu systemctl使えない問題解消法（解消したとこまで確認できた）**<br>
+`docker-compose.yml` `Dockerfile`を修正する必要がある。<br>
+```
+# docker-compose.yml
+# 重要な箇所のみ
+services:
+  sample-container:
+    privileged: true
+    command: /sbin/init
+```
+```
+# Dockerfile
+RUN apt-get update \
+&& apt-get install -y init systemd
+```
+
+<br>
+
 # Error
 **■ERROR [コンテナ名 internal] load metadata for docker.io**<br>
 ビルド時やcomposeup時に発生。<br>
