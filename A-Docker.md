@@ -131,3 +131,13 @@ networks:
 Dockerをアップデートすることで解消。<br>
 2023/12 「Docker hub」でアカウント作成、ローカルのコマンドプロンプトで「docker login」でログイン<br>
 
+・2023/12 解決した方法<br>
+`/etc/resolv.conf` を下記に書き換える<br>
+```
+[network]
+generateResolvConf = false
+nameserver 8.8.8.8
+```
+<br>
+
+
