@@ -33,6 +33,7 @@ CloudFormation StackSetでテンプレートをアップロード。<br>
 Lambda等の構築を簡易にする。<br>
 CloudFormationの拡張機能。<br>
 2019年には話題になっている。<br>
+参考サイト : xhttps://zenn.dev/ttani/articles/aws-sam-setup<br>
 
 **■AWS SAM テンプレート**<br>
 アプリケーション（Lambda等）を定義。<br>
