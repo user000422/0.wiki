@@ -28,29 +28,29 @@ CloudFormation StackSetでテンプレートをアップロード。<br>
 
 <br>
 
-# AWS SAM（Serverless Application Model）
-サーバレスアプリケーション構築用フレームワーク。<br>
-Lambda等の構築を簡易にする。<br>
-CloudFormationの拡張機能。<br>
-2019年には話題になっている。<br>
-参考サイト : https://zenn.dev/ttani/articles/aws-sam-setup<br>
-
-**■AWS SAM テンプレート**<br>
-アプリケーション（Lambda等）を定義。<br>
-JSON/YAMLで記述。<br>
-CloudFormationテンプレートの拡張機能。
-「CloudFormation」と密接な関係にある。<br>
-CloudFormation構文、SAM構文のどちらも使用可能。<br>
-
-
-**■AWS SAM CLI**<br>
-テンプレートを用いて構築するツール。<br>
-SAM関連のコマンドを扱う。<br>
-SAMテンプレートで定義されたリソースのデプロイ。
-```shell
-# プロジェクトの作成
-sam init
+# S3
+**■アクセス許可**<br>
+`アクセス許可` > `バケットポリシー` > `編集` > 下記を張り付け ※Resourceは読み替えること<br>
 ```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "PublicReadGetObject",
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": [
+                "s3:GetObject"
+            ],
+            "Resource": [
+                "arn:aws:s3:::sample-s3/*"
+            ]
+        }
+    ]
+}
+```
+
+
 
 <br>
 
