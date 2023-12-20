@@ -7,7 +7,7 @@ https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 
 ```
 ■福袋
-BIG : fearydragon * 5 BOX
+BIG : fearydragon * 5 BOX（赤龍1 + クジラ2 出たらストップでいいかも）
 MID : Training * 6 BOX
 
 Agnethaにグローブ作らせる
