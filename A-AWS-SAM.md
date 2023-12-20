@@ -1,4 +1,10 @@
 # 概要
+AWS SAM（Serverless Application Model）<br>
+サーバレスアプリケーション構築用フレームワーク。<br>
+Lambda等の構築を簡易にする。<br>
+CloudFormationの拡張機能。<br>
+2019年には話題になっている。<br>
+参考サイト : https://zenn.dev/ttani/articles/aws-sam-setup<br>
 
 <br>
 
@@ -12,5 +18,9 @@ Lambda定義<br>
 # sample
 ```
 
-
 <br>
+
+# AWS SAM CLI
+テンプレートを用いて構築するツール。<br>
+SAM関連のコマンドを扱う。<br>
+SAMテンプレートで定義されたリソースのデプロイ。<br>
