@@ -6,9 +6,14 @@
 https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 
 ```
+■福袋
+BIG : fearydragon * 5 BOX
+MID : Training * 6 BOX
+
+Agnethaにグローブ作らせる
+fox → エクスプロージョンランジ
+クラッシュグローブ 裁縫才能で1工程から
 ```
-
-
 
 プライベートな部分は家のメモに移すこと<br>
 ふるさと納税<br>
