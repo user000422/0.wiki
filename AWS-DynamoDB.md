@@ -4,7 +4,8 @@
 大容量のデータ保持には向いていない（コストが割高）<br>
 
 
-**■料金**
+**■料金**<br>
+https://aws.amazon.com/jp/dynamodb/pricing/on-demand/<br>
 | 項目 | 金額 |
 | --- | --- |
 | ストレージ | 1GB単位 |
