@@ -40,6 +40,19 @@ aws dynamodb describe-table --table-name sample_table
 
 ```shell
 # テーブル作成
+# ※カンマの後ろにスペース禁止
+# ※キーを設定する属性以外はテーブル作成後に追加すること
+aws dynamodb create-table \
+--table-name sample_table \ # テーブル名を定義
+--attribute-definitions \ # 属性を定義
+  AttributeName=sample_id,AttributeType=N \
+  AttributeName=sample_code,AttributeType=S \
+--key-schema \ # スキーマを定義
+  AttributeName=sample_id,KeyType=HASH \ # HASH 主キー
+  AttributeName=sample_code,KeyType=RANGE \ # RANGE ソートキー
+--provisioned-throughput \ # スループットを定義（これか何かが必須）
+  ReadCapacityUnits=5,WriteCapacityUnits=5 \
+--table-class STANDARD
 ```
 
 <br>
