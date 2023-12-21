@@ -40,5 +40,6 @@ sam deploy
 
 # Lambda
 プロジェクトディレクトリ配下に<br>
+モジュールをインポートしたい場合は`requirements.txt`にモジュール名を記載する。<br>
 
 
