@@ -16,6 +16,12 @@
 **■テーブル**<br>
 `パーティションキー` + `属性（値）` で構成される。<br>
 RDBMSに例えると 主キーがパーティションキー、各カラムが属性。<br>
+AttributeType … データ型<br>
+
+| AttributeType | 型 |
+| --- | --- |
+| S | string |
+| N | number |
 
 <br>
 
