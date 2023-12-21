@@ -25,6 +25,17 @@ Lambda定義<br>
 SAM関連のコマンドを扱う。<br>
 SAMテンプレートで定義されたリソースのデプロイ。<br>
 
+```shell
+# ビルド
+sam build
+
+# ローカルで検証
+sam local invoke
+
+# デプロイ
+sam deploy
+```
+
 <br>
 
 # Lambda
