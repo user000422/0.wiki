@@ -16,6 +16,10 @@
 <br>
 
 # 操作
+```shell
+# 表示 テーブル一覧
+aws dynamodb list-tables
+```
 
 ```shell
 # テーブル作成
