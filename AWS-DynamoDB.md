@@ -20,8 +20,8 @@ AttributeType … データ型<br>
 
 | AttributeType | 型 |
 | --- | --- |
-| S | string |
-| N | number |
+| S | 文字列 |
+| N | 数値 |
 
 <br>
 
