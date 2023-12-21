@@ -19,6 +19,9 @@
 ```shell
 # 表示 テーブル一覧
 aws dynamodb list-tables
+
+# 表示 テーブル詳細
+aws dynamodb describe-table --table-name sample_table
 ```
 
 ```shell
