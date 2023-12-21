@@ -15,5 +15,7 @@ VPCを作成しておくこと。<br>
 
 # 応用
 **■Lambdaと連携したい**<br>
+まずはLambdaをAuroraと同じVPCにする。<br>
+`RDS` > `アクション` > `Lambda接続のセットアップ`<br>
 
 <br>
