@@ -14,7 +14,14 @@ https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 BIG : fearydragon * 5 BOX（赤龍1 + クジラ2 出たらストップでいいかも）
 MID : Training * 6 BOX
 
-Agnethaにグローブ作らせる
+■cat box
+wiz cat * 3
+
+■fox lot
+must 3
+better 5
+
+subにグローブ作らせる
 fox → エクスプロージョンランジ
 クラッシュグローブ 裁縫才能で1工程から
 ```
