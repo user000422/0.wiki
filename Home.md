@@ -13,6 +13,9 @@ https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 TUE パン買わない
 PC case.
 
+・gren用 特性
+時間歪曲、連続攻撃、急所貫通、状態支援、生命
+
 ■支払い済み
 2500円 * 5 = 12,500円（feary dragon）
 5000円 * 2 = 10,000円（cat）
