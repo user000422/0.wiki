@@ -10,12 +10,16 @@
 https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 
 ```
+TUE パン買わない
+PC case.
+
+■支払い済み
+2500円 * 5 = 12,500円（feary dragon）
+5000円 * 2 = 10,000円（cat）
+
 ■福袋
 BIG : fearydragon * 5 BOX（赤龍1 + クジラ2 出たらストップでいいかも）
 MID : Training * 6 BOX
-
-■cat box
-wiz cat * 3
 
 ■fox lot
 must 3
