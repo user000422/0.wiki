@@ -12,9 +12,9 @@ https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 
 | | | | |
 | --- | --- | --- | --- |
-| cat | cat | cat | cat |
+| 猫 | 猫 | 猫 | 猫 |
 | kela | kela | kela | kela |
-| fox | fox | fox | fox |
+| 狐 | 狐 | 狐 | 狐 |
 | Whale | Whale | Whale | Whale |
 
 ```
