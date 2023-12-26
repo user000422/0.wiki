@@ -15,10 +15,10 @@ https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 | 猫 | 猫 | 猫 | 猫 |
 | kela | kela | kela | kela |
 | 狐 | 狐 | 狐 | 狐 |
-| Whale | Whale | Whale | Whale |
+| 鯨 | 鯨 | 鯨 | 鯨 |
 
 ```
-27inchi monitor.
+★ 27inchi monitor.
 PC case.
 
 Whale 70M～90M
