@@ -19,7 +19,7 @@ https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 | 鯨 | 鯨 | 鯨 | 鯨 |
 
 ```
-★ 27inchi monitor.
+★ 27inchi monitor WQHD.
 PC case.
 
 ケラウノス … 移動にも使うため大量…。
