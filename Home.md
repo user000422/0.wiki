@@ -15,6 +15,7 @@ https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 | cat | cat | cat | cat |
 | kela | kela | kela | kela |
 | fox | fox | fox | fox |
+| Whale | Whale | Whale | Whale |
 
 ```
 27inchi monitor.
