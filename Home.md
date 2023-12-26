@@ -22,6 +22,8 @@ https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 ★ 27inchi monitor.
 PC case.
 
+ケラウノス … 移動にも使うため大量…。
+
 Whale 70M～90M
 foxlot 10M～15M
 kela 20M～25M
