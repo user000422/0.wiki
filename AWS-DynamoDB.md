@@ -1,8 +1,8 @@
 # 基本概要
 `NoSQL` `フルマネージド` `高可用性` `容量無制限`<br>
 「JOIN」はできない。<br>
-大容量のデータ保持には向いていない（コストが割高）<br>
-
+大容量のデータ保持には向いていない（コストが割高）。<br>
+柔軟な検索は行えない。<br>
 
 **■料金**<br>
 https://aws.amazon.com/jp/dynamodb/pricing/on-demand/<br>
