@@ -9,24 +9,28 @@
 ベンチャー実務経験1年で大手に入社して地獄を見た話（ためになる記事）<br>
 https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 
+
+| | | | |
+| --- | --- | --- | --- |
+| cat | cat | cat | cat |
+| kela | kela | kela | kela |
+| fox | fox | fox | fox |
+
 ```
-TUE パン買わない
+27inchi monitor.
 PC case.
 
-・gren用 特性
-時間歪曲、連続攻撃、急所貫通、状態支援、生命
+Whale 70M～90M
+foxlot 10M～15M
+kela 20M～25M
 
 ■支払い済み
 2500円 * 5 = 12,500円（feary dragon）
-5000円 * 2 = 10,000円（cat）
+5000円 * 2 = 10,000円（cat box）
 
 ■福袋
 BIG : fearydragon * 5 BOX（赤龍1 + クジラ2 出たらストップでいいかも）
 MID : Training * 6 BOX
-
-■fox lot
-must 3
-better 5
 
 subにグローブ作らせる
 fox → エクスプロージョンランジ
