@@ -21,14 +21,17 @@
 # 基本コマンド
 
 ```shell
-# add ファイル追加
-git add "sample.txt"
+# add ステージに追加
+git add "sample.txt" # ファイルを指定して追加
+git add .            # カレントディレクトリの変更されたファイルを全て追加
 
 # commit コミット
 git commit -m "メッセージ"         # コミットメッセージ
 git commit --amend -m "メッセージ" # コミットメッセージを修正（直前の）
-
 git commit --allow-empty -m "メッセージ" # 空コミット（ブランチ作成後の初回コミットなど）
+
+# push プッシュ
+git push
 
 # config 設定
 git config --global user.name "○○○○"        #ユーザーネーム設定
