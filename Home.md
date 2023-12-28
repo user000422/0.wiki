@@ -22,6 +22,7 @@ https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 
 ```
 Create Guild 1/1
+読みやすいこと、略せること、既存で想起させる変な言葉じゃないこと
 Sakura Snow crow 鏡 空 光 結晶 宝石 白 銀 蝶 花 精霊
 
 27（水）
