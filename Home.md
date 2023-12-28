@@ -26,12 +26,12 @@ Create Guild 1/1
 元ネタ : 古典文学 絵画 クラシック
 良い言葉を探す → 使っている元ネタがあるか探す
 Sakura Snow crow
-鏡 空 夢 光 結晶 宝石 白 銀 蝶 花 精霊
+鏡 空 夢 光 結晶 宝石 白 銀 蝶 花 精霊 星 月
 
 ■頭文字
-○ : A F
-△ : B C D E H
-× : G Z
+○ : A F Q S
+△ : B C D E H I L M N R T U
+× : G J K O P Z
 
 27（水）
 福袋全購入
