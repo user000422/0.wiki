@@ -22,7 +22,7 @@ https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 
 ```
 Create Guild 1/1
-Sakura Snow crow 鏡 空 光 結晶 宝石 白 精霊
+Sakura Snow crow 鏡 空 光 結晶 宝石 白 銀 精霊
 
 27（水）
 福袋全購入
