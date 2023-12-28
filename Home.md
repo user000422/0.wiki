@@ -21,7 +21,7 @@ https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 | 鯨 | 鯨 | 鯨 | 鯨 |
 
 ```
-Create Guild
+Create Guild 1/1
 
 27（水）
 福袋全購入
