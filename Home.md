@@ -23,12 +23,13 @@ https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 ```
 Create Guild 1/1
 読みやすいこと、略せること、既存で想起させる変な言葉じゃないこと、痛くないこと、ださくないこと
-Sakura Snow crow 
+Sakura Snow crow
 鏡 空 夢 光 結晶 宝石 白 銀 蝶 花 精霊
 
 ■頭文字
-○ : A
-× : B
+○ : A F
+△ : B C D E H
+× : G Z
 
 27（水）
 福袋全購入
