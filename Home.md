@@ -27,12 +27,6 @@ Xより
 2014 : https://blog.kamata-net.com/archives/005701.html
 
 tcpserver 相当のsslserverというのはご存知ですか。
-
-■pet 必要数
-piada … 獣6、猫4、狐4、鯨4
-kyozo … 獣6、猫6、狐6、鯨4
-crom … 獣4、猫4、狐4、鯨4
-gren … 獣4、猫4、狐4、鯨4
 ```
 
 プライベートな部分は家のメモに移すこと<br>
