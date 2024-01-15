@@ -162,6 +162,9 @@ sed -i 's/RED/BLUE/g' sample.txt # ファイル内（文字置換 例では「RE
 sed -i -e 's/RED/BLUE/g' sample.txt # ファイル内 文字置換
 sed -i '$asample_word' sample.txt # ファイル内 行末に追記（$aの後ろに追記する文字）
 
+# tree
+tree -d -L 2 /sample # 指定ディレクトリを2階層目まで表示
+
 # diff xxx
 diff sample.txt after.txt # ファイル内容の差分を確認
 diff -s sample.txt after.txt # ファイル内容の差分を確認し一致していたら「同一」と表示
