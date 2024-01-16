@@ -19,9 +19,6 @@ https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 
 ```
 qmail
-Xより
-2014 : https://blog.kamata-net.com/archives/005701.html
-
 tcpserver 相当のsslserverというのはご存知ですか。
 ```
 
