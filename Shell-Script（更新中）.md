@@ -63,12 +63,13 @@ echo "${SAMPLE_CONST} World!!"
 ```
 <br>
 
-**■if**
+**■if**<br>
+注意 : ifのカッコ（[]）は先頭と末尾にスペースを挿入すること<br>
 ```sh
 # 基本型
-if [$sample == "red"]; then
+if [ $sample = "red" ]; then
     echo "redに該当"
-elif [$sample == "blue"]; then
+elif [ $sample = "blue" ]; then
     echo "blueに該当"
 else
     echo "該当なし"
