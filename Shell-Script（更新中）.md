@@ -63,8 +63,17 @@ echo "${SAMPLE_CONST} World!!"
 ```
 <br>
 
-**if**
+**■if**
 ```sh
+# 基本型
+if [$sample -eq "red"]; then
+    echo "redに該当"
+elif [$sample -eq "blue"]; then
+    echo "blueに該当"
+else
+    echo "該当なし"
+fi
+
 # ファイルの存在確認
 if [ -e /tmp/sample.txt ]
   echo "ファイルが存在します。"
