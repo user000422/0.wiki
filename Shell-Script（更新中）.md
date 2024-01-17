@@ -66,9 +66,9 @@ echo "${SAMPLE_CONST} World!!"
 **■if**
 ```sh
 # 基本型
-if [$sample -eq "red"]; then
+if [$sample == "red"]; then
     echo "redに該当"
-elif [$sample -eq "blue"]; then
+elif [$sample == "blue"]; then
     echo "blueに該当"
 else
     echo "該当なし"
