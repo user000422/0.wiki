@@ -35,8 +35,8 @@ CramMediaのオンライン問題集は試験と全く同じ問題やかなり�
 合格者「コンテナの問題が想像以上に出題されていた。」<br>
 
 **■重要サービス（試験）**<br>
-基本「EC2」「RDS」「VPC」<br>
-その他頻出「cloudfront」「S3」「ELB」「Autoscaling」「SQS」「ECS」「EKS」<br>
+基本「EC2」「RDS」「VPC」「S3」<br>
+その他頻出「Cloudfront」「CloudWatch」「CloudTrail」「IAM」「ELB」「Autoscaling」「SQS」「ECS」「EKS」<br>
 
 **■勉強方法**<br>
 1.ping-t 序盤400問は各サービスについて軽く理解する程度でいい（1問1答形式は本番の形式ではないし）<br>
