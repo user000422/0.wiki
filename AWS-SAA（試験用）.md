@@ -8,6 +8,7 @@ AWS再受験無料プロモコード「?」※7月15日までに受験必須 8�
 <br>
 
 # 試験攻略
+■勉強道具<br>
 Ping-t 無料で500問<br>
 公式模擬試験20問「AWS Certified Solutions Architect – Associate Official Practice Question Set」<br>
 Udemyが優秀すぎる<br>
@@ -15,6 +16,8 @@ Udemy【SAA-C03版】AWS 認定ソリューションアーキテクト アソシ
 上記 1900円（割引後）<br>
 上記 本番より難易度少し高め<br>
 CramMediaのオンライン問題集は試験と全く同じ問題やかなり似ている問題ばかり<br>
+
+■感想<br>
 重箱の隅をつつくような問題はない<br>
 これを意識して勉強するだけでいい「製品概要」+「ユースケース」+「製品の組み合わせ」。<br>
 8資格持ち「SAAはAWSが推奨するサービス使用方法のベストプラクティスを理解することが大事」<br>
