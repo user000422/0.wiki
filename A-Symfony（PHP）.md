@@ -20,6 +20,8 @@ Symfonyバージョンについて（公式） https://symfony.com/releases
 
 Formでやり取りするデータはデータ管理クラス（DTO）に設定すべきで、データ管理クラスはバリデーションチェックの設定が可能<br>
 
+依存性の注入（読んでおくこと）DependencyInjection https://qiita.com/ippey_s/items/2e279486e1114272a570<br>
+
 <br>
 
 # 導入
