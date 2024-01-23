@@ -22,6 +22,7 @@ Formでやり取りするデータはデータ管理クラス（DTO）に設定�
 
 **■DI（DependencyInjection）依存性の注入**<br>
 引数でインスタンス（new XXX のアレ）を受け取るイメージ、メソッド内部でnewしなくてよくなる。<br>
+Symfonyには、Service ContainerというDIコンテナが初めから導入されて、とても簡単にDIをすることができます。<br>
 読んでおくこと https://qiita.com/ippey_s/items/2e279486e1114272a570<br>
 読んでおくこと https://engineering.otobank.co.jp/entry/2017/06/13/191624<br>
 
