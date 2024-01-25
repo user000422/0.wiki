@@ -493,6 +493,22 @@ public function create(Request $request)
 }
 ```
 
+**■Native SQL**<br>
+テーブルに外部キーを設定できない等のプロジェクト制約でQuerybuillderが使用できない場合に。<br>
+参考 : https://symfony.com/doc/current/doctrine.html#querying-with-sql<br>
+```php
+public function findAllGreaterThanPrice(int $price): array
+{
+    $conn = $this->getEntityManager()->getConnection();
+
+    $sql = 'SELECT * FROM sample_table WHERE price > :price';
+
+    $resultSet = $conn->executeQuery($sql, ['price' => $price]);
+
+    return $resultSet->fetchAllAssociative();
+}
+```
+
 <br>
 
 # バリデーションチェック
