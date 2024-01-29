@@ -8,6 +8,8 @@ Aパターン : `Docker` + `WSL` + `VSCode`<br>
 
 構築ファイルとしては `docker-compose.yml` + `Dockerfile` で構築可能。<br>
 
+**■Oracle19c導入** https://zenn.dev/msksgm/articles/20211225-oracle-database-19c-docker<br>
+
 <br>
 
 # 基本構成
