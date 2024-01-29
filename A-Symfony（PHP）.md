@@ -200,7 +200,7 @@ Symfony標準のテンプレートエンジン。非常に分かりやすいシ�
 非推奨コマンド `doctrine:mapping:import` ※2019年より<br>
 
 **■データベースの設定**<br>
-`.env`<br>
+`.env` … データベースの設定ファイル。<br>
 ```
 DATABASE_URL="postgresql://127.0.0.1:5432/db?serverVersion=14&charset=utf8"
 ```
