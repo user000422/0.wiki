@@ -41,6 +41,9 @@ getconf LONG_BIT
 history
 history > /tmp/sample.txt # 結果をファイルに出力
 
+# ログイン履歴
+last # RHEL
+
 # 環境変数設定ファイル確認
 cat ~/.bash_profile
 
