@@ -1,4 +1,5 @@
 ツール URLからテキストを取得 https://mugen-tools.com/tools/urltotext.php<br>
+お知らせページのURLを記載<br>
 
 応用情報アカウント（合格できなかったらJisatsuするアカウント）<br>
 
