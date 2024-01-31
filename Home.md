@@ -2,6 +2,8 @@
 お知らせページのURLを記載<br>
 Event `https://mabinogi.nexon.co.jp/notice/eventBoardList.asp`<br>
 
+NRIセキュアブログ https://www.nri-secure.co.jp/blog<br>
+
 応用情報アカウント（合格できなかったらJisatsuするアカウント）<br>
 
 不器用な生き方しかできない主人公に魅力や共感を感じる。<br>
