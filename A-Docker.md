@@ -45,6 +45,9 @@ docker cp xxxxx:/tmp/sample.txt /sample/sample.txt
 # カレント docker-compose.ymlのあるディレクトリ
 # docker-compose.ymlのサービス名を指定
 docker-compose build --no-cache sample-service
+
+# キャッシュの削除
+docker builder prune
 ```
 
 <br>
