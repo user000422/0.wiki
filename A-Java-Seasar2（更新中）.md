@@ -4,6 +4,10 @@ SpringやStrutsと異なり、小規模で柔軟性が求められる開発現�
 DI（依存性注入）やAOP（アスペクト指向プログラミング）といった技術を提供<br>
 アノテーションを用いた記述などを活用すれば、従来のXMLファイルに比べて記述量を大幅に減少できます。<br>
 
+**■DI（Dependency Injection）**<br>
+
+**■AOP（Aspect Oriented Programming）**<br>
+
 <br>
 
 **■公式チュートリアル**<br>
