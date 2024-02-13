@@ -36,9 +36,11 @@ src配下を基底とする。<br>
 # プログラム
 
 # Action
+**■実行メソッド**
 ```java
 @Execute
 public String SampleFunction() {
+  return sample.jsp
 }
 ```
 <br>
