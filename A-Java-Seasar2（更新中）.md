@@ -36,7 +36,8 @@ src配下を基底とする。<br>
 # プログラム
 
 # Action
-**■実行メソッド**
+**■実行メソッド**<br>
+戻り値は「string」、アノテーション「@Execute」が必須。
 ```java
 @Execute
 public String SampleFunction() {
