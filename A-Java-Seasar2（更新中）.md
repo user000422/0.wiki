@@ -18,6 +18,23 @@ https://sastruts.seasar.org/tutorial.html<br>
 
 <br>
 
+# 構成
+src配下を基底とする。<br>
+必ずしもこれではない。ディレクトリ名等はほとんどの場合は同じ。<br>
+
+| パス | 説明 |
+| --- | --- |
+| `main/java` | java |
+| `main/webapp/WEB-INF` | |
+
+| ファイル | 説明 |
+| --- | --- |
+| `main/webapp/WEB-INF/web.xml` | webアプリケーション設定 |
+
+<br>
+
+# xxx
+
 ■Beans
 ```java
 // プロパティのコピー
