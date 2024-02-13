@@ -37,11 +37,11 @@ src配下を基底とする。<br>
 
 # Action
 **■実行メソッド**<br>
-戻り値は「string」、アノテーション「@Execute」が必須。
+戻り値は「string」、アノテーション「@Execute」が必須。<br>
 ```java
 @Execute
 public String SampleFunction() {
-  return sample.jsp
+  return '/sample.jsp'; // returnは遷移先のパス
 }
 ```
 <br>
