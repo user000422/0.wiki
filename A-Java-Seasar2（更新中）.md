@@ -25,7 +25,7 @@ src配下を基底とする。<br>
 | パス | 説明 |
 | --- | --- |
 | `main/java` | java |
-| `main/webapp/WEB-INF` | |
+| `main/webapp/WEB-INF/view` | view（JSP等） |
 
 | ファイル | 説明 |
 | --- | --- |
@@ -33,7 +33,7 @@ src配下を基底とする。<br>
 
 <br>
 
-# xxx
+# プログラム
 
 ■Beans
 ```java
