@@ -37,7 +37,9 @@ src配下を基底とする。<br>
 
 # Action
 ```java
-//
+@Execute
+public String SampleFunction() {
+}
 ```
 <br>
 
