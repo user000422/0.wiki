@@ -46,6 +46,15 @@ public String SampleFunction() {
 ```
 <br>
 
+**■【アノテーション】Resource**<br>
+DataSourceやDAO等のコンポーネントを参照。<br>
+フィールドまたはsetメソッドに設定する。<br>
+```java
+@Resource
+private SampleDao sampleDao; // フィールド
+```
+<br>
+
 ■Beans
 ```java
 // プロパティのコピー
