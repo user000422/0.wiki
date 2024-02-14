@@ -52,6 +52,10 @@ DataSourceやDAO等のコンポーネントを参照。<br>
 ```java
 @Resource
 private SampleDao sampleDao; // フィールド
+
+public String SampleFunction() {
+  this.sampleDao.insertData(sampleData); // DI使用（例は新規レコードINSERT）
+}
 ```
 <br>
 
