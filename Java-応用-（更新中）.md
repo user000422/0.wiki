@@ -136,3 +136,11 @@ private static String password = "sql接続のパスワード" ;
 **エラー（ Establishing SSL connection without server's … ）**<br>
 SSLをOFFにする設定を追加記述<br>
 `jdbc:mysql://localhost:3306/データベース名?autoReconnect=true&useSSL=false`<br>
+
+<br>
+
+# Mail
+**■JavaMail（javax.mail）**<br>
+Javaでメールアプリケーションを作成するためのライブラリ。<br>
+
+<br>
