@@ -19,6 +19,13 @@
 <br>
 
 # 基本コマンド
+```shell
+# branch ブランチ操作
+git branch    # ブランチ一覧表示（ローカル）
+git branch -r # ブランチ一覧表示（リモート）
+
+git branch sample_branch # ブランチを作成
+```
 
 ```shell
 # clone クローン
@@ -45,10 +52,6 @@ git config user.name                        #ユーザーネーム表示
 
 # log ログ
 git log  #ログ確認
-
-# branch ブランチ操作
-git branch # ブランチ名一覧表示
-git branch -r # リモートブランチ一覧表示
 
 # リポジトリ作成
 cd targetDir     #作成場所のディレクトリ名
