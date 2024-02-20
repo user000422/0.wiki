@@ -20,6 +20,11 @@
 
 # 基本コマンド
 ```shell
+# status 状態確認
+git status
+```
+
+```shell
 # branch ブランチ操作
 git branch    # ブランチ一覧表示（ローカル）
 git branch -r # ブランチ一覧表示（リモート）
