@@ -1,8 +1,8 @@
 有給申請 T on t<br>
 
 ツール URLからテキストを取得 https://mugen-tools.com/tools/urltotext.php<br>
-お知らせページのURLを記載<br>
-Event `https://mabinogi.nexon.co.jp/notice/eventBoardList.asp`<br>
+お知らせページ `https://mabinogi.nexon.co.jp/notice`<br>
+イベントページ `https://mabinogi.nexon.co.jp/notice/eventBoardList.asp`<br>
 
 NRIセキュアブログ https://www.nri-secure.co.jp/blog<br>
 
