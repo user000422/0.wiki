@@ -51,7 +51,7 @@ connect ユーザー名/パスワード@ネットサービス名
 SET PAGESIZE 100
 
 -- SET LINESIZE 1行に表示する文字（バイト数） ※初期値 80 ※spool出力にも影響
-SET LINESIZE 600
+SET LINESIZE 1000
 
 -- SELECT結果などのヘッダ表示（カラム名など） ※初期値 ON
 SET HEADING OFF
