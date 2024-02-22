@@ -364,13 +364,13 @@ WHERE ROWNUM <= 1
 ```
 <br>
 
-重複しているレコードを検索（重複しているカラム）
+**■重複しているレコードを検索（重複しているカラム）**
 ```sql
 SELECT sample_col FROM sample_table GROUP BY sample_col HAVING COUNT(sample_col) > 1; 
 ```
 <br>
 
-**間違えてテーブルのデータをすべて削除してしまった場合の対応**
+**■間違えてテーブルのデータをすべて削除してしまった場合の対応**
 ```sql
 SELECT * FROM sampleTable
 AS OF TIMESTAMP TO_TIMESTAMP('2021-01-01 10:00:00'), ('YYYY-MM-DD HH24:MI:SS');
