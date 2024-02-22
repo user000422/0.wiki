@@ -89,6 +89,12 @@ git stash apply # 直近で退避していた変更をブランチに適用
 
 <br>
 
+# .gitignore
+.gitignoreに記述されているファイルはaddやcommitがされません。<br>
+個人設定や共有の必要がないファイルを記述する。<br>
+
+<br>
+
 # 応用
 
 スクールで使っていたコマンド<br>
