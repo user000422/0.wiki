@@ -1,4 +1,4 @@
-有給申請 T on t<br>
+ミソフォニア<br>
 
 ツール URLからテキストを取得 https://mugen-tools.com/tools/urltotext.php<br>
 お知らせページ `https://mabinogi.nexon.co.jp/notice`<br>
