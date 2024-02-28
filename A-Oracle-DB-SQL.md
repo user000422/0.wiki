@@ -370,6 +370,20 @@ SELECT sample_col FROM sample_table GROUP BY sample_col HAVING COUNT(sample_col)
 ```
 <br>
 
+**■行ロック（排他制御）**<br>
+トランザクションを終了させるまで他セッションからSELECTもUPDATEやINSERTも行えない。
+```sql
+begin
+
+// 行ロック
+SELECT * FROM sample_table WHERE color = 'red' FOR UPDATE;
+
+// ここで他セッションから同じ行へのアクセスができない
+
+commit;
+```
+<br>
+
 **■間違えてテーブルのデータをすべて削除してしまった場合の対応**
 ```sql
 SELECT * FROM sampleTable
