@@ -1,5 +1,5 @@
 ミソフォニア<br>
-
+座る 脇腹 違和感<br>
 科学哲学 リポート<br>
 
 ツール URLからテキストを取得 https://mugen-tools.com/tools/urltotext.php<br>
