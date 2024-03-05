@@ -2,7 +2,6 @@
 
 科学哲学 リポート<br>
 
-4PC → クリア → メインは受け取らずEXIT これで回避できないか？<br>
 ツール URLからテキストを取得 https://mugen-tools.com/tools/urltotext.php<br>
 お知らせページ `https://mabinogi.nexon.co.jp/notice`<br>
 イベントページ `https://mabinogi.nexon.co.jp/notice/eventBoardList.asp`<br>
