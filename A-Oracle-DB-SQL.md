@@ -47,6 +47,9 @@ SELECT * FROM sample_table WHERE ROWNUM <= 1
 ```sql
 -- SYSDATE Oracleが動作するサーバーのOSの現在日時（クライアント側ではない）
 SELECT SYSDATE FROM dual;
+
+-- SYSDATE WHERE句に利用例
+SELECT * FROM sample_table WHERE sample_time > SYSDATE;
 ```
 
 ```sql
