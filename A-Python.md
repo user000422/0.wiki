@@ -370,6 +370,7 @@ result = random.randint(1, 100)
 <br>
 
 **■SSH接続**<br>
+鍵認証の場合は鍵の形式を「OpenSSH形式」にする必要がある。「Putty形式」はエラー。
 ```python
 import paramiko
 
@@ -390,7 +391,7 @@ transport = bastion.get_transport()
 dest_addr = (TARGET_SERVER_HOSTNAME, 22)
 local_addr = (JUMP_SERVER_HOSTNAME, 22)
 channel = transport.open_channel("direct-tcpip", dest_addr, local_addr)
-    
+
 target = paramiko.SSHClient()
 target.set_missing_host_key_policy(paramiko.AutoAddPolicy())
 target.connect(TARGET_SERVER_HOSTNAME, 22, TARGET_SERVER_USERNAME, TARGET_SERVER_PASSWORD, sock=channel)
