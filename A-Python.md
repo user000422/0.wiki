@@ -370,7 +370,8 @@ result = random.randint(1, 100)
 <br>
 
 **■SSH接続**<br>
-鍵認証の場合は鍵の形式を「OpenSSH形式」にする必要がある。「Putty形式」はエラー。
+鍵認証の場合は鍵の形式を「OpenSSH形式」にする必要がある。「Putty形式」はエラー。<br>
+コマンドを入力する際は`time.sleep(1)`も併用すること（コマンド実行結果の待機が必要 かなり分かりにくい）。
 ```python
 import paramiko
 
