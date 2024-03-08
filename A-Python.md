@@ -377,10 +377,10 @@ import paramiko
 client = paramiko.SSHClient()
 client.set_missing_host_key_policy(paramiko.AutoAddPolicy())
 
-// パスワード認証の場合
+# パスワード認証の場合
 client.connect(hostname='000.000.000.000', username='sample_user', password='sample_password')
 
-// 鍵認証の場合
+# 鍵認証の場合
 client.connect(hostname='000.000.000.000', username='sample_user', pkey=SAMPLE_KEY)
 ```
 
