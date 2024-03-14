@@ -8,6 +8,7 @@ GPT → 楽譜読み込み<br>
 ミソフォニア<br>
 座る 脇腹 違和感<br>
 科学哲学 リポート<br>
+規範意識<br>
 
 ツール URLからテキストを取得 https://mugen-tools.com/tools/urltotext.php<br>
 お知らせページ `https://mabinogi.nexon.co.jp/notice`<br>
@@ -103,6 +104,7 @@ Tver
 ```
 ■嫌われる行動
 独り言
+指をポキポキ鳴らす
 ```
 ```
 ■自己分析
