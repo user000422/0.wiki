@@ -383,6 +383,10 @@ client.connect(hostname='000.000.000.000', username='sample_user', password='sam
 
 # 鍵認証の場合
 client.connect(hostname='000.000.000.000', username='sample_user', key_filename=SAMPLE_KEY)
+
+# 鍵認証（パスフレーズあり）の場合
+private_key = paramiko.RSAKey.from_private_key_file(SAMPLE_KEY, password=SAMPLE_PASS_PHRASE)
+client.connect(hostname='000.000.000.000', username='sample_user', pkey=private_key)
 ```
 
 ```python
