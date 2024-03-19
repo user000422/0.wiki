@@ -1,6 +1,12 @@
 # コーディング
 ここでは基本的に「Python」前提で考える。<br>
 
+```python
+# デフォルト関数「lambda_handler」に記述でよい
+def lambda_handler(event, context):
+    pass
+```
+
 <br>
 
 # 基本設定（一般設定）
