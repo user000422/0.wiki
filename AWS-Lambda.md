@@ -9,6 +9,11 @@ def lambda_handler(event, context):
 
 <br>
 
+# 動作検証
+`コード` → `Test`<br>
+
+<br>
+
 # 基本設定（一般設定）
 `設定` → `一般設定`<br>
 
