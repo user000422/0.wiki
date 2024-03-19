@@ -18,7 +18,9 @@ NRIセキュアブログ https://www.nri-secure.co.jp/blog<br>
 
 勇将の下に弱卒なし<br>
 
-必須資格「AWS SAA」>「Linux」>>>>>「Python 実践」<br>
+■必須資格
+個人的には「AWS SAA」>「Linux」>>>>>「Python 実践」<br>
+会社的には「Linux」>「AWS SAA」>「Python 実践」<br>
 
 `応用情報` → `プロジェクトマネジメント`<br>
 
