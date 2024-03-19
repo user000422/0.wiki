@@ -7,9 +7,7 @@ def lambda_handler(event, context):
     pass
 ```
 
-<br>
-
-# 動作検証
+**■動作検証**
 `コード` → `Test`<br>
 
 <br>
