@@ -2,6 +2,7 @@
 座る 脇腹 違和感<br>
 科学哲学 リポート<br>
 規範意識<br>
+pingt : white2 : `pp5p5`<br>
 
 ツール URLからテキストを取得 https://mugen-tools.com/tools/urltotext.php<br>
 お知らせページ `https://mabinogi.nexon.co.jp/notice`<br>
