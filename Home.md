@@ -25,7 +25,7 @@ NRIセキュアブログ https://www.nri-secure.co.jp/blog<br>
 個人的には「AWS SAA」>「Linux」>>>>>「Python 実践」<br>
 会社的には「Linux」>「AWS SAA」>「Python 実践」<br>
 NTTデータ `PMP` > `AWS` > `Oracle Master` > `Azure`<br>
-sky `AWS` > `Azure`<br>
+sky `AWS` > `Azure` > `Oracle Master`<br>
 
 `応用情報` → `プロジェクトマネジメント`<br>
 
