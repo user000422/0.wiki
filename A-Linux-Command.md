@@ -138,6 +138,7 @@ grep -r sampleword sampleDir # rオプション ディレクトリ内のファ�
 grep -r --include='*.php' sampleword sampleDir # include 検索対象の拡張子を指定
 grep -r --exclude='*.html' sampleword sampleDir # exclude 指定拡張子のファイルを検索対象から除外
 grep -r --exclude='*.html' --exclude='*.css' sampleword sampleDir # exclude 指定拡張子のファイルを検索対象から除外（複数）
+grep -n sampleword sampleDir # nオプション 行番号を表示
 
 # tail ファイル内末尾閲覧
 tail sample.txt
