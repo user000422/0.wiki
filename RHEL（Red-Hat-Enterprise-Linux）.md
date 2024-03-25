@@ -12,6 +12,8 @@
 <br>
 
 # コマンド
+RHEL7までは `yum`、RHEL8以降は `dnf`<br>
+
 ```shell
 # バージョン確認
 cat /etc/redhat-release
