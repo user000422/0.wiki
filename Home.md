@@ -21,8 +21,6 @@ pingt : white2 : `pp5p5`<br>
 
 NRIセキュアブログ https://www.nri-secure.co.jp/blog<br>
 
-応用情報アカウント（合格できなかったらJisatsuするアカウント）<br>
-
 不器用な生き方しかできない主人公に魅力や共感を感じる。<br>
 メッセージ性の強い作品が好き<br>
 
