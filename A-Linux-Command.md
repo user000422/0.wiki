@@ -218,6 +218,9 @@ chown -R sampleuser /tmp # -R ディレクトリ配下すべて変更
 
 # chgrp 権限所持グループ変更
 chgrp samplegroup /tmp/sample.txt
+
+# 所有者、グループ 同時に変更
+chown sample_user:sample_group /tmp/sample.txt
 ```
 <br>
 
