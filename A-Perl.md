@@ -47,6 +47,14 @@ if ($sample eq $test) {
 ```
 <br>
 
+**■for**
+```perl
+for ($i =0; $i < 10; $i++) {
+    print($i . "週目"):
+}
+```
+<br>
+
 **■文字列操作**
 ```perl
 # 連結演算子
