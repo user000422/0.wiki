@@ -41,6 +41,8 @@ if ($sample_num == 100) {
 # 文字列比較
 if ($sample eq $test) {
     print("左辺と右辺は一致している。");
+} elsif ($sample ne $test) {
+    print("左辺と右辺は異なっている。");
 }
 ```
 <br>
