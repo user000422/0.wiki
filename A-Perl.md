@@ -39,6 +39,15 @@ $result = $sample_array{"red"}; # 取得
 ```
 <br>
 
+**■サブルーチン**<br>
+定義済みの標準関数とは別で自由に定義する関数
+```perl
+sub sample_function {
+    # pass
+}
+```
+<br>
+
 **■if**
 ```perl
 if ($sample_num == 100) {
