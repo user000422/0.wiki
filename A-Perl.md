@@ -76,6 +76,9 @@ foreach $key (keys %sample_array) {
 ```perl
 # 連結演算子
 $result = "ABC" . "DEF";
+
+# length 文字数を返却
+$result = length($sample_word);
 ```
 
 <br>
