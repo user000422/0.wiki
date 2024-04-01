@@ -20,6 +20,13 @@ CGIに使われる。<br>
 print("Hello!!");
 ```
 
+**■変数**
+```perl
+# 変数
+$sample_word = "Hello"; # 文字列
+$sample_num = 100;      # 数値
+```
+
 <br>
 
 # CGI
