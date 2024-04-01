@@ -43,7 +43,7 @@ if ($sample_num == 100) {
 **■文字列操作**
 ```perl
 # 連結演算子
-$result = "ABC" . "DEF";
+$result_word = "ABC" . "DEF";
 ```
 
 <br>
