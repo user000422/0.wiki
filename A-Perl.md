@@ -74,7 +74,7 @@ foreach $key (keys %sample_array) {
 
 **■文字列操作**
 ```perl
-# 連結演算子
+# 連結演算子 文字列を連結する
 $result = "ABC" . "DEF";
 
 # length 文字数を返却
