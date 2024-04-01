@@ -16,7 +16,7 @@ CGIに使われる。<br>
 ```perl
 #!/usr/bin/perl
 
-# print
+# print 文字列はダブルクォーテーションで囲む
 print("Hello!!");
 ```
 
