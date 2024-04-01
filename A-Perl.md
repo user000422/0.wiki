@@ -60,6 +60,10 @@ if ($sample eq $test) {
 for ($i =0; $i < 10; $i++) {
     print($i . "週目"):
 }
+
+foreach (@sample_array) {
+    # 配列の場合
+}
 ```
 <br>
 
