@@ -93,6 +93,14 @@ sort(@sample_array);
 ```
 <br>
 
+**■時間**
+```perl
+# time と localtime を組み合わせて現在日時を出力
+$totalsec = time;
+($sec, $min, $hour, $day, $month, $year) = localtime($totalsec);
+```
+<br>
+
 <br>
 
 # CGI
