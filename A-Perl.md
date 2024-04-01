@@ -43,7 +43,8 @@ $result = $sample_array{"red"}; # 取得
 定義済みの標準関数とは別で自由に定義する関数
 ```perl
 sub sample_function {
-    # pass
+    # shift 引数を取得 ※サブルーチンの最初の行に記述するのが一般的
+    my $sample = shift;
 }
 ```
 <br>
