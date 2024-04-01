@@ -29,6 +29,10 @@ $sample_num = 100;      # 数値
 # 配列
 @sample_array = (10, 20, 30);
 $result = $sample_array[0]; # 取得
+
+# 連想配列
+%sample_array = ("red" -> "赤", "blue" -> "青");
+$result = $sample_array{"red"}; # 取得
 ```
 <br>
 
