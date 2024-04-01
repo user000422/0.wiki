@@ -16,6 +16,9 @@ CGIに使われる。<br>
 ```perl
 #!/usr/bin/perl
 
+# strict 厳格モード Perlの文法チェックを厳しくするためのプラグマ
+use strict;
+
 # print 文字列はダブルクォーテーションで囲む
 print("Hello!! \n");
 ```
