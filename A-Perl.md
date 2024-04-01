@@ -26,6 +26,7 @@ print("Hello!!");
 $sample_word = "Hello"; # 文字列
 $sample_num = 100;      # 数値
 ```
+<br>
 
 **■文字列操作**
 ```perl
