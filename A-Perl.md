@@ -15,6 +15,9 @@ CGIに使われる。<br>
 最上部の `#!/usr/bin/perl`（シェバン行）は必須。
 ```perl
 #!/usr/bin/perl
+
+# print
+print("Hello!!");
 ```
 
 <br>
