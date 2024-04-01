@@ -61,8 +61,10 @@ for ($i =0; $i < 10; $i++) {
     print($i . "週目"):
 }
 
-foreach (@sample_array) {
-    # 配列の場合
+# 参考書外の記述（でも一般的？
+# keyをループ
+foreach $key (keys %sample_array) {
+    print("%sample_array{$key}\n"); # valueを出力
 }
 ```
 <br>
