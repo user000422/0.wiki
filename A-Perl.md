@@ -37,6 +37,10 @@ if ($sample_num == 100) {
 } else {
     print("else");
 }
+
+if ($sample eq $test) {
+    print("左辺と右辺は一致している。");
+}
 ```
 <br>
 
