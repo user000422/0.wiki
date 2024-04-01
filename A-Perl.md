@@ -31,7 +31,7 @@ $sample_num = 100;      # 数値
 **■if**
 ```perl
 if ($sample_num == 100) {
-    #
+    # TODO
 } elsif ($sample_num == 200) {
     print("elsif");
 } else {
