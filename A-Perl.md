@@ -25,6 +25,9 @@ print("Hello!! \n");
 # 変数
 $sample_word = "Hello"; # 文字列
 $sample_num = 100;      # 数値
+
+# 配列
+@sample_array = (10, 20, 30);
 ```
 <br>
 
