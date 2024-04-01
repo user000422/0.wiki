@@ -12,6 +12,7 @@ CGIに使われる。<br>
 <br>
 
 # pl
+最上部の `#!/usr/bin/perl`（シェバン行）は必須。
 ```perl
 #!/usr/bin/perl
 ```
