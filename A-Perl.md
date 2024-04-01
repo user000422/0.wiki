@@ -27,6 +27,12 @@ $sample_word = "Hello"; # 文字列
 $sample_num = 100;      # 数値
 ```
 
+**■文字列操作**
+```perl
+# 連結演算子
+$result = "ABC" . "DEF";
+```
+
 <br>
 
 # CGI
