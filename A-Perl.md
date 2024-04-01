@@ -11,6 +11,13 @@ CGIに使われる。<br>
 
 <br>
 
+# pl
+```perl
+#!/usr/bin/perl
+```
+
+<br>
+
 # CGI
 ```cgi
 #!/usr/bin/perl
