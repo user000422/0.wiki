@@ -80,6 +80,14 @@ $result = "ABC" . "DEF";
 # length 文字数を返却
 $result = length($sample_word);
 ```
+<br>
+
+**■配列操作**
+```perl
+# sort 配列を昇順に並び替える
+sort(@sample_array);
+```
+<br>
 
 <br>
 
