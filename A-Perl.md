@@ -28,6 +28,18 @@ $sample_num = 100;      # 数値
 ```
 <br>
 
+**■if**
+```perl
+if ($sample_num == 100) {
+    #
+} elsif ($sample_num == 200) {
+    print("elsif");
+} else {
+    print("else");
+}
+```
+<br>
+
 **■文字列操作**
 ```perl
 # 連結演算子
