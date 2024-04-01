@@ -86,6 +86,10 @@ $result = length($sample_word);
 ```perl
 # sort 配列を昇順に並び替える
 sort(@sample_array);
+
+# grep 記述中
+
+# join 記述中
 ```
 <br>
 
