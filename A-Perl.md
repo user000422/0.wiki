@@ -73,6 +73,9 @@ if ($sample eq $test) {
 } elsif ($sample ne $test) {
     print("左辺と右辺は異なっている。");
 }
+
+# defined 定義判定 定義されていたらTRUE
+if (defined $sample) { return }
 ```
 <br>
 
