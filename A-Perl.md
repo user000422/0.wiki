@@ -45,7 +45,15 @@ $result = $sample_array{"red"}; # 取得
 sub sample_function {
     # shift 引数を取得 ※サブルーチンの最初の行に記述するのが一般的
     my $sample = shift;
+
+    # 引数を取得（1つずつ）
+    $tmp = $_[0];
+
+    return $sample;
 }
+
+# サブルーチン呼び出し
+&sample_function($sample_num);
 ```
 <br>
 
