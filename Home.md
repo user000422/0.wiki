@@ -1,5 +1,5 @@
 **応用情報 4月21日（日）**<br>
-17, 19<br>
+ToT 17, 19<br>
 
 https://r.gnavi.co.jp/946bajvw0000/<br>
 
