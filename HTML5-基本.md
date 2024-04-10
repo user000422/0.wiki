@@ -230,8 +230,10 @@ IE11に対応していないtype属性の値 … `date` `month` `week` `datetime
 option value属性 … 値がサーバに送信される（value属性を省略する場合は内容が送信される）<br>
 option selected属性 … 既定で選択状態にする<br>
 option disabled属性 … 選択不可状態にする<br>
+アクセシビリティの考慮にてlabel要素との紐づけ推奨。（chromeでは対応しない場合に警告）<br>
 ```html
-<select>
+<label for="sample-select">サンプルラベル</label>
+<select id="sample-select">
   <option value="dog" selected>犬</option>
   <option value="wolf" disabled>狼</option>
 </select>
