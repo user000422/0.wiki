@@ -35,10 +35,13 @@ sample.children; // 対象の子要素全て取得（配列で）
 // xxx = HTML出力用のテンプレート変数名 , HTML 出力
 sample.innerHTML = xxx;
 
-// EventListener ES6 ※IE11は第3引数のfalseの省略を許さない
+// EventListener ES6
 sample.addEventListener('click', function() { … }, false);
 sample.addEventListener('change', function() { … }, false); // チェックボックスの値が変更されたら
 sample.addEventListener('input', function() { … }, false);  // input 文字が入力（削除）されたタイミング
+
+// EventListener ES6 画面遷移系
+window.addEventListener('load', function() { … }, false); // 画面遷移後すべてのリソースが読み込まれた後
 
 // classListプロパティ
 sample.classList.add('class-name'); // classを追加
