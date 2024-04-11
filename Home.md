@@ -1,4 +1,5 @@
 **応用情報 4月21日（日）**<br>
+5月8日～メディア<br>
 ToT 19<br>
 
 https://r.gnavi.co.jp/946bajvw0000/<br>
