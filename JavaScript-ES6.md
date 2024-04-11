@@ -38,6 +38,7 @@ sample.innerHTML = xxx;
 // EventListener ES6 ※IE11は第3引数のfalseの省略を許さない
 sample.addEventListener('click', function() { … }, false);
 sample.addEventListener('change', function() { … }, false); // チェックボックスの値が変更されたら
+sample.addEventListener('input', function() { … }, false);  // input 文字が入力（削除）されたタイミング
 
 // classListプロパティ
 sample.classList.add('class-name'); // classを追加
