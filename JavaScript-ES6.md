@@ -43,7 +43,7 @@ sample.classList.containes('class-name'); // classがあればtrue, なければ
 ```
 <br>
 
-```
+```javascript
 // EventListener ES6
 sample.addEventListener('click', function() { … }, false);
 sample.addEventListener('change', function() { … }, false); // チェックボックスの値が変更されたら
