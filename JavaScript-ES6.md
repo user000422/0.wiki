@@ -264,5 +264,18 @@ const ○○○ = パラメータ => (条件)? trueの場合 : falseの場合 ;
 ```
 <br>
 
+**■JsDoc**
+```javascript
+/**
+ * 関数の説明
+ * @param {string} sampleArg - パラメータの説明
+ * @return {number} - 戻り値の説明
+ */
+function sampleMethod(sampleArg) {
+  return sampleValue;
+}
+```
+<br>
+
 **正規表現**<br>
 半角スペース（特殊文字で表せる） … `\x20`<br>
