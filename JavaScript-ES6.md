@@ -45,10 +45,9 @@ sample.classList.containes('class-name'); // classがあればtrue, なければ
 ```
 <br>
 
-**■EventListener**
+**■EventListener**<br>
+ES6
 ```javascript
-// ES6
-
 sample.addEventListener('click', function() { … }, false);
 
 // 要素の値（value）が変更されたタイミング textarea checkbox
