@@ -47,11 +47,12 @@ sample.classList.containes('class-name'); // classがあればtrue, なければ
 
 ```javascript
 // EventListener ES6
+
 sample.addEventListener('click', function() { … }, false);
 sample.addEventListener('change', function() { … }, false); // チェックボックスの値が変更されたら
 sample.addEventListener('input', function() { … }, false);  // input 文字が入力（削除）されたタイミング
 
-// EventListener ES6 画面遷移系
+// 画面遷移系
 window.addEventListener('load', function() { … }, false); // 画面遷移後すべてのリソースが読み込まれた後
 ```
 <br>
