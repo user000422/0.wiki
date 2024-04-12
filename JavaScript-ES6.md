@@ -13,7 +13,9 @@ DOM操作では、id属性を指定推奨（classより速いため）<br>
 alert('○○○'); // アラート表示
 
 console.log('○○○'); // コンソールに出力
+```
 
+```javascript
 sample.id = 'id-name'; // id属性追加
 sample.name; // name属性取得
 sample.tagName; // 要素名取得
