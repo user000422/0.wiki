@@ -35,6 +35,15 @@ sample.children; // 対象の子要素全て取得（配列で）
 // xxx = HTML出力用のテンプレート変数名 , HTML 出力
 sample.innerHTML = xxx;
 
+// classListプロパティ
+sample.classList.add('class-name'); // classを追加
+sample.classList.remove('class-name'); // classを削除
+sample.classList.toggle('class-name'); // classがあれば削除, なければ追加
+sample.classList.containes('class-name'); // classがあればtrue, なければfalse
+```
+<br>
+
+```
 // EventListener ES6
 sample.addEventListener('click', function() { … }, false);
 sample.addEventListener('change', function() { … }, false); // チェックボックスの値が変更されたら
@@ -42,12 +51,6 @@ sample.addEventListener('input', function() { … }, false);  // input 文字が
 
 // EventListener ES6 画面遷移系
 window.addEventListener('load', function() { … }, false); // 画面遷移後すべてのリソースが読み込まれた後
-
-// classListプロパティ
-sample.classList.add('class-name'); // classを追加
-sample.classList.remove('class-name'); // classを削除
-sample.classList.toggle('class-name'); // classがあれば削除, なければ追加
-sample.classList.containes('class-name'); // classがあればtrue, なければfalse
 ```
 <br>
 
