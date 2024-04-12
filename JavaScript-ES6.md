@@ -45,8 +45,9 @@ sample.classList.containes('class-name'); // classがあればtrue, なければ
 ```
 <br>
 
+**■EventListener**
 ```javascript
-// EventListener ES6
+// ES6
 
 sample.addEventListener('click', function() { … }, false);
 
