@@ -49,8 +49,10 @@ sample.classList.containes('class-name'); // classがあればtrue, なければ
 // EventListener ES6
 
 sample.addEventListener('click', function() { … }, false);
-sample.addEventListener('change', function() { … }, false); // チェックボックスの値が変更されたら
-sample.addEventListener('input', function() { … }, false);  // input 文字が入力（削除）されたタイミング
+
+// 要素の値（value）が変更されたタイミング textarea checkbox
+sample.addEventListener('change', function() { … }, false); // フォーカスが外れたら
+sample.addEventListener('input', function() { … }, false);  // 即時
 
 // 画面遷移系
 window.addEventListener('load', function() { … }, false); // 画面遷移後すべてのリソースが読み込まれた後
