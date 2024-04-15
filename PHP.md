@@ -237,7 +237,9 @@ $result = strcasecmp("HELLO", $sample_text); // 大文字と小文字を区別�
 $result = $str."apple"; // 変数と文字列の連結も可能
 $result .= $str2;       // 同じ変数に連結して代入
 
-$result = mb_strlen($str); // 文字列の長さを取得 文字数（全角半角無関係）
+// mb_strlen 文字列の長さを取得 文字数（全角半角無関係）
+// ※CRLF（改行）は2文字分として扱われるバグ（微妙な仕様）がある。
+$result = mb_strlen($str);
 
 // mb_substr インデックスは「0」から
 $result = mb_substr($str, 2);         // 文字列を部分取得 3文字目以降を取得
