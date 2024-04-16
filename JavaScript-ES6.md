@@ -61,6 +61,8 @@ window.addEventListener('load', function() { … }, false); // 画面遷移後�
 
 **■変数**<br>
 変数/関数名は先頭小文字のcamelCase形式。（MDNガイドライン）<br>
+`var`はブロックスコープを持つことができない。<br>
+`let`と`const`はブロックスコープを持つことができる。（ブロック内で宣言した場合はブロック内のみ有効）<br>
 基本的に `const` を使用すること。書き換えが生じるもののみ `let` を使用する。<br>
 `const` … 定数（書き換え不可）<br>
 `let` … if文 , while文 処理（スコープ）内{ … }のみ有効な変数<br>
@@ -68,7 +70,9 @@ window.addEventListener('load', function() { … }, false); // 画面遷移後�
 1文字目に数字は不可 , @ は不可<br>
 ```javascript
 let sample; // 変数宣言
-let sample = 値; // 変数宣言と代入同時処理
+
+let sample   = 値; // 変数宣言と代入同時処理
+const sample = 値; // 変数宣言と代入同時処理
 
 let sample = 10 + '%'; // 数値と文字列を連結し変数に代入（ 10% ）
 ```
