@@ -46,8 +46,6 @@ https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
 
 github アカウント作成、プライベートリポジトリで開発<br>
 
-Movable Type<br>
-
 GitHubリポジトリを整備する<br>
 
 Selenium 所有者変更をコマンドから`os.chown`に変更<br>
