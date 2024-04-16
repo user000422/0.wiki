@@ -34,26 +34,8 @@ NRIセキュアブログ https://www.nri-secure.co.jp/blog<br>
 
 勇将の下に弱卒なし<br>
 
-■必須資格<br>
-`AWS` `Oracle Master`<br>
-個人的には「AWS SAA」>「Linux」>>>>>「Python 実践」<br>
-会社的には「Linux」>「AWS SAA」>「Python 実践」<br>
-NTTデータ `PMP` > `AWS` > `Oracle Master` > `Azure`<br>
-sky `AWS` > `Azure` > `Oracle Master`<br>
-
-`応用情報` → `プロジェクトマネジメント`<br>
-
 ベンチャー実務経験1年で大手に入社して地獄を見た話（ためになる記事）<br>
 https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
-
-
-| | | | |
-| --- | --- | --- | --- |
-| 火鳥 | 魔犬 | 獣 | 獣 |
-| 獣 | 獣 | 獣 | 獣 |
-| 猫 | 猫 | 猫 | 猫（不足） |
-| 狐 | 狐 | 狐 | 狐 |
-| 鯨 | 鯨 | 鯨 | 鯨（不足） |
 
 プライベートな部分は家のメモに移すこと<br>
 ヘッドレスCMS<br>
