@@ -1,6 +1,7 @@
 # 基本情報
+**■受験について**<br>
+予約 : ICTテストセンター 町屋校（受講27時間前必須）<br>
 試験会場 : ICTテストセンター町屋校（予約ほとんど空 土日17:00頃の枠がある 学割額で振り込むこと）<br>
-本 19章の「943」ページ以降は不要。（メモ）<br>
 
 https://qiita.com/y-vectorfield/items/acc103197165a8788c8c<br>
 https://nanmemo.com/python3_test_jissen#toc5<br>
@@ -18,13 +19,12 @@ if4sf11 / 182e4E45<br>
 ディープロ模擬試験 https://diver.diveintocode.jp/dive_into_exam/36<br>
 PW : e55eee<br>
 
-予約 : ICTテストセンター 町屋校（受講27時間前必須）<br>
-
 本当か分からないが公式で出題を出している<br>
 https://www.pythonic-exam.com/exam/jissen<br>
 重要な章 : 3、4、5、6、9、16<br>
 1問しか出題されない章 : 1、18<br>
 出題なし（本の章対応） : 7、12、15、19<br>
+本 19章の「943」ページ以降は不要。（メモ）<br>
 
 | 章 | 出題されない |
 | --- | --- |
