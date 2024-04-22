@@ -8,7 +8,7 @@ https://nanmemo.com/python3_test_jissen#toc5<br>
 合格者 https://www.pythonic-exam.com/archives/6480<br>
 合格者 https://www.pythonic-exam.com/archives/6535<br>
 
-★ 特におすすめサイト https://python-basic.com/ （模擬試験アプリ）<br>
+★ 特におすすめサイト ExamAPP https://python-basic.com/ （模擬試験アプリ）<br>
 if4sf11 / 182e4E45<br>
 上級の問題は本番試験のレベルと同じぐらいかやや簡単ぐらいのレベル感でした。<br>
 合格するには本アプリの上級試験で正解率90%程度の理解度が必要だと思われます<br>
