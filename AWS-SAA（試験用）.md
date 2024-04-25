@@ -8,6 +8,7 @@ AWS再受験無料プロモコード「?」※7月15日までに受験必須 8�
 <br>
 
 # 試験攻略
+学習時間目安 : 40h<br>
 **■勉強道具**<br>
 Ping-t 無料で500問 本番と比べて簡単<br>
 公式模擬試験20問「AWS Certified Solutions Architect – Associate Official Practice Question Set」<br>
