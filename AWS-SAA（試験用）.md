@@ -12,14 +12,20 @@ AWS再受験無料プロモコード「?」※7月15日までに受験必須 8�
 平日1h、休日3h = 1か月～1か月半<br>
 
 **■勉強道具**<br>
-Ping-t 無料で500問 本番と比べて簡単<br>
-公式模擬試験20問「AWS Certified Solutions Architect – Associate Official Practice Question Set」<br>
-★★★ Udemy【SAA-C03版】AWS 認定ソリューションアーキテクト アソシエイト模擬試験問題集（6回分390問）<br>
-上記 優秀すぎる 本番より難易度少し高め 使用してる人が多い 1900円（割引後）<br>
+・Udemy【SAA-C03版】AWS 認定ソリューションアーキテクト アソシエイト模擬試験問題集（6回分390問）<br>
+★★★優秀すぎる 本番より難易度少し高め 使用してる人が多い 1900円（割引後）<br>
 
-★★★ 対策本 : 徹底攻略 AWS認定 ソリューションアーキテクト − アソシエイト教科書 第3版［SAA-C03］対応<br>
-上記 定番の対策本 よく使用されている 巻末の問題集は本番と比べて簡単<br>
-CramMediaのオンライン問題集は試験と全く同じ問題やかなり似ている問題ばかり<br>
+**・Ping-t**<br>
+無料で500問 本番と比べて簡単<br>
+
+・**公式模擬試験20問「AWS Certified Solutions Architect – Associate Official Practice Question Set」**<br>
+xxx<br>
+
+・徹底攻略 AWS認定 ソリューションアーキテクト − アソシエイト教科書 第3版［SAA-C03］対応<br>
+定番の対策本 よく使用されている 巻末の問題集は本番と比べて簡単<br>
+
+**・CramMediaのオンライン問題集**<br>
+試験と全く同じ問題やかなり似ている問題ばかり<br>
 
 https://aws-exam.net/saa/saa_question.php<br>
 ここの問題集が本番とほぼ同じ難易度だった。さらに本番と同じ問題が2問くらいあった。<br>
