@@ -1,8 +1,8 @@
 **5月8日～メディア**<br>
 
-| 29 | 30 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 休 | 出 | 出 | 出 | 休 | 休 | 休 | 休 | 出 |
+| 30 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 出 | 出 | 出 | 休 | 休 | 休 | 休 | 出 |
 <br>
 
 **win11用PC案**<br>
@@ -43,6 +43,7 @@ NRIセキュアブログ https://www.nri-secure.co.jp/blog<br>
 サスペンスを趣味にしていると仕事での調査や検討にかなり役に立つ。（推理的思考）。<br>
 
 勇将の下に弱卒なし<br>
+覚醒 人を導く 誠実さ 高潔<br>
 
 ベンチャー実務経験1年で大手に入社して地獄を見た話（ためになる記事）<br>
 https://qiita.com/twrcd1227/items/571e5029f083435e0143<br>
@@ -73,12 +74,6 @@ Reactの自習
 ・AWS codecommit truncなどを削除してルートからecのリポジトリを作成したい
   ※あれ？シンボリックリンクで対応できるかも？ httpd内にecなどのリンク
   優先案 : 特定のディレクトリのみclone「sparse-checkout」
-
-昼用イヤホンと音楽再生機器
-
-Jquery スマホ実機が必須
-
-Python jsonで連携するのが相性いい
 
 声掛けすら不要と判断。（0714）
 露骨に圧をかけてくるためフォローすら不要と判断（0825）
@@ -123,13 +118,9 @@ Thinkng…コンサルタント、研究職、士業、アナリスト、マー�
 Leadership…プロジェクトマネージャー、マネジメント（管理職）、プロデューサー等
 ```
 
-困ってることはないです？<br>
-
 ★integrity 良い単語<br>
 integrityにおいて「誰が正しいかよりも何が正しいかが重要」よかったやはり間違えていなかった<br>
 人によって態度を変えないこと。態度「統合」これもintegrity<br>
-
-覚醒 人を導く 誠実さ 高潔<br>
 
 qiita 素敵な記事
 https://qiita.com/Yametaro/items/ca7016543cf01994f2b9
@@ -157,11 +148,6 @@ https://hr.jtbcom.co.jp/wp-content/uploads/2020/08/%e3%82%b3%e3%83%a9%e3%83%a0%e
 4秒息を吸う→4秒止める→8秒かけて息を吐く<br>
 
 ■自分の感情が何なのか見極めたくなったら「思考実験」が有効<br>
-
-■令和5年春 午前結果 受験番号「AP206-0681」<br>
-
-■
-https://www.saisoncard.co.jp/credictionary/bussinesscard/soho-tax-payment.html
 
 **■正規**<br>
 ` sample@sample0588.onmicrosoft.com `<br>
@@ -203,14 +189,3 @@ SELECT シーケンス名.CURRVAL FROM DUAL; // 現在の値を取得
 SELECT シーケンス名.nextval FROM DUAL; // 次の値を得る。
 ```
 <br>
-
-**■2023/1**<br>
-php4ダウンロードコマンド（※カレントにダウンロードされる）<br>
-https://qiita.com/kooohei/items/2d590c617ec9ded02701<br>
-※「--no-check-certificate」つけないとエラー<br>
-事前に実態をダウンロードしてもいいかも「http://museum.php.net/php4」<br>
-`wget http://museum.php.net/php4/php-4.4.9.tar.gz --no-check-certificate`<br>
-
-**20230417**<br>
-データプロバイダは配列そのまま<br>
-テストメソッドのVOに`voinstance->diid[0] = データプロバイダ配列[diid]`<br>
