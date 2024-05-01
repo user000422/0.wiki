@@ -418,17 +418,20 @@ dsn = cx_Oracle.makedsn('000.000.000.000', 1521, SID)
 # connect（スキーマ名, スキーマパスワード, dsn）
 with cx_Oracle.connect('sample_user', 'sample_password', dsn) as conn:
 
-    cursor = conn.cursor()
-    cursor.execute("SELECT * FROM sample_table") # SQL発行
-    cursor.execute("SELECT * FROM sample_table WHERE id=:id", id=100) # SQL発行 バインド
+    # cursor（withで「cursor.close()」が不要になる。特別な理由がない限りwithを使用すること。）
+    with conn.cursor() as cursor:
 
-    # 結果を1行ずつ取得（全て取得）
-    row = cursor.fetchone()
-    result_col = row[0] # カラムの値を取得（インデックス = カラム何番目か）
+        cursor = conn.cursor()
+        cursor.execute("SELECT * FROM sample_table") # SQL発行
+        cursor.execute("SELECT * FROM sample_table WHERE id=:id", id=100) # SQL発行 バインド
 
-    # INSERT
-    cursor.execute('INSERT INTO sample_table(id) VALUES(:id)', id=100) # SQL発行 バインド
-    conn.commit() # コミット（INSERTは必須）
+        # 結果を1行ずつ取得（全て取得）
+        row = cursor.fetchone()
+        result_col = row[0] # カラムの値を取得（インデックス = カラム何番目か）
+
+        # INSERT
+        cursor.execute('INSERT INTO sample_table(id) VALUES(:id)', id=100) # SQL発行 バインド
+        conn.commit() # コミット（INSERTは必須）
 ```
 <br>
 
