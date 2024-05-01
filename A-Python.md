@@ -413,7 +413,7 @@ with推奨（closeの必要がなくなる）<br>
 バインドをSQLに使用する場合は文字型などのクォーテーションは必要ない ※「\':word\'」のような処理が必要ない<br>
 ```python
 # makedsn（ホスト, ポート, SID）
-dsn = cx_Oracle.makedsn(000.000.000.000, PORT, SID)
+dsn = cx_Oracle.makedsn('000.000.000.000', 1521, SID)
 
 # connect（スキーマ名, スキーマパスワード, dsn）
 with cx_Oracle.connect('sample_user', 'sample_password', dsn) as conn:
