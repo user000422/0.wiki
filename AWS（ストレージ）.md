@@ -21,10 +21,10 @@
 Glacier（読み方 : グレイシャー）
 | ストレージクラス | 保存料金 | 取出料金 | 取出遅延 | 特徴 |
 | --- | --- | --- | --- | --- |
-| Standard | 最高 | なし | なし | |
-| Standard IA |  | 有 | なし | 保存料金がStandardより安い |
+| Standard | 1（最高） | なし | なし | |
+| Standard IA | 2 | 有 | なし | 保存料金がStandardより安い |
 | Glacier | | 有 | | 頻繁にアクセスしない |
-| Glacier Deep Archive | 最安 | 有 | 数時間 | 頻繁にアクセスしない |
+| Glacier Deep Archive | 6（最安） | 有 | 数時間 | 頻繁にアクセスしない |
 | Intelligent Tiering | | なし | 変動 | アクセス頻度別対応 |
 <br>
 
