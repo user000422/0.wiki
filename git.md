@@ -75,6 +75,9 @@ git revert [コミットID]
 # stash コミットを行わず変更を退避
 git stash # 変更を退避
 git stash apply # 直近で退避していた変更をブランチに適用
+
+# diff
+git diff main sample_branche # ブランチ間の差分
 ```
 
 <br>
