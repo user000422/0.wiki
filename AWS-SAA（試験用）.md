@@ -57,8 +57,8 @@ https://aws-exam.net/saa/saa_question.php<br>
 合格者「コンテナの問題が想像以上に出題されていた。」<br>
 
 **■重要サービス（試験）**<br>
-基本「EC2」「RDS」「VPC」「S3」<br>
-その他頻出「Cloudfront」「CloudWatch」「CloudTrail」「IAM」「ELB」「Autoscaling」「SQS」「ECS」「EKS」<br>
+最重要「EC2」「VPC」「S3」「IAM」「ELB」「Autoscaling」<br>
+その他頻出「RDS」「Cloudfront」「CloudWatch」「CloudTrail」「SQS」「ECS」「EKS」<br>
 
 **■勉強方法**<br>
 1.ping-t 序盤400問は各サービスについて軽く理解する程度でいい（1問1答形式は本番の形式ではないし）<br>
