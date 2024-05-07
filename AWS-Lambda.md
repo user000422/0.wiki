@@ -5,6 +5,7 @@
 
 # API Gateway
 AWSサービスと連携するAPIの作成や管理ができる機能。<br>
+Lambdaと相性が良い。<br>
 
 <br>
 
