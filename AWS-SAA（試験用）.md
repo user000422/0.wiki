@@ -76,6 +76,8 @@ https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/
 <br>
 
 # 学習
+**■苦手意識が強い**<br>
+ECS<br>
 
 **■AWSの責任共有モデル**<br>
 ・ユーザー責任<br>
