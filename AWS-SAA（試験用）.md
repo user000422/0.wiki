@@ -78,6 +78,7 @@ https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/
 # 学習
 **■苦手意識が強い**<br>
 ECS<br>
+Lambda + API Gateway + VPCのネットワーク経路<br>
 
 **■AWSの責任共有モデル**<br>
 ・ユーザー責任<br>
