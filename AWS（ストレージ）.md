@@ -23,7 +23,8 @@ Glacier（読み方 : グレイシャー）
 | --- | --- | --- | --- | --- |
 | Standard | 1（最高） | なし | なし | |
 | Standard IA | 2 | 有 | なし | 保存料金がStandardより安い |
-| Glacier Deep Archive | 3（最安） | 有 | 数時間 | 頻繁にアクセスしない |
+| Glacier Instant Retrieval | 3 | 有 | なし | 頻繁にアクセスしない 取り出し遅延なし |
+| Glacier Deep Archive | 4（最安） | 有 | 数時間 | 頻繁にアクセスしない |
 | Intelligent Tiering | 変動 | なし | 変動 | アクセス頻度別対応 |
 <br>
 
