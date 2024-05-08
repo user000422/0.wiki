@@ -5,6 +5,9 @@
 # ECS（Elastic Container Service）
 コンテナを実行・管理するサービス。<br>
 
+**（設定）クラスター**<br>
+1つ以上のタスクまたはサービスで構成される論理グループ。<br>
+
 **■ECR（Elastic Container Registry）**<br>
 コンテナイメージを登録・管理するサービス。<br>
 
