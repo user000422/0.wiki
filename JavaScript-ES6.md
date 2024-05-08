@@ -54,6 +54,9 @@ sample.addEventListener('click', function() { … }, false);
 sample.addEventListener('change', function() { … }, false); // フォーカスが外れたら
 sample.addEventListener('input', function() { … }, false);  // 即時
 
+// テキストボックスから外れたタイミング
+sample.addEventListener('blur', function() { … }, false);
+
 // 画面遷移系
 window.addEventListener('load', function() { … }, false); // 画面遷移後すべてのリソースが読み込まれた後
 ```
