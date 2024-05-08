@@ -58,6 +58,7 @@ sample.addEventListener('input', function() { /**/ }, false);  // 即時
 sample.addEventListener('blur', function() { /**/ }, false);
 
 // 画面遷移系
+document.addEventListener('DOMContentLoaded', function() { /**/ }, false); // 画面遷移後画像以外のリソースが読み込まれた後
 window.addEventListener('load', function() { /**/ }, false); // 画面遷移後すべてのリソースが読み込まれた後
 ```
 <br>
