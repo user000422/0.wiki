@@ -141,7 +141,7 @@ sample.setSeconds(); // 秒 を 書き換え
 ```
 <br>
 
-xxx<br>
+その他関数<br>
 ```javascript
 // Math オブジェクト
 // Math メソッド
@@ -165,6 +165,10 @@ const ○○○ = setInterval(function(){
 }, ミリ秒); // 1秒 = 1000
 
 clearInterval(○○○); // タイマー機能（setInterval）を 止める
+
+// startsWith 前方一致 戻り値:boolean
+const str = 'ABCDEFGHIJKLMN';
+cosnt result = str.startsWith('ABC');
 ```
 <br>
 
