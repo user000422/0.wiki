@@ -168,7 +168,7 @@ clearInterval(○○○); // タイマー機能（setInterval）を 止める
 
 // startsWith 前方一致 戻り値:boolean
 const str = 'ABCDEFGHIJKLMN';
-cosnt result = str.startsWith('ABC');
+const result = str.startsWith('ABC');
 ```
 <br>
 
