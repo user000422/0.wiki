@@ -89,6 +89,9 @@ let sample = 10 + '%'; // 数値と文字列を連結し変数に代入（ 10% �
 let result = sample.substring(2); // 引数（開始文字位置）から末尾までの値
 let result = sample.substring(0, 3); // 引数(開始文字位置, 終了文字位置)の値
 
+// sprit
+const sampleArray = sampleStr.split(''); // 文字列を1文字ずつに分割
+
 // trim
 const result = sample.trim(); // 文字列前後の空白を除去
 
