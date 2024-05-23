@@ -20,6 +20,9 @@ cat /etc/redhat-release
 
 # EPELインストール（RHEL7）
 yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+
+# 時刻変更（RHEL7）Asia/Tokyo
+timedatectl set-timezone Asia/Tokyo
 ```
 
 <br>
