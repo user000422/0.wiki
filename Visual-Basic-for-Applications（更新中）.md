@@ -64,3 +64,12 @@ Sub AddShape()
 End Sub
 ```
 <br>
+
+**選択したオブジェクトに枠線を設定（青）**<br>
+```vba
+Sub AddShape()
+  Selection.ShapeRange.Line.Visible = msoTrue
+  Selection.ShapeRange.Line.ForeColor.SchemeColor = 30
+End Sub
+```
+<br>
