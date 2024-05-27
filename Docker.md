@@ -10,6 +10,9 @@ Aパターン : `Docker` + `WSL` + `VSCode`<br>
 
 **■Oracle19c導入** https://zenn.dev/msksgm/articles/20211225-oracle-database-19c-docker<br>
 
+**■おすすめイメージ**<br>
+`redhat/ubi9:latest`<br>
+
 <br>
 
 # 基本構成
