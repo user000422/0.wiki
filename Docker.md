@@ -58,7 +58,7 @@ docker builder prune
 
 <br>
 
-## Dockerfile
+# Dockerfile
 Dockerコンテナの構成情報<br>
 新規構築時はRUNを複数にしたほうがよい（RUN単位でキャッシュされるため再ビルド短縮できる）<br>
 ```sh
@@ -94,7 +94,8 @@ RUN apt update \
 ```
 <br>
 
-## docker-compose.yml（ComposeFile）
+# docker-compose.yml（ComposeFile）
+DockerComposeの設定ファイル。<br>
 コロン区切り … マッピング（ホスト側:コンテナ側）
 ```yml
 version: '2'
