@@ -10,7 +10,7 @@ RESTfulな設計に基づいている。<br>
 <br>
 
 # with Laravel
-```php
+```laravel
 #[OA\Info(title: "Sample API", version: "0.1")]
 #[OA\Server(url: "http://localhost:8080")]
 class SampleController extends Controller
