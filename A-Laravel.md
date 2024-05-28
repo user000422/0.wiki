@@ -250,6 +250,7 @@ class SampleServiceProvider extends ServiceProvider
 <br>
 
 # サービスクラス
+一般的に `App\Services` に作成する。<br>
 
 ```php
 namespace App\Services;
