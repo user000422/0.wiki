@@ -71,6 +71,9 @@ composer create-project "laravel/laravel=10.*" sample-app
 ```shell
 # Laravelバージョン確認
 php artisan -V
+
+# Laravel 起動
+php artisan serve
 ```
 ```shell
 # アプリケーションのディレクトリでコマンドを実行すること
