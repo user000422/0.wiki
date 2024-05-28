@@ -1,4 +1,5 @@
 # 基本情報
+参考記事: https://riotz.works/articles/lopburny/2019/07/21/efficient-way-to-manage-api-definition/<br>
 REST APIについて理解していることが前提。<br>
 RESTfulな設計に基づいている。<br>
 ソースコード修正と同時に定義の修正も行うため（行うはず）設計書が常に最新である。<br>
