@@ -249,4 +249,22 @@ class SampleServiceProvider extends ServiceProvider
 ```
 <br>
 
+<br>
+
+# Request
+バリデーションチェックを行う。<br>
+Controllerから呼び出される。<br>
+
+```php
+// rules バリデーションチェック処理はここに記述
+public function rules()
+{
+  return [
+    'name' => 'required'
+  ];
+}
+```
+
+<br>
+
 
