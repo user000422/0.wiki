@@ -25,7 +25,12 @@ use OpenApi\Attributes as OA;
 #[OA\Server(url: "http://localhost:8080")]
 class SampleController extends Controller
 {
-  //
+  #[OA\Get(path: '/sample', tags: ['Sample'])] // HTTPメソッド 必須
+  #[OA\Response(response: 200, description: 'OK')] // Response詳細 必須
+  public function index()
+  {
+    //
+  }
 }
 ```
 <br>
