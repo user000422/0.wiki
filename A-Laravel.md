@@ -249,6 +249,19 @@ class SampleServiceProvider extends ServiceProvider
 
 <br>
 
+# サービスクラス
+
+```php
+namespace App\Services;
+
+class SampleService
+{
+  //
+}
+```
+
+<br>
+
 # Request
 バリデーションチェックを行う。<br>
 Controllerから呼び出される。<br>
