@@ -13,6 +13,9 @@ RESTfulな設計に基づいている。<br>
 ```shell
 # swagger-php 導入
 composer require zircote/swagger-php
+
+# OpenAPI yaml出力
+./vendor/bin/openapi app -o openapi.yaml
 ```
 
 ```php
