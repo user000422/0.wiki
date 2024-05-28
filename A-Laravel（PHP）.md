@@ -80,6 +80,9 @@ php artisan -V
 php artisan make:controller SampleController
 php artisan make:controller Sample/SampleController  # ディレクトリ指定の場合
 
+# make:request リクエストを作成
+php artisan make:request SampleRequest
+
 # make:provider サービスプロバイダを作成
 php artisan make:provider SampleServiceProvider
 ```
