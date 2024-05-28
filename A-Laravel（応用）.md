@@ -19,6 +19,11 @@ Route::resource('sample', SampleController::class);
 ```
 <br>
 
+# CI/CD
+deployerを手動で使えるようにする。<br>
+GitHub Actions。<br>
+<br>
+
 # パフォーマンス改善
 LaravelおよびPHPのバージョンを最新にすること。<br>
 
