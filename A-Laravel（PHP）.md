@@ -93,8 +93,6 @@ php artisan make:provider SampleServiceProvider
 Webサービスでは基本的に ` routes/web.php ` にルートを定義します。（現役エンジニアより）<br>
 ` routes/web.php ` 以外は使用しない。<br>
 laravelのバージョンによりルーティングの記述が異なる<br>
-` Route::get(アドレス, 呼び出すコントロールとアクション); `
-実用github参考 https://github.com/monicahq/monica/blob/main/routes/web.php<br>
 
 ```php
 // ※右記はLaravel7構文 Route::get('/', 'SampleController@index');
