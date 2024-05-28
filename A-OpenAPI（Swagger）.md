@@ -16,6 +16,8 @@ composer require zircote/swagger-php
 ```
 
 ```php
+use OpenApi\Attributes as OA;
+
 #[OA\Info(title: "Sample API", version: "0.1")]
 #[OA\Server(url: "http://localhost:8080")]
 class SampleController extends Controller
