@@ -10,8 +10,8 @@ RESTfulな設計に基づいている。<br>
 <br>
 
 # with Laravel
-**■導入**
 ```shell
+# swagger-php 導入
 composer require zircote/swagger-php
 ```
 
