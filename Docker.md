@@ -45,6 +45,7 @@ docker compose -f "/home/sample/docker-compose.yml" up -d --build
 
 # cp コンテナからホストへコピー（ディレクトリも可）
 # xxxxx = コンテナID
+# ホスト側（Ubuntu等）でコマンド実行
 docker cp xxxxx:/tmp/sample.txt /sample/sample.txt
 
 # 再ビルド
