@@ -97,8 +97,6 @@ laravelのバージョンによりルーティングの記述が異なる<br>
 実用github参考 https://github.com/monicahq/monica/blob/main/routes/web.php<br>
 
 ```php
-// routes/web.php
-
 // ※右記はLaravel7構文 Route::get('/', 'SampleController@index');
 
 // 基本型（Laravel 8）
