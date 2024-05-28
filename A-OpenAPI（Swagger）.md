@@ -14,7 +14,7 @@ RESTfulな設計に基づいている。<br>
 # swagger-php 導入
 composer require zircote/swagger-php
 
-# OpenAPI yaml出力
+# OpenAPI yaml出力（下記の場合はLaravelプロジェクトのディレクトリでコマンド実行）
 ./vendor/bin/openapi app -o openapi.yaml
 ```
 
