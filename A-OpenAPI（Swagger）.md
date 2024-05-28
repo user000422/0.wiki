@@ -6,3 +6,16 @@ RESTfulな設計に基づいている。<br>
 「YAML」「JSON」の2形式に対応。<br>
 「YAML」の方が読み書きしやすいのでおすすめです。<br>
 「YAML」はコメントを記述できる。<br>
+
+<br>
+
+# with Laravel
+```php
+#[OA\Info(title: "Sample API", version: "0.1")]
+#[OA\Server(url: "http://localhost:8080")]
+class SampleController extends Controller
+{
+  //
+}
+```
+<br>
