@@ -10,6 +10,11 @@ RESTfulな設計に基づいている。<br>
 <br>
 
 # with Laravel
+**■導入**
+```shell
+composer require zircote/swagger-php
+```
+
 ```php
 #[OA\Info(title: "Sample API", version: "0.1")]
 #[OA\Server(url: "http://localhost:8080")]
