@@ -73,7 +73,7 @@ composer create-project "laravel/laravel=10.*" sample-app
 # Laravelバージョン確認
 php artisan -V
 ```
-```
+```shell
 # アプリケーションのディレクトリでコマンドを実行すること
 
 # make:provider コントローラーを作成
