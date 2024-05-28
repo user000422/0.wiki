@@ -68,7 +68,7 @@ composer create-project "laravel/laravel=10.*" sample-app
 
 <br>
 
-# artisanコマンド
+# artisan command
 ```shell
 # Laravelバージョン確認
 php artisan -V
