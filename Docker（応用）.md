@@ -1,0 +1,30 @@
+# Dockerfile（RHEL + Laravel）
+```Dockerfile
+FROM redhat/ubi9:latest
+
+# Utility
+RUN dnf -y install unzip
+
+# Apache
+RUN dnf -y install httpd
+
+# PHP
+RUN dnf -y install https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm \
+&& dnf -y install https://rpms.remirepo.net/enterprise/remi-release-9.rpm \
+&& dnf -y module install php:remi-8.1
+
+# PHP module
+RUN dnf -y install php-zip
+
+# Composer
+RUN curl -sS https://getcomposer.org/installer | php \
+&& mv composer.phar /usr/local/bin/composer \
+&& chmod +x /usr/local/bin/composer
+
+# Edit httpd.conf
+RUN sed -i 's/#ServerName www.example.com:80/ServerName localhost:80/g' /etc/httpd/conf/httpd.conf
+
+WORKDIR /
+
+```
+<br>
