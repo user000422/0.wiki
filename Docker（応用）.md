@@ -1,4 +1,4 @@
-# Dockerfile（RHEL + PHP8.1 + Laravel）
+# Dockerfile（RHEL + PHP8.1 Laravelの下地）
 ```Dockerfile
 FROM redhat/ubi9:latest
 
