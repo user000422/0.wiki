@@ -282,4 +282,16 @@ public function rules()
 
 <br>
 
+# Middleware
+コントローラーを呼び出す前（後）に割り込んで処理を行う。<br>
+`app/http` 内に作成される。<br>
+```php
+public function handle($request, Closure $next)
+{
+  //
+}
+```
+
+<br>
+
 
