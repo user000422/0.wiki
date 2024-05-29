@@ -287,6 +287,7 @@ public function rules()
 # Middleware
 コントローラーを呼び出す前（後）に割り込んで処理を行う。<br>
 `app/http` 内に作成される。<br>
+認証済みか否か事前判定のような使い方が一般的？（要確認）<br>
 ```php
 public function handle($request, Closure $next)
 {
