@@ -56,7 +56,7 @@ composer create-project "laravel/laravel=10.*" sample-app
 
 | Path | 説明 |
 | --- | --- |
-| `app/Http` | ★ アプリのプログラム `Controllers` `Requests` |
+| `app/Http` | ★ アプリのプログラム `Controllers` `Requests` `Middleware` |
 | `resources/views` | ★ テンプレート |
 | `storage/logs/laravel.log` | ログ |
 | `config/logging.php` | ログ設定 |
