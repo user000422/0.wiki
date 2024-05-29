@@ -85,6 +85,9 @@ php artisan make:controller Sample/SampleController  # ディレクトリ指定�
 # make:request リクエストを作成
 php artisan make:request SampleRequest
 
+# make:middleware ミドルウェアを作成
+php artisan make:middleware SampleMiddleware
+
 # make:provider サービスプロバイダを作成
 php artisan make:provider SampleServiceProvider
 ```
