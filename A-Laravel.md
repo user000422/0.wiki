@@ -290,7 +290,7 @@ public function rules()
 ```php
 public function handle($request, Closure $next)
 {
-  //
+  return $next($request);
 }
 ```
 
