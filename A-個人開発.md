@@ -4,7 +4,7 @@
 <br>
 
 # 設計
-Yahoo news<br>
+Yahoo news（Yahoo news APIはない）<br>
 Selenium<br>
 
 
