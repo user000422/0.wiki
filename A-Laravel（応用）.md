@@ -13,7 +13,7 @@ composer require guzzlehttp/guzzle
 ```
 ```php
 // Controller
-use GuzzleHttp\Client;
+use GuzzleHttp\Client; // 名前空間必須
 
 public function index()
 {
