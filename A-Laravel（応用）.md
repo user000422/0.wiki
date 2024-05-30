@@ -12,6 +12,13 @@ LaravelでどのようにrouteとControllerを設計するかの一つの解と�
 composer require guzzlehttp/guzzle
 ```
 ```php
+// Controller
+use GuzzleHttp\Client;
+
+public function index()
+{
+  //
+}
 ```
 
 <br>
