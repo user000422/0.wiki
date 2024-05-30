@@ -6,7 +6,7 @@ LaravelでどのようにrouteとControllerを設計するかの一つの解と�
 クエリビルダや生のSQLクエリよりもEloquentを優先して使い、配列よりもコレクションを優先する。<br>
 <br>
 
-# 外部APIと連携 guzzle
+# guzzle（外部APIと連携）
 ```shell
 # インストール（guzzle）
 composer require guzzlehttp/guzzle
