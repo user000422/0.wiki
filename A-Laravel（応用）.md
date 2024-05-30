@@ -15,9 +15,10 @@ composer require guzzlehttp/guzzle
 // Controller
 use GuzzleHttp\Client; // 名前空間必須
 
+// GET
 public function index()
 {
-  //
+  $base_url = 'http://example.com';
 }
 ```
 
