@@ -61,13 +61,25 @@ mv /usr/local/bin/composer.phar /usr/local/bin/composer
 <br>
 
 # 開発
-find_elements_by_*系は「Selenium4.3」で廃止された<Br>
-sample.py（テストスクリプト）
+ファイル名はなんでもよい。<br>
+クラス名は「Test_」から始めなければ起動しない。<br>
+メソッド名は「test_」から始めなければ起動しない。<br>
 ```py
+# 基本型
+
 # from は 公式に準拠した記述
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 
+class Test_Sample():
+    def test_01(self):
+```
+<br>
+
+
+find_elements_by_*系は「Selenium4.3」で廃止された<Br>
+sample.py（テストスクリプト）
+```py
 # ヘッドレスでの実行が必要になるため、ヘッドレスで必要なオプションを追加します。
 options = webdriver.ChromeOptions()
 options.add_argument('--headless') # ヘッドレスモード（画面描画を行わない）
@@ -137,10 +149,6 @@ driver.switch_to.window(driver.window_handles[1])
 エクスポートしたpythonファイルを実行する想定<br>
 起動コマンド（コマンドプロンプト） `pytest C:\sample\export_test.py`<br>
 起動コマンド（コマンドプロンプト） `pytest -s C:\sample\export_test.py` ※print関数で出力したい場合「s」オプション<br>
-
-**Pytestルール**<br>
-ファイル名は「testXXX.py」<br>
-クラス名は「TestXXX」<br>
 
 ```py
 # エクスポート後に追記したもの
