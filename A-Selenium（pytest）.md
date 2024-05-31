@@ -76,6 +76,18 @@ class Test_Sample():
 ```
 <br>
 
+**■setup_method**<br>
+事前処理<br>
+```py
+# 基本型
+def setup_method(self, method):
+    self.service = Service(executable_path=r"C:\WebDriver\bin\chromedriver.exe")
+    self.options = Options()
+    self.options.add_argument('--ignore-certificate-errors')
+    self.driver = webdriver.Chrome(service=self.service, options=self.options)
+    self.vars = {}
+```
+<br>
 
 find_elements_by_*系は「Selenium4.3」で廃止された<Br>
 sample.py（テストスクリプト）
