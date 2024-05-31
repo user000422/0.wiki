@@ -77,7 +77,7 @@ class Test_Sample():
 <br>
 
 **■setup_method**<br>
-事前処理<br>
+事前処理。<br>
 ```py
 # 基本型
 def setup_method(self, method):
