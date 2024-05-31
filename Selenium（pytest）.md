@@ -121,8 +121,10 @@ sample_elment.click()
 sample_elments[0].click() # 配列（ラジオボタンなど）
 
 # テキスト入力（要素の取得と同時に行う）（一般的）
-# 注意点 : すでに入力されている場合追記される
-driver.find_element(By.NAME, "sample_class").send_keys("hello")
+driver.find_element(By.ID, "sample_textbox").send_keys("hello")
+
+# テキストを削除
+driver.find_element(By.ID, "sample_textbox").clear()
 
 # セレクトボックス 特殊
 sample_select_element = driver.find_element(By.NAME, "sample_select")
