@@ -114,7 +114,10 @@ time.sleep(1)
 sample_elment = driver.find_element(By.ID, "sample_id") # idから
 sample_elment = driver.find_element(By.CLASS_NAME, "sample_class") # class名から
 sample_elments = driver.find_elements(By.NAME, "sample_radio_btn") # name名から（ラジオボタン 配列）
-sample_elment = driver.find_element(By.XPATH, '//input[@type="submit" and @value="検索"]') # 色んな要素の組み合わせから（idなどで特定できない場合の最終手段にしたい）
+
+# 要素の取得（XPATH）色んな要素の組み合わせから（idなどで特定できない場合の最終手段にしたい）
+# 裏技: ブラウザデベロッパツールで要素をクリックしコピーのメニューで「XPATHでコピー」がある。
+sample_elment = driver.find_element(By.XPATH, '//input[@type="submit" and @value="検索"]')
 
 # クリック
 sample_elment.click()
