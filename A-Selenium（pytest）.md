@@ -89,6 +89,15 @@ def setup_method(self, method):
 ```
 <br>
 
+**■teardown_method**<br>
+事後処理。<br>
+```py
+# 基本型
+def teardown_method(self, method):
+    self.driver.quit()
+```
+<br>
+
 find_elements_by_*系は「Selenium4.3」で廃止された<Br>
 sample.py（テストスクリプト）
 ```py
