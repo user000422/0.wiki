@@ -81,6 +81,9 @@ php artisan serve
 php artisan make:controller SampleController
 php artisan make:controller Sample/SampleController  # ディレクトリ指定の場合
 
+# make:model モデルを作成
+php artisan make:model SampleTable
+
 # make:request リクエストを作成
 php artisan make:request SampleRequest
 
