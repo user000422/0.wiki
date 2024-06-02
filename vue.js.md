@@ -7,4 +7,6 @@ Composion API<br>
 1回書いたソースコードを場面に合わせながら使い回すことができる。<br>
 綺麗なコードで運用が楽に。<br>
 
+Typescriptを使うならvuexよりpinia。<br>
+
 <br>
