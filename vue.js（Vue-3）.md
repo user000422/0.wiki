@@ -9,16 +9,14 @@ Vue2のサポートは「2023年12月31日」に終了しました。（公式�
 Vue3からTypescriptが推奨となった。<br>
 vue3系 大規模なサービスでも使える仕様になった。<br>
 
-**Composion API**<br>
+Typescriptを使うならvuexよりpinia。<br>
+
+**■Composion API**<br>
 1回書いたソースコードを場面に合わせながら使い回すことができる。<br>
 綺麗なコードで運用が楽に。<br>
 大規模開発に対応するため出現。<br>
 
-Typescriptを使うならvuexよりpinia。<br>
-
-単一のファイルで完結するので、とても理解しやすい。<br>
-
-**単一ファイルコンポーネント（SFC（single file components））**<br>
+**■単一ファイルコンポーネント（SFC（single file components））**<br>
 HTML、CSS、JavaScriptを単一のファイルに収めたものです。<br>
 
 <br>
