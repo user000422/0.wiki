@@ -2,6 +2,8 @@
 JavaScriptのUIフレームワーク。<br>
 コンポーネント思考。<br>
 
+公式チュートリアル : https://ja.vuejs.org/tutorial/#step-1<br>
+
 vue3系<br>
 vue3系 大規模なサービスでも使える仕様になった。<br>
 Typescriptが推奨となった。<br>
@@ -16,3 +18,6 @@ Typescriptを使うならvuexよりpinia。<br>
 単一のファイルで完結するので、とても理解しやすい。<br>
 
 <br>
+
+
+
