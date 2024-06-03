@@ -22,6 +22,12 @@ public function index()
 
 <br>
 
+# セッション管理
+```php
+```
+
+<br>
+
 # REST API
 ```shell
 # REST用Controller作成
