@@ -1,4 +1,6 @@
 # 概要
+JavaScriptのUIフレームワーク。<br>
+
 vue3系<br>
 vue3系 大規模なサービスでも使える仕様になった。<br>
 Typescriptが推奨となった。<br>
@@ -8,5 +10,7 @@ Composion API<br>
 綺麗なコードで運用が楽に。<br>
 
 Typescriptを使うならvuexよりpinia。<br>
+
+単一のファイルで完結するので、とても理解しやすい。<br>
 
 <br>
