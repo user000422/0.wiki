@@ -19,7 +19,7 @@ Typescriptを使うならvuexよりpinia。<br>
 **■単一ファイルコンポーネント（SFC（single file components））**<br>
 HTML、CSS、JavaScriptを単一のファイルに収めたものです。<br>
 
-状態管理機能provide/injectがかなり便利で使いやすい。<br>
+状態管理機能 `provide/inject` がかなり便利で使いやすい。<br>
 
 <br>
 
