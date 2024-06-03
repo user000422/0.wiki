@@ -6,9 +6,8 @@ JavaScriptのUIフレームワーク。<br>
 
 公式チュートリアル : https://ja.vuejs.org/tutorial/#step-1<br>
 
-vue3系<br>
+Vue3からTypescriptが推奨となった。<br>
 vue3系 大規模なサービスでも使える仕様になった。<br>
-Typescriptが推奨となった。<br>
 
 Composion API<br>
 1回書いたソースコードを場面に合わせながら使い回すことができる。<br>
