@@ -142,7 +142,7 @@ class SampleController extends Controller
 
   public function sample(Request $request)
   {
-    // request値を取得
+    // input: request値を取得。デフォルト値の設定も可能。
     $sample_name = $request->input('input_name');
   };
 
