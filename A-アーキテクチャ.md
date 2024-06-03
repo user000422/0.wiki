@@ -17,7 +17,17 @@
 開放閉鎖の原則。<br>
 新しいモジュール、コードを追加しやすいこと。<br>
 
-変更に強い。理解しやすい。<br>
+・L（Liskov substitution principle）
+リスコフの置換原則。<br>
+あるクラスを継承するとき、継承元と継承先のクラスの振る舞いを同じにすること。<br>
+
+・I（Interface segregation principle）
+インターフェース分離の原則。<br>
+汎用なインターフェースが一つあるよりも、各クライアントに特化したインターフェースがたくさんあった方がよい。<br>
+
+・D（dependency inversion principle）
+依存性逆転の原則。<br>
+
 <br>
 
 # イベント駆動アーキテクチャ
