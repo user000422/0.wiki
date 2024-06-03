@@ -26,7 +26,8 @@ HTML、CSS、JavaScriptを単一のファイルに収めたものです。<br>
 
 ```vue
 <!-- setup : SFCでComposion APIを使用可能に -->
-<script setup>
+<!-- lang="ts" : SFCでTypescriptを使用可能に -->
+<script setup lang="ts">
 import { ref } from 'vue'
 
 // ref: リアクティブな変数
@@ -36,7 +37,10 @@ sampleValue.value = 'Bye'        // 値の再代入
 
 </script>
 
+<!-- template -->
 <template>
+  <!-- 値の設定 -->
+  <span>{{ sampleValue }}</span>
 </template>
 ```
 
