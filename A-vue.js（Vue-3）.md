@@ -28,6 +28,8 @@ HTML、CSS、JavaScriptを単一のファイルに収めたものです。<br>
 <!-- setup : SFCでComposion APIを使用可能に -->
 <!-- lang="ts" : SFCでTypescriptを使用可能に -->
 <script setup lang="ts">
+
+// import
 import { ref } from 'vue'
 
 // ref: リアクティブな変数
