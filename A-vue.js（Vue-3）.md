@@ -24,7 +24,7 @@ HTML、CSS、JavaScriptを単一のファイルに収めたものです。<br>
 <br>
 
 # プログラミング
-前提: `SFC` + `Composion API`<br>
+前提: `SFC` + `Composion API` + `Typescript`<br>
 
 ```vue
 <!-- setup : SFCでComposion APIを使用可能に -->
