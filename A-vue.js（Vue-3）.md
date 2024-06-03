@@ -27,6 +27,13 @@ HTML、CSS、JavaScriptを単一のファイルに収めたものです。<br>
 ```vue
 <!-- setup : SFCでComposion APIを使用可能に -->
 <script setup>
+import { ref } from 'vue'
+
+// ref: リアクティブな変数
+const sampleValue = ref('Hello') // 値の初期化
+const result = sampleValue.value // 値の取得
+sampleValue.value = 'Bye'        // 値の再代入
+
 </script>
 
 <template>
