@@ -28,6 +28,9 @@ HTML、CSS、JavaScriptを単一のファイルに収めたものです。<br>
 <!-- setup : SFCでComposion APIを使用可能に -->
 <script setup>
 </script>
+
+<template>
+</template>
 ```
 
 
