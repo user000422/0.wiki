@@ -2,6 +2,8 @@
 JavaScriptのUIフレームワーク。<br>
 コンポーネント思考。<br>
 
+「Vue2」のサポートは「2023年12月31日」に終了しました。（公式）<br>
+
 公式チュートリアル : https://ja.vuejs.org/tutorial/#step-1<br>
 
 vue3系<br>
