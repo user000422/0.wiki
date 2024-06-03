@@ -140,6 +140,12 @@ class SampleController extends Controller
     return view('sample.index');
   };
 
+  public function sample(Request $request)
+  {
+    // request値を取得
+    $sample_name = $request->input('input_name');
+  };
+
   // 引数に「Request $request」、「Response $response」を指定するだけでインスタンスが利用できる
   public function index(Request $request, Response $response) { /* return */ };
 }
