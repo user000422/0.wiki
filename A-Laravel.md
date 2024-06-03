@@ -21,6 +21,10 @@ Laravel バージョン https://laravelversions.com/ja<br>
 （よくできてる）https://github.com/nirav-gajera/laravel-crud-using-repository<br>
 （開発時によく使うコマンド一覧）https://dev.to/ericchapman/my-beloved-laravel-cheat-sheet-3l73<br>
 
+**■Formファサード廃止について**<br>
+Laravel11から廃止。<br>
+そもそもLaravel4の機能だった。それを「Collective」で無理やり使用していただけ。<br>
+
 <br>
 
 # 導入
