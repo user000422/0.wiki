@@ -10,7 +10,12 @@
 
 # SOLID原則
 ・S（Single Responsibility Principle）
-単一責任の原則<br>
+単一責任の原則。<br>
+モジュールは単一機能であること。<br>
+
+・O（open/closed principle）
+開放閉鎖の原則。<br>
+新しいモジュール、コードを追加しやすいこと。<br>
 
 変更に強い。理解しやすい。<br>
 <br>
