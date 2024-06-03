@@ -19,6 +19,7 @@ Typescriptを使うならvuexよりpinia。<br>
 単一のファイルで完結するので、とても理解しやすい。<br>
 
 **単一ファイルコンポーネント（SFC（single file components））**<br>
+HTML、CSS、JavaScriptを単一のファイルに収めたものです。<br>
 
 <br>
 
