@@ -297,6 +297,7 @@ class SampleService
 Controllerからバリデーション処理を分離（カプセル化する）目的。<br>
 バリデーションチェックを行う。<br>
 Controllerから呼び出される。<br>
+デフォルト状態で失敗すると403で直前の画面にリダイレクト。<br>
 ```php
 // rules バリデーションチェック処理はここに記述
 public function rules()
