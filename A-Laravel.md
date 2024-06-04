@@ -293,7 +293,8 @@ class SampleService
 
 <br>
 
-# Request
+# Request（フォームリクエストバリデーション）
+Controllerからバリデーション処理を分離（カプセル化する）目的。<br>
 バリデーションチェックを行う。<br>
 Controllerから呼び出される。<br>
 
