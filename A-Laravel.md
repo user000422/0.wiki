@@ -320,6 +320,16 @@ public function handle($request, Closure $next)
 }
 ```
 
+**■Middlewareを使用するルートの指定**<br>
+対象のルートにメソッドチェーンで設定<br>
+```php
+// web.php
+use App\Http\Middleware\Authenticate;
+
+Route::get('/sample', [SampleController::class, 'index'])
+->middleware(Authenticate::class);
+```
+
 <br>
 
 
