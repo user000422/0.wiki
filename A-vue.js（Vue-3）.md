@@ -31,6 +31,7 @@ pinia … tsフレンドリーな状態管理ツール。<br>
 
 # プログラミング
 前提: `SFC` + `Composion API` + `Typescript`<br>
+**★★★ props が 優秀なコードの心臓 ★★★**<br>
 
 ```vue
 <!-- setup : SFCでComposion APIを使用可能に -->
