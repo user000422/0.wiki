@@ -311,6 +311,14 @@ public function rules()
         'age'  => 'numeric|between:0,120'
     ];
 }
+
+// エラーメッセージをカスタムする場合は「messages」をオーバーライド
+public function messages()
+{
+    return [
+        'name.required' => '名前を入力してください。'
+    ];
+}
 ```
 
 Controllerにてフォームリクエストバリデーションの呼び出し設定。
