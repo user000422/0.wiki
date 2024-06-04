@@ -307,7 +307,7 @@ public function rules()
     // max:num : 最大桁数
     // between:num_min,num_max : 桁数範囲指定
     return [
-        'name' => 'required|max:16'
+        'name' => 'required|max:16',
         'age'  => 'numeric|between:0,120'
     ];
 }
