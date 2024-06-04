@@ -144,6 +144,9 @@ class SampleController extends Controller
   {
     // input: request値を取得。デフォルト値の設定も可能。
     $sample_name = $request->input('input_name');
+
+    // redirect URL:https://sample-domain/sample
+    return redirect('sample');
   };
 
   // 引数に「Request $request」、「Response $response」を指定するだけでインスタンスが利用できる
