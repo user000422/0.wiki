@@ -32,6 +32,7 @@ pinia … tsフレンドリーな状態管理ツール。<br>
 # プログラミング
 前提: `SFC` + `Composion API` + `Typescript`<br>
 **★★★ props が 優秀なコードの心臓 ★★★**<br>
+公式: `reactive` より `ref` 推奨。<br>
 
 ```vue
 <!-- setup : SFCでComposion APIを使用可能に -->
@@ -54,7 +55,4 @@ sampleValue.value = 'Bye'        // 値の再代入
   <span>{{ sampleValue }}</span>
 </template>
 ```
-
-
-
 
