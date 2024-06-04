@@ -303,6 +303,9 @@ Controllerから呼び出される。<br>
 public function rules()
 {
   return [
+    // required : 入力必須
+    // nullable : 入力任意
+    // max:num : 最大桁数
     'name' => 'required'
   ];
 }
