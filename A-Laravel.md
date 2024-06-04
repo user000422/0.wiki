@@ -302,12 +302,11 @@ Controllerから呼び出される。<br>
 // rules バリデーションチェック処理はここに記述
 public function rules()
 {
-  return [
-    // required : 入力必須
-    // nullable : 入力任意
+    // required : 入力必須, nullable : 入力任意
     // max:num : 最大桁数
-    'name' => 'required'
-  ];
+    return [
+        'name' => 'required|max:16'
+    ];
 }
 ```
 
