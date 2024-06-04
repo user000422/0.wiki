@@ -6,20 +6,24 @@ Vue2のサポートは「2023年12月31日」に終了しました。（公式�
 
 公式チュートリアル : https://ja.vuejs.org/tutorial/#step-1<br>
 
+**★★★ props が 優秀なコードの心臓 ★★★**<br>
+
 Vue3からTypescriptが推奨となった。<br>
 vue3系 大規模なサービスでも使える仕様になった。<br>
 
-Typescriptを使うならvuexよりpinia。<br>
-
 **■Composion API**<br>
 Vue3から登場。<br>
-関数ベース。<br>
+ロジックごとに切り出すことが可能な関数ベースのAPI。<br>
 1回書いたソースコードを場面に合わせながら使い回すことができる。<br>
 綺麗なコードで運用が楽に。<br>
 大規模開発に対応するため出現。<br>
 
 **■単一ファイルコンポーネント（SFC（single file components））**<br>
 HTML、CSS、JavaScriptを単一のファイルに収めたものです。<br>
+
+**■Typescriptとの相性**<br>
+Typescriptを使うならvuexよりpinia。<br>
+pinia … tsフレンドリーな状態管理ツール。<br>
 
 状態管理機能 `provide/inject` がかなり便利で使いやすい。<br>
 
