@@ -325,6 +325,15 @@ public function sample(SampleRequest $request)
 }
 ```
 
+viewでエラーメッセージを設定。
+```html
+<!-- errorディレクティブ -->
+@error('name')
+<p>{{$message}}</p> <!-- ここにエラーメッセージ -->
+<input type="text" name="name">
+@enderror
+```
+
 <br>
 
 # Middleware
