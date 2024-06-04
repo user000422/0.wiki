@@ -297,7 +297,6 @@ class SampleService
 Controllerからバリデーション処理を分離（カプセル化する）目的。<br>
 バリデーションチェックを行う。<br>
 Controllerから呼び出される。<br>
-
 ```php
 // rules バリデーションチェック処理はここに記述
 public function rules()
@@ -307,6 +306,17 @@ public function rules()
     return [
         'name' => 'required|max:16'
     ];
+}
+```
+
+Controllerにてフォームリクエストバリデーションの呼び出し設定。
+```php
+use App\Http\Requests\SampleRequest;
+
+public function sample(SampleRequest $request)
+{
+    // バリデーション済みデータの取得
+    $validated = $request->validated();
 }
 ```
 
