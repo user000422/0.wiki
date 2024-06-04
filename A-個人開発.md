@@ -7,6 +7,12 @@
 Yahoo news（Yahoo news APIはない）<br>
 Selenium<br>
 
+**■EC2**<br>
+インスタンスタイプ: t3.nano<br>
+ストレージ: 10GB（個人HPは10GB程度でいいらしい）<br>
+
+**■Dynamo**<br>
+<br>
 
 <br>
 
