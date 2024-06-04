@@ -318,6 +318,7 @@ public function sample(SampleRequest $request)
 {
     // バリデーション済みデータの取得
     $validated = $request->validated();
+    $name = $validated['sample-name'];
 }
 ```
 
