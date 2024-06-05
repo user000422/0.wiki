@@ -256,7 +256,8 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 ```shell
 # artisan マイグレーションスクリプトファイルの作成（テーブル単位）
 # ファイル名規則 : create_{作成したいテーブル名}_table
-php artisan make:migration create_sample_table
+# テーブル名は複数形であること（Laravel公式）
+php artisan make:migration create_samples_table
 
 # マイグレーション + MySQL に必要なパッケージのインストール
 dnf install php-pdo
@@ -272,7 +273,7 @@ php artisan migrate
 // up : テーブル作成
 public function up(): void
 {
-    Schema::create('sample', function (Blueprint $table) {
+    Schema::create('samples', function (Blueprint $table) {
         $table->bigIncrements('id');
         $table->integer('age');
         $table->string('user_name');
@@ -281,10 +282,7 @@ public function up(): void
 }
 
 // down : テーブル削除
-public function down(): void
-{
-    //
-}
+public function down(): void{ /**/ }
 ```
 
 <br>
@@ -293,7 +291,11 @@ public function down(): void
 ORM（Object-Relational Mapping）である。<br>
 アクティブレコードによるデーター操作の実装です。<br>
 他の名前を明示的に指定しない限り、クラス名を複数形の「スネークケース」にしたものが、テーブル名として使用されます。<br>
+モデルクラスの命名規則（Laravel公式） : テーブル名は複数形。モデルクラス名は単数系。<br>
+
+**■モデルクラス**
 ```php
+
 ```
 
 <br>
