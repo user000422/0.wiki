@@ -337,9 +337,9 @@ viewでエラーメッセージを設定。
 ```html
 <!-- errorディレクティブ -->
 @error('name')
-<p>{{$message}}</p> <!-- ここにエラーメッセージ -->
-<input type="text" name="name">
+<p>{{ $message }}</p> <!-- ここにエラーメッセージ 名称は「message」で固定 -->
 @enderror
+<input type="text" name="name">
 ```
 
 <br>
