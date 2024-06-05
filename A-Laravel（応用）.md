@@ -24,6 +24,11 @@ public function index()
 
 # セッション管理
 ```php
+// Cookie 取得
+$sample_cookie = $request->cookie('キー');
+
+// Cookie 保存
+$response->cookie('キー', '値', '期限');
 ```
 
 <br>
