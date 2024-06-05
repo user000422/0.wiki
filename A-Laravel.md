@@ -339,7 +339,9 @@ viewでエラーメッセージを設定。
 @error('name')
 <p>{{ $message }}</p> <!-- ここにエラーメッセージ 名称は「message」で固定 -->
 @enderror
-<input type="text" name="name">
+
+<!-- old : エラーによるリダイレクト前の入力値を保持する。 -->
+<input type="text" value="{{ old('name') }}" name="name">
 ```
 
 <br>
