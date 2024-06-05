@@ -298,6 +298,11 @@ ORM（Object-Relational Mapping）である。<br>
 
 ```
 
+**■Controller（DB操作の例）**
+```php
+use use App\Models\Sample;
+```
+
 <br>
 
 # サービスクラス
