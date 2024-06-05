@@ -29,6 +29,9 @@ $sample_cookie = $request->cookie('キー');
 
 // Cookie 保存
 $response->cookie('キー', '値', '期限');
+
+// hasCookie 存在チェック
+if($request->hasCookie('キー')) { /* cookieが存在します。*/ }
 ```
 
 <br>
