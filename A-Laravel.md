@@ -261,6 +261,9 @@ php artisan make:migration create_sample_table
 # マイグレーション + MySQL に必要なパッケージのインストール
 dnf install php-pdo
 dnf install php-mysql
+
+# artisan マイグレーション実行
+php artisan migrate
 ```
 
 ```php
