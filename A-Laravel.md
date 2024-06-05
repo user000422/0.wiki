@@ -252,9 +252,32 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 # マイグレーション
 データベースのバージョン管理機能。<br>
 マイグレーションスクリプトファイルの場所 `database/migrations`。<br>
+手順 : `スクリプトファイル作成` -> `スクリプトファイル編集` -> ``<br>
 ```shell
 # artisan マイグレーションスクリプトファイルの作成（テーブル単位）
+# ファイル名規則 : create_{作成したいテーブル名}_table
 php artisan make:migration create_sample_table
+```
+
+```php
+// マイグレーションスクリプトファイル database/migrations/～
+
+// up : テーブル作成
+public function up(): void
+{
+    Schema::create('sample', function (Blueprint $table) {
+        $table->bigIncrements('id');
+        $table->integer('age');
+        $table->string('user_name');
+        $table->timestamps(); // カラムが2つ作成「created_at」「updated_at」
+    }
+}
+
+// down : テーブル削除
+public function down(): void
+{
+    //
+}
 ```
 
 <br>
