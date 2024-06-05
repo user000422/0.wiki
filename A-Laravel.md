@@ -249,6 +249,16 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 ```
 <br>
 
+# マイグレーション
+データベースのバージョン管理機能。<br>
+マイグレーションスクリプトファイルの場所 `database/migrations`。<br>
+```shell
+# artisan マイグレーションスクリプトファイルの作成（テーブル単位）
+php artisan make:migration create_sample_table
+```
+
+<br>
+
 # Eloquent エロクワント
 ORM（Object-Relational Mapping）である。<br>
 アクティブレコードによるデーター操作の実装です。<br>
