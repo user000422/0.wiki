@@ -49,6 +49,27 @@ Route::resource('sample', SampleController::class);
 ```
 <br>
 
+# サービスプロバイダー
+サービスプロバイダはアプリケーションに登録しないと動作しない（`config/app.php`）<br>
+```php
+// サービスプロバイダ
+namespace App/Providers;
+
+use Illuminate/Support/ServiceProvider;
+use Illuminate/Support/Facades/View; // ビューコンポーザ用
+
+class SampleServiceProvider extends ServiceProvider
+{
+    // boot アプリ起動時処理
+    public function boot()
+    {
+        // ビューコンポーザ 第一引数:ビュー名、第二引数:関数（またはクラス）
+        View::composer('sample_view', 'xxx/xxx');
+    }
+}
+```
+<br>
+
 # CI/CD
 deployerを手動で使えるようにする。<br>
 GitHub Actions。<br>
