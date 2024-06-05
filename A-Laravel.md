@@ -257,6 +257,10 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 # artisan マイグレーションスクリプトファイルの作成（テーブル単位）
 # ファイル名規則 : create_{作成したいテーブル名}_table
 php artisan make:migration create_sample_table
+
+# マイグレーション + MySQL に必要なパッケージのインストール
+dnf install php-pdo
+dnf install php-mysql
 ```
 
 ```php
