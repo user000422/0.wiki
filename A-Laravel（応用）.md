@@ -27,7 +27,7 @@ public function index()
 // Cookie 取得
 $sample_cookie = $request->cookie('キー');
 
-// Cookie 保存: キー名、値、期限
+// Cookie 保存（キー名, 値, 期限）
 $response->cookie($key_name, $value, 100);
 
 // hasCookie 存在チェック
