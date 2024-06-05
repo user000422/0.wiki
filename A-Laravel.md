@@ -295,7 +295,13 @@ ORM（Object-Relational Mapping）である。<br>
 
 **■モデルクラス**
 ```php
+class Sample extends Model
+{
+    use HasFactory;
 
+    // テーブル名の設定
+    protected $table = 'sample';
+}
 ```
 
 **■Controller（DB操作の例）**
