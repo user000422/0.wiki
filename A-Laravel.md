@@ -60,14 +60,15 @@ composer create-project "laravel/laravel=10.*" sample-app
 
 | Path | 説明 |
 | --- | --- |
-| `app/Http` | ★ アプリのプログラム `Controllers` `Requests` `Middleware` |
-| `resources/views` | ★ テンプレート |
-| `storage/logs/laravel.log` | ログ |
-| `config/database.php` | DB設定 |
-| `config/logging.php` | ログ設定 |
-| `config/app.php` | サービスプロバイダ登録 |
-| `public/img` | 表示用画像格納 |
-| `public/css` | css |
+| .env | 環境変数 |
+| app/Http | ★ アプリのプログラム `Controllers` `Requests` `Middleware` |
+| resources/views | ★ テンプレート |
+| storage/logs/laravel.log | ログ |
+| config/database.php | DB設定 |
+| config/logging.php | ログ設定 |
+| config/app.php | サービスプロバイダ登録 |
+| public/img | 表示用画像格納 |
+| public/css | css |
 
 <br>
 
