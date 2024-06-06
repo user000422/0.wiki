@@ -4,4 +4,11 @@
 `Tailwind` を使用した設計。<br>
 2つのフロントエンドスタックを選択する。（`Livewire` `Inertia.js`）<br>
 
+**■導入**<br>
+```shell
+cd [Laravel project]
+composer require laravel/jetstream
+```
+
+
 <br>
