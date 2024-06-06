@@ -11,7 +11,11 @@ Laravel9に導入してみた。 https://qiita.com/MS-0610/items/d86c0936b4b06ae
 **■導入**<br>
 ```shell
 cd [Laravelプロジェクト]
+
+# インストール fortify
 composer require laravel/fortify
+php artisan fortify:install
+
 php artisan vendor:publish --provider="Laravel\Fortify\FortifyServiceProvider"
 php artisan migrate
 ```
