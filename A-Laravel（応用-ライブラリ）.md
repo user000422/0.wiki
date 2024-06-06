@@ -61,6 +61,9 @@ JetStreamを使用しない場合は「registration」「resetPasswords」「ema
 
 ルーティング : `app/Providers/RouteServiceProvider.php`<br>
 
+**■View**<br>
+公式ドキュメントや公式のソースから `resources/views/auth/…` に作成したい意図を感じる。<br>
+
 ```
 memo: 作成しなければならない画面
 ログイン前
