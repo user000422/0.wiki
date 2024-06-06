@@ -1,5 +1,4 @@
-【Laravel】初めての認証（Laravel8でJetstreamを使う）　https://qiita.com/manbolila/items/498aae00f3574c72f031<br>
-Laravelの認証系パッケージを整理する　https://zenn.dev/localdisk/articles/a338175e913410<br>
+Aceに不人気ポジションを与え、右腕に良いポジションを与えたことが難色ということ。<br>
 
 `return redirect('posts/index')->with(['success' => '成功しました']);`<br>
 
