@@ -9,7 +9,7 @@
 cd [Laravel project]
 composer require laravel/jetstream
 
-// 下記のどちらかを選択
+# 下記のどちらかを選択（livewire, inertia）
 php artisan jetstream:install livewire
 php artisan jetstream:install inertia
 ```
