@@ -23,7 +23,7 @@ php artisan vendor:publish --provider="Laravel\Fortify\FortifyServiceProvider"
 php artisan migrate
 ```
 
-**■使用機能の有効化（無効化）**<br>
+**■（必須）使用機能の有効化（無効化）**<br>
 `config/fortify.php`<br>
 使う機能のみを有効化することができる仕組みがあります。<br>
 JetStreamを使用しない場合は「registration」「resetPasswords」「emailVerification」のみ有効にすること。<br>
@@ -36,7 +36,7 @@ JetStreamを使用しない場合は「registration」「resetPasswords」「ema
 `create_users_table.php`<br>
 自動で作成される。<br>
 
-**■サービスプロバイダ登録**<br>
+**■（必須）サービスプロバイダ登録**<br>
 `config/app.php`<br>
 ```php
 'providers' => [
