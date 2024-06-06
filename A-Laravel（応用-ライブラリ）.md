@@ -21,7 +21,8 @@ php artisan migrate
 ```
 
 **■使用機能の有効化（無効化）**<br>
-使う機能のみを有効化することができる仕組みがあります。`config/fortify.php`<br>
+`config/fortify.php`<br>
+使う機能のみを有効化することができる仕組みがあります。<br>
 JetStreamを使用しない場合は「registration」「resetPasswords」「emailVerification」のみ有効にすること。<br>
 
 <br>
