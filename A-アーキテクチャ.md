@@ -16,6 +16,7 @@
 ・O（open/closed principle）
 開放閉鎖の原則。<br>
 新しいモジュール、コードを追加しやすいこと。<br>
+上位のモジュールは下位のモジュールの影響を受けないこと。（下位モジュールの変更による影響）<br>
 
 ・L（Liskov substitution principle）
 リスコフの置換原則。<br>
