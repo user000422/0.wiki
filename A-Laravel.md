@@ -53,7 +53,7 @@ composer create-project "laravel/laravel=10.*" sample-app
 | bootstrap | アプリ実行時に最初に行われるプログラム 基本的に変更しない |
 | config | 設定関連 |
 | database | DB関連 |
-| public | 外部公開用 `JavaScript` `css` `画像` |
+| public | 外部公開用 `JavaScript` `css` `画像` ドキュメントルート |
 | resources | ★ コンパイル前の外部公開用 `html（テンプレート）` `JavaScript` `× css` `画像` |
 | routes | ★ ルート関連 `web.php` |
 | storage | ファイル保存 `logs` エラーログ |
