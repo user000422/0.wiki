@@ -3,7 +3,6 @@
 強み : あらゆる実装を簡単にカスタムできる。<br>
 ログイン、登録、パスワードリセット、メール認証。<br>
 ルートとコントローラーを提供するだけ。<br>
-使う機能のみを有効化することができる仕組みがあります。`config/fortify.php`<br>
 
 Laravel9に導入してみた。 https://qiita.com/MS-0610/items/d86c0936b4b06aedc759<br>
 ベテランのおすすめ「Fortifyをカスタムして使うのが一番。」<br>
@@ -16,6 +15,10 @@ composer require laravel/fortify
 php artisan vendor:publish --provider="Laravel\Fortify\FortifyServiceProvider"
 php artisan migrate
 ```
+
+**■使用機能の有効化（無効化）**<br>
+使う機能のみを有効化することができる仕組みがあります。`config/fortify.php`<br>
+JetStreamを使用しない場合は「registration」「resetPasswords」「emailVerification」のみ有効にすること。<br>
 
 <br>
 
