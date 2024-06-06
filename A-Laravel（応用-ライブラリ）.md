@@ -45,6 +45,7 @@ JetStreamを使用しない場合は「registration」「resetPasswords」「ema
 **■ビュー用のルーティングを無効化する**<br>
 `config/fortify.php`<br>
 `'views' => false,`<br>
+※無効化すると/loginがGETサポートしなくなる。<br>
 
 **■マイグレーション**<br>
 `create_users_table.php`<br>
