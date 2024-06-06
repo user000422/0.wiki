@@ -8,6 +8,14 @@
 ベテランのおすすめ「Fortifyをカスタムして使うのが一番。」<br>
 ベテランのおすすめ「自分が今から使うならFortify。」<br>
 
+**■導入**<br>
+```shell
+cd [Laravelプロジェクト]
+composer require laravel/fortify
+php artisan vendor:publish --provider="Laravel\Fortify\FortifyServiceProvider"
+php artisan migrate
+```
+
 <br>
 
 # Jetstream
