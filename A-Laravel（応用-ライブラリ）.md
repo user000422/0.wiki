@@ -17,7 +17,9 @@ cd [Laravelプロジェクト]
 composer require laravel/fortify
 php artisan fortify:install
 
+# 関連ファイルを作成
 php artisan vendor:publish --provider="Laravel\Fortify\FortifyServiceProvider"
+
 php artisan migrate
 ```
 
