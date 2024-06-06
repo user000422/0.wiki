@@ -18,6 +18,7 @@ php artisan jetstream:install inertia
 npm install
 npm run build
 
+# マイグレーション
 php artisan migrate
 ```
 
