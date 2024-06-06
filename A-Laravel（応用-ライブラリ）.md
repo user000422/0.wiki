@@ -13,6 +13,12 @@ composer require laravel/jetstream
 # 下記のどちらかを選択（livewire, inertia）
 php artisan jetstream:install livewire
 php artisan jetstream:install inertia
+
+# インストール後
+npm install
+npm run build
+
+php artisan migrate
 ```
 
 
