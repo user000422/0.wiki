@@ -46,7 +46,7 @@ composer create-project "laravel/laravel=10.*" sample-app
 <br>
 
 # ディレクトリ解説（どのプロジェクトでも共通）
-綺麗にまとめた。
+アプリケーションを公開する場合は`public`をドキュメントルートにすること。<br>
 | ディレクトリ名 | 説明 |
 | --- | --- |
 | app | ★ アプリのプログラム `Controller` `Model` 開発したソースを格納 |
