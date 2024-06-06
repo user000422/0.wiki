@@ -11,22 +11,4 @@
 オプションでAPIサポート（`Laravel Sanctum`）。<br>
 オプションで2つのフロントエンドスタックを選択する。（`Livewire` `Inertia.js`）<br>
 
-**■導入**<br>
-```shell
-cd [Laravel project]
-composer require laravel/jetstream
-
-# 下記のどちらかを選択（livewire, inertia）
-php artisan jetstream:install livewire
-php artisan jetstream:install inertia
-
-# インストール後
-npm install
-npm run build
-
-# マイグレーション
-php artisan migrate
-```
-
-
 <br>
