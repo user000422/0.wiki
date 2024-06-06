@@ -32,6 +32,10 @@ JetStreamを使用しない場合は「registration」「resetPasswords」「ema
 `config/fortify.php`<br>
 `'views' => false,`<br>
 
+**■マイグレーション**<br>
+`create_users_table.php`<br>
+自動で作成される。<br>
+
 ```
 memo: 作成しなければならない画面
 ログイン前
