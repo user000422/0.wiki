@@ -30,6 +30,22 @@ JetStreamを使用しない場合は「registration」「resetPasswords」「ema
 `config/fortify.php`<br>
 `'views' => false,`<br>
 
+```
+memo: 作成しなければならない画面
+ログイン前
+・ユーザ登録画面 resources/views/auth/register.blade.php
+・ログイン画面 resources/views/auth/login.blade.php
+・パスワードリセット申請画面 resources/views/auth/forgot-password.blade.php
+・パスワードリセット画面 resources/views/auth/reset-password.blade.php
+
+ログイン後
+・パスワード変更画面 resources/views/profile/password.blade.php
+・プロフィール変更画面 resources/views/profile/edit.blade.php
+・2要素認証QRコード表示画面 resources/views/auth/two-factor-authentication.blade.php
+・2要素認証用パスワード再入力画面 resources/views/auth/confirm-password.blade.php
+・2要素認証コード入力画面 resources/views/auth/two-factor-challenge.blade.php
+```
+
 <br>
 
 # Jetstream
