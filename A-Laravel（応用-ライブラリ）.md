@@ -27,6 +27,20 @@ php artisan migrate
 `config/fortify.php`<br>
 使う機能のみを有効化することができる仕組みがあります。<br>
 JetStreamを使用しない場合は「registration」「resetPasswords」「emailVerification」のみ有効にすること。<br>
+```php
+    'features' => [
+        Features::registration(),
+        Features::resetPasswords(),
+        Features::emailVerification()
+        //Features::updateProfileInformation(),
+        //Features::updatePasswords(),
+        //Features::twoFactorAuthentication([
+        //    'confirm' => true,
+        //    'confirmPassword' => true,
+        //    // 'window' => 0,
+        //]),
+    ],
+```
 
 **■ビュー用のルーティングを無効化する**<br>
 `config/fortify.php`<br>
