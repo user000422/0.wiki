@@ -1,6 +1,7 @@
 # Jetstream
 スターターキット。<br>
-ログイン、登録、メール認証、二要素認証、セッション管理、Sanctum経由のAPI、チーム管理。<br>
+ログイン、登録、メール認証、二要素認証、セッション管理、チーム管理。<br>
+オプションでLaravel Sanctum。<br>
 `Tailwind` を使用した設計。<br>
 2つのフロントエンドスタックを選択する。（`Livewire` `Inertia.js`）<br>
 
