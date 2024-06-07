@@ -1,4 +1,3 @@
-Aceに不人気ポジションを与え、右腕に良いポジションを与えたことが難色ということ。<br>
 
 `return redirect('posts/index')->with(['success' => '成功しました']);`<br>
 
