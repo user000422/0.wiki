@@ -90,8 +90,6 @@ pingt : white2 : `pp5p5`<br>
 OpenAPI Generator<br>
 
 ツール URLからテキストを取得 https://mugen-tools.com/tools/urltotext.php<br>
-お知らせページ `https://mabinogi.nexon.co.jp/notice`<br>
-イベントページ `https://mabinogi.nexon.co.jp/notice/eventBoardList.asp`<br>
 
 NRIセキュアブログ https://www.nri-secure.co.jp/blog<br>
 
