@@ -224,7 +224,7 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
   <!-- @yield 指定セクションを埋め込む -->
   <title>@yield('sample_section_name')</title>
 
-  <!-- css publicディレクトリを参照する -->
+  <!-- css public/css ディレクトリを参照する -->
   <link rel="stylesheet" href="{{ asset('css/app.css') }}">
 </head>
 <body>
