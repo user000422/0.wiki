@@ -55,6 +55,12 @@ class Sample extends Model
 
     // テーブル名の設定
     protected $table = 'sample';
+
+    // ローカルスコープ（ 命名: scope + 用途名を大文字始まり） 
+    public function scopeActive($query)
+    {
+        $query->where('votes', '>', 100);
+    }
 }
 ```
 
@@ -79,6 +85,30 @@ public function index()
         // カラム => 値
         'name' => 'Sato Taro'
     ]);
+}
+```
+
+<br>
+
+# ローカルスコープ
+Modelに定義しControllerから呼び出す。<br>
+関数名規則は「scope」+「用途名（頭文字は大文字）」。<br>
+```php
+// Model Class
+
+public function scopeActive($query)
+{
+    // Laravel9以降は「return」を省略推奨
+    $query->where('delete_flg', '0');
+}
+```
+
+```php
+// Controller
+
+public function index($query)
+{
+    $result = Sample::active()->get();
 }
 ```
 
