@@ -37,8 +37,11 @@ services:
   db:
     image: mysql
     restart: always
+
+    # 環境変数
     environment:
       MYSQL_PASSWORD: password
+      MYSQL_ROOT_PASSWORD: password  # root用パスワード ※なぜか必須
     ports:
       - "3306:3306"
 ```
