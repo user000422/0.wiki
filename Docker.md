@@ -106,6 +106,9 @@ services:
 
     ports:
       - 80:80
+
+    tty: true  # これがないとコンテナ起動ができなかった 理由はまだ分からない
+
     restart: always # 毎回起動
 
     # volumes ローカルとコンテナのファイル（ディレクトリ）をマウント
