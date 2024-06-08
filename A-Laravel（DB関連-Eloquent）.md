@@ -79,6 +79,9 @@ public function index()
     // where : レコードを取得 条件指定（自由）
     $result = Sample::where('name', 'Sato')->get();
 
+    // count : 集計 レコード数を取得
+    $result = Sample::where('color', 'red')->count();
+
     // create : レコードを追加
     // Modelに定義（ protected $fillable = ['name']; ）が必須
     $result = Sample::create([
