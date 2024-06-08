@@ -91,6 +91,7 @@ public function index()
 <br>
 
 # ローカルスコープ
+あらかじめ便利なSQLをModelに定義する。<br>
 Modelに定義しControllerから呼び出す。<br>
 関数名規則は「scope」+「用途名（頭文字は大文字）」。<br>
 ```php
