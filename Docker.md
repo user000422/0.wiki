@@ -94,7 +94,7 @@ RUN apt update \
 DockerComposeの設定ファイル。<br>
 コロン区切り … マッピング（ホスト側:コンテナ側）
 ```yml
-version: '2'
+version: '3'
 
 services:
   ap: # コンテナ
