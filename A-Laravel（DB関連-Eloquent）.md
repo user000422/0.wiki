@@ -109,6 +109,7 @@ public function scopeActive($query)
 
 public function index($query)
 {
+    // ローカルスコープを呼び出す テーブル名::スコープ名
     $result = Sample::active()->get();
 }
 ```
