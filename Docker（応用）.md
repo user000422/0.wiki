@@ -28,3 +28,19 @@ WORKDIR /
 
 ```
 <br>
+
+# MySQL
+```yaml
+version: '3'
+
+services:
+  db:
+    image: mysql
+    restart: always
+    environment:
+      MYSQL_PASSWORD: password
+    ports:
+      - "3306:3306"
+```
+<br>
+
