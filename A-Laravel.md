@@ -320,6 +320,13 @@ public function index()
 {
     // all : 全てのレコードを取得
     $result = Sample::all();
+
+    // create : レコードを追加
+    // Modelに定義（ protected $fillable = ['name']; ）が必須
+    $result = Sample::create([
+        // カラム => 値
+        'name' => 'Sato Taro'
+    ]);
 }
 ```
 
