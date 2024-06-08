@@ -256,7 +256,7 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 # マイグレーション
 データベースのバージョン管理機能。<br>
 マイグレーションスクリプトファイルの場所 `database/migrations`。<br>
-手順 : `スクリプトファイル作成` -> `スクリプトファイル編集` -> ``<br>
+手順 : `スクリプトファイル作成` -> `スクリプトファイル編集` -> `マイグレーション`<br>
 ```shell
 # artisan マイグレーションスクリプトファイルの作成（テーブル単位）
 # ファイル名規則 : create_{作成したいテーブル名}_table
@@ -286,7 +286,11 @@ public function up(): void
 }
 
 // down : テーブル削除
-public function down(): void{ /**/ }
+public function down(): void
+{
+        // dropColumn('カラム名')だけでよい
+        $table->dropColumn('age');
+}
 ```
 
 <br>
@@ -311,6 +315,12 @@ class Sample extends Model
 **■Controller（DB操作の例）**
 ```php
 use use App\Models\Sample;
+
+public function index()
+{
+    // all : 全てのレコードを取得
+    $result = Sample::all();
+}
 ```
 
 <br>
