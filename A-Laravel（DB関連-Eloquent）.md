@@ -37,7 +37,7 @@ public function up(): void
         $table->increments('id'); // 自動採番
         $table->bigIncrements('id');
         $table->integer('age');
-        $table->string('user_name');
+        $table->string('password');
         $table->timestamps(); // カラムが2つ作成「created_at」「updated_at」
     }
 }
