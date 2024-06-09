@@ -26,6 +26,14 @@ public function index()
 セッションID … クライアントごとにIDとなる値をクッキーとして保管。<br>
 クライアントごとの情報はセッションIDに関連付けてデータベースに保存。<br>
 ```php
+// session 取得
+$result = $request->session()->get('session_name');
+
+// session 保存
+$request->session()->put('session_name', $value);
+```
+
+```php
 // Cookie 取得
 $sample_cookie = $request->cookie('キー');
 
