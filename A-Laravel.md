@@ -282,7 +282,7 @@ public function rules()
     // between:num_min,num_max : 桁数範囲指定
     return [
         'name' => 'required|max:16',
-        'age'  => 'numeric|between:0,120'
+        'age'  => 'numeric|between:0,120',
         'name' => 'required|string|confirmed|min:8',
     ];
 }
