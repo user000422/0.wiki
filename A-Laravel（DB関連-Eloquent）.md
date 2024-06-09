@@ -72,12 +72,6 @@ class Sample extends Model
 
     // テーブル名の設定
     protected $table = 'sample';
-
-    // ローカルスコープ（ 命名: scope + 用途名を大文字始まり） 
-    public function scopeActive($query)
-    {
-        $query->where('votes', '>', 100);
-    }
 }
 ```
 
@@ -114,6 +108,7 @@ Modelに定義しControllerから呼び出す。<br>
 ```php
 // Model Class
 
+// ローカルスコープ（ 命名: scope + 用途名を大文字始まり） 
 public function scopeActive($query)
 {
     // Laravel9以降は「return」を省略推奨
