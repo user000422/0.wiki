@@ -61,8 +61,8 @@ Route::resource('sample', SampleController::class);
 ```html
 <!-- blade -->
 <from action="sample" method="post">
-@csrf
-@method('PUT') <!-- POST GET 以外を扱いたい場合はここで設定 -->
+    @csrf
+    @method('PUT') <!-- POST GET 以外を扱いたい場合はここで設定 -->
 <\form>
 ```
 <br>
