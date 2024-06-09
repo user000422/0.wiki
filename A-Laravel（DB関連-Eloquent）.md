@@ -21,6 +21,9 @@ dnf install php-mysql
 
 # artisan マイグレーション実行
 php artisan migrate
+
+# artisan make:model モデルを作成
+php artisan make:model SampleTable
 ```
 
 ```php
