@@ -33,6 +33,14 @@ public function index()
 | database | データベースに保存 | セキュア 大量アクセスに弱い |
 
 ```php
+// セッション設定: config/session.php
+
+// driver : セッション保存方法
+// file, database
+'driver' => env('SESSION_DRIVER', 'file'),
+```
+
+```php
 // session 取得
 $sesdata = $request->session()->get('session_name');
 
