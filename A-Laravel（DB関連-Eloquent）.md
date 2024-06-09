@@ -132,3 +132,16 @@ public function index($query)
 ```
 
 <br>
+
+# has One
+主テーブルと従テーブルからデータを取り出す。<br>
+
+```php
+// Model
+
+```
+
+
+<br>
+
+
