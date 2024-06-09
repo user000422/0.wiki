@@ -23,6 +23,8 @@ public function index()
 <br>
 
 # セッション管理
+セッションID … クライアントごとにIDとなる値をクッキーとして保管。<br>
+クライアントごとの情報はセッションIDに関連付けてデータベースに保存。<br>
 ```php
 // Cookie 取得
 $sample_cookie = $request->cookie('キー');
