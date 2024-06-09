@@ -283,6 +283,7 @@ public function rules()
     return [
         'name' => 'required|max:16',
         'age'  => 'numeric|between:0,120'
+        'name' => 'required|string|confirmed|min:8',
     ];
 }
 
