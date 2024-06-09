@@ -30,6 +30,7 @@ php artisan migrate
 public function up(): void
 {
     Schema::create('samples', function (Blueprint $table) {
+        // Nullはデフォルトで許容しない
         $table->bigIncrements('id');
         $table->integer('age');
         $table->string('user_name');
