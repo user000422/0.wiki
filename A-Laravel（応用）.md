@@ -57,6 +57,14 @@ php artisan make:controller SampleController --resource
 # ルーティングも1行で対応可能
 Route::resource('sample', SampleController::class);
 ```
+
+```html
+<!-- blade -->
+<from action="sample" method="post">
+@csrf
+@method('PUT') <!-- POST GET 以外を扱いたい場合はここで設定 -->
+<\form>
+```
 <br>
 
 # サービスプロバイダー
