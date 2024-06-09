@@ -59,12 +59,15 @@ $response->cookie($key_name, $value, 100);
 // hasCookie 存在チェック
 if($request->hasCookie('キー')) { /* cookieが存在します。*/ }
 ```
+<br>
 
 **■セッション管理をデータベースにする場合**<br>
 Laravelで決められたセッション専用のテーブルで管理する必要がある。<br>
 ```shell
-# テーブルの作成
+# マイグレーションファイルの作成（テーブル名「sessions」）
 php artisan session:table
+# マイグレーションの実行
+php artisan migrate
 ```
 
 <br>
