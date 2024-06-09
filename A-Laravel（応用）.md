@@ -27,7 +27,7 @@ public function index()
 クライアントごとの情報はセッションIDに関連付けてデータベースに保存。<br>
 ```php
 // session 取得
-$result = $request->session()->get('session_name');
+$sesdata = $request->session()->get('session_name');
 
 // session 保存
 $request->session()->put('session_name', $value);
