@@ -25,6 +25,12 @@ public function index()
 # セッション管理
 セッションID … クライアントごとにIDとなる値をクッキーとして保管。<br>
 クライアントごとの情報はセッションIDに関連付けてデータベースに保存。<br>
+
+| セッション保存方法 | 詳細 | 備考 |
+| --- | --- | --- |
+| file | アプリケーションサーバに保存 | デフォルト |
+| cookie | | |
+
 ```php
 // session 取得
 $sesdata = $request->session()->get('session_name');
