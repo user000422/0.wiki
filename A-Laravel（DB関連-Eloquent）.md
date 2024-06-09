@@ -134,13 +134,27 @@ public function index($query)
 <br>
 
 # has One
-主テーブルと従テーブルからデータを取り出す。<br>
+1対1。主テーブルに紐づく従テーブルのレコードを取得。<br>
+「LEFT JOIN」のようなイメージ。<br>
 
 ```php
-// Model
+// Model 主テーブル
 
+public function sub()
+{
+    // 引数: 従テーブルのモデル
+    return $this->hasOne(Sub::class);
+}
 ```
+```php
+// Controller
 
+public function index()
+{
+    // 主テーブル::条件->主テーブルモデルで定義したhasOne用メソッド
+    $result = Main::find(1)->sub;
+}
+```
 
 <br>
 
