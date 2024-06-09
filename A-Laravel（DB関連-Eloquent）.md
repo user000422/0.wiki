@@ -80,9 +80,6 @@ use use App\Models\Sample;
 
 public function index()
 {
-    // all : 全てのレコードを取得
-    $result = Sample::all();
-
     // find : レコードを取得 条件指定（PrimaryKey）
     $result = Sample::find(10);
 
