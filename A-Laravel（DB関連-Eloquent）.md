@@ -94,7 +94,8 @@ public function index()
     // Modelに定義（ protected $fillable = ['name']; ）が必須
     $result = Sample::create([
         // カラム => 値
-        'name' => 'Sato Taro'
+        'name' => 'Sato Taro',
+        'password' => Hash::make($request->password),
     ]);
 }
 ```
