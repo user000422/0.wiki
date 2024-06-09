@@ -57,6 +57,12 @@ class Sample extends Model
 {
     use HasFactory;
 
+    // fillable : 指定カラムの更新（挿入）を許可
+    protected $fillable = ['name'];
+
+    // guarded : 指定カラムの更新（挿入）を禁止 自動採番のPrimaryKey等を記述しておく
+    protected $guarded = ['id'];
+
     // テーブル名の設定
     protected $table = 'sample';
 
