@@ -60,6 +60,13 @@ $response->cookie($key_name, $value, 100);
 if($request->hasCookie('キー')) { /* cookieが存在します。*/ }
 ```
 
+**■セッション管理をデータベースにする場合**<br>
+Laravelで決められたセッション専用のテーブルで管理する必要がある。<br>
+```shell
+# テーブルの作成
+php artisan session:table
+```
+
 <br>
 
 # REST API
