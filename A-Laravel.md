@@ -118,7 +118,7 @@ laravelのバージョンにより記述が異なる。（Laravel7構文 `Route:
 // Use宣言 使用するClassのパスを設定（Laravel 8）
 use App\Http\Controllers\SampleController; // useも指定しなければならない
 
-# 基本型 : HTTPメソッド URL, [コントローラー::class, 'メソッド名']
+// 基本型 : HTTPメソッド URL, [コントローラー::class, 'メソッド名']
 Route::get('/sample', [SampleController::class, 'index']);
 
 // ルートパラメータを渡す（アクションメソッドの引数をテンプレートへ渡す）
