@@ -20,6 +20,7 @@ public function index()
 }
 
 // POST asForm Formとして送信
+// コンテンツタイプ（x-www-form-urlencoded）
 $response = Http::asForm()->post('http://sample.co.jp/sample_endpoint', [
     'username' => $login_id,
 ]);
