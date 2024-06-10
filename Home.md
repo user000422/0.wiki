@@ -1,3 +1,4 @@
+シューズキーパー 小さいの<br>
 
 `return redirect('posts/index')->with(['success' => '成功しました']);`<br>
 
