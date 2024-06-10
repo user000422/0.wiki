@@ -112,16 +112,14 @@ php artisan make:provider SampleServiceProvider
 特定のアドレスにアクセスした際にどの処理を実行するか割り当てる。<br>
 Webアプリケーションのルート定義は `routes/web.php` で行う。<br>
 ` routes/web.php ` 以外は使用しない。<br>
-laravelのバージョンによりルーティングの記述が異なる<br>
+laravelのバージョンにより記述が異なる。（Laravel7構文 `Route::get('/', 'SampleController@index'`）<br>
 
 ```php
-// ※右記はLaravel7構文 Route::get('/', 'SampleController@index');
-
-// 基本型（Laravel 8）
+// Use宣言 使用するClassのパスを設定（Laravel 8）
 use App\Http\Controllers\SampleController; // useも指定しなければならない
 
-# get URL, [コントローラー::class, 'メソッド名']
-Route::get('/', [SampleController::class, 'index']);
+# 基本型 : HTTPメソッド URL, [コントローラー::class, 'メソッド名']
+Route::get('/sample', [SampleController::class, 'index']);
 
 // ルートパラメータを渡す（アクションメソッドの引数をテンプレートへ渡す）
 Route::get('sample/{sample_data?}', [SampleController::class, 'index']);
