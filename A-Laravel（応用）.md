@@ -18,6 +18,12 @@ public function index()
   $response = Http::get('http://sample-api');
   echo $response->body();
 }
+
+// POST asForm Formとして送信
+$response = Http::asForm()->post('http://sample.co.jp/sample_endpoint', [
+    'username' => $login_id,
+]);
+$data = $response->json();
 ```
 
 <br>
