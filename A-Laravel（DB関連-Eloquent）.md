@@ -7,12 +7,13 @@
 
 # マイグレーション
 データベースのバージョン管理機能。<br>
+テーブル名は複数形であること。（Laravel公式）<br>
+カラム名はスネークケースかつ基本は単数形であること。（Laravel公式）<br>
 マイグレーションスクリプトファイルの場所 `database/migrations`。<br>
 手順 : `スクリプトファイル作成` -> `スクリプトファイル編集` -> `マイグレーション`<br>
 ```shell
 # artisan マイグレーションスクリプトファイルの作成（テーブル単位）
 # ファイル名規則 : create_{作成したいテーブル名}_table
-# テーブル名は複数形であること（Laravel公式）
 php artisan make:migration create_samples_table
 
 # マイグレーション + MySQL に必要なパッケージのインストール
