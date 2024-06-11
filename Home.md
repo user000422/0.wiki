@@ -1,4 +1,5 @@
 シューズキーパー 小さいの<br>
+ページネーション覚える<br>
 
 `return redirect('posts/index')->with(['success' => '成功しました']);`<br>
 
