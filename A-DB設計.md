@@ -56,5 +56,7 @@
 **■NotNull制約**<br>
 可能な限りNotNullであること。Nullはバグの温床。<br>
 
+MySQL : bool値を入れるカラムには「tinyint(1) … intのようなもの」を利用する（要確認）<br>
+
 <br>
 
