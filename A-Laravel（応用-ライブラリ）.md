@@ -10,7 +10,7 @@ composer require laravel/passport
 # マイグレーション
 php artisan migrate
 
-# キー、クライアントの作成
+# 設定ファイル、キー、クライアントの作成
 php artisan passport:install
 ```
 
