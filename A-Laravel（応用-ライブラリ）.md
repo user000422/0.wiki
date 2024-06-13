@@ -48,7 +48,8 @@ public function boot()
 }
 ```
 
-**■config/auth.phpの編集**
+**■config/auth.phpの編集**<br>
+編集後クリアすること `php artisan config:clear`
 ```php
 'guards' => [
     'web' => [
