@@ -1,5 +1,6 @@
 # Passport
 Laravelアプリケーションに完全なOAuth2サーバー実装を数分で提供します。<br>
+Laravel Passportを実際に体験してみる https://qiita.com/miriwo/items/857ae5d156fcdec4c65a<br>
 
 ```shell
 cd [Laravelプロジェクト]
