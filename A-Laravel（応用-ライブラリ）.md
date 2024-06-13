@@ -1,6 +1,19 @@
 # Passport
 OAuth2。<br>
 
+```
+cd [Laravelプロジェクト]
+
+# インストール
+composer require laravel/passport
+
+# マイグレーション
+php artisan migrate
+
+# キー、クライアントの作成
+php artisan passport:install
+```
+
 <br>
 
 # Fortify（フォーティファイ）
