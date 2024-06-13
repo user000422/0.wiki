@@ -41,7 +41,24 @@ public function boot()
 }
 ```
 
+**■config/auth.phpの編集**
+```php
+'guards' => [
+    'web' => [
+        'driver' => 'session',
+        'provider' => 'users',
+    ],
+
+    'api' => [
+        'driver' => 'passport',
+        'provider' => 'users',
+    ],
+],
+```
+
+
 <br>
+
 
 # Fortify（フォーティファイ）
 フロントエンドに依存しないバックエンド認証。<br>
