@@ -20,6 +20,7 @@ sodiumがなければ … `dnf install php-sodium`<br>
 
 ****■テーブル****<br>
 oauth_clients … Client情報<br>
+oauth_auth_codesc … xxx<br>
 
 <br>
 
