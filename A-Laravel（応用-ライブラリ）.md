@@ -18,6 +18,9 @@ php artisan passport:install
 PHP.iniの設定 … `extension=sodium`<br>
 sodiumがなければ … `dnf install php-sodium`<br>
 
+****■テーブル****<br>
+oauth_clients … Client情報<br>
+
 <br>
 
 # Fortify（フォーティファイ）
