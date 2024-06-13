@@ -85,6 +85,9 @@ php artisan -V
 
 # Laravel 起動
 php artisan serve
+
+# ルート（ルーティング）一覧を表示
+php artisan route:list
 ```
 ```shell
 # アプリケーションのディレクトリでコマンドを実行すること
