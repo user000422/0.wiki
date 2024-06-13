@@ -20,7 +20,7 @@ sodiumがなければ … `dnf install php-sodium`<br>
 
 | Grant種類 | 説明 |
 | --- | --- |
-| Password Grant | ユーザーのユーザー名とパスワードを直接使ってトークンを発行 |
+| Password Grant | OAuthではない。ユーザー名とパスワードを直接使ってトークンを発行。 |
 | Authorization Code Grant | リダイレクトを通じてユーザーからの認可を得てトークンを発行 |
 | Client Credentials Grant | アプリケーション自体が自分のクレデンシャルを使ってトークンを取得 |
 | Refresh Tokens | 既存のアクセストークンが失効した後もユーザーを再認証することなく、新しいアクセストークンを安全に発行 |
