@@ -32,6 +32,15 @@ class User extends Authenticatable
 }
 ```
 
+**■AuthProvider.phpの編集**
+```php
+public function boot()
+{
+    $this->registerPolicies();
+    Passport::routes();
+}
+```
+
 <br>
 
 # Fortify（フォーティファイ）
