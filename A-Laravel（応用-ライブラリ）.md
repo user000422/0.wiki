@@ -42,6 +42,8 @@ class User extends Authenticatable
 
 **■AuthProvider.phpの編集**
 ```php
+use Laravel\Passport\Passport;
+
 public function boot()
 {
     $this->registerPolicies();
