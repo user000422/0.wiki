@@ -1,5 +1,5 @@
 # Passport
-Passportは、Laravelアプリケーションに完全なOAuth2サーバー実装を数分で提供します。<br>
+Laravelアプリケーションに完全なOAuth2サーバー実装を数分で提供します。<br>
 
 ```shell
 cd [Laravelプロジェクト]
