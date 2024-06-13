@@ -14,6 +14,8 @@ php artisan migrate
 php artisan passport:install
 ```
 
+PHP.iniの設定 … `extension=sodium`<br>
+
 <br>
 
 # Fortify（フォーティファイ）
