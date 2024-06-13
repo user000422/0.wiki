@@ -22,8 +22,8 @@ sodiumがなければ … `dnf install php-sodium`<br>
 oauth_clients … Client情報<br>
 oauth_auth_codesc … xxx<br>
 
-**■モデルの編集**
-```
+**■モデル（ユーザテーブル）の編集**
+```php
 use Laravel\Passport\HasApiTokens;
 
 class User extends Authenticatable
