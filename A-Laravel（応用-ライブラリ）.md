@@ -1,7 +1,7 @@
 # Passport
 OAuth2。<br>
 
-```
+```shell
 cd [Laravelプロジェクト]
 
 # インストール
