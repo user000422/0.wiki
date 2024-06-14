@@ -65,6 +65,15 @@ Laravel Passport11からは必要なし？<br>
 ],
 ```
 
+**■Controller**
+```php
+use Illuminate\Support\Facades\Auth;
+
+public function store(Request $request)
+{
+    //
+}
+```
 
 <br>
 
