@@ -16,6 +16,8 @@ php artisan migrate
 php artisan passport:install
 # Q.Would you like to run all pending database migrations?
 # yes
+# Q.Would you like to create the "personal access" and "password grant" clients?
+# Q.「personal accessクライアント」と「password grantクライアント」を作成しますか？
 ```
 
 PHP.iniの設定 … `extension=sodium`<br>
