@@ -46,16 +46,8 @@ class User extends Authenticatable
 }
 ```
 
-**■AuthProvider.phpの編集**
-```php
-use Laravel\Passport\Passport;
-
-public function boot()
-{
-    $this->registerPolicies();
-    Passport::routes();
-}
-```
+**■AuthProvider.phpの編集**<br>
+Laravel Passport11からは必要なし？<br>
 
 **■config/auth.phpの編集**<br>
 編集後クリアすること `php artisan config:clear`
