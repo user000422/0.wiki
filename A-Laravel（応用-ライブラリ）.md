@@ -70,7 +70,7 @@ Laravel Passport11からは必要なし？<br>
 use Illuminate\Support\Facades\Auth;
 
 public function store(Request $request)
-{早期
+{
     // Auth::attempt ユーザテーブルでログイン認証（email, password）
     // 早期リターン
     if (!Auth::attempt($credentials)) {
