@@ -14,6 +14,8 @@ php artisan migrate
 # 設定ファイル、トークンを作成するために使用する暗号化キー、クライアントの作成
 # storageディレクトリの中にoauth-private.key, oauth-public.keyという名前でキーが保存されます。
 php artisan passport:install
+# Q.Would you like to run all pending database migrations?
+# yes
 ```
 
 PHP.iniの設定 … `extension=sodium`<br>
