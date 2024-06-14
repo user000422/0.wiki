@@ -73,7 +73,8 @@ Route::middleware('auth:api')->get('/user', function (Request $request) {
 });
 ```
 
-**■Controller**
+**■Controller**<br>
+Password Grantの場合
 ```php
 use Illuminate\Support\Facades\Auth;
 
@@ -84,6 +85,16 @@ public function store(Request $request)
     if (!Auth::attempt($credentials)) {
         // ログイン失敗。
     }
+
+    $user = Auth::user();
+    $tokenResult = $user->createToken('Personal Access Token');
+
+    return response()->json([
+        'access_token' => $tokenResult->accessToken,
+        'token_type' => 'Bearer',
+        'expires_in' => Passport::tokensExpireIn()->diffInSeconds(now()),
+        'refresh_token' => $tokenResult->refreshToken,
+    ]);
 }
 ```
 
