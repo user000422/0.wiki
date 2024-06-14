@@ -65,6 +65,14 @@ Laravel Passport11からは必要なし？<br>
 ],
 ```
 
+**■api.php**
+```php
+//Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
+Route::middleware('auth:api')->get('/user', function (Request $request) {
+    return $request->user();
+});
+```
+
 **■Controller**
 ```php
 use Illuminate\Support\Facades\Auth;
