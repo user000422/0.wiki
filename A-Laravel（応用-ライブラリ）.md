@@ -18,6 +18,7 @@ php artisan passport:install
 # yes
 # Q.Would you like to create the "personal access" and "password grant" clients?
 # Q.「personal access client」と「password grant client」を作成しますか？
+# yes
 ```
 
 PHP.iniの設定 … `extension=sodium`<br>
