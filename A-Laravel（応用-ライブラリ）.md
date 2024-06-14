@@ -32,7 +32,7 @@ sodiumがなければ … `dnf install php-sodium`<br>
 | Refresh Tokens | 「アクセストークンの再発行」を行う。 |
 
 ****■テーブル****<br>
-oauth_clients … Client情報<br>
+oauth_clients … Client情報（clientuser, client secret）<br>
 oauth_auth_codesc … xxx<br>
 
 **■モデル（ユーザテーブル）の編集**<br>
