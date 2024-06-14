@@ -35,7 +35,8 @@ sodiumがなければ … `dnf install php-sodium`<br>
 oauth_clients … Client情報<br>
 oauth_auth_codesc … xxx<br>
 
-**■モデル（ユーザテーブル）の編集**
+**■モデル（ユーザテーブル）の編集**<br>
+なぜか`use Laravel\Sanctum\HasApiTokens;`が入っていた。<br>
 ```php
 use Laravel\Passport\HasApiTokens;
 
