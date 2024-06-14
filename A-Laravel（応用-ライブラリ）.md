@@ -71,7 +71,12 @@ use Illuminate\Support\Facades\Auth;
 
 public function store(Request $request)
 {
-    //
+    // Auth::attempt ユーザテーブルでログイン認証（email, password）
+    if (Auth::attempt($credentials)) {
+        //
+    }else{
+        ログイン失敗。
+    }
 }
 ```
 
