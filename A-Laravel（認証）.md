@@ -1,3 +1,7 @@
+**■Authorization Code Grant**<br>
+認可のLaravelとクライアント用のLaravelプロジェクトを作成しなければならない。<br>
+サービス連携に同意してください。画面をだしてもいいかも。<br>
+
 **■Password Grant**<br>
 ```
 grant type: password
