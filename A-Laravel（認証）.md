@@ -2,6 +2,14 @@ OAuth 2.0 全フローの図解と動画　https://qiita.com/TakahikoKawasaki/it
 Laravel PassportのAPI認証を理解する　https://reffect.co.jp/laravel/laravel-passport-understand<br>
 access tokenの保存　https://zenn.dev/sho03/scraps/f3f862cae20ff2<br>
 
+```
+ログイン認証部分をトークン発行のチェックに任せることはできないなぜならユーザIDがあるから。
+DataAPIはPasswordGrantを使ってるんだからこっちも使って問題ないでしょ。
+トークンは会員テーブルかCokkie二保存
+カスタムフィールドで権限管理できるが結局APIで指定できないから意味ない。
+記事のカテゴリや種別一覧がほしい。
+```
+
 **■Authorization Code Grant**<br>
 認可のLaravelとクライアント用のLaravelプロジェクトを作成しなければならない。<br>
 サービス連携に同意してください。画面をだしてもいいかも。<br>
