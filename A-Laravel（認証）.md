@@ -8,6 +8,9 @@ user pass : "xxx"
 
 返却 : accesstoken, refreshtoken, expires-in
 ```
+<br>
+
+Personal Access Token は絶対違う。（クライアントがアクセストークンを作成する仕組みだから。）<br>
 
 
 <br>
