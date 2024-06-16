@@ -1,4 +1,5 @@
 OAuth 2.0 全フローの図解と動画　https://qiita.com/TakahikoKawasaki/items/200951e5b5929f840a1f<br>
+Laravel PassportのAPI認証を理解する　https://reffect.co.jp/laravel/laravel-passport-understand<br>
 
 **■Authorization Code Grant**<br>
 認可のLaravelとクライアント用のLaravelプロジェクトを作成しなければならない。<br>
