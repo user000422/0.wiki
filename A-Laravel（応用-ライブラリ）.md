@@ -35,6 +35,7 @@ sodiumがなければ … `dnf install php-sodium`<br>
 oauth_clients … Client情報（clientuser, client secret）（client_idはidカラム）<br>
 oauth_auth_codesc … xxx<br>
 oauth_auth_codes … 認証コード（アクセストークンではない）が格納される。<br>
+oauth_access_tokens … アクセストークンが格納される。<br>
 
 **■モデル（ユーザテーブル）の編集**<br>
 なぜか`use Laravel\Sanctum\HasApiTokens;`が入っていた。<br>
