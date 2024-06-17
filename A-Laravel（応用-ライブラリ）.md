@@ -91,6 +91,9 @@ public function store(Request $request)
     // トークン作成（スコープなし）
     $tokenResult = $user->createToken('Personal Access Token');
 
+    $token = $tokenResult->token;
+    $token->save();
+
     return response()->json([
         'access_token' => $tokenResult->accessToken,
         'token_type' => 'Bearer',
