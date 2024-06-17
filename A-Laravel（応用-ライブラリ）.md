@@ -73,6 +73,16 @@ Route::middleware('auth:api')->get('/user', function (Request $request) {
 });
 ```
 
+**■AuthServiceProvider**<br>
+`AuthServiceProvider`
+```php
+public function boot(): void
+{
+    // 持続時間（Access Token）
+    Passport::tokensExpireIn(now()->addSeconds(3600));
+}
+```
+
 **■Controller**<br>
 Password Grantの場合
 ```php
