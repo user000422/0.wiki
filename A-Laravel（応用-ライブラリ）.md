@@ -78,6 +78,18 @@ Route::middleware('auth:api')->get('/user', function (Request $request) {
 # まずはモデルを作成
 php artisan make:model Passport/Client
 ```
+```php
+// model 編集
+use Laravel\Passport\Client as BaseClient;
+
+class Client extends BaseClient
+{
+    public function skipsAuthorization(): bool
+    {
+        return $this->firstParty();
+    }
+}
+```
 
 **■AuthServiceProvider**<br>
 `AuthServiceProvider`
