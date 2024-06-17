@@ -60,7 +60,7 @@ Laravel Passport11からは必要なし？<br>
 
     'api' => [
         'driver' => 'passport',
-        'provider' => 'users',
+        'provider' => 'users', // 会員テーブル
     ],
 ],
 ```
