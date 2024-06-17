@@ -94,8 +94,8 @@ public function store(Request $request)
     return response()->json([
         'access_token' => $tokenResult->accessToken,
         'token_type' => 'Bearer',
-        'expires_in' => Passport::tokensExpireIn()->diffInSeconds(now()),
-        'refresh_token' => $tokenResult->refreshToken,
+        'expires_in' => $tokenResult->token->expires_at->diffInSeconds(now()),
+        'refresh_token' => $tokenResult->token->id,
     ]);
 }
 ```
