@@ -1,4 +1,6 @@
 # Passport
+公式: https://laravel.com/docs/11.x/passport<br>
+
 【かなり良い？】API認証(Passport)機能の動作確認 https://www.wakuwakubank.com/posts/457-laravel-passport/#index_id19<br>
 【ここもいい】Laravel 5.3 で Passportを試す https://blog.hinaloe.net/2016/09/15/try-passport-laravel-5-3/<br>
 Laravelアプリケーションに完全なOAuth2サーバー実装を数分で提供します。<br>
