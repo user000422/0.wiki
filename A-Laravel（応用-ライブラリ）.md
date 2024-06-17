@@ -76,7 +76,7 @@ Route::middleware('auth:api')->get('/user', function (Request $request) {
 **■認可画面をスキップしたい場合**<br>
 ```shell
 # まずはモデルを作成
-php artisan make:model Client
+php artisan make:model Passport/Client
 ```
 
 **■AuthServiceProvider**<br>
