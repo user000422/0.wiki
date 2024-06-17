@@ -11,6 +11,7 @@ cd [Laravelプロジェクト]
 
 # インストール
 composer require laravel/passport
+composer require laravel/passport:^12.2 # バージョン指定
 
 # マイグレーション
 php artisan migrate
