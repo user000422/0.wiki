@@ -87,6 +87,8 @@ public function store(Request $request)
     }
 
     $user = Auth::user();
+
+    // トークン作成（スコープなし）
     $tokenResult = $user->createToken('Personal Access Token');
 
     return response()->json([
