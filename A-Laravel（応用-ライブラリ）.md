@@ -36,11 +36,12 @@ sodiumがなければ … `dnf install php-sodium`<br>
 | Client Credentials Grant | アプリケーション自体が自分のクレデンシャルを使ってトークンを取得 |
 | Refresh Tokens | 「アクセストークンの再発行」を行う。 |
 
-****■テーブル****<br>
-oauth_clients … Client情報（clientuser, client secret）（client_idはidカラム）<br>
-oauth_auth_codesc … xxx<br>
-oauth_auth_codes … 認証コード（アクセストークンではない）が格納される。<br>
-oauth_access_tokens … アクセストークンが格納される。<br>
+| テーブル | 説明 |
+| --- | --- |
+| oauth_clients | Client情報（clientuser, client secret）（client_idはidカラム） |
+| oauth_auth_codes | 認証コード（アクセストークンではない）が格納される |
+| oauth_access_tokens | アクセストークンが格納される |
+| oauth_auth_codesc | |
 
 **■モデル（ユーザテーブル）の編集**<br>
 なぜか`use Laravel\Sanctum\HasApiTokens;`が入っていた。<br>
