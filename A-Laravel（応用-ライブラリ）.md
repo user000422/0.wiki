@@ -47,7 +47,7 @@ sodiumがなければ … `dnf install php-sodium`<br>
 | oauth_access_tokens | アクセストークンが格納される |
 | oauth_auth_codesc | |
 
-**■モデル（ユーザテーブル）の編集**<br>
+**■【必須 共通】モデル（ユーザテーブル）の編集**<br>
 なぜか`use Laravel\Sanctum\HasApiTokens;`が入っていた。<br>
 ```php
 use Laravel\Passport\HasApiTokens;
@@ -61,7 +61,7 @@ class User extends Authenticatable
 **■AuthProvider.phpの編集**<br>
 Laravel Passport11からは `Passport::routes()` の記述は不要。（記述したらエラー）<br>
 
-**■config/auth.phpの編集**<br>
+**■【必須 共通】config/auth.phpの編集**<br>
 編集後クリアすること `php artisan config:clear`
 ```php
 'guards' => [
