@@ -1,6 +1,8 @@
 # Passport
 公式（Laravel 10）: https://laravel.com/docs/10.x/passport<br>
 
+単語「guzzle curl error 28」<br>
+
 【かなり良い？】API認証(Passport)機能の動作確認 https://www.wakuwakubank.com/posts/457-laravel-passport/#index_id19<br>
 【ここもいい】Laravel 5.3 で Passportを試す https://blog.hinaloe.net/2016/09/15/try-passport-laravel-5-3/<br>
 PKCE https://qiita.com/okmt_okmt_/items/f70c7552b0ecba3375f6<br>
