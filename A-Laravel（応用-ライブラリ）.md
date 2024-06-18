@@ -127,6 +127,10 @@ public function boot(): void
 
 **■Controller**<br>
 Password Grantの場合
+```shell
+# まずはクライアントを作成
+php artisan passport:client --password
+```
 ```php
 use Illuminate\Support\Facades\Auth;
 
