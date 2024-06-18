@@ -77,7 +77,8 @@ Laravel Passport11からは必要なし？<br>
 ],
 ```
 
-**■api.php**
+**■api.php**<br>
+アクセスに認可を必須にする設定？
 ```php
 //Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
 Route::middleware('auth:api')->get('/user', function (Request $request) {
