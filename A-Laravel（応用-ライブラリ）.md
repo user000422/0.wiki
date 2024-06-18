@@ -113,6 +113,14 @@ public function boot(): void
 }
 ```
 
+**■CORS設定（要確認）**<br>
+参考 : [x](https://qiita.com/okmt_okmt_/items/f70c7552b0ecba3375f6)<br>
+`config/cors.php`
+```shell
+# 'paths' => ['api/*', 'sanctum/csrf-cookie'],
+'paths' => ['api/*', 'sanctum/csrf-cookie', 'oauth/token/*'],
+```
+
 **■Controller**<br>
 Password Grantの場合
 ```php
