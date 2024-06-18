@@ -352,4 +352,9 @@ Route::get('/sample', [SampleController::class, 'index'])
 
 <br>
 
+# ログ
+```php
+\Log::info('Authorization code:', ['code' => $request->code]);
+```
 
+<br>
