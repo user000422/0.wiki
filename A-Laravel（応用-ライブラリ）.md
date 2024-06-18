@@ -93,13 +93,15 @@ php artisan make:model Passport/Client
 ```
 ```php
 // model 編集
+// 参考 : 公式github https://github.com/laravel/passport/blob/12.x/src/Client.php
 use Laravel\Passport\Client as BaseClient;
 
 class Client extends BaseClient
 {
     public function skipsAuthorization(): bool
     {
-        return $this->firstParty();
+        //return $this->firstParty();
+        return true; // こっちにしとけば変な事故起きない
     }
 }
 ```
