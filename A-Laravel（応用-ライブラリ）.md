@@ -12,6 +12,7 @@ Laravel Passportを実際に体験してみる https://qiita.com/miriwo/items/85
 cd [Laravelプロジェクト]
 
 # インストール
+# Laravel10までのコマンド 11からは別コマンド
 composer require laravel/passport
 composer require laravel/passport:^12.2 # バージョン指定
 composer require laravel/passport:^11.10 # バージョン指定
