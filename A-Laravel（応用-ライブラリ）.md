@@ -59,7 +59,7 @@ class User extends Authenticatable
 ```
 
 **■AuthProvider.phpの編集**<br>
-Laravel Passport11からは必要なし？<br>
+Laravel Passport11からは `Passport::routes()` の記述は不要。（記述したらエラー）<br>
 
 **■config/auth.phpの編集**<br>
 編集後クリアすること `php artisan config:clear`
