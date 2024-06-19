@@ -89,7 +89,7 @@ Route::middleware('auth:api')->get('/user', function (Request $request) {
 });
 ```
 
-**■認可画面をスキップしたい場合**<br>
+**■【動作確認済み】認可画面をスキップしたい場合**<br>
 ```shell
 # まずはモデルを作成
 mkdir /var/www/html/sample-app/app/Models/Passport
