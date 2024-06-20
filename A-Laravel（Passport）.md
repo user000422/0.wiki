@@ -10,6 +10,23 @@ PKCE https://qiita.com/okmt_okmt_/items/f70c7552b0ecba3375f6<br>
 Laravelアプリケーションに完全なOAuth2サーバー実装を数分で提供します。<br>
 Laravel Passportを実際に体験してみる https://qiita.com/miriwo/items/857ae5d156fcdec4c65a<br>
 
+PHP.iniの設定 … `extension=sodium`<br>
+sodiumがなければ … `dnf install php-sodium`<br>
+
+| Grant種類 | 説明 |
+| --- | --- |
+| Password Grant | 今後廃止予定。ユーザー名とパスワードを直接使ってトークンを発行。 |
+| Authorization Code Grant | リダイレクトを通じてユーザーからの認可を得てトークンを発行 |
+| Client Credentials Grant | アプリケーション自体が自分のクレデンシャルを使ってトークンを取得 |
+| Refresh Tokens | 「アクセストークンの再発行」を行う。 |
+
+| テーブル | 説明 |
+| --- | --- |
+| oauth_clients | Client情報（clientuser, client secret）（client_idはidカラム） |
+| oauth_auth_codes | 認証コード（アクセストークンではない）が格納される |
+| oauth_access_tokens | アクセストークンが格納される |
+| oauth_auth_codesc | |
+
 <br>
 
 # プログラム
@@ -34,23 +51,6 @@ php artisan passport:install
 # Q.「personal access client」と「password grant client」を作成しますか？
 # yes
 ```
-
-PHP.iniの設定 … `extension=sodium`<br>
-sodiumがなければ … `dnf install php-sodium`<br>
-
-| Grant種類 | 説明 |
-| --- | --- |
-| Password Grant | 今後廃止予定。ユーザー名とパスワードを直接使ってトークンを発行。 |
-| Authorization Code Grant | リダイレクトを通じてユーザーからの認可を得てトークンを発行 |
-| Client Credentials Grant | アプリケーション自体が自分のクレデンシャルを使ってトークンを取得 |
-| Refresh Tokens | 「アクセストークンの再発行」を行う。 |
-
-| テーブル | 説明 |
-| --- | --- |
-| oauth_clients | Client情報（clientuser, client secret）（client_idはidカラム） |
-| oauth_auth_codes | 認証コード（アクセストークンではない）が格納される |
-| oauth_access_tokens | アクセストークンが格納される |
-| oauth_auth_codesc | |
 
 **■【必須 共通】モデル（ユーザテーブル）の編集**<br>
 なぜか`use Laravel\Sanctum\HasApiTokens;`が入っていた。<br>
