@@ -27,6 +27,9 @@ sodiumがなければ … `dnf install php-sodium`<br>
 | oauth_access_tokens | アクセストークンが格納される |
 | oauth_auth_codesc | |
 
+**リフレッシュトークン**<br>
+初期有効時間 : 1年<br>
+
 <br>
 
 # プログラム
