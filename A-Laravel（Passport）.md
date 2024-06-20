@@ -85,7 +85,7 @@ Laravel Passport11からは `Passport::routes()` の記述は不要。（記述�
 ルーティングに対してAccessTokenによる認証ガードを設定。
 ```php
 //Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
-Route::middleware('auth:api')->get('/user', function (Request $request) {
+Route::middleware('auth:api')->get('/sample', function (Request $request) {
     return $request->user();
 });
 ```
