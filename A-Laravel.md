@@ -85,6 +85,7 @@ php artisan -V
 
 # Laravel 起動
 php artisan serve
+php artisan serve --port=8080  # ポート指定（指定なしの場合は 8000）
 
 # ルート（ルーティング）一覧を表示
 php artisan route:list
