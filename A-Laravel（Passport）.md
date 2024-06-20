@@ -53,9 +53,8 @@ php artisan passport:install
 ```
 
 **■【必須 共通】モデル（ユーザテーブル）の編集**<br>
-なぜか`use Laravel\Sanctum\HasApiTokens;`が入っていた。<br>
 ```php
-use Laravel\Passport\HasApiTokens;
+use Laravel\Passport\HasApiTokens; // パスをpassportに変更
 
 class User extends Authenticatable
 {
