@@ -22,6 +22,7 @@ dnf install php-mysql
 
 # artisan マイグレーション実行
 php artisan migrate
+php artisan migrate:refresh # 【危険コマンド】テーブルのレコードを全て削除しマイグレーション
 
 # artisan make:model モデルを作成
 php artisan make:model SampleTable
