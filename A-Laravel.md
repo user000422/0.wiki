@@ -145,9 +145,16 @@ artisanで作成すること。<br>
 ```php
 class SampleController extends Controller
 {
-  // アクションメソッド（ルーティングで呼び出されるアクション）基本型
-  public function index()
+  // 基本型
+  public function index(Request $request, SampleService $service)
   {
+    // 1.HTTPリクエストの値を取得
+    $sample_name = $request->input('input_name');
+
+    // 2.ビジネスロジックの実行
+    $result = $service->sampleTasks($sample_name);
+
+    // 3.返却
     return view('sample.index');
   };
 
