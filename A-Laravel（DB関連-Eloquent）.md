@@ -82,9 +82,11 @@ class Sample extends Model
 }
 ```
 
-**■Controller（DB操作の例）**
+**■Controller（DB操作の例）**<br>
+もちろんController以外で書くこと。<br>
 ```php
 use use App\Models\Sample;
+use Illuminate\Support\Facades\DB;
 
 public function index()
 {
@@ -96,6 +98,12 @@ public function index()
 
     // count : 集計 レコード数を取得
     $result = Sample::where('color', 'red')->count();
+
+    // JOIN: 実践
+    $result = $users = DB::table('users')
+        ->join('departments', 'users.department_id', '=', 'departments.id')
+        ->where('users.id', $user_id)
+        ->get();
 
     // create : レコードを追加
     // Modelに定義（ protected $fillable = ['name']; ）が必須
