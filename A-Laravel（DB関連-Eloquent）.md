@@ -26,6 +26,9 @@ php artisan migrate:refreshhh # 【危険なため末尾を加工】テーブル
 
 # artisan make:model モデルを作成
 php artisan make:model SampleTable
+
+# artisan make:seeder シーダーを作成
+php artisan make:seeder createUserSeeder
 ```
 
 ```php
