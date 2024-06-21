@@ -83,9 +83,10 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 ```html
 <table>
 <!-- th割愛 -->
-  @foreach ($books as $book)
+  @foreach ($items as $item)
   <tr>
-    <td></td>
+    <td>{{ $item->name }}</td>
+    <td>{{ $item->email }}</td>
   </tr>
   @endforeach
 </table>
