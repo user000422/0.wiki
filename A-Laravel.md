@@ -137,14 +137,12 @@ Route::redirect('/old-url', '/new-url');
 <br>
 
 # コントローラー
-**コマンドプロンプトでコントローラ（スクリプトファイル）を作成**<br>
-作成場所 ` プロジェクト配置場所\プロジェクト名\app\http\Controllers `<br>
+artisanで作成すること。<br>
+基本的には「リクエストパラメータ取得」「サービスクラス呼び出し」「return」の3つ以外は記述しない。<br>
 
 リクエストはクエリーから取得 URL例）` http://localhost:8000/sample?id=hoge `<br>
 
 ```php
-// Controllerクラスを継承すること
-// クラス名は「xxxController」のように命名すること
 class SampleController extends Controller
 {
   // アクションメソッド（ルーティングで呼び出されるアクション）基本型
