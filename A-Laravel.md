@@ -126,7 +126,10 @@ use App\Http\Controllers\SampleController; // useも指定しなければなら�
 Route::get('/sample', [SampleController::class, 'index']);
 
 // ルートパラメータを渡す（アクションメソッドの引数をテンプレートへ渡す）
-Route::get('sample/{sample_data?}', [SampleController::class, 'index']);
+Route::get('/sample/{sample_data?}', [SampleController::class, 'index']);
+
+// ビュールート viewのみ返す場合
+Route::view('/sample', 'sample');
 
 // redirect
 Route::redirect('/old-url', '/new-url');
