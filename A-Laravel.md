@@ -157,6 +157,8 @@ class SampleController extends Controller
   {
     // input: request値を取得。デフォルト値の設定も可能。
     $sample_name = $request->input('input_name');
+    // all: request値を全て取得。
+    $sample_input = $request->all();
 
     // redirect URL:https://sample-domain/sample
     return redirect('sample');
