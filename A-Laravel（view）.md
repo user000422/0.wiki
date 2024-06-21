@@ -82,6 +82,12 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 # 応用（テーブルパターン）
 ```html
 <table>
+<!-- th割愛 -->
+  @foreach ($books as $book)
+  <tr>
+    <td></td>
+  </tr>
+  @endforeach
 </table>
 ```
 
