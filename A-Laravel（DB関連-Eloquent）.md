@@ -159,4 +159,24 @@ public function index()
 
 <br>
 
+# Seeder
+テーブルにレコードを作成する。検証等で便利。<br>
+```php
+use Illuminate\Support\Facades\DB; //追加
+use Illuminate\Support\Facades\Hash; //追加
 
+class createUserSeeder extends Seeder
+{
+    public function run(): void
+    {
+        DB::table('users')->insert([
+            'user_name' => Str::random(10),
+            'email'     => Str::random(10).'@gmail.com',
+            'password'  => Hash::make('password'),
+        ]);
+    }
+}
+```
+
+
+<br>
