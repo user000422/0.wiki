@@ -100,7 +100,7 @@ public function index()
     $result = Sample::where('color', 'red')->count();
 
     // JOIN: 実践
-    $result = $users = DB::table('users')
+    $result = DB::table('users')
         ->join('departments', 'users.department_id', '=', 'departments.id')
         ->where('users.id', $user_id)
         ->get();
