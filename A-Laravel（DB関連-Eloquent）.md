@@ -196,5 +196,18 @@ class createUserSeeder extends Seeder
 }
 ```
 
+<br>
+
+# トランザクション
+手動とクロージャによるトランザクションがあるがクロージャが推奨されている。<br>
+例外が発生した場合自動的にロールバックされる。<br>
+```php
+use Illuminate\Support\Facades\DB;
+
+DB::transaction(function () {
+    DB::update('update users set votes = 1');
+});
+```
 
 <br>
+
