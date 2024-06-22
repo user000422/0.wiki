@@ -79,6 +79,11 @@ class Sample extends Model
 
     // テーブル名の設定
     protected $table = 'sample';
+
+    // 主キーの設定（初期値は「id」）（要確認）
+    protected $primaryKey = 'users_id';
+    // 主キーの型を設定（文字列の場合は必須）（要確認）
+    protected $keyType = 'string';
 }
 ```
 
