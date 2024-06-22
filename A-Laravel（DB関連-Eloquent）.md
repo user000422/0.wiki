@@ -84,6 +84,8 @@ class Sample extends Model
     protected $primaryKey = 'users_id';
     // 主キーの型を設定（文字列の場合は必須）（要確認）
     protected $keyType = 'string';
+    // 主キーの自動採番設定（false:自動採番無効）（要確認）
+    public $incrementing = false;
 }
 ```
 
