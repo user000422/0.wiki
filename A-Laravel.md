@@ -190,11 +190,12 @@ return view('sample.index', $data);
 
 # サービスクラス
 一般的に `App\Services` に作成する。<br>
+ビジネスロジックを扱う。コントローラーからビジネスロジックを切り離す目的。<br>
 
 ```php
 namespace App\Services;
 
-class SampleService
+class UserUpdateService
 {
   //
 }
