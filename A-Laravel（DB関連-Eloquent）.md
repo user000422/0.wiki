@@ -82,12 +82,15 @@ class Sample extends Model
     // テーブル名の設定
     protected $table = 'sample';
 
-    // 主キーの設定（初期値は「id」）（要確認）
-    protected $primaryKey = 'users_id';
+    // 主キーの設定（初期値は「id」）
+    protected $primaryKey = 'user_id';
     // 主キーの型を設定（文字列の場合は必須）（要確認）
     protected $keyType = 'string';
-    // 主キーの自動採番設定（false:自動採番無効）（要確認）
-    public $incrementing = false;
+    // 主キーの自動採番設定（false:自動採番無効）
+    public $incrementing = false; // デフォルトはtrue
+
+    // created_at, updated_at の設定 使用しない場合はfalse
+    // protected $timestamps = false; // デフォルトはtrue
 }
 ```
 
@@ -99,8 +102,11 @@ use Illuminate\Support\Facades\DB;
 
 public function index()
 {
-    // find : レコードを取得 条件指定（PrimaryKey）
+    // find : レコードを取得（PrimaryKey）
     $result = Sample::find(10);
+
+    // where[Column name] : レコードを取得 条件（カラム）指定
+    $result = Sample::whereName('taro')->get();
 
     // where : レコードを取得 条件指定（自由）
     $result = Sample::where('name', 'Sato')->get();
@@ -121,6 +127,9 @@ public function index()
         'name' => 'Sato Taro',
         'password' => Hash::make($request->password),
     ]);
+
+    // update : レコードを更新
+    $result = Users::where('name', 'hanako')->update(['name' => 'sakura']);
 }
 ```
 
