@@ -7,6 +7,7 @@ LaravelでどのようにrouteとControllerを設計するかの一つの解と�
 <br>
 
 # Http（外部APIと連携）
+外部連携用ツール postman https://www.postman.com/<br>
 Laravel 7 までは `guzzle` が必須だったが7以降は不要になった。<br>
 ```php
 // Controller
