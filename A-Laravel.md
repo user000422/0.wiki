@@ -115,10 +115,10 @@ php artisan make:provider SampleServiceProvider
 <br>
 
 # ルーティング
-| ファイル | 説明 |
-| --- | --- |
-| web.php | ブラウザ用のルーティング定義 |
-| api.php | API用のルーティング定義 パスの先頭に`api/`が自動付与される。 |
+| ファイル | 用途 | 説明 |
+| --- | --- | --- |
+| web.php | ブラウザ | 基本はこちら |
+| api.php | API | パスの先頭に`api/`が自動付与される。 |
 
 特定のアドレスにアクセスした際にどの処理を実行するか割り当てる。<br>
 Webアプリケーションのルート定義は `routes/web.php` で行う。<br>
