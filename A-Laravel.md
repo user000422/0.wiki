@@ -270,6 +270,15 @@ public function handle($request, Closure $next)
 }
 ```
 
+**■登録**<br>
+`app/Http/Kernel.php`
+```php
+// 個別ミドルウェア 短縮キーの設定も可
+protected $routeMiddleware = [
+    'sample' => \App\Http\Middleware\Sample::class,
+];
+```
+
 **■Middlewareを使用するルートの指定**<br>
 `web.php` に設定。<br>
 ```php
