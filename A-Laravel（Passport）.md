@@ -56,6 +56,10 @@ php artisan passport:install
 # Q.「personal access client」と「password grant client」を作成しますか？
 # yes
 ```
+```shell
+# Authorization Code Grantの場合のクライアントの作成
+php artisan passport:client --public
+```
 
 **■【必須 共通】モデル（ユーザテーブル）の編集**<br>
 ```php
