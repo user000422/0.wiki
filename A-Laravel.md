@@ -98,6 +98,7 @@ php artisan route:list
 # make:provider コントローラーを作成
 php artisan make:controller SampleController
 php artisan make:controller Sample/SampleController  # ディレクトリ指定の場合
+php artisan make:controller Sample/SampleController --api  # API用コントローラー
 
 # make:model モデルを作成
 php artisan make:model SampleTable
