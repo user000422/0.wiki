@@ -11,6 +11,9 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 セクション … テンプレートページ内の区画（要素）<br>
 コンポーネント … さらに部品を独立させたもの ※Ver.7で記述方法が変わった。<br>
 
+よく使われる名前<br>
+`index.blade.php` `layout.blade.php` `create.blade.php` `edit.blade.php`<br>
+
 ```html
 <html> <!-- Bladeテンプレート resources/views/sample/sample_view.blade.php -->
 <body>
