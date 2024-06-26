@@ -150,6 +150,9 @@ artisanで作成すること。<br>
 リクエストはクエリーから取得 URL例）` http://localhost:8000/sample?id=hoge `<br>
 
 ```php
+// サービスの呼び出し
+use App\Services\SampleService;
+
 class SampleController extends Controller
 {
   // 基本型
