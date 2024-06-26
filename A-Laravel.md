@@ -202,6 +202,7 @@ return view('sample.index', $data);
 一般的に `App\Services` に作成する。<br>
 ビジネスロジックを扱う。コントローラーからビジネスロジックを切り離す目的。<br>
 ユーザー側から見たときの処理の内容（記事の登録、記事の更新など）を基準にServiceクラスを作成し処理を整理すると、どこに何の処理を記述すればいいかが明確で、コードも追いやすくなります。<br>
+一般的な命名`CreateArticleService`<br>
 
 ```php
 namespace App\Services;
