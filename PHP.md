@@ -249,6 +249,9 @@ $result = mb_strstr($str, ",", true); // 文字列を部分取得 指定文字�
 
 $result = trim($str); // 文字列の先頭及び末尾の空白文字を除去
 
+// str_contains 文字列検索 指定文字列が含まれるか bool
+$result = str_contains('Hello world', 'Hello');
+
 $result = mb_strtolower($str); // 英字の文字列を小文字に変換 アルファベット以外はそのまま（全角半角無関係）
 
 // substr_count 指定文字が何文字含まれているかカウント 戻り値:整数
