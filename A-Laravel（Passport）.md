@@ -43,6 +43,8 @@ sodiumがなければ … `dnf install php-sodium`<br>
 アクセストークンはログイン等のレスポンスでクライアントに渡され、Cookie(またはローカルストレージなど)に保存される。<br>
 リフレッシュトークンも同様。<br>
 トークンは一般的にはブラウザのCookieで管理するのが主流である。<br>
+Cookieには「httpOnly属性」をTrueにすること。JavaScriptからCookieの値を参照大対策。<br>
+ローカルストレージには保持しないこと。<br>
 
 <br>
 
