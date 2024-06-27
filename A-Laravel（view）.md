@@ -84,8 +84,25 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 
 # 基本型（レイアウト共通化）
 ```html
+<!-- ベースレイアウト（views/layouts/app.blade.php） -->
+<!DOCTYPE html>
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>@yield('title')</title>
+
+        @yield('css')
+    </head>
+    <body>
+        @yield('content')
+    </body>
+</html>
 ```
 ```html
+<!-- 個別のテンプレート -->
+
 ```
 
 <br>
