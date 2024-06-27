@@ -34,6 +34,18 @@ sodiumがなければ … `dnf install php-sodium`<br>
 
 <br>
 
+# 認証認可の知識
+一例）https://christina04.hatenablog.com/entry/secure-token-management<br>
+認可サーバ … トークンを発行するだけのサーバ<br>
+リソースサーバ … 取得したいデータが格納されているサーバ アクセストークンでアクセス可<br>
+
+認証（ログイン）後、認可サーバからアクセストークンが発行される。<br>
+アクセストークンはログイン等のレスポンスでクライアントに渡され、Cookie(またはローカルストレージなど)に保存される。<br>
+リフレッシュトークンも同様。<br>
+トークンは一般的にはブラウザのCookieで管理するのが主流である。<br>
+
+<br>
+
 # プログラム
 ```shell
 cd [Laravelプロジェクト]
