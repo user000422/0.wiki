@@ -205,11 +205,16 @@ return view('sample.index', $data);
 一般的な命名`CreateArticleService`<br>
 
 ```php
+<?php
+
 namespace App\Services;
 
-class UserUpdateService
+class UserService
 {
-  //
+    public function sample()
+    {
+        //
+    }
 }
 ```
 
