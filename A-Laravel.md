@@ -226,7 +226,10 @@ Controllerからバリデーション処理を分離（カプセル化する）�
 Controllerから呼び出される。<br>
 デフォルト状態で失敗すると403で直前の画面にリダイレクト。<br>
 ```php
-// rules バリデーションチェック処理はここに記述
+public function authorize(): bool
+{
+    return true; // falseのままで使用するとエラー
+}
 public function rules()
 {
     // required : 入力必須, nullable : 入力任意
