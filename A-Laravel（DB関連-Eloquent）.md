@@ -150,6 +150,11 @@ $users = DB::table('users')
     ->orderBy('users.user_id')
     ->get();
 
+// チェーンは分割してもよい ※公式ドキュメントより変数名「$query」
+$query = DB::table('users');
+$query->where('users.age', '>', '19');
+$users = $query->get();
+
 // JOIN: 実践
 $result = DB::table('users')
     ->join('departments', 'users.department_id', '=', 'departments.id')
