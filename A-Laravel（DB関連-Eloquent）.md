@@ -145,6 +145,8 @@ use Illuminate\Support\Facades\DB;
 $users = DB::table('users')
     ->select('users.user_name')
     ->where('users.age', '>', '19')
+    ->whereBetween('users.created_at', ['2024/01/01', '2024/12/31']) // BETWEEEN 第二引数:範囲
+    ->whereIn('users.status', [1, 2]) // IN 第二引数:条件
     ->orderBy('users.user_id')
     ->get();
 
