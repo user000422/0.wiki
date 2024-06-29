@@ -126,6 +126,24 @@ class SampleServiceProvider extends ServiceProvider
 ```
 <br>
 
+# 検索機能（汎用）
+```php
+// Service
+
+// クエリビルダ生成
+$userQuery = User::query();
+
+// 入力条件が入力されていたらSQLのWHEREに追加
+if(!empty($user_name)) {
+    $userQuery->where('user_name', '=', $user_name);
+}
+
+// クエリ実行
+return $userQuery->get();
+```
+
+<br>
+
 # CI/CD
 deployerを手動で使えるようにする。<br>
 GitHub Actions。<br>
