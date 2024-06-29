@@ -92,6 +92,12 @@ class Sample extends Model
 
     // created_at, updated_at の設定 使用しない場合はfalse
     // protected $timestamps = false; // デフォルトはtrue
+
+    // DB操作用のメソッド定義も見かけた
+    public function getUser()
+    {
+        return $users;
+    }
 }
 ```
 
@@ -156,7 +162,7 @@ Modelに定義しControllerから呼び出す。<br>
 public function scopeActive($query)
 {
     // Laravel9以降は「return」を省略推奨
-    $query->where('delete_flg', '0');
+    $query->where('is_active', '1');
 }
 ```
 
@@ -166,7 +172,10 @@ public function scopeActive($query)
 public function index($query)
 {
     // ローカルスコープを呼び出す テーブル名::スコープ名
-    $result = Sample::active()->get();
+    $result = User::active()->get();
+
+    // ローカルスコープのチェーンも便利
+    $result = User:::active()->ageOver20()->get();
 }
 ```
 
