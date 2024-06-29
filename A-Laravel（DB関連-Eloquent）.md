@@ -121,21 +121,6 @@ public function index()
     // count : 集計 レコード数を取得
     $result = Sample::where('color', 'red')->count();
 
-    // JOIN: 実践
-    $result = DB::table('users')
-        ->join('departments', 'users.department_id', '=', 'departments.id')
-        ->where('users.id', $user_id)
-        ->get();
-
-    // where 複数
-    // 配列でwhereを組む
-    $conditions = [
-        ['users.id', $user_id]
-    ];
-    $result = DB::table('users')
-        ->where($conditions)
-        ->get();
-
     // create : レコードを追加
     // Modelに定義（ protected $fillable = ['name']; ）が必須
     $result = Sample::create([
@@ -152,8 +137,31 @@ public function index()
 }
 ```
 
-**■クエリビルダ**
+**■クエリビルダ（DB操作の例）**
 ```php
+use Illuminate\Support\Facades\DB;
+
+// 基本型
+$users = DB::table('users')
+    ->select('users.user_name')
+    ->where('users.age', '>', '19')
+    ->orderBy('users.user_id')
+    ->get();
+
+// JOIN: 実践
+$result = DB::table('users')
+    ->join('departments', 'users.department_id', '=', 'departments.id')
+    ->where('users.id', $user_id)
+    ->get();
+
+// where 複数
+// 配列でwhereを組む
+$conditions = [
+    ['users.id', $user_id]
+];
+$result = DB::table('users')
+    ->where($conditions)
+    ->get();
 ```
 
 <br>
