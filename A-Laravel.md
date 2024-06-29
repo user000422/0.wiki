@@ -13,6 +13,8 @@ Laravel バージョン https://laravelversions.com/ja<br>
 | 11 | 8.2以降 | 2026/02 | |
 <br>
 
+変数はキャメルケース `$userName`<br>
+
 Laravel標準のアーキテクチャ : https://note.com/kurogoma939/n/n6623d7002690<br>
 
 **■勉強**<br>
