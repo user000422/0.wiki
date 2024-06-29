@@ -146,7 +146,14 @@ public function index()
 
     // update : レコードを更新
     $result = Users::where('name', 'hanako')->update(['name' => 'sakura']);
+
+    // SQLの結果をJSONで返却したい場合
+    return $users->toJson();
 }
+```
+
+**■クエリビルダ**
+```php
 ```
 
 <br>
