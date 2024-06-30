@@ -252,6 +252,13 @@ public function messages()
         'name.required' => '名前を入力してください。'
     ];
 }
+
+// （要確認）GETクエリパラメータに対応 オーバーライド
+public function validationData()
+{
+    $param = $this->query('param');
+    return array_merge($this->all(), compct('param'));
+}
 ```
 
 Controllerにてフォームリクエストバリデーションの呼び出し設定。
