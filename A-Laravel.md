@@ -227,6 +227,7 @@ Controllerからバリデーション処理を分離（カプセル化する）�
 バリデーションチェックを行う。<br>
 Controllerから呼び出される。<br>
 デフォルト状態で失敗すると403で直前の画面にリダイレクト。<br>
+★POST用の仕組みのためGETに使わないことにする。GETで使えるようにするのは面倒すぎる。<br>
 ```php
 public function authorize(): bool
 {
@@ -251,13 +252,6 @@ public function messages()
     return [
         'name.required' => '名前を入力してください。'
     ];
-}
-
-// （要確認）GETクエリパラメータに対応 オーバーライド
-public function validationData()
-{
-    $param = $this->query('param');
-    return array_merge($this->all(), compct('param'));
 }
 ```
 
