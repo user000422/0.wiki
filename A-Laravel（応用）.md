@@ -147,7 +147,7 @@ return $userQuery->get();
 # 定数管理
 実際の各案件でよく使われる手法。<br>
 `app/Consts`を定数用ディレクトリとする。<br>
-`app/Consts/UserConst.php`定数用ディレクトリに定数用クラスを作成。<br>
+`app/Consts/CommonConst.php` `app/Consts/UserConst.php`定数用ディレクトリに定数用クラスを作成。<br>
 ```php
 <?php
 namespace App\Consts;
