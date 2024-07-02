@@ -144,6 +144,21 @@ return $userQuery->get();
 
 <br>
 
+# 定数管理
+実際の各案件でよく使われる手法。<br>
+`app/Consts`を定数用ディレクトリとする。<br>
+`app/Consts/UserConst.php`定数用ディレクトリに定数用クラスを作成。<br>
+```php
+<?php
+namespace App\Consts;
+class UserConst
+{
+    const SAMPLE_VAR = '1';
+}
+```
+
+<br>
+
 # CI/CD
 deployerを手動で使えるようにする。<br>
 GitHub Actions。<br>
