@@ -65,6 +65,9 @@ git init             # .git サブディレクトリ作成
 # show コミット一覧
 git show sample_commit_ID --name-only # ファイル名のみの一覧
 
+# checkout チェックアウト
+git checkout samplebranch
+
 # reset 直前のコミットを取り消す
 git reset --soft HEAD^
 
