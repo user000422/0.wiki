@@ -10,15 +10,13 @@
 
 <br>
 
-# 導入
+# 操作
+
 |     | RHEL6 | RHEL8 | RHEL9 |
 | --- | --- | --- | --- |
 | 導入 | `yum install httpd` | `dnf install httpd` | `dnf install httpd` |
-| 導入 |  |  | `systemctl start httpd` |
+| 起動 |  |  | `systemctl start httpd` |
 
-<br>
-
-# 操作
 **バーチャルホスト一覧を確認**<br>
 ```shell
 /usr/sbin/httpd -t -D DUMP_VHOSTS
