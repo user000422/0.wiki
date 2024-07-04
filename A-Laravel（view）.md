@@ -42,6 +42,11 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 @endif
 @endforeach
 
+<!-- isset 定義済みでNULLではないこと-->
+@isset($users)
+    <p>変数は存在します。</p>
+@endisset
+
 </body>
 </html>
 ```
