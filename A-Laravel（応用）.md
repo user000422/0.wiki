@@ -167,9 +167,14 @@ git clone https://xxx.git
 
 cd /var/www/html/sample-project
 
+# Venderの構築
 composer install
 
+# .envの作成
 cp .env.example .env
+
+# APIキーの作成（.env.exampleに含まれていないため）
+php artisan key:generate
 ```
 
 <br>
