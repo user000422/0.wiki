@@ -160,7 +160,7 @@ class UserConst
 <br>
 
 # git連携
-```
+```shell
 cd /var/www/html
 
 git clone https://xxx.git
@@ -168,6 +168,8 @@ git clone https://xxx.git
 cd /var/www/html/sample-project
 
 composer install
+
+cp .env.example .env
 ```
 
 <br>
