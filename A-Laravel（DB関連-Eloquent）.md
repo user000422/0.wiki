@@ -243,6 +243,7 @@ class createUserSeeder extends Seeder
             'user_name' => Str::random(10),
             'email'     => Str::random(10).'@gmail.com',
             'password'  => Hash::make('password'),
+            'password_expires_at' => '2020-01-01 00:00:00.000000',
         ]);
     }
 }
