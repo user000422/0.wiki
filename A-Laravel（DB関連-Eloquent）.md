@@ -31,9 +31,9 @@ php artisan migrate:refreshhh # 【危険なため末尾を加工】テーブル
 php artisan make:model SampleTable
 
 # artisan make:seeder シーダーを作成
-php artisan make:seeder createUserSeeder
+php artisan make:seeder UserSeeder
 # artisan db:seed シーダーを実行
-php artisan db:seed --class=createUserSeeder
+php artisan db:seed --class=UserSeeder
 ```
 
 ```php
