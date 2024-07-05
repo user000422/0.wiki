@@ -24,6 +24,7 @@ dnf install php-mysql
 
 # artisan マイグレーション実行
 php artisan migrate
+php artisan migrate:fresh　# 【危険なため末尾を加工】テーブルのレコードを全て削除しマイグレーション
 php artisan migrate:refreshhh # 【危険なため末尾を加工】テーブルのレコードを全て削除しマイグレーション
 
 # artisan make:model モデルを作成
