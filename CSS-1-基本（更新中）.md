@@ -9,7 +9,7 @@
 /* 2020_04 全体に border:0 かけたい */
 
 /* 完成予定 */
-@charset "UTF-8";
+@charset "utf-8"; /* 必須ではない デフォルトはutf-8 */
 * { margin: 0; padding: 0; box-sizing: border-box; }
 *:focus { outline: none; } /* アスタリスク消してもいけるか試したい（:focus{}） */
 html { font-size: 10px; }
