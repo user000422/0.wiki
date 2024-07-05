@@ -159,6 +159,19 @@ class UserConst
 
 <br>
 
+# git連携
+```
+cd /var/www/html
+
+git clone https://xxx.git
+
+cd /var/www/html/sample-project
+
+composer install
+```
+
+<br>
+
 # CI/CD
 deployerを手動で使えるようにする。<br>
 GitHub Actions。<br>
