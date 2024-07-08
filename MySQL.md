@@ -16,6 +16,10 @@ Oracleは文字列を示す場合はシングルクォーテーションで囲�
 # 構築
 設定ファイル `/etc/my.cnf`<br>
 ```shell
+[mysqld]
+# パスワード有効期限
+default-password-lifetime=0
+
 # ログファイルのパス
 log-error=/var/log/mysqld.log
 ```
