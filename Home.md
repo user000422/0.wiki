@@ -1,4 +1,5 @@
 MT8導入ガイド https://www.movabletype.jp/documentation/mt8/installation/<br>
+DB（Mysql） バックアップ設定<br>
 どうやって管理からフロントに戻るの？<br>
 ワンタイムパスワードテーブル<br>
 画像への階層構成が全部一緒なら構成指定で全部一箇所に取得して集めてxml側のパス.pngでかいけつでは<br>
