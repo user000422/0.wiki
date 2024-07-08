@@ -17,7 +17,7 @@ Oracleは文字列を示す場合はシングルクォーテーションで囲�
 設定ファイル `/etc/my.cnf`<br>
 ```shell
 [mysqld]
-# パスワード有効期限
+# パスワード有効期限（ver8は初期値0？）
 default-password-lifetime=0
 
 # ログファイルのパス
