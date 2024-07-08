@@ -64,6 +64,9 @@ use sample_db;
 # ユーザ一覧表示（カラム数が多いため下記のように絞ること）
 SELECT user, host FROM mysql.user;
 
+# ユーザの権限表示
+SELECT User, Host, Select_priv, Insert_priv, Update_priv, Delete_priv FROM mysql.user;
+
 # データベースの作成
 CREATE DATABASE sample_db;
 
