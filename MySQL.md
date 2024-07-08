@@ -16,6 +16,8 @@ Oracleは文字列を示す場合はシングルクォーテーションで囲�
 # 構築
 設定ファイル `/etc/my.cnf`<br>
 ```shell
+# ログファイルのパス
+log-error=/var/log/mysqld.log
 ```
 
 <br>
