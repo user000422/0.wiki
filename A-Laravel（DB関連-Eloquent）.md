@@ -32,8 +32,10 @@ php artisan make:model SampleTable
 
 # artisan make:seeder シーダーを作成
 php artisan make:seeder UserSeeder
+
 # artisan db:seed シーダーを実行
-php artisan db:seed --class=UserSeeder
+php artisan db:seed # 一括実行
+php artisan db:seed --class=UserSeeder # 個別指定
 ```
 
 ```php
