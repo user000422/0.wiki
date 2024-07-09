@@ -154,10 +154,16 @@ public function boot(): void
 
 **■Controller**<br>
 Password Grantの場合
-```shell
-# まずはクライアントを作成
-php artisan passport:client --password
+```php
+// app/Providers/AppServiceProvider.php
+// Passport 12 の場合は下記が必須
+use Laravel\Passport\Passport;
+public function boot(): void
+{
+    Passport::enablePasswordGrant();
+}
 ```
+
 ```php
 use Illuminate\Support\Facades\Auth;
 
