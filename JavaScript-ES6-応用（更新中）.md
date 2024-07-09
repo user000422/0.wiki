@@ -1,3 +1,28 @@
+# Fetch
+```javascript
+        const btnLogin = document.getElementById('login');
+        btnLogin.addEventListener('click', function() {
+            const email = document.getElementById('email');
+            const password = document.getElementById('password');
+            const csrfToken = document.querySelector('meta[name="csrf-token"]').getAttribute('content');
+            fetch("http://localhost/api", {
+            method: "POST",
+            body: JSON.stringify({
+                email: email.value,
+                password: password.value,
+            }),
+            headers: {
+                "Content-type": "application/json",
+                'X-CSRF-TOKEN': csrfToken
+            },
+        })
+        .then((response) => response.json())
+        .then((json) => console.log(json));
+            }, false);
+```
+
+<br>
+
 **子要素を全て削除**<br>
 ```javascript
 while(parent.lastChild) {
