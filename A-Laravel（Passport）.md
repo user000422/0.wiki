@@ -1,7 +1,7 @@
 # 概要
 今なら読める https://supilog.supisupi.com/blog/jywu424ztuq4/<br>
 
-公式（Laravel 10）: https://laravel.com/docs/10.x/passport<br>
+公式（Laravel 10）: https://laravel.com/docs/11.x/passport<br>
 **★★ 要注意ポイント ★★**<br>
 1台のサーバで検証する際はLaravelサーバを2つ起動すること。1つはデフォルトコマンド、2つ目はポート指定コマンド。<br>
 
