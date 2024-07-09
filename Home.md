@@ -1,3 +1,4 @@
+Laravel 新 Mailable を試してみる https://zenn.dev/nshiro/articles/adcbc2e127f712<br>
 MT8導入ガイド https://www.movabletype.jp/documentation/mt8/installation/<br>
 DB（Mysql） バックアップ設定<br>
 どうやって管理からフロントに戻るの？<br>
