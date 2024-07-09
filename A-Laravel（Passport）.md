@@ -104,6 +104,13 @@ Laravel Passport11からは `Passport::routes()` の記述は不要。（記述�
 ],
 ```
 
+**■トークンなしの場合のリダイレクト先**<br>
+ログイン画面のルートにnameを設定する。
+```php
+// routes/web.php
+Route::get('/login', [LoginController::class, 'index'])->name('login');
+```
+
 **■【適切に設定】api.php**<br>
 ルーティングに対してAccessTokenによる認証ガードを設定。
 ```php
