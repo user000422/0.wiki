@@ -48,9 +48,11 @@ public function up(): void
         // Nullはデフォルトで許容しない
         $table->increments('id'); // 自動採番
         $table->bigIncrements('id');
-        $table->integer('age');
+        $table->integer('age');     // integer
+        $table->string('password'); // varchar
+
+        $table->integer('sample')->nullable(); // NULL許容
         $table->integer('is_active')->default(1); // デフォルト値
-        $table->string('password');
         $table->timestamps(); // カラムが2つ作成「created_at」「updated_at」
     }
 }
