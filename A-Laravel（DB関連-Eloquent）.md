@@ -137,6 +137,10 @@ public function index()
     // update : レコードを更新
     $result = Users::where('name', 'hanako')->update(['name' => 'sakura']);
 
+    // update: 実践式
+    $user = User::find($user_id); // まずは主キーで一意にする
+    $user->update(['name' => 'sakura']);
+
     // SQLの結果をJSONで返却したい場合
     return $users->toJson();
 }
