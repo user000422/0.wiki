@@ -109,7 +109,7 @@ class Sample extends Model
 **■Controller（DB操作の例）**<br>
 もちろんController以外で書くこと。<br>
 ```php
-use use App\Models\Sample;
+use App\Models\Sample;
 use Illuminate\Support\Facades\DB;
 
 public function index()
