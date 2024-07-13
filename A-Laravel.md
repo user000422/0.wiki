@@ -13,11 +13,7 @@ Laravel バージョン https://laravelversions.com/ja<br>
 
 Laravel標準のアーキテクチャ : https://note.com/kurogoma939/n/n6623d7002690<br>
 
-**■勉強**<br>
-次に購入する参考書「PHPフレームワーク Laravel Webアプリケーション開発 バージョン8.x対応」<br>
-勉強メモ … 2024/04/09 … ビューコンポーザの章P107周辺を少し飛ばした、ミドルウェアの手前で保留しORMへ<br>
-
-学習コストは低い。実行速度は遅い。<br>
+実行速度は遅い。<br>
 
 **■経験者談**<br>
 書くのはほとんど `View` と `Controller`<br>
