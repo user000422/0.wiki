@@ -73,27 +73,29 @@ ORM（Object-Relational Mapping）である。<br>
 他の名前を明示的に指定しない限り、クラス名を複数形の「スネークケース」にしたものが、テーブル名として使用されます。<br>
 モデルクラスの命名規則（Laravel公式） : テーブル名は複数形。モデルクラス名は単数系。<br>
 
-**■モデルクラス**
+**■Model**<br>
+統一するために下記のように各モデルで定義してもいいと思う。
 ```php
-class Sample extends Model
+class User extends Model
 {
     use HasFactory;
 
-    // fillable : 指定カラムの更新（挿入）を許可
-    protected $fillable = ['name', 'age'];
+    // 【推奨】テーブル名の設定
+    protected $table = 'users';
+
+    // 【推奨】主キーの設定（ここで定義（記載）しない場合は「id」）
+    protected $primaryKey = 'user_id';
+    protected $keyType = 'string'; // 主キーの型を設定（文字列の場合は必須）（要確認）
+    public $incrementing = false; // 主キーの自動採番設定（false:自動採番無効）デフォルトはtrue
+
+    // 【推奨】fillable : 指定カラムのupdate（insert）を許可
+    protected $fillable = [
+        'name',
+        'age',
+    ];
 
     // guarded : 指定カラムの更新（挿入）を禁止 自動採番のPrimaryKey等を記述しておく
     protected $guarded = ['id'];
-
-    // テーブル名の設定
-    protected $table = 'sample';
-
-    // 主キーの設定（初期値は「id」）
-    protected $primaryKey = 'user_id';
-    // 主キーの型を設定（文字列の場合は必須）（要確認）
-    protected $keyType = 'string';
-    // 主キーの自動採番設定（false:自動採番無効）
-    public $incrementing = false; // デフォルトはtrue
 
     // created_at, updated_at の設定 使用しない場合はfalse
     // protected $timestamps = false; // デフォルトはtrue
