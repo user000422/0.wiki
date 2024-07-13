@@ -1,7 +1,3 @@
-Movable TypeのAPIをさわってみたよ　https://qiita.com/imai3/items/598e7df6a202d1c02002<br>
-認証はRESTにする必要はない。MVCで。<br>
-トランザクションを忘れるな<br>
-
 # 概要
 公式ドキュメント https://laravel.com/docs/11.x<br>
 
