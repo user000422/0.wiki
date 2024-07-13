@@ -1,16 +1,18 @@
+
+```php
+// チェックボックス判定
+if ($request->has('チェックボックスのname')) {
+    // 選択されていません。
+}
+```
+
 Laravel 新 Mailable を試してみる https://zenn.dev/nshiro/articles/adcbc2e127f712<br>
 MT8導入ガイド https://www.movabletype.jp/documentation/mt8/installation/<br>
 DB（Mysql） バックアップ設定<br>
 どうやって管理からフロントに戻るの？<br>
 ワンタイムパスワードテーブル<br>
-画像への階層構成が全部一緒なら構成指定で全部一箇所に取得して集めてxml側のパス.pngでかいけつでは<br>
-基本 /pvn/api /pvn/cms : view /pvn/cms/-<br>
 
-日本電信電話NTT株購入<br>
 ログインや会員登録にAPIのAUTHhaかませなくていい<br>
-役割（ロール）と権限（パーミッション）を明確にしよう。適切な運用に。<br>
-というかロールと役割と機能で一覧の作成が必須では？巻き込んででも作ろう。<br>
-テンプレートはどこに配置する想定か。<br>
 ロール設定分かりやすい https://zenn.dev/umeo/articles/115b90b9b2d4e4<br>
 ルーティングをapi.phpに<br>
 
