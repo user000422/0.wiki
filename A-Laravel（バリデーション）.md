@@ -16,5 +16,16 @@ public function store(Request $request)
         'name' => 'required',
         'age' => 'integer',
     ];
+
+    //　バリデータインスタンスでバリデーションを実施
+    $validator = Validator::make($request->all(), $rules);
+
+    // バリデーション失敗
+    if ($validator->fails()) {
+        // TODO
+    }
+
+    // バリデーション済みデータの取得
+    $validated = $validator->validated();
 }
 ```
