@@ -32,3 +32,64 @@ public function store(Request $request)
     $validated = $validator->validated();
 }
 ```
+
+<br>
+
+# Request（フォームリクエストバリデーション）
+Controllerからバリデーション処理を分離（カプセル化する）目的。<br>
+バリデーションチェックを行う。<br>
+Controllerから呼び出される。<br>
+デフォルト状態で失敗すると403で直前の画面にリダイレクト。<br>
+★POST用の仕組みのためGETに使わないことにする。GETで使えるようにするのは面倒すぎる。<br>
+```php
+public function authorize(): bool
+{
+    return true; // falseのままで使用するとエラー
+}
+public function rules()
+{
+    // required : 入力必須, nullable : 入力任意
+    // numeric : 数字
+    // max:num : 最大桁数
+    // between:num_min,num_max : 桁数範囲指定
+    return [
+        'name' => 'required|max:16',
+        'age'  => 'numeric|between:0,120',
+        'name' => 'required|string|confirmed|min:8',
+    ];
+}
+
+// エラーメッセージをカスタムする場合は「messages」をオーバーライド
+public function messages()
+{
+    return [
+        'name.required' => '名前を入力してください。'
+    ];
+}
+```
+
+Controllerにてフォームリクエストバリデーションの呼び出し設定。
+```php
+use App\Http\Requests\SampleRequest;
+
+public function sample(SampleRequest $request)
+{
+    // バリデーション済みデータの取得
+    $validated = $request->validated();
+    $name = $validated['sample-name'];
+}
+```
+
+viewでエラーメッセージを設定。
+```html
+<!-- errorディレクティブ -->
+@error('name')
+<p>{{ $message }}</p> <!-- ここにエラーメッセージ 名称は「message」で固定 -->
+@enderror
+
+<!-- old : エラーによるリダイレクト前の入力値を保持する。 -->
+<input type="text" value="{{ old('name') }}" name="name">
+```
+
+<br>
+
