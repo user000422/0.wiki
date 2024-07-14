@@ -16,6 +16,8 @@ public function store(Request $request)
     $rules = [
         'name' => 'required',
         'age' => 'integer',
+        'title' => 'required|unique:posts|max:255',
+        'publish_at' => 'nullable|date',
     ];
 
     //　バリデータインスタンスでバリデーションを実施
