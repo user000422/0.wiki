@@ -14,7 +14,7 @@ public function store(Request $request)
 {
     // バリデーションルールの定義
     $rules = [
-        'name' => 'required|max:255',
+        'name' => 'required|max:20',
         'age' => 'integer',
         'title' => 'required|unique:posts|max:255',
         'publish_at' => 'nullable|date',
