@@ -1,10 +1,16 @@
+# 基本情報
+標準のvalidateメソッドを使う方法は応用が全く効かないので非推奨。<br>
+全部フォームリクエストでいいじゃんと思うでしょ？GETに対応してない時点で論外なのよ。POSTは良いと思う。<br>
+<br>
 
-
+# 実践
+Validatorファサード型。makeメソッドで自由な処理が可能。<br>
 ```php
 // 参考書式
-public function index()
-{
+use Illuminate\Support\Facades\Validator;
 
+public function store(Request $request)
+{
     // バリデーションルールの定義
     $rules = [
         'name' => 'required',
