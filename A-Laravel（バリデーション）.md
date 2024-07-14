@@ -1,4 +1,5 @@
 # 基本情報
+公式: https://readouble.com/laravel/11.x/ja/validation.html<br>
 標準のvalidateメソッドを使う方法は応用が全く効かないので非推奨。<br>
 全部フォームリクエストでいいじゃんと思うでしょ？GETに対応してない時点で論外なのよ。POSTは良いと思う。<br>
 <br>
