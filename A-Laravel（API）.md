@@ -1,5 +1,7 @@
 # プログラミング
 ```php
+// Controller
+
 public function index()
 {
     // 例）ユーザ情報取得
