@@ -8,6 +8,7 @@
 <br>
 
 # Data API
+メモ: 「fields」で絞り込むべき。SELECTのSELECTカラムのようなイメージ。「SELECT * FROM」はパフォーマンス悪いでしょ？<br>
 
 **■QUERY PARAMETERSの解説**
 | オプション | 内容 | 例 |
