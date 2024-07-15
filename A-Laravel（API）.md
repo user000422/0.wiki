@@ -16,3 +16,27 @@ public function index()
 ```
 
 <br>
+
+# ダウンロード
+```php
+// Controller
+
+// 参考書型
+public function download()
+{
+    $response = Response::download('/path/file.pdf');
+
+    // 基本型 JSON response
+    $response = response()->download(
+        '/path/file.pdf',
+        'users.pdf',
+        [
+            'content-type' => 'application/pdf',
+        ]
+    );
+
+    return $response;
+}
+```
+
+<br>
