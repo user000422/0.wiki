@@ -1,3 +1,10 @@
+# ルーティング
+`routes/api.php`
+```php
+```
+
+<br>
+
 # プログラミング
 ```php
 // Controller
