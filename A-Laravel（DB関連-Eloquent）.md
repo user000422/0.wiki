@@ -113,8 +113,10 @@ use Illuminate\Support\Facades\DB;
 
 public function index()
 {
-    // find : レコードを取得（PrimaryKey）
-    $result = Sample::find(10);
+    // find : Modelオブジェクトを取得（PrimaryKey）
+    $user = User::find(10);
+    // Modelオブジェクトからカラムを取得
+    $result = $user->name;
 
     // where[Column name] : レコードを取得 条件（カラム）指定
     $result = Sample::whereName('taro')->get();
