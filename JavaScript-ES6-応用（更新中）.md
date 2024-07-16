@@ -25,7 +25,7 @@
 // GET
 const btn = document.getElementById('sample');
 btn .addEventListener('click', function() {
-  fetch("/api/application/list/search", {
+  fetch("/api/search", {
     method: "GET",
     headers: {
       'Authorization': 'Bearer ' + accessTokenValue,
