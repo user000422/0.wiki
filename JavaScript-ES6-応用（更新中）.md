@@ -21,6 +21,21 @@
         .then((json) => console.log(json));
             }, false);
 ```
+```javascript
+// GET
+const btn = document.getElementById('sample');
+btn .addEventListener('click', function() {
+  fetch("/api/application/list/search", {
+    method: "GET",
+    headers: {
+      'Authorization': 'Bearer ' + accessTokenValue,
+    },
+  })
+  .then(response => response.json())
+  .then(data => {
+  });
+}, false);
+```
 
 <br>
 
