@@ -179,6 +179,10 @@ $conditions = [
 $result = DB::table('users')
     ->where($conditions)
     ->get();
+
+// Modelオブジェクトの操作
+// 値の取得
+$name = $users->name;
 ```
 
 <br>
