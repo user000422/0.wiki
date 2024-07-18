@@ -167,7 +167,7 @@ $users = $query->get();
 
 // JOIN: 実践
 $result = DB::table('users')
-    ->join('departments', 'users.department_id', '=', 'departments.id')
+    ->leftjoin('departments', 'users.department_id', '=', 'departments.id')
     ->where('users.id', $user_id)
     ->get();
 
