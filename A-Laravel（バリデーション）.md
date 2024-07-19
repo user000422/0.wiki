@@ -67,6 +67,18 @@ public function messages()
         'name.required' => '名前を入力してください。'
     ];
 }
+
+// バリデーションエラー後のレスポンスをカスタム「」をオーバーライド
+// 必須: use Illuminate\Contracts\Validation\Validator;
+// 必須: use Illuminate\Http\Exceptions\HttpResponseException;
+protected function failedValidation(Validator $validator)
+{
+    $response = response()->json([
+        'status' => 'error',
+        'message' => $validator->errors()
+    ], 422);
+    throw new HttpResponseException($response);
+}
 ```
 
 Controllerにてフォームリクエストバリデーションの呼び出し設定。
@@ -77,7 +89,7 @@ public function sample(SampleRequest $request)
 {
     // バリデーション済みデータの取得
     $validated = $request->validated();
-    $name = $validated['sample-name'];
+    $email= $validated['email'];
 }
 ```
 
