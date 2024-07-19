@@ -64,7 +64,8 @@ public function rules()
 public function messages()
 {
     return [
-        'name.required' => '名前を入力してください。'
+        'name.required' => '名前は必須です。',
+        'password.min' => 'パスワードは8桁以上です。',
     ];
 }
 
