@@ -1,10 +1,16 @@
 # ログ
+設定ファイル `config/logging.php`<br>
+
+Controller<br>
 ```php
+// 単純なログ出力の場合
 \Log::info('Authorization code:', ['code' => $request->code]);
 \Log::debug('message', ['name' => $name]);
 ```
 
 Laravel8からは
+
+<br>
 
 <br>
 
