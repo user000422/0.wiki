@@ -252,13 +252,3 @@ Route::get('/sample', [SampleController::class, 'index'])
 ```
 
 <br>
-
-# ログ
-設定ファイル `config/logging.php`<br>
-
-```php
-// 単純なログ出力の場合
-\Log::info('Authorization code:', ['code' => $request->code]);
-```
-
-<br>
