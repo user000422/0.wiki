@@ -1,7 +1,10 @@
 # ログ
 ```php
-\
+\Log::info('Authorization code:', ['code' => $request->code]);
+\Log::debug('message', ['name' => $name]);
 ```
+
+Laravel8からは
 
 <br>
 
