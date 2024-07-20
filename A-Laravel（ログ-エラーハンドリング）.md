@@ -1,4 +1,5 @@
 # ログ
+標準の設定では`storage/log/laravel.log`に出力される。<br>
 設定ファイル `config/logging.php`<br>
 
 Controller<br>
