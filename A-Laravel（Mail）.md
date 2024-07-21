@@ -29,6 +29,8 @@ php artisan make:mail TestMail
 
 **■Mailableクラスの編集**<br>
 ```php
+use Illuminate\Mail\Mailables\Address;
+
 public function envelope(): Envelope
 {
     return new Envelope(
