@@ -32,6 +32,8 @@ php artisan make:mail TestMail
 public function envelope(): Envelope
 {
     return new Envelope(
+        // FROM 設定
+        from: new Address('jeffrey@example.com', 'Jeffrey Way'),
         subject: 'Sample Mail',
     );
 }
