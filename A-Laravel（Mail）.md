@@ -54,7 +54,15 @@ public function content(): Content
 **■メール本文**<br>
 viewで定義する。<br>
 公式推奨ディレクトリ名 : `resources/views/emails`<br>
-```html
+
+**■コントローラー設定**
+```php
+use Illuminate\Support\Facades\Mail;
+use App\Mail\SampleMail;
+public function send()
+{
+    Mail::to('test@example.com')->send(new SampleMail());
+}
 ```
 
 <br>
