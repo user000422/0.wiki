@@ -1,5 +1,5 @@
 # 開発準備
-公式（Laravel 10）: https://readouble.com/laravel/10.x/ja/mail.html
+公式（Laravel 10）: https://readouble.com/laravel/10.x/ja/mail.html<br>
 Mailtrap SMTPテストサーバを提供するサービス。<br>
 公式: https://mailtrap.io/ja/<br>
 
