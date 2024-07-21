@@ -41,10 +41,11 @@ public function envelope(): Envelope
     );
 }
 
-// xx
+// ビューの設定
 public function content(): Content
 {
     return new Content(
+        // 本文のビュー
         view: 'emails.sample',
     );
 }
