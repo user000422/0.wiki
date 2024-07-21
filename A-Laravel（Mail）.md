@@ -35,7 +35,7 @@ public function envelope(): Envelope
 {
     return new Envelope(
         // from
-        from: new Address('jeffrey@example.com', 'Jeffrey Way'),
+        from: new Address('jeffrey@example.com', '送信者'),
         // subject（件名）
         subject: 'Sample Mail',
     );
