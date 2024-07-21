@@ -58,12 +58,19 @@ viewで定義する。<br>
 **■コントローラー設定**
 ```php
 use Illuminate\Support\Facades\Mail;
-use App\Mail\SampleMail;
+use App\Mail\TestMail;
 public function send()
 {
-    Mail::to('test@example.com')->send(new SampleMail());
+    Mail::to('test@example.com')->send(new TestMail());
+    return redirect('sample'); // 送信後ページ
 }
 ```
+
+■ルーティング<br>
+```php
+Route::get('/mail/send', [SampleController::class, 'send']);
+```
+
 
 <br>
 
