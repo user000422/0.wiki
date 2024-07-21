@@ -42,5 +42,11 @@ public function envelope(): Envelope
 }
 ```
 
+**■メール本文**<br>
+viewで定義する。<br>
+公式推奨ディレクトリ名 : `resources/views/emails`<br>
+```html
+```
+
 <br>
 
