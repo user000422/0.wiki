@@ -19,10 +19,21 @@ MAIL_PORT=2525
 MAIL_USERNAME=***
 MAIL_PASSWORD=***
 ```
+<br>
 
 **■Mailableクラスの作成**<br>
 ```shell
 php artisan make:mail TestMail
+```
+
+**■Mailableクラスの編集**<br>
+```php
+public function envelope(): Envelope
+{
+    return new Envelope(
+        subject: 'Sample Mail',
+    );
+}
 ```
 
 <br>
