@@ -34,8 +34,9 @@ use Illuminate\Mail\Mailables\Address;
 public function envelope(): Envelope
 {
     return new Envelope(
-        // FROM 設定
+        // from
         from: new Address('jeffrey@example.com', 'Jeffrey Way'),
+        // subject（件名）
         subject: 'Sample Mail',
     );
 }
