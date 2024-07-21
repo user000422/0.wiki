@@ -20,5 +20,10 @@ MAIL_USERNAME=***
 MAIL_PASSWORD=***
 ```
 
+**■Mailableクラスの作成**<br>
+```shell
+php artisan make:mail TestMail
+```
+
 <br>
 
