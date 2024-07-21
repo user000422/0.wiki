@@ -5,5 +5,20 @@ Mailtrap SMTPテストサーバを提供するサービス。<br>
 **■コードサンプル**<br>
 EmailTesting → InBoxes → Integration → SMTP<br>
 Curl PHPプルダウンをLaravelに変更。<br>
+コードサンプルを閲覧可能。<br>
 
 <br>
+
+# 準備
+`.env`<br>
+```shell
+# SMTPの設定
+MAIL_MAILER=smtp
+MAIL_HOST=sandbox.smtp.mailtrap.io
+MAIL_PORT=2525
+MAIL_USERNAME=***
+MAIL_PASSWORD=***
+```
+
+<br>
+
