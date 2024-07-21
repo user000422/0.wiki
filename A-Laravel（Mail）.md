@@ -40,6 +40,14 @@ public function envelope(): Envelope
         subject: 'Sample Mail',
     );
 }
+
+// xx
+public function content(): Content
+{
+    return new Content(
+        view: 'view.name',
+    );
+}
 ```
 
 **■メール本文**<br>
