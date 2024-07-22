@@ -74,6 +74,11 @@ MySQL : bool値を入れるカラムには「tinyint(1) … intのようなも�
 
 <br>
 
+# テーブル名
+詳細「sample_details」<br>
+
+<br>
+
 # カラム名
 flgやkbnは使用しない。<br>
 削除フラグ「is_deleted」。<br>
