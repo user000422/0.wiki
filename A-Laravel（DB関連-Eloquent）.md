@@ -139,8 +139,9 @@ public function index()
     $result = Users::where('name', 'hanako')->update(['name' => 'sakura']);
 
     // update: 実践式
+    // 自動で「updated_at」が更新される
     $user = User::find($user_id); // まずは主キーで一意にする
-    $user->update(['name' => 'sakura']);
+    $count = $user->update(['name' => 'sakura']);
 
     // SQLの結果をJSONで返却したい場合
     return $users->toJson();
