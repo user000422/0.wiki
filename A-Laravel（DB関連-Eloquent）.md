@@ -274,6 +274,12 @@ use Illuminate\Support\Facades\DB;
 DB::transaction(function () {
     DB::update('update users set votes = 1');
 });
+
+// トランザクション内部のスコープから外部の変数を扱うことはできない
+// そのためuseで変数を渡す必要がある
+DB::transaction(function () use($name, $email, $password) {
+    DB::update('update users set votes = 1');
+});
 ```
 
 <br>
