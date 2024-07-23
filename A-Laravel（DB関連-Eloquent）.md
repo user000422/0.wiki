@@ -166,6 +166,12 @@ $query = DB::table('users');
 $query->where('users.age', '>', '19');
 $users = $query->get();
 
+// value 値を1つのみ取得
+$query = DB::table('users');
+$query->where('users.id', $user_id);
+$query->select('users.name');
+$name = $query->value('name');
+
 // JOIN: 実践
 $result = DB::table('users')
     ->leftjoin('departments', 'users.department_id', '=', 'departments.id')
