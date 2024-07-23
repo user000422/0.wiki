@@ -29,6 +29,9 @@ APP_DEBUG=true
 ```php
 try {
     // 処理
+
+    // エラーを発生させる
+    throw new \Exception("エラーだよ");
 } catch (Throwable $e) {
     // エラー
 }
