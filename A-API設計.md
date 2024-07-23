@@ -37,9 +37,16 @@ P49-Oauth飛ばす…<br>
 <br>
 
 # エラー
-```
+```json
 // twitter
-{"erroes":[{"messages":"Bad Authentication data", "code":215}]}
+{
+  "erroes":[
+    {
+      "messages":"Bad Authentication data",
+      "code":215
+    }
+  ]
+}
 ```
 
 
