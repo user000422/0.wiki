@@ -118,6 +118,11 @@ public function index()
     // Modelオブジェクトからカラムを取得
     $result = $user->name;
 
+    // 基本型（分離）
+    $query = User::query();
+    $query->where('id', $id);
+    $user = $query->get();
+
     // where[Column name] : レコードを取得 条件（カラム）指定
     $result = Sample::whereName('taro')->get();
 
