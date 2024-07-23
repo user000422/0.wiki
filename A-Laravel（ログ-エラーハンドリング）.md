@@ -24,5 +24,15 @@ Laravel8からは
 APP_DEBUG=true
 ```
 
+**■Try**<br>
+【要確認】「Throwable」はPHP7から登場。すべてのエラーを補足。<br>
+```php
+try {
+    // 処理
+} catch (Throwable $e) {
+    // エラー
+}
+```
+
 
 <br>
