@@ -69,16 +69,17 @@ P49-Oauth飛ばす…<br>
 
 <br>
 
-# エラー
+# エラーハンドリング
+ステータスコードは必ず設定すること。`200` `404`<br>
+エラー詳細は一般的にレスポンスボディで返却する。ヘッダで返却するのもよいが意外と少数派である。<br>
 ```json
-// twitter
+// レスポンスボディで情報を返す基本型
 {
-  "erroes":[
-    {
-      "messages":"Bad Authentication data",
-      "code":215
-    }
-  ]
+  "error": {
+    "code":215,
+    "message": "Bad Authentication data",
+    "info": "http://sample.com",
+  }
 }
 ```
 
