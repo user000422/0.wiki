@@ -134,7 +134,8 @@ public function index()
 
     // create : レコードを追加
     // Modelに定義（ protected $fillable = ['name']; ）が必須
-    $result = Sample::create([
+    // 戻り値 : 作成したObject
+    $result = User::create([
         // カラム => 値
         'name' => 'Sato Taro',
         'password' => Hash::make($request->password),
