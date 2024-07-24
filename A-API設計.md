@@ -47,6 +47,26 @@ P49-Oauth飛ばす…<br>
 
 <br>
 
+# レスポンス
+```json
+// 基本型
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Taro",
+        },
+        {
+            "id": 2,
+            "name": "Hanako",
+        },
+    ]
+}
+```
+
+
+<br>
+
 # エラー
 ```json
 // twitter
