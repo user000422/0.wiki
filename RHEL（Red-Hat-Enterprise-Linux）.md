@@ -23,6 +23,10 @@ yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.r
 
 # タイムゾーンの変更（RHEL7）Asia/Tokyo
 timedatectl set-timezone Asia/Tokyo
+
+# firewalld ファイアウォール
+systemctl start firewalld
+systemctl stop firewalld
 ```
 
 <br>
