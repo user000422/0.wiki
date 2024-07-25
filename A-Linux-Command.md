@@ -71,6 +71,9 @@ sync; echo 3 > /proc/sys/vm/drop_caches # ページキャッシュとdentry、in
 
 # 再起動（RHEL）
 reboot
+
+# ポート疎通確認（Linux → Linux）ポート番号 ポート
+nc -v -w 1 10.10.10.10 -z 80
 ```
 <br>
 
