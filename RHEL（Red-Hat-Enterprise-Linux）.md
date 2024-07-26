@@ -27,6 +27,10 @@ timedatectl set-timezone Asia/Tokyo
 # firewalld ファイアウォール
 systemctl start firewalld
 systemctl stop firewalld
+
+# FTP（vsftp）
+systemctl start vsftpd
+systemctl enable vsftpd # 自動起動
 ```
 
 <br>
