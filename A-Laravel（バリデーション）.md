@@ -85,6 +85,13 @@ protected function failedValidation(Validator $validator)
     ], 422);
     throw new HttpResponseException($response);
 }
+
+// ★GETのクエリパラメータをバリデーションしたい場合
+public function validationData()
+{
+    $name = $this->query('name');
+    return array_merge($this->all(), compact('name '));
+}
 ```
 
 Controllerにてフォームリクエストバリデーションの呼び出し設定。
@@ -96,13 +103,6 @@ public function sample(SampleRequest $request)
     // バリデーション済みデータの取得
     $validated = $request->validated();
     $email= $validated['email'];
-}
-
-// ★GETのクエリパラメータをバリデーションしたい場合
-public function validationData()
-{
-    $name = $this->query('name');
-    return array_merge($this->all(), compact('name '));
 }
 ```
 
