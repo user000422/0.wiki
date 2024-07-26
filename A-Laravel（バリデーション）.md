@@ -97,6 +97,13 @@ public function sample(SampleRequest $request)
     $validated = $request->validated();
     $email= $validated['email'];
 }
+
+// ★GETのクエリパラメータをバリデーションしたい場合
+public function validationData()
+{
+    $name = $this->query('name');
+    return array_merge($this->all(), compact('name '));
+}
 ```
 
 viewでエラーメッセージを設定。
