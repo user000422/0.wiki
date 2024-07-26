@@ -6,6 +6,7 @@
 <br>
 
 # プログラミング
+204はレスポンスボディがないためJavascriptでうまく判定しないとボディなしエラーになる
 ```php
 // Controller
 
@@ -19,6 +20,9 @@ public function index()
         'status' => true,
         'users' => $users,
     ], 200);
+
+    // 204返却（更新や削除の成功）
+    return response()->noContent();
 }
 ```
 
