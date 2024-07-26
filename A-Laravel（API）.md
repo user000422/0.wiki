@@ -6,7 +6,8 @@
 <br>
 
 # プログラミング
-204はレスポンスボディがないためJavascriptでうまく判定しないとボディなしエラーになる
+公式リクエスト: https://readouble.com/laravel/10.x/ja/requests.html<br>
+204はレスポンスボディがないためJavascriptでうまく判定しないとボディなしエラーになる<br>
 ```php
 // Controller
 
