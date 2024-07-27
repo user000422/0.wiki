@@ -181,7 +181,7 @@ bladeを使っていれば `{{ $name }}` だけでエスケープしてくれる
 bladeを使わない場合は下記のようにエスケープ。<br>
 ```php
 // e ヘルパー関数
-$name = e($rawString);
+$name = e($request->input('name '));
 ```
 
 # CI/CD
