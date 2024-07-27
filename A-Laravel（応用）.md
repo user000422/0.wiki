@@ -175,12 +175,6 @@ php artisan key:generate
 
 <br>
 
-# Mail
-公式（Laravel 10）: https://readouble.com/laravel/10.x/ja/mail.html<br>
-```php
-```
-<br>
-
 # CI/CD
 deployerを手動で使えるようにする。<br>
 GitHub Actions。<br>
