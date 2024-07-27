@@ -101,10 +101,6 @@ Route::resource('sample', SampleController::class);
 ```
 <br>
 
-# メール
-Mailable … メール送信機能を簡単かつ迅速に実装できる。<br>
-<br>
-
 # サービスプロバイダー
 サービスプロバイダはアプリケーションに登録しないと動作しない（`config/app.php`）<br>
 ```php
