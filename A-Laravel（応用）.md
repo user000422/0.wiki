@@ -175,6 +175,15 @@ php artisan key:generate
 
 <br>
 
+# セキュリティ
+XSS対策<br>
+bladeを使っていれば `{{ $name }}` だけでエスケープしてくれる。<br>
+bladeを使わない場合は下記のようにエスケープ。<br>
+```php
+// e ヘルパー関数
+$name = e($rawString);
+```
+
 # CI/CD
 deployerを手動で使えるようにする。<br>
 GitHub Actions。<br>
