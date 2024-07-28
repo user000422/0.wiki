@@ -98,3 +98,10 @@ P49-Oauth飛ばす…<br>
 
 
 <br>
+
+# セキュリティ
+セキュアなWebAPIの作り方 Oracle公式 : https://speakerdeck.com/oracle4engineer/secure-web-api<br>
+
+<br>
+
+
