@@ -9,6 +9,24 @@ Controller<br>
 \Log::debug('message', ['name' => $name]);
 ```
 
+**■ログカスタム**<br>
+`config/logging.php`
+```php
+'channels' => [
+    'stack' => [
+        // 割愛
+    ],
+    // 追加
+    'sample' => [
+        'driver' => 'custom',
+        'via' => App\Logging\CreateCustom1Logger::class,
+        'path' => storage_path('logs/sample.log'),
+        'level' => 'debug', 
+        'days' => 14,   
+    ],
+```
+
+
 Laravel8からは
 
 <br>
