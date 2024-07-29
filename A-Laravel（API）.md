@@ -1,3 +1,9 @@
+# 設定
+**■APIのURLプレフィックスを変更したい。**<br>
+参考サイト: https://www.blog.danishi.net/2020/05/11/post-3608/<br>
+
+<br>
+
 # ルーティング
 `routes/api.php`
 ```php
