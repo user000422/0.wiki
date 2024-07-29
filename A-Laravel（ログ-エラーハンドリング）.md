@@ -25,6 +25,13 @@ Controller<br>
         'days' => 14,   
     ],
 ```
+`app/Logging/SampleLogger.php` を作成
+```php
+public function __invoke(array $config)
+{
+    //
+}
+```
 
 
 Laravel8からは
