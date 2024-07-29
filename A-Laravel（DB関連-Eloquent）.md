@@ -149,6 +149,11 @@ public function index()
     $user = User::find($user_id); // まずは主キーで一意にする
     $count = $user->update(['name' => 'sakura']);
 
+    // delete: 実践式
+    $query = User::query();
+    $query->where('name', $name);
+    $count = $query->delete();
+
     // SQLの結果をJSONで返却したい場合
     return $users->toJson();
 }
