@@ -39,3 +39,11 @@ systemctl enable vsftpd # 自動起動
 FTPサーバ<br>
 ログ `/var/log/vsftpd.log`<br>
 
+<br>
+
+**■時刻同期**<br>
+RHEL6までは「ntpd」。7以降は「chrony」。
+
+<br>
+
+
