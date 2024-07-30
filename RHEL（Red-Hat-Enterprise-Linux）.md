@@ -43,6 +43,16 @@ FTPサーバ<br>
 
 **■時刻同期**<br>
 RHEL6までは「ntpd」。7以降は「chrony」。
+```shell
+# 状態確認
+systemctl status chronyd
+
+# 起動
+systemctl start chronyd
+
+# 自動起動設定
+systemctl enable chronyd
+```
 
 <br>
 
