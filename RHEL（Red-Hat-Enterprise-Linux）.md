@@ -41,7 +41,7 @@ FTPサーバ<br>
 
 <br>
 
-**■時刻同期**<br>
+**■NTP（時刻同期）**<br>
 RHEL6までは「ntpd」。7以降は「chrony」。
 ```shell
 # 状態確認
