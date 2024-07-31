@@ -37,6 +37,12 @@ git branch sample_branch # ブランチを作成
 # カレントディレクリにクローン（リポジトリディレクトリが作成される（カレントにリポジトリが展開されるわけではなくリポジトリディレクトリの中で展開））
 git clone https://xxxxxx
 
+# fetch フェッチ（とりあえず叩くこと）
+git fetch
+
+# pull 変更情報取得
+git pull
+
 # add ステージに追加
 git add "sample.txt" # ファイルを指定して追加
 git add .            # カレントディレクトリの変更されたファイルを全て追加
