@@ -1,5 +1,6 @@
 yml> restart: always<br>
 キャッシュクリア : docker builder prune<br>
+mtは遅いから応答時間で満足できない　だからjamstackなんだ<br>
 
 Laravel 新 Mailable を試してみる https://zenn.dev/nshiro/articles/adcbc2e127f712<br>
 MT8導入ガイド https://www.movabletype.jp/documentation/mt8/installation/<br>
