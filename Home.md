@@ -1,3 +1,4 @@
+8000でservがリッスンするから アクセスするポート8000とリッスン8000の 8000:8000 は正しいはず<br>
 yml> restart: always<br>
 キャッシュクリア : docker builder prune<br>
 mtは遅いから応答時間で満足できない　だからjamstackなんだ<br>
