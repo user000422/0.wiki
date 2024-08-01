@@ -202,6 +202,19 @@ public function store(Request $request)
 <br>
 
 # ログアウト
+**■公式**
+```php
+use Laravel\Passport\TokenRepository;
+use Laravel\Passport\RefreshTokenRepository;
+
+$tokenRepository = app(TokenRepository::class);
+$refreshTokenRepository = app(RefreshTokenRepository::class);
+
+$tokenRepository->revokeAccessToken($tokenId);
+$refreshTokenRepository->revokeRefreshTokensByAccessTokenId($tokenId);
+```
+
+**■野良**
 ```php
 $tokenIds = Passport::token()
     ->where('user_id', Auth::id())
