@@ -200,3 +200,26 @@ public function store(Request $request)
 ```
 
 <br>
+
+# ログアウト
+```php
+$tokenIds = Passport::token()
+    ->where('user_id', Auth::id())
+    ->where('client_id', $clientId)
+    ->where('revoked', false)
+    ->get()
+    ->pluck('id');
+
+Passport::token()
+    ->whereIn('id', $tokenIds)
+    ->update(['revoked' => true]);
+
+Passport::refreshToken()
+    ->whereIn('access_token_id', $tokenIds)
+    ->update(['revoked' => true]);
+
+return response()->json();
+```
+
+<br>
+
