@@ -1,8 +1,3 @@
-8000でservがリッスンするから アクセスするポート8000とリッスン8000の 8000:8000 は正しいはず<br>
-yml> restart: always<br>
-キャッシュクリア : docker builder prune<br>
-mtは遅いから応答時間で満足できない　だからjamstackなんだ<br>
-
 Laravel 新 Mailable を試してみる https://zenn.dev/nshiro/articles/adcbc2e127f712<br>
 MT8導入ガイド https://www.movabletype.jp/documentation/mt8/installation/<br>
 DB（Mysql） バックアップ設定<br>
