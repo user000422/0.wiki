@@ -30,6 +30,9 @@ public function index()
 
     // 204返却（更新や削除の成功）
     return response()->noContent();
+
+    // 201返却（登録の成功）※noContentのように独自メソッドは用意されていない
+    return response()->json(null, 201);
 }
 ```
 
