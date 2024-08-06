@@ -66,6 +66,8 @@ try {
     throw new \Exception("エラーだよ");
 } catch (Throwable $e) {
     // エラー
+    \Log::error($e); // エラー内容すべて出力
+    \Log::error($e->getMessage()); // 簡単なエラーメッセージのみ出力
 }
 ```
 
