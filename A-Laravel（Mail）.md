@@ -53,6 +53,8 @@ public function content(): Content
     return new Content(
         // 本文のビュー
         view: 'emails.sample',
+        // メール本文にデータを埋め込む場合
+        with: ['name' => $this->name,],
     );
 }
 ```
