@@ -31,6 +31,12 @@ php artisan make:mail TestMail
 ```php
 use Illuminate\Mail\Mailables\Address;
 
+// 引数でデータを受け取る
+public function __construct($name)
+{
+    $this->name= $name;
+}
+
 public function envelope(): Envelope
 {
     return new Envelope(
