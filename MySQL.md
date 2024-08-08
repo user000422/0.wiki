@@ -112,3 +112,18 @@ user=mysql
 
 [client]
 ```
+
+<br>
+
+# 応用
+```sql
+// 文字列を指定順序でソートしたい
+SELECT * FROM users ORDER BY 
+CASE 
+  WHEN status = 'tmp' THEN 0 -- 優先順位 1
+  WHEN status = 'act' THEN 1 -- 優先順位 2
+END;
+```
+
+<br>
+
