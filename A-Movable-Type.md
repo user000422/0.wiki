@@ -13,6 +13,7 @@
 **■QUERY PARAMETERSの解説**
 | オプション | 内容 | 例 |
 | --- | --- | --- |
+| search | 検索する文字列 | |
 | searchFields | 検索対象のフィールド名 複数の場合はカンマ区切り | |
 | fields | 読み込むフィールド名 複数の場合はカンマ区切り | title,date,execept |
 | limit | 読み込む件数（デフォルトは「10」） | |
