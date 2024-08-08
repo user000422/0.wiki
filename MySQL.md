@@ -117,7 +117,7 @@ user=mysql
 
 # 応用
 ```sql
-// 文字列を指定順序でソートしたい
+-- ■文字列を指定順序でソートしたい
 SELECT * FROM users ORDER BY 
 CASE 
   WHEN status = 'tmp' THEN 0 -- 優先順位 1
