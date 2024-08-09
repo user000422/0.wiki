@@ -184,6 +184,18 @@ bladeを使わない場合は下記のようにエスケープ。<br>
 $name = e($request->input('name '));
 ```
 
+<br>
+
+# プログラム
+
+```php
+// トークン作成（Laravel6からこの仕様になった）
+use Illuminate\Support\Str;
+$token = Str::random(16);
+```
+
+<br>
+
 # CI/CD
 deployerを手動で使えるようにする。<br>
 GitHub Actions。<br>
