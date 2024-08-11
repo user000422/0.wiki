@@ -1,3 +1,11 @@
+```
+センテニアル王子神谷315 王子神谷
+センテニアル王子神谷612 王子神谷
+ラウレアビレッジ401 王子神谷
+北斗ハイツ北館602 王子神谷
+ミリオン大塚アヴィニティー
+ミツワバレス南大塚601 大塚 弱い 洗濯機位置
+```
 Laravel 新 Mailable を試してみる https://zenn.dev/nshiro/articles/adcbc2e127f712<br>
 MT8導入ガイド https://www.movabletype.jp/documentation/mt8/installation/<br>
 DB（Mysql） バックアップ設定<br>
