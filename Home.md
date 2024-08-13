@@ -1,3 +1,4 @@
+https://syllabus.dld.nihon-u.ac.jp/student/Syllabus/Index/2014
 ```
 センテニアル王子神谷315 王子神谷
 センテニアル王子神谷612 王子神谷
