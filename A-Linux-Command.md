@@ -182,6 +182,8 @@ diff -s sample.txt after.txt # ファイル内容の差分を確認し一致し�
 rsync -avz /home/from_dir /home/to_dir # ローカル同期（差分のみ同期できるためcpと差別化
 
 # curl
+# POST（FORM送信）
+curl -X POST http://sample.jp/users -d 'username=test&age=18'
 # ファイルのダウンロード
 curl -OL http://sample/sample.zip
 ```
