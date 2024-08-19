@@ -33,3 +33,8 @@
 | sortOrder | 並び順 | |
 
 <br>
+
+**■実践**<br>
+エンドポイント例）`http://localhost/cgi-bin/mt/mt-data-api.cgi/v1/authentication`<br>
+
+<br>
