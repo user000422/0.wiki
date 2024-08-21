@@ -37,4 +37,7 @@
 **■実践**<br>
 エンドポイント例）`http://localhost/cgi-bin/mt/mt-data-api.cgi/v1/authentication`<br>
 
+**■Content Type Collection**<br>
+管理者権限が必要。<br>
+
 <br>
