@@ -40,4 +40,8 @@
 **■Content Type Collection**<br>
 管理者権限が必要。<br>
 
+**■Searching entries**<br>
+参考 https://www.movabletype.jp/documentation/mt7/designers-guide/search/contenttype/about-contenttype-search/<br>
+記事の検索と思いきやコンテンツデータの検索にすることもできる。<br>
+
 <br>
