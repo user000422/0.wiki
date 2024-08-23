@@ -201,6 +201,11 @@ $result = DB::table('users')
 // Modelオブジェクトの操作
 // 値の取得
 $name = $users->name;
+
+// ページネーション
+$query = DB::table('users');
+$query->where('users.age', '>', '18');
+$users = $query->paginate(10); // 10レコードごとにページ切り替え
 ```
 
 <br>
