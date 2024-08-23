@@ -192,6 +192,9 @@ $name = e($request->input('name '));
 // トークン作成（Laravel6からこの仕様になった）
 use Illuminate\Support\Str;
 $token = Str::random(16);
+
+// Cookie取得
+$cookieValue = $request->cookie('cookie_name');
 ```
 
 <br>
