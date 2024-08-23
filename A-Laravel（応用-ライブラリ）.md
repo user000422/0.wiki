@@ -2,6 +2,11 @@
 Laravel公式の自動整形ツール。<br>
 Laravel9以降はインストール不要。<br>
 
+```shell
+# 実行
+./vendor/bin/pint
+```
+
 <br>
 
 # Fortify（フォーティファイ）
