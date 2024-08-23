@@ -3,6 +3,9 @@ Laravel公式の自動整形ツール。<br>
 Laravel9以降はインストール不要。<br>
 
 ```shell
+# 修正箇所の確認
+./vendor/bin/pint --test
+
 # 実行
 ./vendor/bin/pint
 ```
