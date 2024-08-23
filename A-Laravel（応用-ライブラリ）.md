@@ -6,10 +6,10 @@ Laravel9以降はインストール不要。<br>
 # 修正箇所の確認
 ./vendor/bin/pint --test
 
-# ファイルを指定して実行
+# 自動整形実行 ファイル指定
 ./vendor/bin/pint app/Models/User.php
 
-# すべてのファイルに実行
+# 自動整形実行 すべてのファイル
 ./vendor/bin/pint
 ```
 
