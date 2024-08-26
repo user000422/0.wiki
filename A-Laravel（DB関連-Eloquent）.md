@@ -156,6 +156,11 @@ public function index()
 
     // SQLの結果をJSONで返却したい場合
     return $users->toJson();
+
+    // 【実践】SELECTの結果が0件か確認したい
+    // なぜこんなことをするかというと emptyが空配列をtrueとしてくれない変なバグで致命的な障害が起きたから
+    $user = User::query()->get();
+    if ($user->isEmpty()) { return null; };
 }
 ```
 
