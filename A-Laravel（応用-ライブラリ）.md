@@ -4,7 +4,7 @@ Laravel9以降はインストール不要。<br>
 
 ```shell
 # 修正箇所の確認
-./vendor/bin/pint --test -v
+./vendor/bin/pint app/Models/User.php --test -v
 
 # 自動整形実行 ファイル指定
 ./vendor/bin/pint app/Models/User.php
