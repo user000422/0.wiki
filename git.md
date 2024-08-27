@@ -29,6 +29,8 @@ git status
 git branch    # ブランチ一覧表示（ローカル）
 git branch -r # ブランチ一覧表示（リモート）
 
+git checkout sample_branch # ブランチ切り替え
+
 git branch sample_branch # ブランチを作成
 ```
 
