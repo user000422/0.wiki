@@ -19,7 +19,7 @@ OpenAPI（Swagger）仕様を基にして、APIのドキュメントを生成す
 GitHubからダウンロードして自分のサーバーに設置する。<br>
 https://github.com/swagger-api/swagger-ui<br>
 
-```
+```shell
 cd /usr/local/src
 # ここに配置
 unzip swagger-ui-master.zip
