@@ -10,6 +10,8 @@ RESTfulな設計に基づいている。<br>
 「YAML」はコメントを記述できる。<br>
 
 **■「Swagger UI」OR「Redoc」（公開）どちらが良い？**<br>
+**・Redoc**<br>
+OpenAPI（Swagger）仕様を基にして、APIのドキュメントを生成するためのツール。<br>
 
 <br>
 
