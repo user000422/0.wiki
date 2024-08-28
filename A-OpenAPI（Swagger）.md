@@ -25,9 +25,11 @@ cd /usr/local/src
 unzip swagger-ui-master.zip
 mkdir /var/www/html/swagger-ui
 cp -r swagger-ui-master/dist /var/www/html/swagger-ui
+# 既にLaravelがある場合は コピー先Laravelプロジェクトのpublic
 
 # Apache設定ファイル作成
-touch /etc/httpd/conf.d/swagger-ui.conf
+# ドキュメントルートに設定
+vi /etc/httpd/conf/httpd.conf
 ```
 
 <br>
