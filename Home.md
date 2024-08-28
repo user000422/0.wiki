@@ -1,5 +1,7 @@
 2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
 記事テーブル作成案<br>
+権限について見解、ｗｗ7権限は追加しても意味ない制御ロジックの追加は回収が必要だから。<br>
+ww8権限を追加してもそれを連携するロジックを追加する必要があるからこれもまた意味ない（全数送るなら意味あり<br>
 
 Laravel 新 Mailable を試してみる https://zenn.dev/nshiro/articles/adcbc2e127f712<br>
 MT8導入ガイド https://www.movabletype.jp/documentation/mt8/installation/<br>
