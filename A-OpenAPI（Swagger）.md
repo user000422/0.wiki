@@ -25,6 +25,9 @@ cd /usr/local/src
 unzip swagger-ui-master.zip
 mkdir /var/www/html/swagger-ui
 cp -r swagger-ui-master/dist /var/www/html/swagger-ui
+
+# Apache設定ファイル作成
+touch /etc/httpd/conf.d/swagger-ui.conf
 ```
 
 <br>
