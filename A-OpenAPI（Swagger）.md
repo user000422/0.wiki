@@ -9,6 +9,8 @@ RESTfulな設計に基づいている。<br>
 「YAML」の方が読み書きしやすいのでおすすめです。<br>
 「YAML」はコメントを記述できる。<br>
 
+**■「Swagger UI」OR「Redoc」（公開）どちらが良い？**<br>
+
 <br>
 
 # with Laravel
