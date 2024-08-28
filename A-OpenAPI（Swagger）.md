@@ -15,6 +15,11 @@ OpenAPI（Swagger）仕様を基にして、APIのドキュメントを生成す
 
 <br>
 
+# Swagger UI
+GitHubからダウンロードして自分のサーバーに設置する。<br>
+
+<br>
+
 # with Laravel
 ```shell
 # swagger-php 導入
