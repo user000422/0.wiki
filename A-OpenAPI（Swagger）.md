@@ -34,6 +34,22 @@ vi /etc/httpd/conf/httpd.conf
 
 <br>
 
+# yaml
+```yaml
+# ひな形
+openapi: 3.0.0
+info:
+  title: WWW7 APIs
+  description: Dev.
+  version: 1.0.0
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      description: Access token for API
+```
+
 # with Laravel
 ```shell
 # swagger-php 導入
