@@ -50,6 +50,34 @@ components:
       description: Access token for API
 ```
 
+```yaml
+# 下部
+servers:
+  - url: https://google.com
+paths:
+  /api/v1/users:
+    get:
+      summary: ユーザ一覧 取得
+      security:
+        - bearerAuth: []  # ここでBearerトークンを要求
+      parameters:
+      requestBody:
+      responses:
+        '200':
+          description: 成功
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  user_id:
+                    type: integer
+                    description: ユーザID
+                    example: 100
+```
+
+<br>
+
 # with Laravel
 ```shell
 # swagger-php 導入
