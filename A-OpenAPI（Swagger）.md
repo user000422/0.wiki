@@ -39,8 +39,8 @@ vi /etc/httpd/conf/httpd.conf
 # ひな形
 openapi: 3.0.0
 info:
-  title: WWW7 APIs
-  description: Dev.
+  title: サンプルAPI
+  description: サンプルAPIになります。
   version: 1.0.0
 components:
   securitySchemes:
