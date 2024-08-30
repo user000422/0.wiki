@@ -1,5 +1,27 @@
 2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
 
+■複数ドメイン対応<br>
+```
+// CORS設定 config/cors.php
+'allowed_origins' => ['https://domain1.com', 'https://domain2.com'],
+
+// 共有Cookieの設定 config/session.php
+// 複数のドメイン間でセッションやトークン情報を共有するために、Laravelのセッション設定を調整します。
+// HTTPSでのみCookieを共有できるようにします。
+'domain' => '.example.com',
+'secure' => env('SESSION_SECURE_COOKIE', true),
+'same_site' => 'none',
+
+// アクセストークンの発行
+// controller
+$user = Auth::user();
+$token = $user->createToken('AppName')->accessToken;
+return response()->json(['token' => $token], 200);
+
+// アクセスは
+curl -H "Authorization: Bearer {access_token}" https://domain1.com/api/user
+```
+
 Laravel 新 Mailable を試してみる https://zenn.dev/nshiro/articles/adcbc2e127f712<br>
 MT8導入ガイド https://www.movabletype.jp/documentation/mt8/installation/<br>
 DB（Mysql） バックアップ設定<br>
