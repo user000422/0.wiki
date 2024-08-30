@@ -60,6 +60,11 @@ sample.addEventListener('blur', function() { /**/ }, false);
 // 画面遷移系
 document.addEventListener('DOMContentLoaded', function() { /**/ }, false); // 画面遷移後画像以外のリソースが読み込まれた後
 window.addEventListener('load', function() { /**/ }, false); // 画面遷移後すべてのリソースが読み込まれた後
+
+// セレクトボックスの変更を検知
+element.addEventListener('change', function(event) {
+  console.log(event.target.value); // 選択した値
+});
 ```
 <br>
 
