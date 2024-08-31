@@ -43,7 +43,8 @@ JavaScriptで設定可<br>
 
 | 項目 | 説明 |
 | --- | --- 
-| domain属性 | 指定することで複数ドメインでcookieの共有が可能になる。 |
+| HttpOnly属性 | JavaScriptから読み書き禁止。 |
+| Domain属性 | 指定することで複数ドメインでcookieの共有が可能になる。 |
 | Secure属性 | HTTPS通信の場合にのみクッキーが送信されることを保証する。 |
 
 <br>
