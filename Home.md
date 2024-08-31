@@ -1,6 +1,7 @@
 2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
 
 ■複数ドメイン対応<br>
+そもそも原則、サブドメイン用にcookie発行することは可能。ドメイン違いのcokkie発行は無理。<br>
 ```
 // CORS設定 config/cors.php
 'allowed_origins' => ['https://domain1.com', 'https://domain2.com'],
