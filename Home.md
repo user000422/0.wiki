@@ -1,7 +1,7 @@
 2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
 
 いやそもそも8の認証ってどうなってるの？URLクリックで誰でもアクセスできるの？<br>
-答え:7のログインAPIを叩いてもらう必要がある（email + passwordで叩く tokenが返却）<br>
+答え:7のログインAPIを叩いてもらう必要がある（email + passwordで叩く tokenが返却）もしくはSSOの導入<br>
 
 ■複数ドメイン対応<br>
 そもそも原則、サブドメイン用にcookie発行することは可能。ドメイン違いのcokkie発行は無理。<br>
