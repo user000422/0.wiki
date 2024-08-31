@@ -6,4 +6,11 @@
 php artisan test
 ```
 
+**■テストクラス作成**<br>
+テストケースのクラス名は末尾が「Test」であること。<br>
+
+```shell
+php artisan make:test SampleTest
+```
+
 <br>
