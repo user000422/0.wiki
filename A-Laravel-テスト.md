@@ -27,3 +27,16 @@ php artisan make:test SampleTest --unit
 ```
 
 <br>
+
+**■テストクラス**<br>
+ここではアノテーションに「@test」の設定前提で進める。<br>
+```php
+/*
+ * @test
+ */
+public funtion example() {
+    //
+}
+```
+
+<br>
