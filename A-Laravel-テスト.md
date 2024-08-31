@@ -1,17 +1,21 @@
 # PHP Unit
 最初から導入済み。<br>
 
-`projext/phpunit.xml` … PHPUnit設定ファイル。<br>
-`projext/tests/Feature` … PHPUnit実行フォルダ。<br>
+| パス | 説明 |
+| --- | --- |
+| projext/phpunit.xml | PHPUnit設定ファイル。 |
+| projext/tests/Feature | PHPUnit実行フォルダ。リクエスト単位のテスト。 |
+| projext/tests/Unit | PHPUnit実行フォルダ。メソッド単位のテスト。 |
 
 <br>
 
 **■実行**<br>
 ```shell
 # ファイル個別に実行
-vendor/bin/phpunit tests/Unit/SampleTest.php
+php artisan test tests/Unit/SampleTest.php
 
-vendor/bin/phpunit
+# すべて実行
+php artisan test
 ```
 
 <br>
