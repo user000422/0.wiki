@@ -2,6 +2,7 @@
 
 ■複数ドメイン対応<br>
 そもそも原則、サブドメイン用にcookie発行することは可能。ドメイン違いのcokkie発行は無理。<br>
+サブドメインの異なるサービス間で cookie を共有することは可能（CookieにSameSite=None; Secure属性を設定）<br>
 ```
 // CORS設定 config/cors.php
 'allowed_origins' => ['https://domain1.com', 'https://domain2.com'],
