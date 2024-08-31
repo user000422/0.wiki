@@ -1,5 +1,7 @@
 2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
 
+PHPUnit 全部Featureでよさそう。（HTTPリクエスト単位だから）<br>
+
 いやそもそも8の認証ってどうなってるの？URLクリックで誰でもアクセスできるの？<br>
 答え:7のログインAPIを叩いてもらう必要がある（email + passwordで叩く tokenが返却）もしくはSSOの導入<br>
 答え:内部で検討したところ8にアクセストークンを作成したい場合は8から7のログインAPIを呼び出して貰う必要があるとこのこと<br>
