@@ -1,9 +1,14 @@
 # PHP Unit
 最初から導入済み。<br>
 
+`projext/phpunit.xml` … PHPUnit設定ファイル。<br>
+`projext/tests/Feature` … PHPUnit実行フォルダ。<br>
+
 **■実行**<br>
 ```shell
 php artisan test
+# or
+vendor/bin/phpunit
 ```
 
 **■テストクラス作成**<br>
