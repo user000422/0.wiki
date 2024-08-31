@@ -8,6 +8,9 @@
 
 **■実行**<br>
 ```shell
+# ファイル個別に実行
+./vendor/bin/phpunit tests/Unit/SampleTest.php
+
 php artisan test
 # or
 vendor/bin/phpunit
