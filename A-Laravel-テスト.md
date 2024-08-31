@@ -19,7 +19,11 @@ vendor/bin/phpunit
 テストケースのクラス名は末尾が「Test」であること。<br>
 
 ```shell
+# テストクラスの作成（Feature配下）
 php artisan make:test SampleTest
+
+# テストクラスの作成（Unit配下）
+php artisan make:test SampleTest --unit
 ```
 
 <br>
