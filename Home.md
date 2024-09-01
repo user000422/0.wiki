@@ -1,5 +1,7 @@
 2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
 
+フロント: サイドメニューとボディの区分で構築しなければならない。wrapperが全体 sidemenu + body<br>
+
 PHPUnit 全部Featureでよさそう。（HTTPリクエスト単位だから）<br>
 
 いやそもそも8の認証ってどうなってるの？URLクリックで誰でもアクセスできるの？<br>
