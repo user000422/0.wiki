@@ -1,38 +1,12 @@
 2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
 
+ログドキュメント作成依頼（サンプル自分で作成）。ログの埋込。API簡易設計書の充実。<br>
+
 フロント: サイドメニューとボディの区分で構築しなければならない。wrapperが全体 sidemenu + body<br>
 
 いや待てよ サブドメインになってそう<br>
 
 PHPUnit 全部Featureでよさそう。（HTTPリクエスト単位だから）<br>
-
-いやそもそも8の認証ってどうなってるの？URLクリックで誰でもアクセスできるの？<br>
-答え:7のログインAPIを叩いてもらう必要がある（email + passwordで叩く tokenが返却）もしくはSSOの導入<br>
-答え:内部で検討したところ8にアクセストークンを作成したい場合は8から7のログインAPIを呼び出して貰う必要があるとこのこと<br>
-
-■複数ドメイン対応<br>
-そもそも原則、サブドメイン用にcookie発行することは可能。ドメイン違いのcokkie発行は無理。<br>
-サブドメインの異なるサービス間で cookie を共有することは可能（CookieにSameSite=None; Secure属性を設定）<br>
-```
-// CORS設定 config/cors.php
-'allowed_origins' => ['https://domain1.com', 'https://domain2.com'],
-
-// 共有Cookieの設定 config/session.php
-// 複数のドメイン間でセッションやトークン情報を共有するために、Laravelのセッション設定を調整します。
-// HTTPSでのみCookieを共有できるようにします。
-'domain' => '.example.com',
-'secure' => env('SESSION_SECURE_COOKIE', true),
-'same_site' => 'none',
-
-// アクセストークンの発行
-// controller
-$user = Auth::user();
-$token = $user->createToken('AppName')->accessToken;
-return response()->json(['token' => $token], 200);
-
-// アクセスは
-curl -H "Authorization: Bearer {access_token}" https://domain1.com/api/user
-```
 
 Laravel 新 Mailable を試してみる https://zenn.dev/nshiro/articles/adcbc2e127f712<br>
 MT8導入ガイド https://www.movabletype.jp/documentation/mt8/installation/<br>
@@ -40,24 +14,12 @@ DB（Mysql） バックアップ設定<br>
 どうやって管理からフロントに戻るの？<br>
 ワンタイムパスワードテーブル<br>
 
-ログインや会員登録にAPIのAUTHhaかませなくていい<br>
-ロール設定分かりやすい https://zenn.dev/umeo/articles/115b90b9b2d4e4<br>
-ルーティングをapi.phpに<br>
-
 | 11（日） | 12（月） | 13（火） | 14（水） | 15（木） | 16（金） |
 | --- | --- | --- | --- | --- | --- |
 | 3期 | 3期 祝日 | 3期 会社盆 | 4期 会社盆 | 4期 会社盆 | 4期 |
 
 隣人の騒音は生活安全課まで: 電話番号（9110）※深夜対応しているが、署まで来てくれと言われるパターンが多い。<br>
 110は廊下で叫び声が聞こえるレベルでないと対応できない。<br>
-
-郵便番号 >< 都道府県テーブル<br>
-ページネーション覚える<br>
-
-`return redirect('posts/index')->with(['success' => '成功しました']);`<br>
-
-グローバルミドルウェア すべてのアクセスでミドルウェアを実行<br>
-「サービスプロバイダー」はアプリケーションのサービスコンテナにサービスを登録し、アプリケーション全体で使用できるようにする<br>
 
 HCD基礎検定<br>
 HCD基礎検定を受けてみた〜検定内容と勉強方法について〜　https://ontamablog.net/hcd/<br>
