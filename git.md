@@ -35,6 +35,11 @@ git branch sample_branch # ブランチを作成
 ```
 
 ```shell
+# コミット前のファイルの変更を取り消したい（「discard changes」のような操作）
+git checkout sample/sample.txt
+```
+
+```shell
 # clone クローン
 # カレントディレクリにクローン（リポジトリディレクトリが作成される（カレントにリポジトリが展開されるわけではなくリポジトリディレクトリの中で展開））
 git clone https://xxxxxx
