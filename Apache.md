@@ -124,8 +124,13 @@ systemctl enable httpd.service
 # バーチャルホスト
 複数のドキュメントルートを使用したくなったため。<br>
 
-まずはバーチャルホスト設定ファイルの作成。<br>
-`touch /etc/httpd/conf.d/vhost.conf`<br>
+```shell
+# バーチャルホスト設定を確認（どのバーチャルホストがサーバに設定されているか）
+httpd -S
+```
+
+Apache設定ファイルに記載でよい<br>
+`/etc/httpd/conf/httpd.conf`<br>
 
 <br>
 
