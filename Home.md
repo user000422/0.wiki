@@ -1,8 +1,6 @@
 2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
 
-フロント: サイドメニューとボディの区分で構築しなければならない。wrapperが全体 sidemenu + body<br>
-
-いや待てよ サブドメインになってそう<br>
+記事一覧 結果詳細表示は次期に回したい<br>
 
 PHPUnit 全部Featureでよさそう。（HTTPリクエスト単位だから）<br>
 
