@@ -132,6 +132,18 @@ httpd -S
 Apache設定ファイルに記載でよい<br>
 `/etc/httpd/conf/httpd.conf`<br>
 
+```
+<VirtualHost *:80>
+  ServerName laravel.sample.jp
+  DocumentRoot /var/www/html/sample-project/public
+</VirtualHost>
+
+<VirtualHost *:80>
+  ServerName sample.jp
+  DocumentRoot /var/www/html
+</VirtualHost>
+```
+
 <br>
 
 # （応用）ベーシック認証
