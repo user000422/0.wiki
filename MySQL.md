@@ -39,7 +39,7 @@ systemctl start mysqld
 
 # 接続
 # -h : ホスト, -u : ユーザ, -p パスワード, -D データベース名
-mysql -hlocalhost  -u sample_user -p -D sample_db
+mysql -hlocalhost -u sample_user -p -D sample_db
 
 # 再起動（RHEL6 MySQL5）
 /etc/init.d/mysqld restart
