@@ -1,3 +1,11 @@
+# 権限
+```
+# 権限を変更
+chmod -R 777 /var/www/html/sample-project/storage
+```
+
+<br>
+
 # Apache
 httpd.conf<br>
 ```shell
