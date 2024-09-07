@@ -2,6 +2,9 @@
 
 記事一覧 結果詳細表示は次期に回したい<br>
 
+リフレッシュトークン<br>
+APIを叩いた際に401が返ってきたら、それは更新の合図です。(その更新にも失敗したら、再認証させる必要があるでしょう。)<br>
+
 PHPUnit 全部Featureでよさそう。（HTTPリクエスト単位だから）<br>
 
 Laravel 新 Mailable を試してみる https://zenn.dev/nshiro/articles/adcbc2e127f712<br>
