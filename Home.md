@@ -1,5 +1,6 @@
 2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
 
+webページ編集は別フローにしたい。基本サイトからMTログイン画面へ遷移するイメージ。認証フローとかなし<br>
 記事制御 … POST cookie送信 web.php: article/permission/control<br>
 
 ★バカ「何が難しいかわからない」<br>
