@@ -1,5 +1,7 @@
 2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
 
+記事制御 … POST cookie送信 web.php: article/permission/control<br>
+
 ★バカ「何が難しいかわからない」<br>
 私「簡単とのことで良かったです。では簡単とのことですので設計のほどお願いいたします。そもそも御社の担当範囲ですので。ご連絡お待ちしております。」<br>
 
