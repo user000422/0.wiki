@@ -45,3 +45,8 @@
 記事の検索と思いきやコンテンツデータの検索にすることもできる。<br>
 
 <br>
+
+# Data API（User authentication by username and password）
+パスワードはwebサービスパスワード。<br>
+
+<br>
