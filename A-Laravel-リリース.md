@@ -18,3 +18,9 @@ httpd.conf<br>
 </Virtualhost>
 ```
 <br>
+
+# メール
+.env<br>
+ユーザ名とパスワードは必須ではない。（SMTPサーバによっては不要なことがある）<br>
+
+<br>
