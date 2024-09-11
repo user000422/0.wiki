@@ -52,6 +52,6 @@
 <br>
 
 # Data API（Create Content Data）
-「permalink」の指定可能。<br>
+「permalink」の指定不可能。<br>
 
 <br>
