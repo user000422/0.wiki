@@ -1,5 +1,7 @@
 2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
 
+★メニューバーに表示カラムが必要<br>
+
 ```
 ★
 仕様変更が発生した場合、それがどのように工数や納期に影響するかを、具体的なデータや事例を用いて説明します。
