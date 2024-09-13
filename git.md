@@ -40,6 +40,12 @@ git checkout sample/sample.txt
 ```
 
 ```shell
+# コミット後、プッシュする前の状態からステージング状態に戻したい
+# 実例）プッシュする前に他の人にプッシュされた
+git reset --soft HEAD^
+```
+
+```shell
 # clone クローン
 # カレントディレクリにクローン（リポジトリディレクトリが作成される（カレントにリポジトリが展開されるわけではなくリポジトリディレクトリの中で展開））
 git clone https://xxxxxx
