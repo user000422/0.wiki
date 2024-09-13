@@ -85,7 +85,7 @@ Require ip 000.000.000.000
 ```
 
 ```shell
-# 特定のファイルへのアクセスを拒否（特定ファイルのディレクトリに.htaccessを格納）
+# 特定のファイルへのアクセスを特定のIPからのみ許可（特定ファイルのディレクトリに.htaccessを格納）
 <Files "sample.html">
     Require ip 0.0.0.0
 </Files>
