@@ -1,6 +1,6 @@
 2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
 
-★メニューバーに表示カラムが必要<br>
+リリース後、PHPUnit削除（別会社に提供する義理はない）<br>
 
 ```
 パスが来たときの対応。
