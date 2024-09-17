@@ -116,7 +116,7 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 ```html
 <table>
 <!-- th割愛 -->
-  @if (isset($items))
+  @if (isset($items) && !empty($items))
   @foreach ($items as $item)
   <tr>
     <td>{{ $item->name }}</td>
