@@ -88,6 +88,9 @@ use Illuminate\Support\Facades\Session;
 
 public function sample()
 {
+    // セッションのクリア
+    $request->session()->forget('color');
+
     // セッションに追加
     Session::put('color', 'red');
 }
