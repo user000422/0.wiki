@@ -80,6 +80,27 @@ php artisan migrate
 
 <br>
 
+# セッション
+ブラウザにセッションIDが格納されるためブラウザを閉じない限りセッションを自由に管理できる。
+
+```php
+use Illuminate\Support\Facades\Session;
+
+public function sample()
+{
+    // セッションに追加
+    Session::put('color', 'red');
+}
+
+public function test()
+{
+    // セッションから取得
+    $color = Session::get('color');
+}
+```
+
+<br>
+
 # REST API
 ```shell
 # REST用Controller作成
