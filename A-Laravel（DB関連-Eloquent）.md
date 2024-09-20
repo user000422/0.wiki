@@ -304,7 +304,7 @@ DB::transaction(function () {
 
 // トランザクション内部のスコープから外部の変数を扱うことはできない
 // そのためuseで変数を渡す必要がある
-DB::transaction(function () use($name, $email, $password) {
+DB::transaction(function () use ($name, $email, $password) {
     DB::update('update users set votes = 1');
 });
 ```
