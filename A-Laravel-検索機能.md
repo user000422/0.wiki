@@ -5,6 +5,10 @@
 
 # blade
 ```html
+<!-- チェックボックス -->
+<!-- 入力値保持対応 -->
+<input type="checkbox" name="status[]" value="1" @if (in_array('1', $search_conditions['status'] ?? [])) checked @endif>
+
 <!-- ページネーション -->
 <!-- appends($search_conditions) : ページ移動後も入力値保持用 変数は検索条件入力値 -->
 @if (isset($users) && !empty($users))
