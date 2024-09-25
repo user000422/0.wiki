@@ -61,6 +61,7 @@ paths:
       security:
         - bearerAuth: []  # ここでBearerトークンを要求
       parameters:
+        - in: path # パラメータの設定箇所「in: path」or「in: query」
       requestBody:
       responses:
         '200':
