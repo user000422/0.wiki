@@ -17,6 +17,7 @@
             },
         })
         .then(response => {
+            console.log(response);
             return response.json();
         })
         .then(data => {
@@ -34,7 +35,10 @@ btn .addEventListener('click', function() {
       'Authorization': 'Bearer ' + accessTokenValue,
     },
   })
-  .then(response => response.json())
+  .then(response => {
+    console.log(response);
+    return response.json();
+  })
   .then(data => {
   });
 }, false);
