@@ -12,7 +12,7 @@
 **■実行**<br>
 ```shell
 # ファイル個別に実行
-php artisan test tests/Unit/SampleTest.php
+php artisan test tests/Feature/SampleTest.php
 
 # すべて実行
 php artisan test
