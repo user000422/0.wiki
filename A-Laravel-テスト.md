@@ -35,6 +35,7 @@ php artisan make:test SampleTest --unit
 
 **■テストクラス**<br>
 ここではアノテーションに「@test」の設定前提で進める。<br>
+アノテーションに「@test」を設定することでクラス名の先頭に「test」を付ける必要がなくなる。<br>
 ```php
 /*
  * @test
