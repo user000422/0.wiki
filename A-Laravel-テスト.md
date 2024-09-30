@@ -50,3 +50,15 @@ public funtion example() {
 ```
 
 <br>
+
+**■APIテスト**<br>
+```php
+/*
+ * @test
+ */
+public funtion example() {
+    //
+}
+```
+
+<br>
