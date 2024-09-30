@@ -57,7 +57,8 @@ public funtion example() {
  * @test
  */
 public funtion example() {
-    //
+    // GET
+    $response = $this->getJson('/api/users');
 }
 ```
 
