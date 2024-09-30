@@ -35,13 +35,17 @@ php artisan make:test SampleTest --unit
 
 **■テストクラス**<br>
 ここではアノテーションに「@test」の設定前提で進める。<br>
-アノテーションに「@test」を設定することでクラス名の先頭に「test」を付ける必要がなくなる。<br>
+アノテーションに「@test」を設定することでメソッド名の先頭に「test」を付ける必要がなくなる。<br>
 ```php
 /*
  * @test
  */
 public funtion example() {
-    //
+    // 結果判定（真偽値）
+    $this->assertTrue(true);
+
+    // 結果判定（一致）
+    $this->assertEquals($str1, $str2);
 }
 ```
 
