@@ -62,4 +62,18 @@ public funtion example() {
 }
 ```
 
+■アクセストークンが必要な場合のテスト
+```
+/*
+ * @test
+ */
+public funtion example() {
+        $response = $this->postJson('/api/login', [
+            'email' => 'sample@gmail.com',
+            'password' => 'password',
+        ]);
+        $this->accessToken = $response->json('access_token');
+}
+```
+
 <br>
