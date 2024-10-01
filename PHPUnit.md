@@ -34,6 +34,9 @@ require_once('/sample/targetClass.php'); // 対象クラスのパス
 // 対象クラス+Testのクラスを作成 「PHPUnit_Framework_TestCase」継承は固定
 class targetClassTest extends PHPUnit_Framework_TestCase
 {
+    // テーブルがクリアされるので使用しないこと
+    //use RefreshDatabase;
+
     // テストメソッド メソッド名は自由
     public function testMethod(){
         // インスタンス生成（対象クラスのインスタンスを生成）
