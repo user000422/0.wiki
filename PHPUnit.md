@@ -76,6 +76,13 @@ class targetClassTest extends PHPUnit_Framework_TestCase
 ```
 <br>
 
+# アサーション
+
+```php
+// 部分一致
+$this->assertStringContainsString('いうえ', 'あいうえお');
+```
+
 <br>
 
 # エラー対応
