@@ -82,6 +82,9 @@ class targetClassTest extends PHPUnit_Framework_TestCase
 # アサーション
 
 ```php
+// 比較（型は許容）
+$this->assertEquals('期待結果', 'テスト結果');
+
 // 部分一致
 $this->assertStringContainsString('いうえ', 'あいうえお');
 ```
