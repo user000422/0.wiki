@@ -33,6 +33,21 @@ php artisan make:test SampleTest --unit
 
 <br>
 
+# setup
+```php
+/**
+ * setup
+ */
+protected function setUp(): void
+{
+    parent::setUp(); // これが必須
+}
+```
+
+<br>
+
+# テストクラス
+
 **■テストクラス**<br>
 ここではアノテーションに「@test」の設定前提で進める。<br>
 アノテーションに「@test」を設定することでメソッド名の先頭に「test」を付ける必要がなくなる。<br>
