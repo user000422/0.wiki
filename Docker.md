@@ -24,6 +24,13 @@ projectdir
 # コマンド
 RHEL9 … OSの仕様で `docker` コマンドが廃止。<br>
 ```shell
+# 一覧
+docker ps -a
+
+# コンテンナの起動
+docker start [コンテナID]
+```
+```shell
 # image
 docker image pull sample  # イメージをDockerHubから取得
 
