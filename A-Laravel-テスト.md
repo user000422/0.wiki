@@ -74,6 +74,9 @@ public funtion example() {
 public funtion example() {
     // GET
     $response = $this->getJson('/api/users');
+
+    // テスト HTTPステータスコード
+    $response->assertStatus(200);
 }
 ```
 
