@@ -6,6 +6,27 @@
 
 <br>
 
+# 導入
+
+■Laravel + docker + npm<br>
+vite.config.js
+```js
+export default defineConfig({
+    plugins: [
+        laravel({
+            input: ['resources/css/app.css', 'resources/js/app.js'],
+            refresh: true,
+        }),
+    ],
+    // ↓これを追加
+    server: {
+        host: '127.0.0.1'
+    }
+});
+```
+
+<br>
+
 # リリース
 ```shell
 # ビルド
