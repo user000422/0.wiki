@@ -27,6 +27,13 @@ export default defineConfig({
 
 <br>
 
+# 動作（開発環境）
+```shell
+# 起動
+npm run dev
+```
+<br>
+
 # リリース
 ```shell
 # ビルド
