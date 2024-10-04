@@ -6,6 +6,8 @@ const quillToolbarOptions = [
     ['bold', 'italic', 'underline', 'strike'],
     //
     ['blockquote', 'code-block'],
+    // リンク、画像、動画、？formula
+    ['link', 'image', 'video', 'formula'],
     // 見出し h1, h2 …
     [{ 'header': 1 }, { 'header': 2 }],
     //
@@ -18,8 +20,6 @@ const quillToolbarOptions = [
     [{ 'color': [] }, { 'background': [] }],
     [{ 'font': [] }],
     [{ 'align': [] }],
-    // 画像
-    ["image"],
 ];
 ```
 
