@@ -6,7 +6,7 @@ const quillToolbarOptions = [
     ['bold', 'italic', 'underline', 'strike'],
     //
     ['blockquote', 'code-block'],
-    // 見出し h1
+    // 見出し h1, h2 …
     [{ 'header': 1 }, { 'header': 2 }],
     //
     [{ 'list': 'ordered' }, { 'list': 'bullet' }],  
