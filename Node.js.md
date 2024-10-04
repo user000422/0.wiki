@@ -14,7 +14,12 @@ dnf module enable nodejs:20
 
 # インストール
 dnf install nodejs
+
+# バージョン確認
+node -v
 ```
+
+<br>
 
 ■Laravel + docker + npm<br>
 vite.config.js
