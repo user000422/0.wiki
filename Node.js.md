@@ -7,6 +7,14 @@
 <br>
 
 # 導入
+**■RHEL**
+```shell
+// モジュールを有効にする
+dnf module enable nodejs:20
+
+// インストール
+dnf install nodejs
+```
 
 ■Laravel + docker + npm<br>
 vite.config.js
