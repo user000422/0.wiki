@@ -6,6 +6,14 @@ const quillToolbarOptions = [
     ['bold', 'italic', 'underline', 'strike'],
     //
     ['blockquote', 'code-block'],
+    // 見出し h1
+    [{ 'header': 1 }, { 'header': 2 }],
+    //
+    [{ 'list': 'ordered' }, { 'list': 'bullet' }],  
+    [{ 'script': 'sub' }, { 'script': 'super' }],
+    [{ 'indent': '-1' }, { 'indent': '+1' }],
+    [{ 'direction': 'rtl' }],
+    [{ 'size': ['small', false, 'large', 'huge'] }],
     // 文字色、背景色
     [{ 'color': [] }, { 'background': [] }],
     [{ 'font': [] }],
