@@ -9,10 +9,10 @@
 # 導入
 **■RHEL**
 ```shell
-// モジュールを有効にする
+# モジュールを有効にする
 dnf module enable nodejs:20
 
-// インストール
+# インストール
 dnf install nodejs
 ```
 
