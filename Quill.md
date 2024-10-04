@@ -10,6 +10,7 @@ const quillToolbarOptions = [
     [{ 'color': [] }, { 'background': [] }],
     [{ 'font': [] }],
     [{ 'align': [] }],
+    // 画像
     ["image"],
 ];
 ```
