@@ -42,7 +42,7 @@ export default defineConfig({
 
 # 動作（開発環境）
 ```shell
-# 起動
+# 起動（ビルドしてたらわざわざ起動はいらない）
 npm run dev
 ```
 <br>
@@ -50,7 +50,7 @@ npm run dev
 # リリース
 ```shell
 # ビルド
-# 本番環境はこれを実行 開発環境も実行してもよい別に何も変わらないけど
+# 本番環境はこれを実行 開発環境でもよい
 npm run build
 ```
 
