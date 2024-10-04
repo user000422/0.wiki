@@ -6,7 +6,7 @@ const quillToolbarOptions = [
     ['bold', 'italic', 'underline', 'strike'],
     //
     ['blockquote', 'code-block'],
-    // リンク、画像、動画、？formula
+    // リンク、画像、動画、数式
     ['link', 'image', 'video', 'formula'],
     // 見出し h1, h2 …
     [{ 'header': 1 }, { 'header': 2 }],
