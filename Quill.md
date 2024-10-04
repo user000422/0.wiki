@@ -8,6 +8,7 @@ const quillToolbarOptions = [
     ['blockquote', 'code-block'],
     // リンク、画像、動画、数式
     ['link', 'image', 'video', 'formula'],
+
     // 見出し h1, h2 …
     [{ 'header': 1 }, { 'header': 2 }],
     //
@@ -15,7 +16,10 @@ const quillToolbarOptions = [
     [{ 'script': 'sub' }, { 'script': 'super' }],
     [{ 'indent': '-1' }, { 'indent': '+1' }],
     [{ 'direction': 'rtl' }],
+
+    //
     [{ 'size': ['small', false, 'large', 'huge'] }],
+
     // 文字色、背景色
     [{ 'color': [] }, { 'background': [] }],
     [{ 'font': [] }],
