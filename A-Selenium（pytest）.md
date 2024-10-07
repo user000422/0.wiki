@@ -29,7 +29,7 @@ pip show selenium
 # Pytest インストール
 pip install pytest
 ```
-```
+```shell
 # pip アップデート
 python -m pip install --upgrade pip
 ```
