@@ -86,6 +86,10 @@ class Test_Sample():
 ```py
 # 基本型
 def setup_method(self, method):
+    self.driver = webdriver.Chrome()
+
+# 色々面倒な環境の時
+def setup_method(self, method):
     self.service = Service(executable_path=r"C:\WebDriver\bin\chromedriver.exe")
 
     self.options = Options()
