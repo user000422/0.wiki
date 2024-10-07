@@ -28,6 +28,9 @@ pip show selenium
 
 # Pytest インストール
 pip install pytest
+
+# webdriver-manager インストール
+pip install webdriver-manager
 ```
 ```shell
 # pip アップデート
