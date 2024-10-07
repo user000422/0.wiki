@@ -2,7 +2,7 @@
 公式ドキュメント https://www.selenium.dev/ja/documentation<br>
 一般的にはアプリケーションサーバで完結させる。（クライアントのブラウザでキャプチャではない）<br>
 
-Selenium4.6からChromedriverの準備が不要になった！<br>
+★★★ Selenium4.6からChromedriverの準備が不要になった！ ★★★<br>
 https://qiita.com/Chronos/items/7f56898af25523d04598<br>
 
 **■Selenium IDE** … 「Google Chrome」Seleniumブラウザ拡張機能<br>
