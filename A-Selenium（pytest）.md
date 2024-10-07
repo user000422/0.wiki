@@ -87,7 +87,9 @@ class Test_Sample():
 # 基本型
 def setup_method(self, method):
     self.service = Service(executable_path=r"C:\WebDriver\bin\chromedriver.exe")
+
     self.options = Options()
+    # 証明書のエラー回避（SSL化していないWebの場合）
     self.options.add_argument('--ignore-certificate-errors')
     self.driver = webdriver.Chrome(service=self.service, options=self.options)
     self.vars = {}
