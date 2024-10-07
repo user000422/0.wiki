@@ -72,8 +72,6 @@ mv /usr/local/bin/composer.phar /usr/local/bin/composer
 クラス名は「Test_」から始めなければ起動しない。<br>
 メソッド名は「test_」から始めなければ起動しない。<br>
 ```py
-# 基本型
-
 # from は 公式に準拠した記述
 from selenium import webdriver
 from selenium.webdriver.common.by import By
