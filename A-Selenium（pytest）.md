@@ -17,6 +17,9 @@ Pythonがメジャー
 <br>
 
 ```shell
+# Selenium インストール
+pip install selenium
+
 # Selenium バージョン確認
 pip show selenium
 ```
