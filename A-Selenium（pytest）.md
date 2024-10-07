@@ -29,6 +29,10 @@ pip show selenium
 # Pytest インストール
 pip install pytest
 ```
+```
+# pip アップデート
+python -m pip install --upgrade pip
+```
 <br>
 
 ■すべてアプリケーションサーバで完結させる手順
