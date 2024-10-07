@@ -16,25 +16,20 @@ Pythonがメジャー
 | Selenium4 | Java11 | Python3 |
 <br>
 
+■すべてクライアント（ローカル Windowsマシン）で完結させる手順（実績があるのはこちら）<br>
+（Python3.11 ※2023/06）
+
 ```shell
 # Selenium インストール
 pip install selenium
 
 # Selenium バージョン確認
 pip show selenium
+
+# Pytest インストール
+pip install pytest
 ```
-
-■すべてクライアントで完結させる手順（実績があるのはこちら）
-```shell
-# ローカル Windowsマシン
-Python3のインストール（Python3.11 ※2023/06）
-
-Seleniumのインストール
-コマンドプロンプト pip install selenium
-
-Pytestのインストール
-コマンドプロンプト pip install pytest
-```
+<br>
 
 ■すべてアプリケーションサーバで完結させる手順
 ```shell
