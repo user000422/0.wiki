@@ -16,6 +16,11 @@ Pythonがメジャー
 | Selenium4 | Java11 | Python3 |
 <br>
 
+```shell
+# Selenium バージョン確認
+pip show selenium
+```
+
 ■すべてクライアントで完結させる手順（実績があるのはこちら）
 ```shell
 # ローカル Windowsマシン
