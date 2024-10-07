@@ -48,14 +48,14 @@ sample.classList.containes('class-name'); // classがあればtrue, なければ
 **■EventListener**<br>
 ES6
 ```javascript
-sample.addEventListener('click', function() { … }, false);
+sample.addEventListener('click', function() { … });
 
 // 要素の値（value）が変更されたタイミング textarea checkbox
-sample.addEventListener('change', function() { /**/ }, false); // フォーカスが外れたら
-sample.addEventListener('input', function() { /**/ }, false);  // 即時
+sample.addEventListener('change', function() { /**/ }); // フォーカスが外れたら
+sample.addEventListener('input', function() { /**/ });  // 即時
 
 // テキストボックスから外れたタイミング
-sample.addEventListener('blur', function() { /**/ }, false);
+sample.addEventListener('blur', function() { /**/ });
 
 // 画面遷移系
 document.addEventListener('DOMContentLoaded', function() { /**/ }, false); // 画面遷移後画像以外のリソースが読み込まれた後
