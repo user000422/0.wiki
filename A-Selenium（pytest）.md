@@ -145,6 +145,9 @@ time.sleep(1)
 
 # driver
 
+# 表示するブラウザの画面サイズ（横, 縦）
+self.driver.set_window_size(1366, 768)
+
 # 要素の取得
 sample_elment = self.driver.find_element(By.ID, "sample_id") # idから
 sample_elment = self.driver.find_element(By.CLASS_NAME, "sample_class") # class名から
