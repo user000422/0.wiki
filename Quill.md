@@ -28,3 +28,29 @@ const quillToolbarOptions = [
 ```
 
 <br>
+
+**■ツールバー オリジナルスタイルの場合**<br>
+ツールバーにスタイルを当てたい場合<br>
+HTMLは決まったクラス名が存在している。クラス名を正確にすることで機能も活きる。<br>
+
+```js
+const quill = new Quill("#editor", {
+    theme: "snow",
+    modules: {
+        toolbar: '#toolbar'
+    }
+});
+```
+```html
+<div id="toolbar">
+  <!-- 太字 -->
+  <button class="ql-bold"></button>
+
+  <!-- 文字色 -->
+  <select class="ql-color">
+    <option value="red"></option>
+  </select>
+</div>
+```
+
+<br>
