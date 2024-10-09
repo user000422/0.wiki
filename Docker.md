@@ -45,10 +45,10 @@ docker-compose up -d
 # --build コンテナ未作成の場合コンテナを作成する
 docker compose -f "/home/sample/docker-compose.yml" up -d --build
 
-# cp コンテナからホストへコピー（ディレクトリも可）
+# cp wslからコンテナへコピー（ディレクトリも可）
 # xxxxx = コンテナID
 # ホスト側（Ubuntu等）でコマンド実行
-docker cp xxxxx:/tmp/sample.txt /sample/sample.txt
+docker cp /sample/sample.txt xxxxx:/tmp/sample.txt
 
 # 再ビルド
 # カレント docker-compose.ymlのあるディレクトリ
