@@ -172,8 +172,11 @@ sample_select_element = driver.find_element(By.NAME, "sample_select")
 sample_select = Select(sample_select_element) # セレクトボックス用オブジェクトに変換
 sample_select.select_by_index(0) # セレクトボックス指定（インデックス）
 
+# 特定の要素の位置にスクロール
+self.driver.execute_script("arguments[0].scrollIntoView();", sample_elment)
+
 # 新しく開いたタブに切り替える（インデックス）
-driver.switch_to.window(driver.window_handles[1])
+self.driver.switch_to.window(driver.window_handles[1])
 ```
 
 ```python
