@@ -55,3 +55,7 @@
 「permalink」の指定不可能。<br>
 
 <br>
+
+# Data API（Make a preview by id）
+レスポンスはプレビュー画面のURL（xxxxxxxxxx.html）。<br>
+<br>
