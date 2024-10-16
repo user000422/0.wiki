@@ -57,5 +57,5 @@
 <br>
 
 # Data API（Make a preview by id）
-レスポンスはプレビュー画面のURL（xxxxxxxxxx.html）。<br>
+レスポンスはプレビュー画面のURL（`http://sample.jp/sample/mt-preview-kgin4g2sseg7e82fee.html`）。<br>
 <br>
