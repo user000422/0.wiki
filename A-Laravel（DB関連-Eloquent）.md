@@ -211,6 +211,8 @@ $name = $users->name;
 $query = DB::table('users');
 $query->where('users.age', '>', '18');
 $users = $query->paginate(10); // 10レコードごとにページ切り替え
+// ページネーションでページ切り替えするとテキストボックスの値が保持されない どうしたらいい
+$users = $query->paginate(10)->withQueryString(); // クエリを引き継ぐ関数を追加
 ```
 
 <br>
