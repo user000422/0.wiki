@@ -154,7 +154,8 @@ class SampleServiceProvider extends ServiceProvider
 $userQuery = User::query();
 
 // 入力条件が入力されていたらSQLのWHEREに追加
-if(!empty($user_name)) {
+// emptyだと「未入力」と「値0」が同判定になるためissetにしましょう（バグで苦しんだ）
+if(isset($user_name)) {
     $userQuery->where('user_name', '=', $user_name);
 }
 
