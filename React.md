@@ -27,7 +27,8 @@ Reactは段階的に導入することが可能である。<br>
 
 <br>
 
-# xxx
+# JSX
+JavaScriptの中にHTMLのような記述を埋め込むことができます。<br>
 
 <br>
 
