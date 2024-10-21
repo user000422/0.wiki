@@ -53,6 +53,9 @@ service httpd start
 
 # 停止
 systemctl stop httpd
+
+# 自動起動
+systemctl enable httpd.service
 ```
 <br>
 
@@ -116,14 +119,6 @@ RewriteRule ^.*$ - [NC,R=404,L]
 ログローテーション設定 `/etc/logrotate.d`
 
 ```shell
-```
-
-<br>
-
-# （応用）自動起動
-```shell
-# RHEL7
-systemctl enable httpd.service
 ```
 
 <br>
