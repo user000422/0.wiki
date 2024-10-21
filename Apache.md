@@ -75,6 +75,12 @@ LogLevel notice
   AllowOverride None # .htaccessを全て無効
 </Directory>
 ```
+
+**■エイリアス**<br>
+アクセスされるパスのルーティングを設定。
+```shell
+Alias /json "/var/www/html/json"
+```
 <br>
 
 <br>
