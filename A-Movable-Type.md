@@ -59,3 +59,8 @@
 # Data API（Make a preview by id）
 レスポンスはプレビュー画面のURL（`http://sample.jp/sample/mt-preview-kgin4g2sseg7e82fee.html`）。<br>
 <br>
+
+# Data API（Make a preview by data）
+レスポンスはプレビュー画面のURL（`http://sample.jp/sample/mt-preview-kgin4g2sseg7e82fee.html`）。<br>
+必須項目はほとんどない。（「blog」「label」は必須かも？）
+<br>
