@@ -1,5 +1,6 @@
 Core Ultra 9 285K<br>
 最優先: 交易1000位<br>
+優先: （来週）ファメス<br>
 優先: アポカリプス（ソロ）<br>
 
 2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
