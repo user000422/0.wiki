@@ -54,3 +54,13 @@ const quill = new Quill("#editor", {
 ```
 
 <br>
+
+# （応用）表作成機能
+https://www.npmjs.com/package/quill-better-table<br>
+
+導入
+```shell
+npm install quill-better-table
+```
+
+<br>
