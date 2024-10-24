@@ -55,7 +55,7 @@ const quill = new Quill("#editor", {
 
 <br>
 
-# （応用）表作成機能
+# （応用）表作成機能「quill-better-table」
 https://www.npmjs.com/package/quill-better-table<br>
 
 導入
