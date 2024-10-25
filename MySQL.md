@@ -127,3 +127,19 @@ END;
 
 <br>
 
+# 【エラー】ユーザー作成したのに外部からアクセスできないんですけど
+**■エラーコード: 28000 Access denied for user (using password: YES)**<br>
+
+```SQL
+-- 認証方式を確認
+SELECT user, host, plugin FROM mysql.user WHERE user = 'ユーザ名' AND host = 'ホスト';
+
+-- 認証方式が「caching_sha2_password」の場合は変更する
+ALTER USER 'ユーザ名'@'ホスト' IDENTIFIED WITH 'mysql_native_password' BY 'password';
+FLUSH PRIVILEGES;
+
+-- その後はリフレッシュするためにパスワードを別のパスワードに変更（その後元に戻しても良い）
+```
+
+<br>
+
