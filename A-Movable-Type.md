@@ -68,7 +68,7 @@
 # Data API（Retrieve assets in the specified site）
 Assets取得。<br>
 
-項目メモ<br>
+**■項目メモ**<br>
 fileName: 拡張子までのファイル名<br>
 filePath: 拡張子までのファイルパス<br>
 label: ラベル？（ファイル名.拡張子）<br>
