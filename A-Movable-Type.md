@@ -64,3 +64,14 @@
 レスポンスはプレビュー画面のURL（`http://sample.jp/sample/mt-preview-kgin4g2sseg7e82fee.html`）。<br>
 必須項目はなし。（「label」「id」も不要）
 <br>
+
+# Data API（Retrieve assets in the specified site）
+Assets取得。<br>
+
+項目メモ<br>
+fileName: 拡張子までのファイル名<br>
+filePath: 拡張子までのファイルパス<br>
+label: ラベル？（ファイル名.拡張子）<br>
+type: 「アセット」の文字列<br>
+
+<br>
