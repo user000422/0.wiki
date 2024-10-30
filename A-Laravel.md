@@ -154,6 +154,7 @@ class SampleController extends Controller
   {
     // 1.HTTPリクエストの値を取得
     $sample_name = $request->input('input_name');
+    $sample_file = $request->file('sample_file');  // ファイルアップロードの場合は「file」
 
     // 2.ビジネスロジックの実行
     $result = $service->sampleTasks($sample_name);
