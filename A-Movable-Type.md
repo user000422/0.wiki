@@ -56,6 +56,12 @@
 
 <br>
 
+# Data API（Update Content Data）
+date（公開開始日） 更新可能。<br>
+unpublishedDate（公開終了日） 更新可能。<br>
+
+<br>
+
 # Data API（Make a preview by id）
 レスポンスはプレビュー画面のURL（`http://sample.jp/sample/mt-preview-kgin4g2sseg7e82fee.html`）。<br>
 <br>
