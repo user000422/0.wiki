@@ -119,6 +119,12 @@ RewriteCond %{REMOTE_ADDR} !^111.1111.111.1111$
 RewriteRule ^.*$ - [NC,R=404,L]
 ```
 
+URL拡張子なしでアクセス<br>
+```shell
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^(.*)$ $1.html [L]
+```
+
 <br>
 
 # logrotate.d
