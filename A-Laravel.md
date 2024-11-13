@@ -153,7 +153,7 @@ class SampleController extends Controller
   public function index(Request $request, SampleService $service)
   {
     // 1.HTTPリクエストの値を取得
-    $sample_name = $request->input('input_name');
+    $sample_name = $request->input('input_name');  // チェックボックスもこれでいい
     $sample_file = $request->file('sample_file');  // ファイルアップロードの場合は「file」
 
     // 2.ビジネスロジックの実行
