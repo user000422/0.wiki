@@ -198,6 +198,7 @@ return view('sample.index', $data);
 ビジネスロジックを扱う。コントローラーからビジネスロジックを切り離す目的。<br>
 ユーザー側から見たときの処理の内容（記事の登録、記事の更新など）を基準にServiceクラスを作成し処理を整理すると、どこに何の処理を記述すればいいかが明確で、コードも追いやすくなります。<br>
 一般的な命名`CreateArticleService`<br>
+作成方法: `touch /var/www/html/Laravel-project/app/Services/CreateArticleService.php`<br>
 
 ```php
 <?php
