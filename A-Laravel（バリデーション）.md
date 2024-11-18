@@ -131,10 +131,12 @@ public function rules(): array
         '' => '',
     ];
 
-    // flgで分岐
+    // 分岐
     if ($flg) {
         $rules['color'] = 'required';
     }
+
+    return $rules;
 }
 ```
 
