@@ -119,3 +119,24 @@ viewでエラーメッセージを設定。
 
 <br>
 
+# 応用
+■パラメータでバリデーションルールを分けたい
+```php
+public function rules(): array
+{
+    $flg = e($this->input('flg'));
+
+    // 共通
+    $rules = [
+        '' => '',
+    ];
+
+    // flgで分岐
+    if ($flg) {
+        $rules['color'] = 'required';
+    }
+}
+```
+
+
+
