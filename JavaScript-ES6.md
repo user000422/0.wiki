@@ -233,6 +233,7 @@ while(○○○ <= xxx.length){ … } // ○○○の文字数 が xxxの文字�
 
 **for of** … 配列データ繰り返し特化記述 ES6 から<br>
 ※連想配列（オブジェクト）は`for in`を使うこと<br>
+2024/11 : ここは本当に荒れる。自分も未だにデバッグで確かめてどちらが正しいか当てるしかない。<br>
 ```javascript
 for(const option of sampleArray) { /* 処理内容 */ }
 ```
