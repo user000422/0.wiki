@@ -18,6 +18,12 @@
 
 <br>
 
+# コンテンツデータ
+■公開ステータスの種類<br>
+「公開（publish）」「非公開（unpublish）」「一時保存（draft）」「日時指定（future）」その他もあるが基本的には使わない。<br>
+
+<br>
+
 # Data API
 メモ: 「fields」で絞り込むべき。SELECTのSELECTカラムのようなイメージ。「SELECT * FROM」はパフォーマンス悪いでしょ？<br>
 
