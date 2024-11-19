@@ -216,6 +216,7 @@ gzip -d /tmp/sample.gz
 ```shell
 # chmod 権限変更
 chmod 777 sample.txt # 777（パーミッション）
+chmod -R 777 /tmo # ディレクトリ配下を全て変更
 
 # chown 権限所持者変更
 chown sampleuser /tmp/sample.txt
