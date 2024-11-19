@@ -27,7 +27,9 @@ document.querySelectorAll('[id^=○○○]'); // 正規表現 id名が○○○�
 
 element.textContent = 'sample'; // テキストを書き換える
 element.value = 'sample';   // valueを設定
-let result = element.value; // valueを取得
+const result = element.value; // valueを取得
+
+element.setAttribute('name', 'age'); // name属性を設定
 
 element = document.createElement('div'); // 要素作成
 sample.appendChild(element); // 対象の要素の最後に追加
