@@ -6,6 +6,7 @@
 mabi: エタニティをまとめたサイトの作成（S3でいけそう）<br>
 スマホメイン<br>
 
+番号は各URLで共有している（eventやアイテムで連番 だから被ることがない）<br>
 オンタイム等は`https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929`<br>
 
 終末回避は3秒前に鴉盾<br>
