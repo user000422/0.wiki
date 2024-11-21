@@ -6,6 +6,8 @@
 mabi: エタニティをまとめたサイトの作成（S3でいけそう）<br>
 スマホメイン<br>
 
+オンタイム等は`https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929`<br>
+
 終末回避は3秒前に鴉盾<br>
 意地でも王政入ること<br>
 
