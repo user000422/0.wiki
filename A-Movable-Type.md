@@ -86,6 +86,9 @@ filePath: 拡張子までのファイルパス ※暗号化されたファイル
 label: ファイル名.拡張子 ※本当のファイル名<br>
 type: 「アセット」の文字列<br>
 
+**■search**
+label以外は検索できない。（公式より）<br>
+
 <br>
 
 # Data API（Content Field Collection）
