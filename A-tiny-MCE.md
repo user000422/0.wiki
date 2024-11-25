@@ -13,4 +13,7 @@ window.addEventListener('DOMContentLoaded', () => {
 });
 ```
 
+**■ツールバー一覧**<br>
+https://www.tiny.cloud/docs/tinymce/latest/available-toolbar-buttons/<br>
+
 <br>
