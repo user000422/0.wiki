@@ -1,18 +1,15 @@
+初心者向け：AWS Route 53 を使い、お名前.com の独自ドメインを紐付けてブラウザからアクセスする検証<br>
+https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
+
 Ff5fffff<br>
-18:15分に退勤すれば色々よゆうがあるはず。<br>
-炭火焼鳥 山鶏 赤坂店<br>
 
 冬休み: 28日～5日<br>
 
-フリーレンボックスのチェック<br>
 mabi: エタニティをまとめたサイトの作成（S3でいけそう）<br>
 スマホメイン<br>
 
 番号は各URLで共有している（eventやアイテムで連番 だから被ることがない）<br>
 オンタイム等は`https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929`<br>
-
-終末回避は3秒前に鴉盾<br>
-意地でも王政入ること<br>
 
 Ya 想定年齢<br>
 ```
