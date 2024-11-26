@@ -3,10 +3,10 @@
 
 <br>
 
-# 設定
+# 設定（Laravel vite）
 
 ```js
-// プラグインはここ
+// ↓ プラグインはinportで
 import 'tinymce/plugins/table/index';
 
 window.addEventListener('DOMContentLoaded', () => {
