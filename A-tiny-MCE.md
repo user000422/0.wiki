@@ -6,7 +6,7 @@
 # 設定（Laravel vite）
 `resources/js/tinyMCE.js`<br>
 ```js
-// ↓ プラグインはinportで
+// ↓ プラグインはimportで
 import 'tinymce/plugins/table/index';
 
 window.addEventListener('DOMContentLoaded', () => {
