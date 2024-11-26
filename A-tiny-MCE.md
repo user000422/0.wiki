@@ -17,4 +17,7 @@ window.addEventListener('DOMContentLoaded', () => {
 **■ツールバー一覧**<br>
 https://www.tiny.cloud/docs/tinymce/latest/available-toolbar-buttons/<br>
 
+**■ハマりポイント Laravel viteでプラグインが導入できない**<br>
+importで導入することで対応可能。<br>
+
 <br>
