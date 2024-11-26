@@ -4,7 +4,7 @@
 <br>
 
 # 設定（Laravel vite）
-■ resources/js/tinyMCE.js<br>
+resources/js/tinyMCE.js<br>
 ```js
 // ↓ プラグインはinportで
 import 'tinymce/plugins/table/index';
