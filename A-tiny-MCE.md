@@ -6,6 +6,9 @@
 # 設定
 
 ```js
+// プラグインはここ
+import 'tinymce/plugins/table/index';
+
 window.addEventListener('DOMContentLoaded', () => {
     tinymce.init({
         selector: '#tiny-editor', // 埋め込むtextareaのIDを設定
