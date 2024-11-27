@@ -57,6 +57,7 @@ cat /etc/passwd
 useradd -u 200 sampleuser              # -u UIDを指定
 useradd -g samplegroup sampleuser      # -g グループを指定
 useradd -d /home/sampleuser sampleuser # -u UIDを指定
+useradd -m -d /home/sampleuser -g samplegroup sampleuser # ホームディレクトリ指定 + グループ指定
 # UIDを変更
 usermod -u 999 sampleuser
 
