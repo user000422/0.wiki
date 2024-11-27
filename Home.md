@@ -3,6 +3,8 @@ https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
 
 guild移譲<br>
 
+12月1日 22:00 Kashi 結婚式<br>
+
 Ff5fffff<br>
 
 マスター目指して趣味的にLaravelの本をもう一冊くらい買う<br>
