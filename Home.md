@@ -4,7 +4,7 @@ https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
 12月1日 22:00 Kashi 結婚式<br>
 cake料理しておく<br>
 
-| | |
+| 項目 | 料金 |
 | --- | --- |
 | SSD（1TB） | 10,000 |
 | ケース | |
