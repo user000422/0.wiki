@@ -1,10 +1,14 @@
 初心者向け：AWS Route 53 を使い、お名前.com の独自ドメインを紐付けてブラウザからアクセスする検証<br>
 https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
 
-SSD 1TB 10,000前後<br>
-
 12月1日 22:00 Kashi 結婚式<br>
 cake料理しておく<br>
+
+| | |
+| --- | --- |
+| SSD（1TB） | 10,000 |
+| ケース | |
+| 電源 | |
 
 Ff5fffff<br>
 
