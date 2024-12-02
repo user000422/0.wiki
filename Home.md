@@ -5,7 +5,7 @@ https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
 | --- | --- |
 | CPU（i7-12700） | 45,000 |
 | メモリ（DDR5） | ? |
-| SSD（1TB） | 10,000 |
+| SSD（2TB） | 10,000 以上 |
 | ケース | |
 | 電源 | |
 
