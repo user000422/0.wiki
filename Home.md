@@ -1,10 +1,6 @@
 初心者向け：AWS Route 53 を使い、お名前.com の独自ドメインを紐付けてブラウザからアクセスする検証<br>
 https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
 
-12月1日 22:00 Kashi 結婚式<br>
-cake料理しておく　クッキーケーキ<br>
-透明翼注意 12/1<br>
-
 | 項目 | 料金 |
 | --- | --- |
 | CPU（i7-12700） | 45,000 |
