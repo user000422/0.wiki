@@ -11,8 +11,6 @@ https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
 
 Ff5fffff<br>
 
-fuk リアクションで反応 天使顔<br>
-
 マスター目指して趣味的にLaravelの本をもう一冊くらい買う<br>
 
 冬休み: 28日～5日<br>
