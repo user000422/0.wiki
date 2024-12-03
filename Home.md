@@ -11,6 +11,8 @@ https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
 
 Ff5fffff<br>
 
+みんなと影用の銃作成（改造 ES 精霊移転）<br>
+
 マスター目指して趣味的にLaravelの本をもう一冊くらい買う<br>
 
 冬休み: 28日～5日<br>
