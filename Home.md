@@ -15,6 +15,7 @@ journal 埋め<br>
 みんなと影用の銃作成（改造 ES 精霊移転）<br>
 
 マスター目指して趣味的にLaravelの本をもう一冊くらい買う<br>
+Livewireについてまとめるのもよさそう。（https://qiita.com/iwahchi/items/49b703f3d1fb08167bb0）<br>
 
 冬休み: 28日～5日<br>
 
