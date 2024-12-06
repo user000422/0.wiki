@@ -7,7 +7,7 @@ https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
 | メモリ（DDR5） | ? | DDR5 めっちゃ恩恵大きい |
 | SSD（2TB） | 10,000 以上 | |
 | ケース | | |
-| 電源 750W | | |
+| 電源（750W） | | |
 
 Ff5fffff<br>
 
