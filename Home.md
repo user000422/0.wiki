@@ -14,7 +14,6 @@ Ff5fffff<br>
 
 journal 埋め<br>
 みんなと影用のダウラ作成（最高品質 改造 ES 精霊移転 エルグB25）<br>
-ベルナHD %表 Excel HPで色分け 終末声掛けも記載<br>
 
 マスター目指して趣味的にLaravelの本をもう一冊くらい買う<br>
 Livewireについてまとめるのもよさそう。（https://qiita.com/iwahchi/items/49b703f3d1fb08167bb0）<br>
