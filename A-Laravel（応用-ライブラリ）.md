@@ -15,6 +15,10 @@ Laravel9以降はインストール不要。<br>
 
 <br>
 
+# ashallendesign/short-url（短縮URL作成）
+
+<br>
+
 # Fortify（フォーティファイ）
 フロントエンドに依存しないバックエンド認証。<br>
 強み : あらゆる実装を簡単にカスタムできる。<br>
