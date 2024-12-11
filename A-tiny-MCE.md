@@ -13,6 +13,7 @@ window.addEventListener('DOMContentLoaded', () => {
     tinymce.init({
         selector: '#tiny-editor', // 埋め込むtextareaのIDを設定
         menubar: false, // メニューバー
+        width : 300, // 横幅
         plugins: ['table', 'link'],
     });
 });
