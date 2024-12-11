@@ -1,3 +1,5 @@
+1/31（金）16:00- 新年会<br>
+
 初心者向け：AWS Route 53 を使い、お名前.com の独自ドメインを紐付けてブラウザからアクセスする検証<br>
 https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
 
