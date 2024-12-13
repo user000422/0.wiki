@@ -20,7 +20,7 @@ journal 埋め<br>
 マスター目指して趣味的にLaravelの本をもう一冊くらい買う<br>
 Livewireについてまとめるのもよさそう。（https://qiita.com/iwahchi/items/49b703f3d1fb08167bb0）<br>
 
-冬休み: 28日～5日<br>
+冬休み: 28日（土）～5日<br>
 
 mabi: エタニティをまとめたサイトの作成（S3でいけそう）<br>
 スマホメイン<br>
