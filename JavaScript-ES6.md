@@ -70,6 +70,15 @@ element.addEventListener('change', function(event) {
 ```
 <br>
 
+**■DOM操作**<br>
+```
+// チェックボックスのチェックを付ける（外す）
+elm.checked = true;
+elm.checked = false;
+```
+
+<br>
+
 **■変数**<br>
 変数/関数名は先頭小文字のcamelCase形式。（MDNガイドライン）<br>
 `var`はブロックスコープを持つことができない。<br>
