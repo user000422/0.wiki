@@ -71,7 +71,7 @@ element.addEventListener('change', function(event) {
 <br>
 
 **■DOM操作**<br>
-```
+```javascript
 // チェックボックスのチェックを付ける（外す）
 elm.checked = true;
 elm.checked = false;
