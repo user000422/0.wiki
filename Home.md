@@ -17,6 +17,7 @@ https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
 
 Ff5fffff<br>
 
+アバター: 冬服<br>
 journal 埋め<br>
 
 マスター目指して趣味的にLaravelの本をもう一冊くらい買う<br>
