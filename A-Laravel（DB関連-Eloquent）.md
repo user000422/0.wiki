@@ -27,6 +27,9 @@ php artisan migrate
 php artisan migrate:fresh　# 【危険なため末尾を加工】テーブルのレコードを全て削除しマイグレーション
 php artisan migrate:refreshhh # 【危険なため末尾を加工】テーブルのレコードを全て削除しマイグレーション
 
+# artisan マイグレーション実行 単一のみマイグレーション
+php artisan migrate:refresh --path=/database/migrations/2020_01_01_000000_create_users_table.php
+
 # artisan make:model モデルを作成
 php artisan make:model SampleTable
 
