@@ -22,6 +22,7 @@ Ff5fffff<br>
 
 アバター: 冬服<br>
 journal 埋め<br>
+人格者: 常に穏やかでいなさい。誰かが困っていたらすぐ助けなさい。誰にでも平等に接しなさい。<br>
 
 マスター目指して趣味的にLaravelの本をもう一冊くらい買う<br>
 Livewireについてまとめるのもよさそう。（https://qiita.com/iwahchi/items/49b703f3d1fb08167bb0）<br>
