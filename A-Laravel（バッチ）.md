@@ -1,3 +1,8 @@
+# 管理
+`app/Console/Kernel.php` が全てを管理。<br>
+
+<br>
+
 # 起動間隔
 
 ```php
