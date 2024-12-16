@@ -6,6 +6,7 @@
 # 起動間隔
 
 ```php
+everyMinute : 毎分
 everyFiveMinutes : 5分
 dailyAt('2:00') : 毎日2:00
 ```
