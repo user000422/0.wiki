@@ -143,3 +143,20 @@ document.getElementById('○○○').onclick = function(event){
 
 **Window.open** … ウィンドウをポップアップ表示<br>
 `fullscreen`オプションは、最大化ではなくフルスクリーン表示<br>
+
+# submit後submit前の表示位置に戻る（キープ）
+ローカルストレージを利用。<br>
+検索後等。<br>
+
+```javascript
+    if (localStorage.getItem('scrollPosition')) {
+        window.scrollTo(0, parseInt(localStorage.getItem('scrollPosition')));
+        localStorage.removeItem('scrollPosition');
+    }
+
+    btnSearch.addEventListener('click', function() {
+        // 現在表示位置をローカルストレージへ保存
+        localStorage.setItem('scrollPosition', window.scrollY);
+    });
+```
+
