@@ -72,6 +72,9 @@ element.addEventListener('change', function(event) {
 
 **■DOM操作**<br>
 ```javascript
+// チェックボックスのチェック状態を取得（true/false）
+const result = elm.checked;
+
 // チェックボックスのチェックを付ける（外す）
 elm.checked = true;
 elm.checked = false;
