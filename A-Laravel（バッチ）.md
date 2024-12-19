@@ -13,7 +13,10 @@ dailyAt('2:00') : 毎日2:00
 <br>
 
 # 手動実行
+`protected $signature` の値に依存。<br>
+
 ```shell
+php artisan batch:sample-batch
 ```
 
 <br>
