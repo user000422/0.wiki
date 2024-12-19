@@ -16,6 +16,7 @@ https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
 
 Ff5fffff<br>
 
+ショトカ: マナドルカ変換はマウスボタンに<br>
 アバター: 冬服<br>
 journal 埋め<br>
 人格者: 常に穏やかでいなさい。誰かが困っていたらすぐ助けなさい。誰にでも平等に接しなさい。<br>
