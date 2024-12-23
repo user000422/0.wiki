@@ -35,13 +35,6 @@ mabi: エタニティをまとめたサイトの作成（S3でいけそう）<br
 アップデート`https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=9990`<br>
 システムメンテナンス系: notice/maintenanceBoardContent.asp?ix=9974<br>
 
-Ya 想定年齢<br>
-```
- 2009 17歳 - 23歳
- 2020 28歳 - 34歳
- 2024 32歳 - 38歳
-```
-
 Core Ultra 9 285K<br>
 LPIC Ping-tがあれば本当に余裕 1週間レベル レベル2ですら2週間レベル<br>
 
