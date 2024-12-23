@@ -2,6 +2,7 @@
 公式ドキュメント https://laravel.com/docs/11.x<br>
 
 Laravel バージョン https://laravelversions.com/ja<br>
+6頃まではLTSがあった。以降なくなった。<br>
 | Laravel | PHP | セキュリティサポート | 備考 |
 | ---- | ---- | ---- | ---- |
 | 9 | 8.0以降 | 2024/02 | サポート終了 |
