@@ -24,6 +24,12 @@
 
 <br>
 
+# アセット
+**■アップロード最大容量を増やしたい（デフォルト20MB）**<br>
+`/var/www/cgi-bin/mt/mt-config.cgi` に 「CGIMaxUpload 81920000」を追記。<br>
+
+<br>
+
 # Data API
 メモ: 「fields」で絞り込むべき。SELECTのSELECTカラムのようなイメージ。「SELECT * FROM」はパフォーマンス悪いでしょ？<br>
 
