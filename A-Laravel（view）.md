@@ -31,6 +31,8 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
   <p> Hello red </p>
 @elseif ($sample_color === 'blue')
   <p> Hello blue </p>
+@else
+  <p> Hello other </p>
 @endif
 
 <!-- for ディレクティブ 繰り返し -->
