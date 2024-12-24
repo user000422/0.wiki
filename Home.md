@@ -42,6 +42,8 @@ mabi: エタニティをまとめたサイトの作成（S3でいけそう）<br
 システムメンテナンス系: notice/maintenanceBoardContent.asp?ix=9974<br>
 
 Core Ultra 9 285K<br>
+LGA1851<br>
+
 LPIC Ping-tがあれば本当に余裕 1週間レベル レベル2ですら2週間レベル<br>
 
 2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
