@@ -39,7 +39,7 @@ mabi: エタニティをまとめたサイトの作成（S3でいけそう）<br
 オンタイム等は`https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929`<br>
 アイテム系は `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=9994`<br>
 アップデート`https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=9990`<br>
-システムメンテナンス系: notice/maintenanceBoardContent.asp?ix=9974<br>
+システムメンテナンス系: `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10000`<br>
 
 Core Ultra 9 285K<br>
 LGA1851<br>
