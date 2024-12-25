@@ -47,7 +47,7 @@ mabi: エタニティをまとめたサイトの作成（S3でいけそう）<br
 
 番号は各URLで共有している（eventやアイテムで連番 だから被ることがない）<br>
 オンタイム等は`https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929`<br>
-アイテム系は `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=9994`<br>
+アイテム系は `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10003`<br>
 アップデート`https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=9990`<br>
 システムメンテナンス系: `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10000`<br>
 
