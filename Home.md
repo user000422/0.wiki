@@ -46,6 +46,7 @@ mabi: エタニティをまとめたサイトの作成（S3でいけそう）<br
 システムメンテナンス系: `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10000`<br>
 
 mabi aaa: `https://mabitem.memo.wiki`<br>
+mabi aaa（セット効果）: `https://mabitem.memo.wiki/d/%A5%BB%A5%C3%A5%C8%A5%A2%A5%A4%A5%C6%A5%E0%B8%FA%B2%CC`<br>
 
 Core Ultra 9 285K<br>
 LGA1851<br>
