@@ -46,7 +46,9 @@ mabi: エタニティをまとめたサイトの作成（S3でいけそう）<br
 システムメンテナンス系: `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10000`<br>
 
 mabi aaa: `https://mabitem.memo.wiki`<br>
-mabi wiki（セット効果 戦闘）: `https://wikiwiki.jp/mabinogi/%E8%A3%85%E5%82%99/%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E5%8A%B9%E6%9E%9C/%E8%A9%B3%E7%B4%B02`<br>
+mabi wiki（セット効果 戦闘）: 
+`https://wikiwiki.jp/mabinogi/%E8%A3%85%E5%82%99/%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E5%8A%B9%E6%9E%9C/%E8%A9%B3%E7%B4%B01`
+`https://wikiwiki.jp/mabinogi/%E8%A3%85%E5%82%99/%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E5%8A%B9%E6%9E%9C/%E8%A9%B3%E7%B4%B02`<br>
 
 Core Ultra 9 285K<br>
 LGA1851<br>
