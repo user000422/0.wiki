@@ -1,4 +1,4 @@
-tot 3031を代休に<br>
+tot 1/5を代休に<br>
 guild用飛行船 打診<br>
 AI Xアイコン<br>
 
