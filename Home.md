@@ -38,7 +38,7 @@ https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
 | マザーボード（B760） | 15,000 | |
 | メモリ（DDR4 3200 or 3600） | 流用 | DDR5 ゲームに恩恵ない |
 | SSD（M.2 1TB） | 10,000 | |
-| SSD（SATA 1TB） | 7,000 | |
+| SSD（SATA 500GB） | 7,000 | |
 | ケース | | |
 | 電源（750W MSI） | 13,000 | |
 
