@@ -28,3 +28,8 @@ https://www.tiny.cloud/docs/tinymce/latest/available-toolbar-buttons/<br>
 importで導入することで対応可能。<br>
 
 <br>
+
+# テーブル
+https://www.servicenow.com/docs/ja-JP/bundle/washingtondc-platform-administration/page/use/using-forms/reference/r_TinyMCEVersion4Editor.html<br>
+
+<br>
