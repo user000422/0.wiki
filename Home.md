@@ -20,9 +20,6 @@ Ff5fffff<br>
 マスター目指して趣味的にLaravelの本をもう一冊くらい買う<br>
 Livewireについてまとめるのもよさそう。（https://qiita.com/iwahchi/items/49b703f3d1fb08167bb0）<br>
 
-mabi: エタニティをまとめたサイトの作成（S3でいけそう）<br>
-スマホメイン<br>
-
 番号は各URLで共有している（eventやアイテムで連番 だから被ることがない）<br>
 オンタイム等は`https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929`<br>
 アイテム系は `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10003`<br>
@@ -33,9 +30,6 @@ mabi aaa: `https://mabitem.memo.wiki`<br>
 mabi wiki（セット効果 戦闘）: 
 `https://wikiwiki.jp/mabinogi/%E8%A3%85%E5%82%99/%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E5%8A%B9%E6%9E%9C/%E8%A9%B3%E7%B4%B01`
 `https://wikiwiki.jp/mabinogi/%E8%A3%85%E5%82%99/%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E5%8A%B9%E6%9E%9C/%E8%A9%B3%E7%B4%B02`<br>
-
-Core Ultra 9 285K<br>
-LGA1851<br>
 
 LPIC Ping-tがあれば本当に余裕 1週間レベル レベル2ですら2週間レベル<br>
 
