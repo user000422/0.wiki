@@ -4,7 +4,7 @@ G600配置の画像を作成<br>
 G600: 魔法タブ > マナシ > 全体タブ<br>
 G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 
-プレシーズン<br>
+プレシーズン（2024年12月18日(水) ～ 2025年2月19日(水)<br>
 `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9992`<br>
 
 **■大袋**<br>
