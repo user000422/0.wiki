@@ -4,6 +4,9 @@ G600配置の画像を作成<br>
 G600: 魔法タブ > マナシ > 全体タブ<br>
 G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 
+プレシーズン<br>
+`https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9992`<br>
+
 **■大袋**<br>
 武器強化セット（抽出保護・7段石（3500円））x 5<br>
 
