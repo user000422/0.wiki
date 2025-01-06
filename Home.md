@@ -60,9 +60,6 @@ LPIC Ping-tがあれば本当に余裕 1週間レベル レベル2ですら2週�
 webページ編集は別フローにしたい。基本サイトからMTログイン画面へ遷移するイメージ。認証フローとかなし<br>
 記事制御 … POST cookie送信 web.php: article/permission/control<br>
 
-リフレッシュトークン<br>
-APIを叩いた際に401が返ってきたら、それは更新の合図です。(その更新にも失敗したら、再認証させる必要があるでしょう。)<br>
-
 PHPUnit 全部Featureでよさそう。（HTTPリクエスト単位だから）<br>
 
 Laravel 新 Mailable を試してみる https://zenn.dev/nshiro/articles/adcbc2e127f712<br>
