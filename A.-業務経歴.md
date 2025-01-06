@@ -1,5 +1,5 @@
 ```
 資格枠: 5枠: 令和X年x月 XXXXX
-
+Oracle silver （ODAA1）2023/5
 
 ```
