@@ -119,6 +119,11 @@ RewriteCond %{REMOTE_ADDR} !^111.1111.111.1111$
 RewriteRule ^.*$ - [NC,R=404,L]
 ```
 
+```shell
+# 503の場合指定ファイルを表示する
+ErrorDocument 503 /maintenance.html
+```
+
 <br>
 
 **URL拡張子なしでアクセス**<br>
