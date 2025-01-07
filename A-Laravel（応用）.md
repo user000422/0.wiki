@@ -235,6 +235,11 @@ LaravelおよびPHPのバージョンを最新にすること。<br>
 <br>
 
 # メンテナンスモード
+1. コマンド `php artisan down` を実行。以上。<br>
+2. 戻す場合は コマンド `php artisan up` を実行。<br>
+
+<br>
+
 **■開発環境でどうやって確認するの？**<br>
 `php artisan down` → `php artisan serve` で可能。戻す場合は `php artisan up`。<br>
 
