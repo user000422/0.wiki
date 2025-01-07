@@ -122,6 +122,9 @@ RewriteRule ^.*$ - [NC,R=404,L]
 ```shell
 # 503の場合指定ファイルを表示する
 ErrorDocument 503 /maintenance.html
+
+# 全てのリクエストを503にする
+RewriteRule ^.*$ - [R=503,L]
 ```
 
 <br>
