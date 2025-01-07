@@ -233,3 +233,10 @@ GitHub Actions。<br>
 LaravelおよびPHPのバージョンを最新にすること。<br>
 
 <br>
+
+# メンテナンスモード
+**■開発環境でどうやって確認するの？**<br>
+`php artisan down` → `php artisan serve` で可能。戻す場合は `php artisan up`。<br>
+
+<br>
+
