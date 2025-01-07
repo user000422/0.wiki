@@ -235,8 +235,14 @@ LaravelおよびPHPのバージョンを最新にすること。<br>
 <br>
 
 # メンテナンスモード
-1. コマンド `php artisan down` を実行。以上。<br>
-2. 戻す場合は コマンド `php artisan up` を実行。<br>
+コマンド `php artisan down` を実行。以上。<br>
+戻す場合は コマンド `php artisan up` を実行。<br>
+
+<br>
+
+**■メンテナンス画面の作成**<br>
+ディレクトリを作成 `resources/views/errors`<br>
+メンテナンス画面を作成 `resources/views/errors/maintenance.blade.php`<br>
 
 <br>
 
