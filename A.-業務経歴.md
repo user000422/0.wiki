@@ -4,6 +4,6 @@ Oracle silver （ODAA1）2023/5
 
 Python3: xxx
 基本情報: xxx
-AWS: xxx
+AWS: 2022/11
 
 ```
