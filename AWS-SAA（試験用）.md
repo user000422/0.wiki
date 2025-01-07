@@ -52,6 +52,7 @@ https://aws-exam.net/saa/saa_question.php<br>
 785点「Ping-tの試験レベルは実際の試験のレベルとほとんど同じ。」<br>
 777点「Udemyは実際の試験よりはるかに難しいため無駄。」<br>
 838点「Ping-tのレベルを20点まで上げればほぼ合格する。」<br>
+810点「CloudLicenseでの模擬問題が実試験にかなり近かったように感じました。」2024/09<br>
 合格者「最強Web問題集の「Well-Architected Frameworkに基づいた設計」は必須！」<br>
 「Well-Architected Frameworkに基づいた設計」の演習を繰り返して慣れておくのがよいと思います。<br>
 短い問題文で単一のサービス名を問う問題は全くない。<br>
