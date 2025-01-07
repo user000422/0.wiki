@@ -236,14 +236,14 @@ LaravelおよびPHPのバージョンを最新にすること。<br>
 
 # メンテナンスモード
 コマンド `php artisan down` を実行。以上。<br>
-※カスタムメンテナンス画面の場合は `php artisan down --render="errors::maintenance"`<br>
+※カスタムメンテナンス画面の場合は `php artisan down --render="errors::503"`<br>
 戻す場合は コマンド `php artisan up` を実行。<br>
 
 <br>
 
 **■（カスタム）メンテナンス画面の作成**<br>
 ディレクトリを作成 `resources/views/errors`<br>
-メンテナンス画面を作成 `resources/views/errors/maintenance.blade.php`<br>
+メンテナンス画面を作成 `resources/views/errors/503.blade.php`<br>
 
 <br>
 
