@@ -89,6 +89,9 @@ CREATE TABLE m_car_model(
 # テーブル定義確認
 SHOW FULL COLUMNS FROM sample_table;
 
+# 主キーを作成
+ALTER TABLE users ADD PRIMARY KEY(user_id);
+
 # 外部キーを削除
 ALTER TABLE sample_table DROP FOREIGN KEY sample_key;
 ```
