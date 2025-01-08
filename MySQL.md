@@ -45,6 +45,9 @@ systemctl status mysqld
 # 起動（RHEL8）
 systemctl start mysqld
 
+# 自動起動設定（RHEL9）
+systemctl enable mysqld.service
+
 # 接続
 # -h : ホスト, -u : ユーザ, -p パスワード, -D データベース名
 mysql -hlocalhost -u sample_user -p -D sample_db
