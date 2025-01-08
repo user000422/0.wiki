@@ -13,6 +13,14 @@ Oracleは文字列を示す場合はシングルクォーテーションで囲�
 
 <br>
 
+# 導入
+**■RHEL9**
+```
+dnf install mysql-server
+```
+
+<br>
+
 # 構築
 設定ファイル `/etc/my.cnf`<br>
 ```shell
