@@ -93,9 +93,9 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 | --- | --- | --- |
 | Focus edge | 2連突き | |
 | Impact crash | 一直線上の敵を攻撃 | クロスバスターダメージ |
-| Spiral vortex | 範囲薙ぎ払い | クローザーダメージ |
+| Spiral vortex | 範囲薙ぎ払い 3000% | クローザーダメージ |
 | Charge Assault | 突進 | ランスチャージ突進距離 |
-| Over drive | 爆発突き | ランスチャージ |
+| Over drive | 爆発突き 直方形状 | ランスチャージ |
 | Annihilation | 奥義 | ランスチャージ |
 
 <br>
