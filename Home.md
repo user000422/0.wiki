@@ -23,6 +23,7 @@ Ff5fffff<br>
 
 マスター目指して趣味的にLaravelの本をもう一冊くらい買う<br>
 Livewireについてまとめるのもよさそう。（https://qiita.com/iwahchi/items/49b703f3d1fb08167bb0）<br>
+LivewireはVue.jsやReactほど複雑ではなく、Laravelと密に連携できるため、フロントエンドの学習コストを下げつつ動的な機能を実現できます。<br>
 
 番号は各URLで共有している（eventやアイテムで連番 だから被ることがない）<br>
 オンタイム等は`https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929`<br>
