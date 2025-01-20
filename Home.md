@@ -19,10 +19,12 @@ Ff5fffff<br>
 
 人格者: 常に穏やかでいなさい。誰かが困っていたらすぐ助けなさい。誰にでも平等に接しなさい。<br>
 
+**■Laravelアーキテクチャ**<br>
 マスター目指して趣味的にLaravelの本をもう一冊くらい買う<br>
 Livewireについてまとめるのもよさそう。（https://qiita.com/iwahchi/items/49b703f3d1fb08167bb0）<br>
 LivewireはVue.jsやReactほど複雑ではなく、Laravelと密に連携できるため、フロントエンドの学習コストを下げつつ動的な機能を実現できます。<br>
 Livewireを使っててAlpine.jsを使わないのは誠に罪深きことでございます。<br>
+アーキテクチャ考察: https://kaki-note-02.netlify.app/2020/11/25/<br>
 
 番号は各URLで共有している（eventやアイテムで連番 だから被ることがない）<br>
 オンタイム等は`https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929`<br>
