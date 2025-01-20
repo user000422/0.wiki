@@ -1,4 +1,5 @@
 ■1月17日（金）～ 2月5日 応用情報申し込み<br>
+申し込みページ: https://cbt-s.com/examinee/examination/pbt_haru<br>
 ■1月27日（月）～「国文学基礎講義」<br>
 ■1月31日（金）16:00～ 新年会<br>
 積立増額<br>
