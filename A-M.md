@@ -1,4 +1,4 @@
-番号は各URLで共有している（eventやアイテムで連番 だから被ることがない）<br>
+番号は各URLで共有している（だから被ることがない）<br>
 | category | url |
 | --- | --- |
 | Item | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10009` |
