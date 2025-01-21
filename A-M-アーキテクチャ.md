@@ -10,7 +10,7 @@
 <br>
 
 **■Name**<br>
-<br>
+北欧 神話 魔法<br>
 
 **■Spirit**<br>
 Marionette → Bowに移行<br>
