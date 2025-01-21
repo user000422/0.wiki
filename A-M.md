@@ -1,11 +1,11 @@
 番号は各URLで共有している（eventやアイテムで連番 だから被ることがない）<br>
 | category | url |
 | --- | --- |
-| オンタイム等 | `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929` |
-| アイテム系 | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10009` |
-| アップデート | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=9990` |
-| システムメンテナンス系 | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10015` |
-| ランダムボックス | `https://mabinogi.nexon.co.jp/shop/random.asp` |
+| Item | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10009` |
+| Update | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=9990` |
+| Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10015` |
+| Random box | `https://mabinogi.nexon.co.jp/shop/random.asp` |
+| On time | `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929` |
 
 <br>
 
