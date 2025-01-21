@@ -3,7 +3,7 @@
 | --- | --- |
 | Item | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10009` |
 | Update | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=9990` |
-| Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10015` |
+| Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10018` |
 | Random box | `https://mabinogi.nexon.co.jp/shop/random.asp` |
 | On time | `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929` |
 
