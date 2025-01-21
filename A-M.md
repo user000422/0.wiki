@@ -1,9 +1,11 @@
 番号は各URLで共有している（eventやアイテムで連番 だから被ることがない）<br>
-オンタイム等は`https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929`<br>
-アイテム系は `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10009`<br>
-アップデート`https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=9990`<br>
-システムメンテナンス系: `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10015`<br>
-ランダムボックス: `https://mabinogi.nexon.co.jp/shop/random.asp`<br>
+| category | url |
+| --- | --- |
+| オンタイム等 | `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929` |
+| アイテム系 | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10009` |
+| アップデート | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=9990` |
+| システムメンテナンス系 | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10015` |
+| ランダムボックス | `https://mabinogi.nexon.co.jp/shop/random.asp` |
 
 **■Spirit**<br>
 Marionette → Bowに移行<br>
