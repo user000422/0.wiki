@@ -2,6 +2,7 @@
 Marionette → Bowに移行<br>
 Sord → Shurikenに移行<br>
 
+**■rate**<br>
 100M = 6,500円 ～ 6,800円<br>
 High quolity Saiku: 170円（2.5M）<br>
 
