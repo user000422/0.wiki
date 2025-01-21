@@ -13,7 +13,7 @@ High quolity Saiku: 170円（2.5M）<br>
 太古: 歪曲ランジは60%～30%あたりで切る。<br>
 
 **■Ruin Bow**<br>
-エルグ転移（転移後も専用化はされない） → `Saiku` → 蒼白 → `Red stone`<br>
+エルグ転移（転移後も専用化はされない） → `Saiku` → `ES: Souhaku` → `Red stone`<br>
 
 **■占星術**<br>
 ナイトブリンガー鎌の作成はよく考えること。現状見栄え用にしかならない。<br>
