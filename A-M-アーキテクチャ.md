@@ -9,6 +9,9 @@
 
 <br>
 
+**■Name**<br>
+<br>
+
 **■Spirit**<br>
 Marionette → Bowに移行<br>
 Sord → Shurikenに移行<br>
