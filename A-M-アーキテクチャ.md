@@ -1,3 +1,5 @@
+★Grand master切り替わるので注意<br>
+
 番号は各URLで共有している（だから被ることがない）<br>
 | category | url |
 | --- | --- |
