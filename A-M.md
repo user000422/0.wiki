@@ -3,7 +3,7 @@ Marionette → Bowに移行<br>
 Sord → Shurikenに移行<br>
 
 100M = 6,500円 ～ 6,800円<br>
-精巧細工 170円（2.5M）<br>
+High quolity Saiku: 170円（2.5M）<br>
 
 月1細工体験（前回）: 1月12日<br>
 
@@ -12,7 +12,7 @@ Sord → Shurikenに移行<br>
 太古: 歪曲ランジは60%～30%あたりで切る。<br>
 
 **■Ruin Bow**<br>
-エルグ転移（転移後も専用化はされない） → 細工 → 蒼白 → `Red stone`<br>
+エルグ転移（転移後も専用化はされない） → `Saiku` → 蒼白 → `Red stone`<br>
 
 **■占星術**<br>
 ナイトブリンガー鎌の作成はよく考えること。現状見栄え用にしかならない。<br>
