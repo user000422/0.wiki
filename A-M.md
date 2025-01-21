@@ -1,6 +1,6 @@
 **■Spirit**<br>
-人形 → Bowに移行<br>
-Sord → 手裏剣<br>
+marionette → Bowに移行<br>
+Sord → Shuriken<br>
 
 100M = 6,500円 ～ 6,800円<br>
 精巧細工 170円（2.5M）<br>
