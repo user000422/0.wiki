@@ -15,7 +15,7 @@ High quolity Saiku: 170円（2.5M）<br>
 **■Ruin Bow**<br>
 エルグ転移（転移後も専用化はされない） → `Saiku` → `ES: Souhaku` → `Red stone`<br>
 
-**■占星術**<br>
+**■Astrology**<br>
 `Night bringer 鎌`: 作成はよく考えること。現状見栄え用にしかならない。<br>
 通常オーブに魔法攻撃細工してもいい。<br>
 
