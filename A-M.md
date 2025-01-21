@@ -7,6 +7,8 @@
 | システムメンテナンス系 | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10015` |
 | ランダムボックス | `https://mabinogi.nexon.co.jp/shop/random.asp` |
 
+<br>
+
 **■Spirit**<br>
 Marionette → Bowに移行<br>
 Sord → Shurikenに移行<br>
