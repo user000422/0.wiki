@@ -6,7 +6,7 @@
 | category | url |
 | --- | --- |
 | Item | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10023` |
-| Update | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10020` |
+| Update | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10021` |
 | Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10018` |
 | Random box | `https://mabinogi.nexon.co.jp/shop/random.asp` |
 | On time | `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929` |
