@@ -13,6 +13,7 @@
 
 **■Name**<br>
 候補単語: `midwinter` `Everfrost` `December` `snowflake（ネガティブな意味もあるため除外）` `snow` `winter`<br>
+`serenity（静穏）`<br>
 英語圏では「phia（フィー）」の響きはかなり美しいとされる。<br>
 英語圏では「イ」で終わる名前が美しいとされる。<br>
 ラテン語読みで幅が広がる。<br>
