@@ -4,6 +4,7 @@
 
 # メモ
 「Alpine.js」はキーマン。<br>
+「Alpine.js」はLivewireと共に誕生した仮想DOMを利用しない軽量のjavascriptフレームワークです。<br>
 
 Livewire を選択した理由（元React使いの方の記事）<br>
 https://qiita.com/koichi_engineer/items/7e9f2e8968ba53861d2f<br>
