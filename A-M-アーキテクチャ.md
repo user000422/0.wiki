@@ -1,5 +1,6 @@
 ★Grand master切り替わるので注意<br>
 
+グレンベルナは得意ですか<br>
 会社用マウス<br>
 ボディソープ<br>
 ★ベルナHD 呼びかけ guild frend<br>
