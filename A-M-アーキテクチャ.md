@@ -52,6 +52,7 @@ High quolity Saiku: 170円（2.5M）<br>
 **■Ruin Bow**<br>
 エルグ転移（転移後も専用化はされない） → `Saiku` → `ES: Souhaku` → `Red stone`<br>
 「Abyssal Orb x 8」「Blazing Flame Essence x 5」「Ominous Ore x 3」<br>
+「Abyssal Orb x 5」「Blazing Flame Essence x 1」「Ominous Ore x 1」<br>
 
 **■Astrology**<br>
 `Night bringer 鎌`: 作成はよく考えること。現状見栄え用にしかならない。<br>
