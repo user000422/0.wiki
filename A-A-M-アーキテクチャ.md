@@ -20,7 +20,7 @@ ENは近接位置で戦うアルカナなのでデスマ（細工20%）を切ら
 | --- | --- |
 | Item | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10023` |
 | Update | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10021` |
-| Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10018` |
+| Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10027` |
 | Random box | `https://mabinogi.nexon.co.jp/shop/random.asp` |
 | On time | `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9929` |
 
