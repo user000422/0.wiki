@@ -27,7 +27,9 @@ ENは近接位置で戦うアルカナなのでデスマ（細工20%）を切ら
 <br>
 
 **■Name**<br>
-候補単語: `midwinter` `Everfrost` `December` `snowflake（ネガティブな意味もあるため除外）` `snow` `winter`<br>
+候補単語: `midwinter` `Everfrost` `snowflake（ネガティブな意味もあるため除外）` `snow` `winter`<br>
+`December` `November`<br>
+`night`<br>
 `serenity（静穏）`<br>
 日本人人気のアルファベット: A K S M X F<br>
 英語圏では「phia（フィー）」の響きはかなり美しいとされる。<br>
