@@ -70,7 +70,7 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 
 <br>
 
-**■pre season（2024年12月18日(水) ～ 2025年2月19日(水)**<br>
+**■pre season（2024/12/18/WED ～ 2025/2/19/WED)**<br>
 `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9992`<br>
 
 | date | item | dit |
