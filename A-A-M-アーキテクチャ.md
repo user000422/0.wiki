@@ -73,7 +73,7 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 **■pre season（2024年12月18日(水) ～ 2025年2月19日(水)**<br>
 `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9992`<br>
 
-| 月日 | アイテム | 備考 |
+| date | item | dit |
 | --- | --- | --- |
 | 2/01（土）| crystal hammer |「potion kit」「薪斧」「採集ナイフ」「handy craft」|
 | 2/11（火）| ES保護 | 祝日 ESコツコツ集めておく 用途は難しいが10キャラくらい回収しておく　|
