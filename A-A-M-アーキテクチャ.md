@@ -169,6 +169,7 @@ ES抽出保護ポーション × 1<br>
 ES抽出保護ポーション x 1<br>
 
 **HD memb**
+FRI/SAT/SUN: 22:45 - 23:45<br>
 | name | job | power |
 | --- | --- | --- |
 | yy | dm | A+ |
