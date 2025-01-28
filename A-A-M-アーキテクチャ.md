@@ -171,15 +171,15 @@ ES抽出保護ポーション x 1<br>
 **HD memb**<br>
 FRI/SAT/SUN: 22:45 - 23:45<br>
 半神支持<br>
-| name | job | power |
-| --- | --- | --- |
-| yy | dm | A+ |
-| m | sb | A |
-| hy | as | B+ |
-| kkr | sb | B |
-| kg | en | B+ |
-| | | |
-| | | |
-| | | |
+| name | job | power | team |
+| --- | --- | --- | --- |
+| yy | dm | A+ | N |
+| m | sb | A | N |
+| hy | as | B+ | S |
+| kkr | sb | B | S |
+| kg | en | B+ | N |
+| ? | dm | A | S |
+| | | | |
+| | | | |
 
 <br>
