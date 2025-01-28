@@ -168,14 +168,16 @@ ES抽出保護ポーション × 1<br>
 転生の秘薬 x 15<br>
 ES抽出保護ポーション x 1<br>
 
-HD memb
-| name | job |
-| --- | --- |
-| yy | dm |
-| m | sb |
-| | |
-| | |
-| | |
-| | |
+**HD memb**
+| name | job | power |
+| --- | --- | --- |
+| yy | dm | A+ |
+| m | sb | A |
+| hy | as | B+ |
+| kkr | sb | B |
+| kg | en | B+ |
+| | | |
+| | | |
+| | | |
 
 <br>
