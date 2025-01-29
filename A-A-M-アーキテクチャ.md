@@ -3,7 +3,7 @@
 **■schedule**
 | 項目 | 詳細 |
 | --- | --- |
-| Title | 毎週 FRI |
+| Title | every Friday |
 | combo card | Limit: 2/25 |
 | 月1 saiku 体験 | 購入予定 2月13日 |
 
