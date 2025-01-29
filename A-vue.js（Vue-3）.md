@@ -32,8 +32,8 @@ pinia … tsフレンドリーな状態管理ツール。<br>
 # 導入
 **■Laravel11**<br>
 ```shell
-// Node.js導入済み
-// インストール
+# Node.js導入済み
+# インストール
 npm install --save-dev @vitejs/plugin-vue
 ```
 
