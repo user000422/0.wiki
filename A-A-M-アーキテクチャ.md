@@ -1,5 +1,3 @@
-★ Grand master切り替わるので注意<br>
-
 **■schedule**
 | 項目 | 詳細 |
 | --- | --- |
