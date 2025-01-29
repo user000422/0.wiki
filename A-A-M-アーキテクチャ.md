@@ -3,7 +3,7 @@
 | --- | --- |
 | Title | every Friday |
 | combo card | Limit: 2/25 |
-| 月1 saiku 体験 | 購入予定 2月13日 |
+| 月1 saiku sample | 購入予定 2月13日 |
 
 プレシーズン中はエルグより武器作成優先。<br>
 
