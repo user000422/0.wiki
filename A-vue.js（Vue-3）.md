@@ -29,6 +29,16 @@ pinia … tsフレンドリーな状態管理ツール。<br>
 
 <br>
 
+# 導入
+**■Laravel11**<br>
+```shell
+// Node.js導入済み
+// インストール
+npm install --save-dev @vitejs/plugin-vue
+```
+
+<br>
+
 # プログラミング
 前提: `SFC` + `Composion API` + `Typescript`<br>
 **★★★ props が 優秀なコードの心臓 ★★★**<br>
