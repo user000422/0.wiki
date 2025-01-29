@@ -1,6 +1,9 @@
 # 概要
 バックエンド（Livewire）で返却するのは実際はJsonとHTML。<br>
 
+図付き解説。<br>
+https://qiita.com/sgrs38/items/ee36ecc18fd0b7b3ba38<br>
+
 **■メリット**<br>
 Ajax処理をフロントに記述する必要がなくなる。<br>
 
