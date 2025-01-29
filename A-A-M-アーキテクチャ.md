@@ -90,7 +90,7 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 
 | 部位 | 優先度 | set effect | effect |
 | --- | --- | --- | --- |
-| 頭 | | bohemian | クラッシュショット範囲 |
+| 頭 | | bohemian | crash ショット範囲 |
 | 頭 | | | フレイマー持続 |
 | 頭 | | Magic Power | スターサインスプレッド範囲 |
 | 頭 | | | lance charge CT |
