@@ -56,10 +56,6 @@ High quolity Saiku: 170円（2.5M）<br>
 「Abyssal Orb x 8」「Blazing Flame Essence x 5」「Ominous Ore x 3」<br>
 「Abyssal Orb x 5」「Blazing Flame Essence x 1」「Ominous Ore x 1」<br>
 
-**■Astrology**<br>
-`Night bringer 鎌`: 作成はよく考えること。現状見栄え用にしかならない。<br>
-通常オーブに魔法攻撃細工してもいい。<br>
-
 そろそろ特性切り替えを視野に<br>
 闇討ち中にイクリプス貼れる<br>
 G600配置の画像を作成<br>
