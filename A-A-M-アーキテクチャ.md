@@ -33,7 +33,7 @@ ENは近接位置で戦うアルカナなのでデスマ（細工20%）を切ら
 
 **■Name**<br>
 候補単語: `midwinter` `Everfrost` `snowflake（ネガティブな意味もあるため除外）` `snow` `winter`<br>
-`December` `November`<br>
+`December` `November` `Ireland`<br>
 `night` `Sapphire`<br>
 `serenity（静穏）`<br>
 日本人人気のアルファベット: A K S M X F<br>
