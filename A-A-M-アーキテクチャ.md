@@ -3,7 +3,7 @@
 | 項目 | 詳細 |
 | --- | --- |
 | Title | every Friday |
-| combo card | Limit: 2/25 |
+| combo card | Limit: 3/24 |
 | 月1 saiku sample | next buy 2/13 |
 
 プレシーズン中はエルグより武器作成優先。<br>
