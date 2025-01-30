@@ -78,7 +78,7 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 
 | date | item | dit |
 | --- | --- | --- |
-| 2/01（土）| crystal hammer |「potion kit」「薪斧」「採集ナイフ」「handy craft」|
+| 2/01（土）| crystal hammer |「potion kit」「薪斧」「採集ナイフ」「つるはし」「handy craft」|
 | 2/11（火）| ES保護 | 祝日 ESコツコツ集めておく 用途は難しいが10キャラくらい回収しておく　|
 | 2/15（土）| Samhain box | 幸運の昇段券 |
 | 2/16（日）| alban stone box | 期限なし |
