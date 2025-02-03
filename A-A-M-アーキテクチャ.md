@@ -1,4 +1,4 @@
-meteoroid + zokuzoku senritu + セレニオス + BE 揃えて あのPlan<br>
+ES:meteoroid + ES:zokuzoku ES:senritu + セレニオス + BE 揃える → player bord VHD募集<br>
 
 **■schedule**
 | 項目 | 詳細 |
