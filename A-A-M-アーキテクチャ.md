@@ -22,6 +22,7 @@ ES:meteoroid + ES:zokuzoku ES:senritu + セレニオス + BE 揃える → playe
 素材: coin:12,000 s（60 items）<br>
 プレシーズン中 1週間（15周）= コイン990枚（66枚*×15周）。<br>
 現: 7500枚 + 素材15個（3000枚）<br>
+レート的に武器欠片は購入した方が素材の2倍以上得。<br>
 
 番号は各URLで共有している（だから被ることがない）<br>
 | category | url |
