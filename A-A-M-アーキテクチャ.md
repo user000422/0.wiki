@@ -1,5 +1,8 @@
 ES:meteoroid + ES:zokuzoku ES:senritu + セレニオス + BE 揃える → player bord VHD募集<br>
 
+★★ 細工 採集用鎌（丈夫な鎌） ★★<br>
+朝農場入場 1日中農場。<br>
+
 **■schedule**
 | 項目 | 詳細 |
 | --- | --- |
