@@ -2,6 +2,7 @@ ES:meteoroid + ES:zokuzoku ES:senritu + セレニオス + BE 揃える → playe
 
 ★★ 細工 採集用鎌（丈夫な鎌） ★★<br>
 朝農場入場 1日中農場。<br>
+羊カード、召喚時間延長<br>
 
 **■schedule**
 | 項目 | 詳細 |
