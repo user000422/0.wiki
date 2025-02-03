@@ -36,3 +36,13 @@ JavaScriptの中にHTMLのような記述を埋め込むことができます。
 
 <br>
 
+# On Laravel
+
+**■ディレクトリ構成（例）**<br>
+`app.js`<br>
+`resources/js/components`<br>
+`resources/js/pages`<br>
+`resources/js/services`<br>
+`resources/js/store`<br>
+
+<br>
