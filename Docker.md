@@ -97,11 +97,12 @@ RUN apt update \
 ```
 <br>
 
-# docker-compose.yml（ComposeFile）
+# compose.yaml（ComposeFile）
 DockerComposeの設定ファイル。<br>
+旧名「docker-compose.yml」※2024年より「compose.yaml」推奨に。<br>
 コロン区切り … マッピング（ホスト側:コンテナ側）
 ```yml
-version: '3'
+# 2024年より「version」の記載は不要に（常に最新）
 
 services:
   ap: # コンテナ
