@@ -1,5 +1,6 @@
 ES:meteoroid + ES:zokuzoku ES:senritu + セレニオス + BE 揃える → player bord VHD募集<br>
 星狂ってる強さ。オーブ早めに作った方が良さそう。ブレイクもショトカに<br>
+memo: ティカ キャス20 = 79M 即売<br>
 
 ★★ 細工 採集用鎌（丈夫な鎌） ★★<br>
 朝農場入場 1日中農場。<br>
