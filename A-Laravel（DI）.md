@@ -18,7 +18,7 @@ public function __construct(UserService $userService)
 public function getUserInfo()
 {
     // DIを利用
-    $email = $this->user_service ->getEmail();
+    $email = $this->user_service->getEmail();
 }
 ```
 
