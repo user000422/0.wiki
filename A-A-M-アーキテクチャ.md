@@ -1,7 +1,7 @@
 ES:meteoroid + ES:zokuzoku ES:senritu + セレニオス + BE 揃える → player bord VHD募集<br>
-星狂ってる強さ。オーブ早めに作った方が良さそう。ブレイクもショトカに<br>
+星狂ってる強さ。オーブ早めに作った方が良さそう。<br>
 memo: ティカ キャス20 = 79M 即売<br>
-HD: 17の週<br>
+HD: 2/21、2/22、2/23<br>
 
 **■schedule**
 | 項目 | 詳細 |
