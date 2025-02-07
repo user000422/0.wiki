@@ -130,7 +130,7 @@ SELECT * FROM DBA_FREE_SPACE;
 -- DBA_USERS ユーザー（スキーマ）情報
 -- username ユーザ（スキーマ）名
 SELECT * FROM DBA_USERS;
-SELECT username FROM DBA_USERS;
+SELECT username FROM DBA_USERS ORDER BY username;
 
 -- V$CONTROLFILE 制御ファイルのフルパス
 SELECT name FROM V$CONTROLFILE; -- name
