@@ -1,3 +1,5 @@
+VHD練習: 日 22:00-00:00 20時頃からイン（最悪放置）しておく<br>
+
 ES:meteoroid + ES:zokuzoku ES:senritu + セレニオス + BE 揃える → player bord VHD募集<br>
 星狂ってる強さ。オーブ早めに作った方が良さそう。<br>
 memo: ティカ キャス20 = 79M 即売<br>
