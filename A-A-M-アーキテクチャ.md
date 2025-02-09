@@ -17,11 +17,9 @@ sprit : Marionette → Bowに移行<br>
 pre season中はエルグより武器作成優先。<br>
 
 **■chrom bas**<br>
-素材: coin:15,000 s（75 items）必要な武器は バス100消化*10を22週間（5か月以上）繰り返す必要がある。<br>
-素材: coin:12,000 s（60 items）<br>
-pre season: 1週間（12周）= コイン792枚（66枚*×12周）。<br>
-現: 7500枚 + 素材15個（3000枚）<br>
-レート的に武器欠片は購入した方が素材の2倍以上得。※1個80万超えると逆転。<br>
+Material: coin:15,000 s（75 items）<br>
+pre season: 1週間（12周）= coin:792枚（66枚*×12周）。<br>
+Now: 100枚 + 素材0個（0枚）<br>
 
 番号は各URLで共有している（だから被ることがない）<br>
 | category | url |
