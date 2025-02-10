@@ -37,7 +37,7 @@ Now: 100枚 + 素材0個（0枚）<br>
 
 **■Name**<br>
 キャラ削除で枠空くのか？<br>
-`Killerqueen` `KILLERQUEEN`<br>
+`Killerqueen` `KILLERQUEEN` `D4C`<br>
 候補単語: `midwinter` `Everfrost` `snowflake（ネガティブな意味もあるため除外）` `snow` `winter`<br>
 `December` `November` `Ireland`<br>
 `night` `Sapphire`<br>
