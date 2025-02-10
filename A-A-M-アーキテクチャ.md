@@ -58,8 +58,9 @@ Sord → Shurikenに移行<br>
 High quolity Saiku: 170円（2.5M）<br>
 
 **■VHD**<br>
+60%から20%まで最速で終わらせるだけのゲーム。<br>
 特性は固い石切って連続攻撃入れよう。<br>
-歪曲ランジは60%～30%あたりで切る。<br>
+歪曲ランジは60%後切る。<br>
 
 **■Ruin Bow**<br>
 エルグ転移（転移後も専用化はされない） → `Saiku` → `ES: Souhaku` → `Red stone`<br>
