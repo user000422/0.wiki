@@ -4,6 +4,13 @@
 **テンプレートファイルを作成** … ` resources/views/sample/sample_view.php `<br>
 テンプレートは、コントロールフォルダを作成し、コントロールごとに分けるのが一般的<br>
 
+**■view作成コマンド**
+```shell
+# 最後の部分にファイル名（パス）
+# app.blade.php
+php artisan make:view app
+```
+
 Bladeテンプレートファイル命名規約 … `sample.blade.php` （[名].blade.php）<br>
 Bladeのインデントはなぜ「半角スペース4つ」なのか。おそらくphpファイルだから…。<br>
 
