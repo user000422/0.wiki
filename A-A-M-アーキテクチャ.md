@@ -1,5 +1,5 @@
-VHD練習: 日 22:00-00:00 20時頃からイン（最悪放置）しておく<br>
-2/9時点で1勝2敗程度のチーム<br>
+VHD training: SUN 22:00-00:00 20時頃からlogin（最悪放置）しておく<br>
+2/9時点: 1win 2lose 程度のteam<br>
 
 ES:meteoroid + ES:zokuzoku ES:senritu + セレニオス + BE 揃える → player bord VHD募集<br>
 星狂ってる強さ。オーブ早めに作った方が良さそう。<br>
