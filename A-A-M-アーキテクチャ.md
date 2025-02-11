@@ -18,6 +18,7 @@ sprit : Marionette → Bowに移行<br>
 | combo card | Limit: 3/24 |
 | 月1 saiku sample | next buy 2/13 |
 | 星座風船 | Limit: 2/20 |
+| ES保護ポ | Limit: 3/11 |
 
 pre season中はエルグより武器作成優先。<br>
 
@@ -86,7 +87,6 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 
 | date | item | dit |
 | --- | --- | --- |
-| 2/11（火）| ES保護 | 祝日 ESコツコツ集めておく 用途は難しいが10キャラくらい回収しておく　|
 | 2/15（土）| Samhain box | 幸運の昇段券 |
 | 2/16（日）| alban stone box | 期限なし |
 
@@ -103,8 +103,8 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 |||||
 | 手 | ★ | ブリアンエンダース | スターデトネーション範囲 |
 | 手 | | 攻撃速度 | デスマーカー増加 |
-| 手 | | | lance charge ダメージ |
-| 手 | | セレニオス | マグナムショットダメージ |
+| 手 | | B intense | lance charge ダメージ |
+| 手 | | B intense or セレニオス | マグナムショットダメージ |
 |||||
 | 足 | | move speed | グラビテーショナルプル範囲 |
 | 足 | ★ | move speed | アンカー距離 |
