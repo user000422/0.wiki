@@ -129,6 +129,17 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 php artisan make:component SampleBlock
 ```
 
+表示部分は `resources/views/components` 配下のファイルに記述する。
+```html
+<p>sample.</p>
+```
+
+bladeに埋め込む。ディレクトリを指定して作成している場合は `x-sampledir.sample` のような記述にする。
+```html
+<!-- here -->
+<x-sampleBlock />
+```
+
 <br>
 
 # 応用（テーブルパターン）
