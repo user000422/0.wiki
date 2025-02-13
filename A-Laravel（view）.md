@@ -122,7 +122,7 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 <br>
 
 # Component
-
+参考: https://qiita.com/silver40/items/91340763b21da916577e
 ```shell
 # make:component 作成（ディレクトリ指定も可 ※ディレクトリ名は大文字で始めること）
 # ※「app/View/Components」と「resources/views/components」配下に作成される
