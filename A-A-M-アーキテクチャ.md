@@ -1,7 +1,7 @@
 バス30 2週くらい遊びに3人～4人で<br>
 VHD training: SUN 22:00-00:00 20時頃からlogin（最悪放置）しておく<br>
 2/9時点: 1win 2lose 程度のteam<br>
-固定PT要件: 金土日の夜活動可。善人。ある程度課金可。<br>
+固定PT要件: 金土日の夜活動可。ある程度課金可。23:00以降活動できること。<br>
 
 ES:meteoroid + ES:zokuzoku ES:senritu + セレニオス + BE 揃える → player bord VHD募集<br>
 星狂ってる強さ。オーブ早めに作った方が良さそう。<br>
