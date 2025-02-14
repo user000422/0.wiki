@@ -102,9 +102,9 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 | 頭 | | B intense | lance charge CT |
 |||||
 | 手 | | 攻撃速度 | デスマーカー増加 |
-| 手 | | B intense | lance charge ダメージ |
-| 手 | | B intense | マグナムショットダメージ |
-| 手 | STOP | セレニオス | マグナムショットダメージ |
+| 手 | | B intense | lance charge damage |
+| 手 | | B intense | マグナムショット damage |
+| 手 | STOP | セレニオス | マグナムショット damage |
 |||||
 | 足 | STOP | move speed | グラビテーショナルプル範囲 |
 | 足 | | move speed | アンカー距離 |
@@ -112,6 +112,8 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 | 足 | | move speed | アルケミマスタリ（火 or 水）|
 | 足 | | move speed | 保護 5 |
 |||||
+| アクセ | | 荒っぽい | smash damage |
+| アクセ | | 荒っぽい | マグナムショット damage |
 | アクセ | | | ヴィヴァーチェ魔法詠唱 |
 
 <br>
