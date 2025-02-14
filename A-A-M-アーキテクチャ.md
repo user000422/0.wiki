@@ -17,7 +17,7 @@ sprit : Marionette → Bowに移行<br>
 | Title | every Friday |
 | combo card | Limit: 3/24 |
 | 月1 saiku sample | next buy 3/13 |
-| 星座風船 | Limit: 2/20 |
+| 星座風船 | Limit: 2/20(木) |
 | ES保護ポ | Limit: 3/11 |
 
 pre season中はエルグより武器作成優先。<br>
