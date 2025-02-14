@@ -52,7 +52,8 @@ public function up(): void
         $table->increments('id'); // 自動採番
         $table->bigIncrements('id');
         $table->integer('age');     // integer
-        $table->string('password'); // varchar
+        $table->string('password'); // varchar ※OracleのVARCHAR
+        $table->string('password', 128); // varchar（文字数指定）※OracleのVARCHAR
 
         $table->integer('sample')->nullable(); // NULL許容
         $table->integer('is_active')->default(1); // デフォルト値
