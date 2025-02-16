@@ -86,11 +86,6 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 **■pre season（2024/12/18/WED ～ 2025/2/19/WED)**<br>
 `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=9992`<br>
 
-| date | item | dit |
-| --- | --- | --- |
-| 2/15（土）| Samhain box | 幸運の昇段券 |
-| 2/16（日）| alban stone box | 期限なし |
-
 <br>
 
 **■Saiku**<br>
