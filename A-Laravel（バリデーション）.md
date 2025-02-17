@@ -52,6 +52,7 @@ public function authorize(): bool
 {
     return true; // falseのままで使用するとエラー
 }
+
 public function rules()
 {
     // required : 入力必須, nullable : 入力任意
