@@ -127,12 +127,12 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 <br>
 
 **■Elemental knight**
-| 部位 | 名 | 細工 | スマ |
+| part | name | saiku | smash |
 | --- | --- | --- | --- |
-| 頭 | テムズ | | 3 |
+| 頭 | Thames Plate | | 3 |
 | 体 | マジェ | | 7 |
-| 手 | インペリアル | | |
-| 足 | 移動速度 | | |
+| 手 | imperial | | |
+| 足 | move speed | | |
 | アクセ | 荒っぽい | | |
 
 ■**Sacred Guard**<br>
