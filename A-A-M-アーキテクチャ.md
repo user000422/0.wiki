@@ -23,12 +23,10 @@ sprit : Marionette → Bowに移行<br>
 | 星座風船 | Limit: 2/18(火) |
 | ES保護ポ | Limit: 3/11 |
 
-pre season中はエルグより武器作成優先。<br>
-
 **■chrom bas**<br>
 Material: coin:15,000 s（75 items）<br>
-1week（12周）= coin:666（66 × 10周）。<br>
-Now: 100枚 + 素材0個（0枚）<br>
+1week（10周）= coin:666（66 × 10周）。<br>
+Now: 900枚 + 素材0個（0枚）<br>
 
 番号は各URLで共有している（だから被ることがない）<br>
 | category | url |
