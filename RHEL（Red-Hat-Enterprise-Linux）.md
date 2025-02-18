@@ -56,7 +56,7 @@ systemctl enable chronyd
 
 <br>
 
-**■SELinuxを無効化**
+**■【RHEL9】SELinuxを無効化**
 https://tech-lab.sios.jp/archives/31392
 ```shell
 # SELinuxを無効
