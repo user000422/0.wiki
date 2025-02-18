@@ -56,4 +56,17 @@ systemctl enable chronyd
 
 <br>
 
+**■SELinuxを無効化**
+https://tech-lab.sios.jp/archives/31392
+```
+# SELinuxを無効
+grubby --update-kernel ALL --args selinux=0
+# コマンド後サーバ再起動
+
+# 確認
+getenforce
+```
+
+<br>
+
 
