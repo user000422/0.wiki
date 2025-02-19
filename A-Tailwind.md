@@ -7,6 +7,7 @@
 | 4 | 2024/03 |
 
 **■Ver4**<br>
+「tailwind.config.js」は不要に。<br>
 改善点: https://zenn.dev/miz_dev/articles/tailwind-css-v4<br>
 
 <br>
