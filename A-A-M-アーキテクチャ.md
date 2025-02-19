@@ -123,7 +123,7 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 **■Brast Lancer**
 | part | name | saiku | set efect |
 | --- | --- | --- | --- |
-| 頭 | B intense | lance charge CT | |
+| 頭 | B intense | lance charge CT | max damage 4 |
 | 体 | | | |
 | 手 | imperial | lance charge damage | rage impact |
 | 足 | move speed | | |
