@@ -47,4 +47,9 @@ npm install tailwindcss @tailwindcss/vite
 // 省略
 ```
 
+**■ビルド**
+```shell
+npm run build
+```
+
 <br>
