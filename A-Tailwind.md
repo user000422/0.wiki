@@ -20,11 +20,13 @@ dnf module enable nodejs:20
 dnf install nodejs
 
 # インストール
-xxx
+npm install tailwindcss @tailwindcss/vite
+```
 
-# 初期設定
-xxx
-
+`resources/css/app.css`
+```css
+@import "tailwindcss";
+@source "../views";
 ```
 
 <br>
