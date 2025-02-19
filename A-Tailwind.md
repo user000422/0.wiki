@@ -32,13 +32,7 @@ npm install tailwindcss @tailwindcss/vite
 
 `package.json`
 ```js
-{
-    "private": true,
-    "type": "module",
-    "scripts": {
-        "build": "vite build",
-        "dev": "vite"
-    },
+// 省略
     "devDependencies": {
         "autoprefixer": "^10.4.20",
         "axios": "^1.7.4",
@@ -50,7 +44,7 @@ npm install tailwindcss @tailwindcss/vite
         "@tailwindcss/vite": "^4.0.7",
         "tailwindcss": "^4.0.7"
     }
-}
+// 省略
 ```
 
 <br>
