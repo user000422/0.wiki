@@ -22,6 +22,7 @@ dnf install nodejs
 # インストール
 npm install tailwindcss @tailwindcss/vite
 ```
+<br>
 
 `resources/css/app.css`
 ```css
