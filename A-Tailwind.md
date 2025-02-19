@@ -56,4 +56,9 @@ npm run build
 
 # プログラミング
 
+```
+■余白
+mt-[n]: margin-top: n*4px;
+```
+
 <br>
