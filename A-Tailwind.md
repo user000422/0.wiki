@@ -6,6 +6,9 @@
 | 3 | xxxx/xx |
 | 4 | 2024/03 |
 
+**■Ver4**<br>
+改善点: https://zenn.dev/miz_dev/articles/tailwind-css-v4<br>
+
 <br>
 
 # 導入（Laravel）
