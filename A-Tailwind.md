@@ -54,7 +54,7 @@ npm run build
 
 <br>
 
-# プログラミング
+# ユーティリティクラス
 
 **■ボタン**<br>
 https://flowbite.com/docs/components/buttons/<br>
