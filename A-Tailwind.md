@@ -30,4 +30,27 @@ npm install tailwindcss @tailwindcss/vite
 @source "../views";
 ```
 
+`package.json`
+```js
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite"
+    },
+    "devDependencies": {
+        "autoprefixer": "^10.4.20",
+        "axios": "^1.7.4",
+        "concurrently": "^9.0.1",
+        "laravel-vite-plugin": "^1.2.0",
+        "vite": "^6.0.11"
+    },
+    "dependencies": {
+        "@tailwindcss/vite": "^4.0.7",
+        "tailwindcss": "^4.0.7"
+    }
+}
+```
+
 <br>
