@@ -120,6 +120,17 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 
 <br>
 
+**■Brast Lancer**
+| part | name | saiku | set efect |
+| --- | --- | --- | --- |
+| 頭 | | lance charge CT | |
+| 体 | | | |
+| 手 | imperial | lance charge damage | rage impact |
+| 足 | move speed | | |
+| アクセ | 荒っぽい | lance charge damage | |
+
+<br>
+
 **■Elemental knight**
 | part | name | saiku | smash |
 | --- | --- | --- | --- |
