@@ -230,8 +230,8 @@ public function handle($request, Closure $next)
 }
 ```
 
-**■登録**<br>
-`app/Http/Kernel.php`
+**■Middleware登録**<br>
+※Laravel10までは `app/Http/Kernel.php` 、Laravel11は `bootstrap/app.php`<br>
 ```php
 // 個別ミドルウェア 短縮キーの設定も可
 protected $routeMiddleware = [
