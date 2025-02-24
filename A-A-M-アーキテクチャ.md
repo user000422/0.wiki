@@ -1,4 +1,4 @@
-金策: `ベルナ VHD` > `ベルナHD` > `crombas 100` > `wis`<br>
+金策: `GlenVerna VHD` > `GlenVerna HD` > `Crombas 100` > `Wizard`<br>
 ソウルフレーム回収: aqua_god～hiyokoko09 まで入力済み（未受け取り）<br>
 エリン冒険日誌（1か月間 競売場手数料30%割引クーポン フェニックスの笛）<br>
 7月17日 プレシ<br>
