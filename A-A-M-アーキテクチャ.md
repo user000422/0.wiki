@@ -1,4 +1,4 @@
-金策: `ベルナ VHD` > `ベルナHD` > `バス100` > `wis`<br>
+金策: `ベルナ VHD` > `ベルナHD` > `crombas 100` > `wis`<br>
 ソウルフレーム回収: aqua_god～hiyokoko09 まで入力済み（未受け取り）<br>
 エリン冒険日誌（1か月間 競売場手数料30%割引クーポン フェニックスの笛）<br>
 7月17日 プレシ<br>
@@ -22,8 +22,9 @@ sprit : Marionette → Bowに移行<br>
 | combo card | Limit: 3/24 |
 | 月1 saiku sample | next buy 3/13 |
 | ES保護ポ | Limit: 3/11 |
+<br>
 
-**■chrom bas**<br>
+**■crombas**<br>
 Material: coin:15,000 s（75 items）<br>
 1week（10周）= coin:666（66 × 10周）。<br>
 Now: 1600枚 + 素材0個（0枚）<br>
