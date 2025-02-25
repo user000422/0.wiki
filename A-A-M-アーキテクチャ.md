@@ -14,8 +14,16 @@ memo: 光の覚醒ct短縮20 = 50M TradeBoard<br>
 
 sprit : Marionette → Bowに移行<br>
 
+**■routine**
+| 項目 | detail |
+| --- | --- |
+| premium box | every day |
+| フィニー笛 | every day |
+| | |
+| | |
+
 **■schedule**
-| 項目 | 詳細 |
+| 項目 | detail |
 | --- | --- |
 | Title | every Friday |
 | combo card | Limit: 3/24 |
