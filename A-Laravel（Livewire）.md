@@ -33,3 +33,15 @@ php artisan make:livewire ShowPosts
 ```
 
 <br>
+
+# コンポーネント
+実際の処理を記載する。<br>
+`app/Http/Livewire/Sample.php`
+```php
+public function sampleSum()
+{
+    return 1 + 1;
+}
+```
+
+<br>
