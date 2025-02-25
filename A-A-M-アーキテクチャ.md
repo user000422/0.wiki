@@ -3,18 +3,11 @@
 PreSeason: 2024/07/17<br>
 ★メモすること: 「フラガ」「歪曲」「急所貫通」は特性切り替えで切れる。<br>
 エレナイ 必須細工が手くらいしかない！<br>
-
+sprit : Marionette → Bowに移行<br>
 ES:meteoroid + ES:zokuzoku ES:senritu + セレニオス + BE 揃える<br>
 星狂ってる強さ。オーブ早めに作った方が良さそう。<br>
 memo: ティカ キャス20 = 79M 即売<br>
 memo: 光の覚醒ct短縮20 = 50M TradeBoard<br>
-
-| monster | coin |
-| --- | --- |
-| Crocodile | max 1,000 |
-| White dragon | max 2,500 |
-
-sprit : Marionette → Bowに移行<br>
 
 **■routine**
 | 項目 | detail |
@@ -34,6 +27,12 @@ sprit : Marionette → Bowに移行<br>
 | combo card | Limit: 3/24 |
 | 月1 saiku sample | next buy 3/13 |
 | ES保護ポ | Limit: 3/11 |
+<br>
+
+| monster | coin |
+| --- | --- |
+| Crocodile | max 1,000 |
+| White dragon | max 2,500 |
 <br>
 
 **■crombas**<br>
