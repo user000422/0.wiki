@@ -27,6 +27,9 @@ https://qiita.com/koichi_engineer/items/7e9f2e8968ba53861d2f<br>
 ```shell
 # コンポーネント作成
 php artisan make:livewire ShowPosts
+# 作成されるファイル: app/Http/Livewire/ShowPosts.php
+# 作成されるファイル: resources/views/livewire/showposts.blade.php
+
 ```
 
 <br>
