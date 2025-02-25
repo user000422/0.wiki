@@ -66,10 +66,6 @@ Now: 1600枚 + 素材0個（0枚）<br>
 ケルト神話（アイルランド神話） 伝承 魔法 冬 オーロラ 宝石 戯曲 聖<br>
 アイルランド神話「フェアリー」にエルフ関連の登場人物が多い<br>
 
-**■Spirit**<br>
-Marionette → Bowに移行<br>
-Sord → Shurikenに移行<br>
-
 **■rate**<br>
 100M = 6,500円 ～ 6,800円<br>
 High quolity Saiku: 170円（2.5M）<br>
