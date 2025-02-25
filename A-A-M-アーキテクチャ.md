@@ -70,12 +70,6 @@ Now: 1600枚 + 素材0個（0枚）<br>
 100M = 6,500円 ～ 6,800円<br>
 High quolity Saiku: 170円（2.5M）<br>
 
-**■VHD**<br>
-60%から20%まで最速で終わらせるだけのゲーム。<br>
-60%で特性「急所貫通」「歪曲」「フラガ」に切り替えてバーストかける。バースト後は戻す。<br>
-特性は固い石切って連続攻撃入れよう。<br>
-60%: 「精霊」「ヴィヴァーチェ」「急所貫通」「歪曲」<br>
-
 **■Ruin Bow**<br>
 エルグ転移（転移後も専用化はされない） → `Saiku` → `ES: Souhaku` → `Red stone`<br>
 「Abyssal Orb x 8」「Blazing Flame Essence x 5」「Ominous Ore x 3」<br>
