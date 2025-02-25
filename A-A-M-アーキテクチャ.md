@@ -19,8 +19,9 @@ sprit : Marionette → Bowに移行<br>
 | --- | --- |
 | premium box | every day |
 | フィニー笛 | every day |
-| | |
-| | |
+| 王政 ES buy | every day |
+| テフ | |
+| ウルラHD | |
 
 **■schedule**
 | 項目 | detail |
