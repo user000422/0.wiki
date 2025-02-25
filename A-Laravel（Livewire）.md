@@ -53,8 +53,8 @@ public function sampleSum()
 素のbladeに埋め込む
 ```html
 <body>
-<livewire:sample>
-@livewireScripts
+    <livewire:sample>
+    @livewireScripts
 </body>
 ```
 
