@@ -9,8 +9,8 @@ ES:meteoroid + ES:zokuzoku ES:senritu + セレニオス + BE 揃える<br>
 memo: ティカ キャス20 = 79M 即売<br>
 memo: 光の覚醒ct短縮20 = 50M TradeBoard<br>
 
-ワニ: max 1,000coin<br>
-白龍: max 2,500coin<br>
+Crocodile: max 1,000coin<br>
+White dragon: max 2,500coin<br>
 
 sprit : Marionette → Bowに移行<br>
 
