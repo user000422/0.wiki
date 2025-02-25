@@ -45,7 +45,7 @@ Now: 1600枚 + 素材0個（0枚）<br>
 | --- | --- |
 | Item | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10048` |
 | Update | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10021` |
-| Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10045` |
+| Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10055` |
 | Random box | `https://mabinogi.nexon.co.jp/shop/random.asp` |
 | Event | `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10047` |
 
