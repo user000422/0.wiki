@@ -22,7 +22,7 @@ sprit : Marionette → Bowに移行<br>
 | 王政 ES buy | every day |
 | テフ | |
 | ウルラHD | |
-| apocalypse | every week |
+| apocalypse | every week（wed） |
 <br>
 
 **■schedule**
