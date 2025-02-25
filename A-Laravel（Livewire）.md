@@ -43,12 +43,14 @@ public function sampleSum()
     return 1 + 1;
 }
 ```
+<br>
 
 表示（blade）側のコンポーネント。<br>
 `resources/views/livewire/sample.blade.php`
 ```html
 <button wire:click="sampleSum">コンポーネント実行ボタン</button>
 ```
+<br>
 
 素のbladeに埋め込む
 ```html
