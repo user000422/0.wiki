@@ -13,9 +13,9 @@ memo: 光の覚醒ct短縮20 = 50M TradeBoard<br>
 | 項目 | detail |
 | --- | --- |
 | GlenVerna | every week（Sat） |
-| apocalypse | every week（Wed） |
-| [event]36m wait | every day |
-| premium box | every day |
+| Apocalypse | every week（Wed） |
+| [Event]36m wait | every day |
+| Premium box | every day |
 | フィニー笛 | every day |
 | 王政 ES buy | every day |
 | テフ | |
