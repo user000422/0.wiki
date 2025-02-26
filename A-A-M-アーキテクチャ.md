@@ -32,10 +32,10 @@ memo: 光の覚醒ct短縮20 = 50M TradeBoard<br>
 | ES保護ポ | Limit: 3/11 |
 <br>
 
-| monster | coin |
+| monster | coin(max) |
 | --- | --- |
-| Crocodile | max 1,000 |
-| White dragon | max 2,500 |
+| Crocodile | 1,000 |
+| White dragon | 2,500 |
 <br>
 
 **■crombas**<br>
