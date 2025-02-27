@@ -1,3 +1,4 @@
+【task】丈夫な羊毛袋<br>
 【task】B intense頭の作成<br>
 金策: `GlenVerna VHD` > `GlenVerna HD` > `Crombas 100` > `Wizard`<br>
 エリン冒険日誌（1か月間 競売場手数料30%割引クーポン フェニックスの笛）<br>
