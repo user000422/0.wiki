@@ -3,6 +3,11 @@
 60%: Brunac, Fragarach<br>
 
 **■VHD**<br>
+| day/night | |
+| --- | --- |
+| day | |
+| night | |
+
 流石にバード2枚必要。<br>
 
 <br>
