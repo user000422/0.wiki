@@ -2,7 +2,7 @@
 鹿処理<br>
 60%: Brunac, Fragarach<br>
 
-**■VHD**
+**■VHD**<br>
 流石にバード2枚必要。<br>
 
 <br>
