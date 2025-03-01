@@ -43,7 +43,7 @@ memo: 光の覚醒ct短縮20 = 50M TradeBoard<br>
 **■crombas**<br>
 Material: coin:15,000 s（75 items）<br>
 1week（10周）= coin:666（66 × 10周）。<br>
-Now: 1600枚 + 素材0個（0枚）<br>
+Now: 2300枚 + 素材0個（0枚）<br>
 
 番号は各URLで共有している（だから被ることがない）<br>
 | category | url |
