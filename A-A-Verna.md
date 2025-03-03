@@ -1,6 +1,6 @@
 **■HD my role**<br>
 
-| phase | detail |
+| phase | role |
 | --- | --- |
 | Mid Boss | Brunac |
 | Boss | Brunac, Fragarach |
