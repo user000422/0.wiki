@@ -18,6 +18,7 @@ memo: 光の覚醒ct短縮20 = 50M TradeBoard<br>
 | GlenVerna | every week（Sat） |
 | Crombas | every week（Sat） |
 | Apocalypse | every week |
+| | |
 | [Event]36m wait | every day |
 | Premium box | every day |
 | フィニー笛 | every day |
