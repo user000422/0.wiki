@@ -1,3 +1,7 @@
+**■HD my role**<br>
+中ボス: Brunac<br>
+<br>
+
 **■ VHD my role**<br>
 鹿処理<br>
 60%: Brunac, Fragarach<br>
