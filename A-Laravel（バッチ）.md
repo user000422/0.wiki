@@ -25,4 +25,10 @@ php artisan batch:sample-batch
 
 <br>
 
+# routes/console.php
+https://readouble.com/laravel/11.x/ja/scheduling.html
 
+```
+```
+
+<br>
