@@ -1,5 +1,9 @@
 # 管理
-`app/Console/Kernel.php` が全てを管理。<br>
+
+| ver | 管理ファイル |
+| --- | --- |
+| 10 | `app/Console/Kernel.php` |
+| 11 | `routes/console.php` |
 
 <br>
 
