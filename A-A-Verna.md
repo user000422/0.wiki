@@ -2,7 +2,7 @@
 
 | phase | role |
 | --- | --- |
-| Mid Boss | Brunac |
+| Mid Boss | Brunac(spark) |
 | Boss | Brunac, Fragarach |
 <br>
 
