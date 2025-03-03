@@ -10,10 +10,10 @@
 2024/11: Update シューター/ninja、デバフ 改善（ケラ30秒、ヒュドラ持続）
 
 2024/12: G27 / Sacred Guard
-  Japan: 予想: 2025/05
+  Japan: predict: 2025/05
 
 2025/01: Brast Lancer
-  Japan: 予想: 2025/06（Sacred Guard と同じ可能性も）
+  Japan: predict: 2025/06（Sacred Guard と同じ可能性も）
 ```
 
 ```
