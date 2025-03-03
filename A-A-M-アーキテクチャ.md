@@ -1,4 +1,4 @@
-【task】祝福ポーションバイト<br>
+【task】雑貨屋、祝福ポーションバイト<br>
 【task】丈夫な羊毛袋<br>
 【task】B intense頭の作成<br>
 金策: `GlenVerna VHD` > `GlenVerna HD` > `Crombas 100` > `Wizard`<br>
