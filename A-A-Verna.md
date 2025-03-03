@@ -1,5 +1,6 @@
 **■HD my role**<br>
 中ボス: Brunac<br>
+ボス: Brunac, Fragarach<br>
 <br>
 
 **■ VHD my role**<br>
