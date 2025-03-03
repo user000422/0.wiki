@@ -20,7 +20,7 @@ dailyAt('2:00') : 毎日2:00
 `protected $signature` の値に依存。<br>
 
 ```shell
-php artisan batch:sample-batch
+php artisan app:sample-batch
 ```
 
 <br>
