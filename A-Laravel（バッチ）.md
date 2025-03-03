@@ -8,12 +8,12 @@
 <br>
 
 # 起動間隔
+| | |
+| --- | --- |
+| everyMinute | 毎分 |
+| everyFiveMinutes | 5分 |
+| dailyAt('2:00')  | 毎日2:00 |
 
-```php
-everyMinute : 毎分
-everyFiveMinutes : 5分
-dailyAt('2:00') : 毎日2:00
-```
 <br>
 
 # 手動実行
