@@ -8,7 +8,7 @@
 <br>
 
 # 起動間隔
-| | |
+| 名称 | 間隔 |
 | --- | --- |
 | everyMinute | 毎分 |
 | everyFiveMinutes | 5分 |
