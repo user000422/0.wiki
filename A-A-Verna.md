@@ -1,6 +1,9 @@
 **■HD my role**<br>
-中ボス: Brunac<br>
-ボス: Brunac, Fragarach<br>
+
+| phase | detail |
+| --- | --- |
+| Mid Boss | Brunac |
+| Boss | Brunac, Fragarach |
 <br>
 
 **■ VHD my role**<br>
