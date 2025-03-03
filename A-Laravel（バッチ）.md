@@ -1,6 +1,6 @@
 # 管理
 
-| ver | 管理ファイル |
+| Laravel ver | 管理ファイル |
 | --- | --- |
 | 10 | `app/Console/Kernel.php` |
 | 11 | `routes/console.php` |
