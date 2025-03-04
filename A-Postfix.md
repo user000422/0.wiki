@@ -10,6 +10,7 @@ dnf install postfix
 `/etc/postfix/main.cf`<br>
 ```shell
 myhostname =
+mydomain = 
 ```
 
 <br>
