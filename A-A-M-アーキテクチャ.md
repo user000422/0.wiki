@@ -35,7 +35,7 @@ memo: 光の覚醒ct短縮20 = 50M TradeBoard<br>
 | combo card | Limit: 3/24 |
 | 月1 saiku sample | next buy 3/13 |
 | ES保護ポ | Limit: 3/11 |
-| ファメス追加キー | Limit: 3/13 |
+| ファメス追加キー | Limit: 3/20 |
 <br>
 
 | monster | coin(max) |
