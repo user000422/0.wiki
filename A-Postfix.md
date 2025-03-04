@@ -9,8 +9,12 @@ dnf install postfix
 **■基本設定**<br>
 `/etc/postfix/main.cf`<br>
 ```shell
+# 必須のパラメータ
 myhostname =
-mydomain = 
+mydomain =
+myorigin =
+inet_interfaces =
+inet_protocols =
 ```
 
 <br>
