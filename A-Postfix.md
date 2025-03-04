@@ -8,6 +8,11 @@ dnf install postfix
 # 設定
 **■基本設定**<br>
 `/etc/postfix/main.cf`<br>
+```shell
+myhostname =
+```
+
+<br>
 
 **■SMTP設定**<br>
 `/etc/postfix/master.cf`<br>
