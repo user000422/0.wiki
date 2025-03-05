@@ -52,9 +52,9 @@ Now: 2300枚 + 素材0個（0枚）<br>
 番号は各URLで共有している（だから被ることがない）<br>
 | category | url |
 | --- | --- |
-| Notice & Item | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10048` |
+| Notice & Item | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10065` |
 | Update | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10021` |
-| Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10055` |
+| Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10064` |
 | Random box | `https://mabinogi.nexon.co.jp/shop/random.asp` |
 | Event | `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10058` |
 
