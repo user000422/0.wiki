@@ -5,6 +5,17 @@ dnf install postfix
 
 <br>
 
+# 操作
+```shell
+# ステータス確認
+postfix status
+
+# 再起動
+postfix reload
+```
+
+<br>
+
 # 設定
 **■基本設定**<br>
 `/etc/postfix/main.cf`<br>
