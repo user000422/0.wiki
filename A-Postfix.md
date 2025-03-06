@@ -10,6 +10,9 @@ dnf install postfix
 # ステータス確認
 postfix status
 
+# 起動
+postfix start
+
 # 再起動
 postfix reload
 ```
