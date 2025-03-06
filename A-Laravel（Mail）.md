@@ -79,6 +79,18 @@ public function send()
 Route::get('/mail/send', [SampleController::class, 'send']);
 ```
 
+<br>
+
+# （応用）開発環境でSSLを無視したい
+※Laravel 11<br>
+`config/mail.php`<br>
+```
+        'smtp' => [
+            'transport' => 'smtp',
+            // 省略
+            'verify_peer' => false, // 追加
+        ],
+```
 
 <br>
 
