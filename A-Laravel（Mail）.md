@@ -94,3 +94,18 @@ Route::get('/mail/send', [SampleController::class, 'send']);
 
 <br>
 
+# （応用）postfix設定
+`.env`<br>
+```shell
+MAIL_MAILER=smtp
+MAIL_SCHEME=null
+MAIL_HOST=d39150e0b162 # 適切なホスト
+MAIL_PORT=25
+MAIL_USERNAME=null
+MAIL_PASSWORD=null
+MAIL_FROM_ADDRESS="hello@example.com"
+MAIL_FROM_NAME="${APP_NAME}"
+```
+
+<br>
+
