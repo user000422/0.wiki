@@ -29,8 +29,8 @@ postfix reload
 `/etc/postfix/main.cf`<br>
 ```shell
 # 必須のパラメータ
-myhostname =
-mydomain =
+myhostname = ホスト名をFQDNで設定 Dockerの場合はコンテナID
+mydomain = myhostnameが適切に設定されていれば不要
 myorigin =
 inet_interfaces =
 inet_protocols =
