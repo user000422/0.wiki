@@ -84,7 +84,7 @@ Route::get('/mail/send', [SampleController::class, 'send']);
 # （応用）開発環境でSSLを無視したい
 ※Laravel 11<br>
 `config/mail.php`<br>
-```
+```php
         'smtp' => [
             'transport' => 'smtp',
             // 省略
