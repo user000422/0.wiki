@@ -20,7 +20,7 @@ Elin冒険日誌（ケットシー笛） 2/20 - 3/20
 ```
 ■種族 change ticket（2025下半期予定）
 
-■既存アルカナ改善
+■Arcana Update
 3月下旬確定
 
 ■destruction robe 改変（4月）
