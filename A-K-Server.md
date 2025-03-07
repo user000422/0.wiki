@@ -8,7 +8,7 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 2024/10: Update 戦闘錬金術/人形
   Japan: predict: 2025/03/19
 
-2024/11: Update guns/ninja、デバフ 改善（ケラ30秒、ヒュドラ持続）
+2024/11: Update guns/ninja、Update デバフ（ケラ30秒、ヒュドラ持続）
 
 2024/12: G27 / Sacred Guard
   Japan: predict: 2025/05
