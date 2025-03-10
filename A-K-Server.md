@@ -21,19 +21,18 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 ■種族 change ticket（2025下半期予定）
 
 ■Arcana Update
+ブリレフで活躍できるレベルまで上方修正【検討】。
 3月下旬確定
 
-■destruction robe 改変（4月）
+■Update: destruction robe（4月）
 destruction robe を段階別に成長させていけるような作成を考えている。
 「pierce 1」→「pierce 2」→「pierce 3」。
 
-■Elemental knight（人間）（5月）
-ブリレフで活躍できるレベルまで上方修正【検討】。
+■Elemental knight（5月）
 インジェクション改善。（3月下旬）
 
 ■Dark mage（4月）
-ブリレフで活躍できるレベルまで上方修正確定。
-サンダー連射でキャンセル制御を可能にする。（2月20日 実装済）
+Update: thunder（2/20 済）
 （方向性）中級・上級魔法を使いやすくする。
 ドルカ供給改善。（3月下旬）
 
@@ -41,7 +40,7 @@ destruction robe を段階別に成長させていけるような作成を考え
 CT改善。（3月下旬）
 
 ■ブラストランサー
-下方修正: オーバードライブ、アナイアレイション ダメージ下降（3月下旬）
+下方修正: Over drive、アナイアレイション ダメージ下降（3月下旬）
 
 ■Sacred Guard（3月）
 ブリレフで活躍できるレベルまで上方修正確定。
