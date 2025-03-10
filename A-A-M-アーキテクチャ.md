@@ -1,4 +1,6 @@
-K birthday: cook2 + 10*10card?<br>
+K: birthday: cook2 + 10*10card?<br>
+D: Pet card, cook<br>
+KKR: cook + <br>
 
 次アップデート: 2025年3月19日(水) ※パートナー改変<br>
 ランス: 強烈なダウンバースト<br>
