@@ -1,4 +1,7 @@
 K: birthday: cook2 + 10×10card?<br>
+
+ES保護ポ使用<br>
+
 D: Pet card, cook<br>
 KKR: cook + 10×10card<br>
 
