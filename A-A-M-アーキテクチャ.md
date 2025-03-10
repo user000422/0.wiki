@@ -1,6 +1,6 @@
 ES保護ポ使用<br>
 
-D: Pet card, cook<br>
+D: 17day Pet card, cook<br>
 KKR: cook + 10×10card<br>
 
 K: discode: アルバン<br>
