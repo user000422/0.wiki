@@ -22,6 +22,7 @@ ES:meteoroid + ES:zokuzoku ES:senritu + セレニオス + BE 揃える<br>
 星狂ってる強さ。オーブ早めに作った方が良さそう。<br>
 memo: ティカ キャス20 = 79M 即売<br>
 memo: 光の覚醒ct短縮20 = 50M TradeBoard<br>
+memo: 崩壊 130M 即売 03/10<br>
 
 **■routine**
 | 項目 | detail |
