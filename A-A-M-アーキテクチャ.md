@@ -1,3 +1,5 @@
+K birthday: cook2 + 10*10card?<br>
+
 次アップデート: 2025年3月19日(水) ※パートナー改変<br>
 ランス: 強烈なダウンバースト<br>
 
@@ -39,7 +41,7 @@ memo: 光の覚醒ct短縮20 = 50M TradeBoard<br>
 | Title | every Friday |
 | combo card | Limit: 3/24 |
 | 月1 saiku sample | next buy 3/13 |
-| ES保護ポ | Limit: 3/11 |
+| ★★ ES保護ポ | Limit: 3/11 |
 | ファメス追加キー | Limit: 3/20 |
 <br>
 
