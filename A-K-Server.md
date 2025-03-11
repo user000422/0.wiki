@@ -22,22 +22,18 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 
 ■Arcana Update
 ブリレフで活躍できるレベルまで上方修正【検討】。
-3月下旬確定
+3月13日。
+Elemental knight: injection統合。
+Alchemic stinger: CT改善。
+Dark mage: ドルカ供給改善。
 
 ■Update: destruction robe（4月）
 destruction robe を段階別に成長させていけるような作成を考えている。
 「pierce 1」→「pierce 2」→「pierce 3」。
 
-■Elemental knight（5月）
-インジェクション改善。（3月下旬）
-
 ■Dark mage（4月）
 Update: thunder（2/20 済）
 （方向性）中級・上級魔法を使いやすくする。
-ドルカ供給改善。（3月下旬）
-
-■Alchemic スティンガー
-CT改善。（3月下旬）
 
 ■ブラストランサー
 下方修正: Over drive、アナイアレイション ダメージ下降（3月下旬）
