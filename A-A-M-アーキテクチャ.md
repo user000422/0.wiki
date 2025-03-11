@@ -6,7 +6,7 @@ ES保護ポ使用<br>
 D: 17day Pet card, cook<br>
 KKR: cook + 10×10card<br>
 
-K: discode: アルバン<br>
+K: discode: アルバン シード<br>
 
 次アップデート: 2025年3月19日(水) ※パートナー改変<br>
 ランス: 強烈なダウンバースト<br>
