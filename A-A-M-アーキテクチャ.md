@@ -18,7 +18,7 @@ G600: マクロ後に全体スキルに戻す挙動を削除する。<br>
 PreSeason: 2024/07/17<br>
 ★メモすること: 「フラガ」「歪曲」「急所貫通」は特性切り替えで切れる。<br>
 sprit : Marionette → Bowに移行<br>
-ES:meteoroid + ES:zokuzoku ES:senritu + セレニオス + BE 揃える<br>
+ES:zokuzoku ES:senritu + セレニオス + BE 揃える<br>
 星狂ってる強さ。オーブ早めに作った方が良さそう。<br>
 memo: ティカ キャス20 = 79M 即売<br>
 memo: 光の覚醒ct短縮20 = 50M TradeBoard<br>
