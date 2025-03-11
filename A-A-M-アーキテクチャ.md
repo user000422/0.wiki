@@ -70,7 +70,7 @@ Now: 3000枚<br>
 | --- | --- |
 | Notice & Item | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10065` |
 | Update | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10021` |
-| Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10064` |
+| Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10072` |
 | Random box | `https://mabinogi.nexon.co.jp/shop/random.asp` |
 | Event | `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10058` |
 
