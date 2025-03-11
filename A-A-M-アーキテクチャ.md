@@ -1,4 +1,5 @@
 ES保護ポ使用<br>
+インテンス素材買い占め<br>
 
 D: 17day Pet card, cook<br>
 KKR: cook + 10×10card<br>
