@@ -1,7 +1,6 @@
-3月NP使用: 800 + 1390<br>
+3月NP使用: 2190(800 + 1390)<br>
 0:00直後: 執事 雄叫び購入<br>
 ES保護ポ使用<br>
-インテンス素材買い占め<br>
 
 D: 17day Pet card, cook<br>
 KKR: cook + 10×10card<br>
