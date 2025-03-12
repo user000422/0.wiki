@@ -3,7 +3,7 @@
 ES保護ポ使用<br>
 
 D: 17day Pet card, cook<br>
-KKR: cook + 10×10card<br>
+KRR: cook + 10×10card<br>
 
 K: discode: アルバン シード<br>
 
