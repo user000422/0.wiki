@@ -67,7 +67,7 @@ Now: 3000枚<br>
 番号は各URLで共有している（だから被ることがない）<br>
 | category | url |
 | --- | --- |
-| Notice & Item | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10065` |
+| Notice & Item | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10074` |
 | Update | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10021` |
 | Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10072` |
 | Random box | `https://mabinogi.nexon.co.jp/shop/random.asp` |
