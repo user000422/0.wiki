@@ -12,9 +12,9 @@ Over drive と Annihilation のダメージが武器によるダメージを受�
 アナイアレーション … 過熱係数 15→6に変更。
 ※これは武器の強さに依存するように変更。
 
-■ perseus lance 初期ピアシングレべルを2に変更
+■ perseus lance: Default pierce level を 2 に変更
 
-■ 改造式からピアシング増加を削除
+■ 改造式から pierce増加 削除
 「ケルティック」「ディヴァイン」「perseus」
 
 ■ Elemental knight
