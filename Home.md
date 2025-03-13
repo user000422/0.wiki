@@ -1,4 +1,4 @@
-https://mabinogi.kimoota.net/post-2569
+https://mabinogi.kimoota.net/post-25693
 
 ピアス4　ランチャ20%
 
