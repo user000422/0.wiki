@@ -21,7 +21,7 @@
 「ケルティック」「ディヴァイン」「perseus」
 
 ■ Elemental knight
-Arcana link 10: 3種スキル CT短縮 1s → 2s
+Arcana link 10: Arcana skill CT短縮 1s → 2s
 Arcana link  9: ファイヤーリーフAtack移動距離 0.8m → 1.5m
 
 ■ Dark mage
