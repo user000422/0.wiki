@@ -19,7 +19,7 @@ Over drive と Annihilation のダメージが武器によるダメージを受�
 
 ■ Elemental knight
 Arcana link 10: Arcana skill CT短縮 1s → 2s
-Arcana link  9: ファイヤーリーフAtack移動距離 0.8m → 1.5m
+Arcana link  9: Fire leaf Atack move distance: 0.8m → 1.5m
 
 ■ Dark mage
 Arcana link 9: Dark mage skill damage増加（杖） 7% → 15%
