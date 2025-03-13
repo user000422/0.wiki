@@ -8,8 +8,8 @@
 3/13
 Over drive と Annihilation のダメージが武器によるダメージを受けるよう変更しました。 
 
-オーバードライブ … 爆発攻撃の基本スキルダメージ反映を削除。
-アナイアレーション … 過熱係数 15→6に変更。
+Over drive   … 爆発攻撃の基本スキルダメージ反映を削除。
+Annihilation … 過熱係数 15→6に変更。
 ※これは武器の強さに依存するように変更。
 
 ■ perseus lance: Default pierce level を 2 に変更
