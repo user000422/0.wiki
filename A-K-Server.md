@@ -29,7 +29,7 @@ Arcana link 9: Dark mage skill damage増加（杖） 7% → 15%
 Use ドルカ: （ランジ: 1.5 → 1）、（Lチェーン: 2 → 1.5）、（storm: 4 → 3）
 
 ■ A S
-Flame burst CT: 10s → 6s
+Flame burst  CT: 10s → 6s
 Hydro pierce CT: 15s → 10s
 ```
 
