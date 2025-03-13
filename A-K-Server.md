@@ -52,7 +52,7 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
   Japan: predict: 2025/06（Sacred Guard と同じ可能性も）
 
 2025/03/13- : Arcana Big Update(EN/DM/AS/BR)
-  Japan: predict: 2025/03
+  Japan: predict: 2025/08
 ```
 
 ```
