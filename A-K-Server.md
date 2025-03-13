@@ -25,8 +25,8 @@ Arcana link 10: 3種スキル CT短縮 1s → 2s
 Arcana link  9: ファイヤーリーフAtack移動距離 0.8m → 1.5m
 
 ■ Dark mage
-Arcana link 9: Dark mage魔法ダメージ増加（スタッフ） 7% → 15%
-ドルカ使用量変更: （ランジ: 1.5 → 1）、（Lチェーン: 2 → 1.5）、（ストーム: 4 → 3）
+Arcana link 9: Dark mage skill damage増加（杖） 7% → 15%
+Use ドルカ: （ランジ: 1.5 → 1）、（Lチェーン: 2 → 1.5）、（storm: 4 → 3）
 
 ■ A S
 Flame burst CT: 10s → 6s
