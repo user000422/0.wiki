@@ -30,6 +30,10 @@
 ■ Dark mage
 アルカナリンク9: Dark mage魔法ダメージ増加（スタッフ） 7% → 15%
 ドルカ使用量変更: （ランジ: 1.5 → 1）、（Lチェーン: 2 → 1.5）、（ストーム: 4 → 3）
+
+■ A S
+フレイムバーストのクールダウン を10秒から 6秒に変更。
+ハイドロイヤリングの クールダウン を15秒から 10秒に変更。
 ```
 
 ```
@@ -49,17 +53,13 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 
 2025/01: Brast Lancer
   Japan: predict: 2025/06（Sacred Guard と同じ可能性も）
+
+2025/03/13- : Arcana Big Update(EN/DM/AS/BR)
+  Japan: predict: 2025/03
 ```
 
 ```
 ■種族 change ticket（2025下半期予定）
-
-■Arcana Update
-ブリレフで活躍できるレベルまで上方修正【検討】。
-3月13日。
-Elemental knight: injection統合。
-Alchemic stinger: CT改善。
-Dark mage: ドルカ供給改善。
 
 ■Update: destruction robe（4月）
 destruction robe を段階別に成長させていけるような作成を考えている。
@@ -68,9 +68,6 @@ destruction robe を段階別に成長させていけるような作成を考え
 ■Dark mage（4月）
 Update: thunder（2/20 済）
 （方向性）中級・上級魔法を使いやすくする。
-
-■ブラストランサー
-下方修正: Over drive、アナイアレイション ダメージ下降（3月下旬）
 
 ■Sacred Guard（3月）
 ブリレフで活躍できるレベルまで上方修正確定。
