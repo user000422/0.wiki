@@ -16,8 +16,6 @@ Over drive   … 爆発攻撃の基本スキルダメージ反映を削除。
 Annihilation … 過熱係数 15→6に変更。
 ※これは武器の強さに依存するように変更。
 
-■ perseus lance: Default pierce level を 2 に変更
-
 ■ 改造式から pierce増加 削除
 「ケルティック」「ディヴァイン」「perseus +4」
 
