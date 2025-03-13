@@ -1,3 +1,5 @@
+https://m.mabinogi.nexon.com/m/news/notice_view.asp?id=4892644
+
 トートバック ハイター洗濯<br>
 
 青スーツ ズボン切<br>
