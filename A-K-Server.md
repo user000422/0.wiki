@@ -4,8 +4,8 @@
 | --- | --- | --- |
 | 20% | 35% | 50% |
 
-night bringer: pierce Defaut 4<br>
-night bringer: before lance charge damage 20%<br>
+Night bringer: pierce Defaut 4<br>
+Night bringer: before lance charge damage 20%<br>
 
 ```
 3/13
