@@ -1,6 +1,6 @@
 
 **■lance charge final damage**
-| perseus | ナイトブリンガー | soul |
+| perseus | night bringer | soul |
 | --- | --- | --- |
 | 20% | 35% | 50% |
 
