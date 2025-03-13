@@ -4,6 +4,8 @@
 | --- | --- | --- |
 | 20% | 35% | 50% |
 
+night bringer: before 20%<br>
+
 ```
 3/13
 Over drive と Annihilation のダメージが武器によるダメージを受けるよう変更しました。 
@@ -15,7 +17,7 @@ Annihilation … 過熱係数 15→6に変更。
 ■ perseus lance: Default pierce level を 2 に変更
 
 ■ 改造式から pierce増加 削除
-「ケルティック」「ディヴァイン」「perseus」
+「ケルティック」「ディヴァイン」「perseus +4」
 
 ■ Elemental knight
 Arcana link 10: Arcana skill CT短縮 1s → 2s
