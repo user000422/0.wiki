@@ -1,4 +1,4 @@
-https://m.mabinogi.nexon.com/m/news/notice_view.asp?id=4892644
+https://mabinogi.kimoota.net/post-2569
 
 ピアス4　ランチャ20%
 
