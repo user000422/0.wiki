@@ -1,7 +1,6 @@
 ホワイトデー 3/14（金）<br>
 3月NP使用: 2190(800 + 1390)<br>
 0:00直後: 執事 雄叫び購入<br>
-ES保護ポ使用<br>
 
 D: 17day Pet card, cook<br>
 KRR: cook + 10×10card<br>
@@ -50,7 +49,6 @@ memo: 崩壊 130M 即売 03/10<br>
 | Title | every Friday |
 | combo card | Limit: 3/24 |
 | 月1 saiku sample | next buy 3/13 |
-| ★★ ES保護ポ | Limit: 3/11 |
 | ファメス追加キー | Limit: 3/20 |
 <br>
 
