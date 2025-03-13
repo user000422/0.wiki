@@ -1,5 +1,7 @@
 https://m.mabinogi.nexon.com/m/news/notice_view.asp?id=4892644
 
+ピアス4　ランチャ20%
+
 トートバック ハイター洗濯<br>
 
 青スーツ ズボン切<br>
