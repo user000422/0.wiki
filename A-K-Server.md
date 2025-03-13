@@ -4,6 +4,7 @@
 | --- | --- | --- |
 | 20% | 35% | 50% |
 
+night bringer: pierce Defaut 4<br>
 night bringer: before 20%<br>
 
 ```
