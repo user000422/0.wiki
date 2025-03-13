@@ -10,6 +10,7 @@ Night bringer: before lance charge damage 20%<br>
 ```
 3/13
 Over drive と Annihilation のダメージが武器によるダメージを受けるよう変更しました。 
+※最大ダメージに大きく依存するように。
 
 Over drive   … 爆発攻撃の基本スキルダメージ反映を削除。
 Annihilation … 過熱係数 15→6に変更。
