@@ -9,12 +9,10 @@ Night bringer: before lance charge damage 20%<br>
 
 ```
 3/13
-Over drive と Annihilation のダメージが武器によるダメージを受けるよう変更しました。 
-※最大ダメージに大きく依存するように。
-
 Over drive   … 爆発攻撃の基本スキルダメージ反映を削除。
 Annihilation … 過熱係数 15→6に変更。
-※これは武器の強さに依存するように変更。
+Over drive と Annihilation のダメージが武器によるダメージを受けるよう変更しました。 
+※最大ダメージに大きく依存するようになった。
 
 ■ 改造式から pierce増加 削除
 「ケルティック」「ディヴァイン」「perseus +4」
