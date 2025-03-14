@@ -14,8 +14,7 @@ Annihilation … 過熱係数 15→6に変更。
 Over drive と Annihilation のダメージが武器によるダメージを受けるよう変更しました。 
 ※最大ダメージに大きく依存するようになった。
 
-■ 改造式から pierce増加 削除
-「ケルティック」「ディヴァイン」「perseus +4」
+■ 改造式から pierce増加 削除「perseus +4」
 
 ■ Elemental knight
 Arcana link 10: Arcana skill CT短縮 1s → 2s
