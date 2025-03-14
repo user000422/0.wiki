@@ -19,14 +19,17 @@ Over drive と Annihilation のダメージが武器によるダメージを受�
 ■ Elemental knight
 Arcana link 10: Arcana skill CT短縮 1s → 2s
 Arcana link  9: Fire leaf Atack move distance: 0.8m → 1.5m
+検討中: インジェクション統合
 
 ■ Dark mage
 Arcana link 9: Dark mage skill damage増加（杖） 7% → 15%
 Use Dorca: （range: 1.5 → 1）、（L chain: 2 → 1.5）、（storm: 4 → 3）
+検討中: L chainの使い勝手の改善
 
 ■ A S
 Flame burst  CT: 10s → 6s
 Hydro pierce CT: 15s → 10s
+検討中: Hydro pierceの命中率改善
 
 ■ダンジョン制限
 報酬上限アカウント共有（テフ、バス、ベルナ）。上限は既存のまま。追加ticket NPC販売。
