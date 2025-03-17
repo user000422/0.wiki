@@ -8,7 +8,7 @@
 D: 17day Pet card, cook<br>
 KRR: cook + 10×10card<br>
 
-K: discode: アルバン シード<br>
+K: discode: 物々交換素材集め アルバン シード<br>
 
 次アップデート: 2025年3月19日(水) ※パートナー改変<br>
 ランス: 強烈なダウンバースト<br>
