@@ -27,7 +27,8 @@ Injection ICe : [雷Smash: 1200% → 1680%]
 ■ Dark mage
 Arcana link 9: Dark mage skill damage増加（杖） 7% → 15%
 Use Dorca: （range: 1.5 → 1）、（L chain: 2 → 1.5）、（storm: 4 → 3）
-Lightning chain: [持続時間: 10.5s → 12.0s][distance: 20m → 30m][Chain Blade 切替え持続][Magic使用でドルカ消費なし]
+Lightning chain: [持続時間: 10.5s → 12.0s][Arcana link: 持続時間増加 3s → 5s][distance: 20m → 30m]
+[Chain Blade 切替え持続][Magic使用でドルカ消費なし]
 
 ■ A S
 CT [Flame burst CT: 10s → 6s] [Hydro pierce CT: 15s → 10s]
