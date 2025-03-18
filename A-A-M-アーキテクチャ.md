@@ -5,7 +5,6 @@
 浪漫農場開墾券<br>
 0:00直後 5ch: 執事 雄叫び購入<br>
 
-D: 17day Pet card, cook<br>
 KRR: cook + 10×10card<br>
 
 K: discode: 物々交換素材集め アルバン シード<br>
