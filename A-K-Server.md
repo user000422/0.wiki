@@ -8,7 +8,7 @@ Night bringer: pierce Defaut 4<br>
 Night bringer: before lance charge damage 20%<br>
 
 ```
-3/13
+3/13 + 3/18
 Over drive   … 爆発攻撃の基本スキルダメージ反映を削除。
 Annihilation … 過熱係数 15→6に変更。
 Over drive と Annihilation のダメージが武器によるダメージを受けるよう変更しました。 
