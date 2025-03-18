@@ -22,11 +22,14 @@ Arcana link  9: Fire leaf Atack move distance: 0.8m → 1.5m
 Injection: マナ・スタミナ減少緩和
 Injection Fire: [Fire leaf Atack: Damage 400% → 800%] [Ice windmill: Damage 450% → 675%]
 Injection ICe : [雷Smash: 1200% → 1680%]
+次回さらなるインジェクションの統合予定。
 
 ■ Dark mage
 Arcana link 9: Dark mage skill damage増加（杖） 7% → 15%
 Use Dorca: （range: 1.5 → 1）、（L chain: 2 → 1.5）、（storm: 4 → 3）
-検討中: L chainの使い勝手の改善
+Lightning chain: [持続時間: 10.5s → 12.0s][距離: 20m → 30m][チェーンブレイドに切り替えても持続][魔法使用でドルカ消費なし]
+
+検討中: Lightning chainの使い勝手の改善
 
 ■ A S
 CT [Flame burst CT: 10s → 6s] [Hydro pierce CT: 15s → 10s]
