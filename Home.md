@@ -1,3 +1,5 @@
+https://m.mabinogi.nexon.com/m/main/index.asp
+
 3/19 有休<br>
 応用 着用 服 , 応用 勉強<br>
 トートバック ハイター洗濯<br>
