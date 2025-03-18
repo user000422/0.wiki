@@ -27,8 +27,7 @@ Use Dorca: （range: 1.5 → 1）、（L chain: 2 → 1.5）、（storm: 4 → 3
 検討中: L chainの使い勝手の改善
 
 ■ A S
-Flame burst  CT: 10s → 6s
-Hydro pierce CT: 15s → 10s
+CT [Flame burst  CT: 10s → 6s] [Hydro pierce CT: 15s → 10s]
 検討中: Hydro pierceの命中率改善
 
 ■ダンジョン制限
