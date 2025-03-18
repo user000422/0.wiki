@@ -39,11 +39,11 @@ Hydro pierce CT: 15s → 10s
 Korea
 Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 
-2024/08: 運命占星術
+2024/08: New Destiny astrology
   Japan: 2025/01/22: 5か月遅れ
 
-2024/10: Update 戦闘錬金術/人形
-  Japan: predict: 2025/03/19
+2024/10: Update Alchemy/marionette
+  Japan: 2025/03/19
 
 2024/11: Update guns/ninja、Update デバフ（ケラ30秒、ヒュドラ持続）
 
