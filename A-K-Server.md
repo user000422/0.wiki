@@ -21,8 +21,8 @@ Arcana link 10: Arcana skill CT短縮 1s → 2s
 Arcana link  9: Fire leaf Atack move distance: 0.8m → 1.5m
 Injection: mana/stamina 減少緩和
 Injection Fire: [Fire leaf Atack: Damage 400% → 800%] [Ice windmill: Damage 450% → 675%]
-Injection ICe : [雷Smash: 1200% → 1680%]
-次回さらなる Injection の統合予定。
+Injection ICe : [Lightning Smash: 1200% → 1680%]
+Next add Injection の統合予定。
 
 ■ Dark mage
 Arcana link 9: Dark mage skill damage増加（杖） 7% → 15%
