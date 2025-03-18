@@ -50,7 +50,7 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 2024/10: Update Alchemy/Marionette
   Japan: 2025/03/19（5か月遅れ）
 
-2024/11: Update guns/ninja、Update デバフ（ケラ30秒、ヒュドラ持続）
+2024/11: Update guns/ninja、Update デバフ（ケラ30s、ヒュドラkeep）
 
 2024/12: G27 / Sacred Guard
   Japan: predict: 2025/05
