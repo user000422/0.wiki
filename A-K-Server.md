@@ -27,7 +27,7 @@ Use Dorca: （range: 1.5 → 1）、（L chain: 2 → 1.5）、（storm: 4 → 3
 検討中: L chainの使い勝手の改善
 
 ■ A S
-CT [Flame burst  CT: 10s → 6s] [Hydro pierce CT: 15s → 10s]
+CT [Flame burst CT: 10s → 6s] [Hydro pierce CT: 15s → 10s]
 検討中: Hydro pierceの命中率改善
 
 ■ダンジョン制限
@@ -41,7 +41,7 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 2024/08: New Destiny astrology
   Japan: 2025/01/22: 5か月遅れ
 
-2024/10: Update Alchemy/marionette
+2024/10: Update Alchemy/Marionette
   Japan: 2025/03/19
 
 2024/11: Update guns/ninja、Update デバフ（ケラ30秒、ヒュドラ持続）
