@@ -19,7 +19,9 @@ Over drive と Annihilation のダメージが武器によるダメージを受�
 ■ Elemental knight
 Arcana link 10: Arcana skill CT短縮 1s → 2s
 Arcana link  9: Fire leaf Atack move distance: 0.8m → 1.5m
-検討中: インジェクション統合
+Injection: マナ・スタミナ減少緩和
+Injection Fire: [Fire leaf Atack: Damage 400% → 800%] [Ice windmill: Damage 450% → 675%]
+Injection ICe : [雷Smash: 1200% → 1680%]
 
 ■ Dark mage
 Arcana link 9: Dark mage skill damage増加（杖） 7% → 15%
