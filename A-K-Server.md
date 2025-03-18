@@ -33,6 +33,7 @@ Lightning chain: [持続時間: 10.5s → 12.0s][距離: 20m → 30m][チェー�
 
 ■ A S
 CT [Flame burst CT: 10s → 6s] [Hydro pierce CT: 15s → 10s]
+CT [ラインフォース CT: 24s → 20s] [ダストショット CT: 30s → 24s] [トライアサルト CT: 50s → 42s]
 検討中: Hydro pierceの命中率改善
 
 ■ダンジョン制限
