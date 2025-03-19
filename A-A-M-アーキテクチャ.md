@@ -38,7 +38,6 @@ memo: 崩壊 130M 即売 03/10<br>
 | Crombas | every week（Sat） |
 | Apocalypse | every week（Wed） |
 | | |
-| [Event]36m wait | every day |
 | Premium box | every day |
 | フィニー笛 | every day |
 | 王政 ES buy | every day |
@@ -53,6 +52,7 @@ memo: 崩壊 130M 即売 03/10<br>
 | combo card | Limit: 3/24 |
 | 月1 saiku sample | next buy 3/13 |
 | ファメス追加キー | Limit: 3/20 |
+| 20周年バフ: 特別改造成功率上昇 | 5/2-5/4, 5/16-5/18 |
 <br>
 
 | monster | coin(max) |
