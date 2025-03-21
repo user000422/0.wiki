@@ -1,8 +1,6 @@
-https://m.mabinogi.nexon.com/m/main/index.asp
+https://m.mabinogi.nexon.com/m/main/index.asp<br>
 
-3/19 有休<br>
 応用 着用 服 , 応用 勉強<br>
-トートバック ハイター洗濯<br>
 
 青スーツ ズボン切<br>
 乾燥肌のクリーム変えること<br>
