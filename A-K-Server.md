@@ -9,7 +9,7 @@ Night bringer: pierce Defaut 4<br>
 Night bringer: before lance charge damage 20%<br>
 
 ```
-3/13 + 3/18 + 3/20
+Big Update 3/13 + 3/18 + 3/20
 
 ■ Brast Lancer
 【確】Over drive   … 爆発攻撃の基本スキルダメージ反映を削除。
@@ -40,8 +40,8 @@ Lightning chain: メモ Defaut CT 20s
 
 ■ Sacred Guard
 
-■ダンジョン制限
-報酬上限アカウント共有（テフ、バス、ベルナ）。上限は既存のまま。追加ticket NPC販売。
+■ Dungeon limit
+報酬limit アカウントShare（テフ、バス、ベルナ）。上限は既存のまま。追加ticket（NPC販売）。
 ```
 
 ```
