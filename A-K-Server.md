@@ -1,27 +1,6 @@
 
 ```
-【ファイヤーリーフアタック】
-:「エレメンタルインジェクション:火」使用時、 ランク 1の追加ダメージが400%から 800%に変更されるぞ。
 
- [氷の風車]
-:「エレメンタルインジェクション:火」使用 時、ランク 1の追加ダメージが450%から 675%に変更されるぞ。
-
-【ライトニングスマッシュ】
-:[エレメンタルインジェクション:アイス]使用 時、氷の風車を持つ 凍った敵に与える追加ダメージはランク 1を基準にしています 1200%から 1680%に変更。
-エレメンタルインジェクション を同時に使用すると 、[マナ]と[スタミナ]のコスト が下がりました。
-アルカナリンクアンロック:ステージ 9で追加された「ファイアリーフ攻撃 範囲 拡大」 の効果が0.8mから 1.5mに変更されました。
-ファイヤーリーフアタック」、「 アイスウィンドミル」、「 ライトニングスマッシュ」、「 アドバンスドディフェンス」のクールダウンが「アルカナリンク」アンロックレベル 10で追加 時間短縮]の効果を1秒から 2秒に変更しました。
-
-[爆発突進]
-: ランク 1の最大射程を15mから 18mに変更。
-
- [ライトニングチェーン]
-: ランク 1の最大持続時間を 10.5秒から 12秒に変更。
-:ランク 1の最大距離が20mから 30mに変更されました。
-:スキル使用中に[チェインブレード]武器に 切り替えても、スキルはキャンセルされません。
-:呪文が [ドルカ] を消費しなくなりました。
-
-    -  「アルカナリンクオープニング」効果の「稲妻の連鎖持続時間 延長」 の効果が3秒から 5秒に変更されます。
     - アルカナリンクが開いている 間は、[魔法ダメージ増加] の効果が解除されます。
     - アルカナ リンクオープニングエフェクトは「魔法の才能スキルダメージを増加」 の効果を追加します。
 :リンク開放レベル 4を基準に、「 ワンド」 着用時が5%、「スタッフ」装備時が 10%アップ
@@ -55,18 +34,19 @@ Over drive と Annihilation のダメージが武器によるダメージを受�
 ■ 改造式から pierce増加 削除「perseus +4」
 
 ■ Elemental knight
-Arcana link 10: Arcana skill CT短縮 1s → 2s
-Arcana link  9: Fire leaf Atack move distance: 0.8m → 1.5m
-Injection: mana/stamina 減少緩和
-Injection Fire: [Fire leaf Atack: Damage 400% → 800%] [Ice windmill: Damage 450% → 675%]
-Injection ICe : [Lightning Smash: 1200% → 1680%]
+【確】Arcana link 10: Arcana skill CT短縮 1s → 2s
+【確】Arcana link  9: Fire leaf Atack move distance: 0.8m → 1.5m
+【確】Injection: mana/stamina 減少緩和
+【確】Injection Fire: [Fire leaf Atack: Damage 400% → 800%] [Ice windmill: Damage 450% → 675%]
+【確】Injection ICe : [Lightning Smash: 1200% → 1680%]
 Next add Injection の統合予定。
 
 ■ Dark mage
 Arcana link 9: Dark mage skill damage増加（杖） 7% → 15%
 Use Dorca: （range: 1.5 → 1）、（L chain: 2 → 1.5）、（storm: 4 → 3）
-Lightning chain: [持続時間: 10.5s → 12.0s][Arcana link: 持続時間増加 3s → 5s][distance: 20m → 30m]
-Lightning chain: [Chain Blade 切替え持続][Magic使用でドルカ消費なし]
+【確】ランジ: 射程 15m → 18m
+【確】Lightning chain: [持続時間: 10.5s → 12.0s][Arcana link: 持続時間増加 3s → 5s][distance: 20m → 30m]
+【確】Lightning chain: [Chain Blade 切替え持続][Magic使用でドルカ消費なし]
 Lightning chain: メモ Defaut CT 20s
 
 ■ A S
