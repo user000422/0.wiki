@@ -122,6 +122,8 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 | 手 | | B intense | マグナムショット damage |
 | 手 | STOP | セレニオス | マグナムショット damage |
 |||||
+| 体 | | | revolve shock範囲 |
+|||||
 | 足 | STOP | move speed | グラビテーショナルプル範囲 |
 | 足 | | move speed | アンカー距離 |
 | 足 | ★ | move speed | ウィンドブラスト範囲 |
