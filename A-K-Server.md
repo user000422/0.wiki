@@ -1,4 +1,4 @@
-※※気になる: メイジ アルカナ 魔法攻撃200削除で魔法才能ダメージボーナスに変更<br>
+※※気になる: メイジ アルカナ 上級魔法ダメージ→魔法才能ダメージボーナスに変更<br>
 
 **■lance charge final damage**
 | perseus | night bringer | soul |
