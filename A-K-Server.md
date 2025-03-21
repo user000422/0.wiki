@@ -1,17 +1,4 @@
-
-```
-:リンク開放レベル 4を基準に、「 ワンド」 着用時が5%、「スタッフ」装備時が 10%アップ
-:リンクを開く第9段階を基準に、「 ワンド」 着用時が10%、「スタッフ」装備時が15%アップ
-    - アルカナリンクオープニング第7ステージ で追加された「闇魔道士スキルダメージ増加」 の効果を変更しました。
-:リンクを開く9段階目を基準に、ワンドを装着 すると5%→10%
-:リンク開設の9段階目を基準に、スタッフ 着用時の→7%15% 
-
-[スタッフ]武器でスキル を使用した 際のドルカスのコスト量を変更しました。
- 爆発突進数: 1.5 → 1
-ライトニングチェーン:2→1.5
-吹雪:4→3
-マナ封鎖: 1→ 0.7
-```
+※※気になる: メイジ アルカナ 魔法攻撃200削除で魔法才能ダメージボーナスに変更<br>
 
 **■lance charge final damage**
 | perseus | night bringer | soul |
@@ -22,13 +9,13 @@ Night bringer: pierce Defaut 4<br>
 Night bringer: before lance charge damage 20%<br>
 
 ```
-3/13 + 3/18
-Over drive   … 爆発攻撃の基本スキルダメージ反映を削除。
-Annihilation … 過熱係数 15→6に変更。
-Over drive と Annihilation のダメージが武器によるダメージを受けるよう変更しました。 
-※最大ダメージに大きく依存するようになった。
+3/13 + 3/18 + 3/20
 
-■ 改造式から pierce増加 削除「perseus +4」
+■ Brast Lancer
+【確】Over drive   … 爆発攻撃の基本スキルダメージ反映を削除。
+【確】Annihilation … 過熱係数 15→6に変更。
+【確】Over drive と Annihilation のダメージが武器によるダメージを受けるよう変更しました。 
+※最大ダメージに大きく依存するようになった。
 
 ■ Elemental knight
 【確】Arcana link 10: Arcana skill CT短縮 1s → 2s
@@ -39,16 +26,16 @@ Over drive と Annihilation のダメージが武器によるダメージを受�
 Next add Injection の統合予定。
 
 ■ Dark mage
-Arcana link 9: Dark mage skill damage増加（杖） 7% → 15%
-Use Dorca: （range: 1.5 → 1）、（L chain: 2 → 1.5）、（storm: 4 → 3）
+【確】Arcana link 9: Dark mage skill damage増加（杖） 7% → 15%
+【確】Use Dorca: （range: 1.5 → 1）、（L chain: 2 → 1.5）、（storm: 4 → 3）
 【確】ランジ: 射程 15m → 18m
 【確】Lightning chain: [持続時間: 10.5s → 12.0s][Arcana link: 持続時間増加 3s → 5s][distance: 20m → 30m]
 【確】Lightning chain: [Chain Blade 切替え持続][Magic使用でドルカ消費なし]
 Lightning chain: メモ Defaut CT 20s
 
 ■ A S
-CT [Flame burst CT: 10s → 6s] [Hydro pierce CT: 15s → 10s]
-CT [Line force CT: 24s → 20s] [Dust shot CT: 30s → 24s] [トライアサルト CT: 50s → 36s]
+【確】CT [Flame burst CT: 10s → 6s] [Hydro pierce CT: 15s → 10s]
+【確】CT [Line force CT: 24s → 20s] [Dust shot CT: 30s → 24s] [トライアサルト CT: 50s → 36s]
 検討中: Hydro pierceの命中率改善
 
 ■ダンジョン制限
