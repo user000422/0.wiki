@@ -1,9 +1,9 @@
 イルシャ出席 6/18まで つまりこの日に何かあるぞ<br>
 木曜日: 寄付 150万ゴールド<br>
 課金: 浪漫農場開墾券<br>
+mya naoとバス<br>
 
 新規アルカナ 糸問題<br>
-物々交換<br>
 3月NP使用: 4690(800 + 1390 +2500)<br>
 
 KRR: cook + 10×10card<br>
@@ -36,6 +36,7 @@ memo: 崩壊 130M 即売 03/10<br>
 | GlenVerna | every week（Sat） |
 | Crombas | every week（Sat） |
 | Apocalypse | every week（Wed） |
+| 物々交換 | every week |
 | | |
 | Premium box | every day |
 | フィニー笛 | every day |
