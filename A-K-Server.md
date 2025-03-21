@@ -47,12 +47,15 @@ Korea
 Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 
 2024/08: New Destiny astrology
-  Japan: 2025/01/22（5か月遅れ）
+  Japan: 2025/01/22（Delay 5か月）
 
+2024/10: Update Partner
+  Japan: 2025/03/19（Delay 5か月）
 2024/10: Update Alchemy/Marionette
-  Japan: 2025/03/19（5か月遅れ）
+  Japan: 未（Delay 5か月以上）guns/ninjaと一緒に来る？
 
-2024/11: Update guns/ninja、Update デバフ（ケラ30s、ヒュドラkeep）
+2024/11: Update guns/ninja
+2024/11: Update デバフ（ケラ30s、ヒュドラkeep）
 
 2024/12: G27 / Sacred Guard
   Japan: predict: 2025/05
