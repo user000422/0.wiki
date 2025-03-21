@@ -38,6 +38,8 @@ Lightning chain: メモ Defaut CT 20s
 【確】CT [Line force CT: 24s → 20s] [Dust shot CT: 30s → 24s] [トライアサルト CT: 50s → 36s]
 検討中: Hydro pierceの命中率改善
 
+■ Sacred Guard
+
 ■ダンジョン制限
 報酬上限アカウント共有（テフ、バス、ベルナ）。上限は既存のまま。追加ticket NPC販売。
 ```
@@ -77,9 +79,6 @@ destruction robe を段階別に成長させていけるような作成を考え
 ■Dark mage（4月）
 Update: thunder（2/20 済）
 （方向性）中級・上級魔法を使いやすくする。
-
-■Sacred Guard（3月）
-ブリレフで活躍できるレベルまで上方修正確定。
 
 ■ブリレフ
 ピアス抵抗値を削除する可能性。（3層ボスが抵抗持っているがこれはどうなるかわからない）
