@@ -64,7 +64,7 @@ memo: 崩壊 130M 即売 03/10<br>
 **■crombas**<br>
 Material: coin:15,000 s（75 items）<br>
 1week（10周）= coin:666（66 × 10周）。<br>
-Now: 3800枚<br>
+Now: 4400枚<br>
 
 番号は各URLで共有している（だから被ることがない）<br>
 | category | url |
