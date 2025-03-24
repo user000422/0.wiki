@@ -144,9 +144,10 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 | 足 | | move speed | アルケミマスタリ（火 or 水）|
 | 足 | | move speed | 保護 5 |
 |||||
-| アクセ | | 荒っぽい | smash damage |
+| アクセ | | 荒っぽい | lance charge damage |
+| アクセ | STOP | 荒っぽい | smash damage |
 | アクセ | | 荒っぽい | マグナムショット damage |
-| アクセ | | | ヴィヴァーチェ魔法詠唱 |
+| アクセ | STOP | | ヴィヴァーチェ魔法詠唱 |
 
 <br>
 
