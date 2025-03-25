@@ -162,6 +162,11 @@ class SampleController extends Controller
 
     // 3.返却
     return view('sample.index');
+
+    // 3.返却（値も同時に返却する場合）
+    return view('sample.index', [
+        'sample_id' => $value,
+    ]);
   };
 
   public function sample(Request $request)
