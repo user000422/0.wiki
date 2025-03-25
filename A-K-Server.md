@@ -34,8 +34,8 @@ Lightning chain: [Chain Blade 切替え持続][Magic使用でドルカ消費な�
 Lightning chain: メモ Defaut CT 20s
 
 ■ A S
-【確】CT [Flame burst CT: 10s → 6s] [Hydro pierce CT: 15s → 10s]
-【確】CT [Line force CT: 24s → 20s] [Dust shot CT: 30s → 24s] [トライアサルト CT: 50s → 36s]
+CT [Flame burst CT: 10s → 6s] [Hydro pierce CT: 15s → 10s]
+CT [Line force CT: 24s → 20s] [Dust shot CT: 30s → 24s] [トライアサルト CT: 50s → 36s]
 検討中: Hydro pierceの命中率改善
 
 ■ Sacred Guard
