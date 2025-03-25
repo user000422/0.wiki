@@ -12,25 +12,25 @@ Night bringer: before lance charge damage 20%<br>
 Big Update 3/13 + 3/18 + 3/20
 
 ■ Brast Lancer
-【確】Over drive   … 爆発攻撃の基本スキルダメージ反映を削除。
-【確】Annihilation … 過熱係数 15→6に変更。
-【確】Over drive と Annihilation のダメージが武器によるダメージを受けるよう変更しました。 
+Over drive   … 爆発攻撃の基本スキルダメージ反映を削除。
+Annihilation … 過熱係数 15→6に変更。
+Over drive と Annihilation のダメージが武器によるダメージを受けるよう変更しました。 
 ※最大ダメージに大きく依存するようになった。
 
 ■ Elemental knight
-【確】Arcana link 10: Arcana skill CT短縮 1s → 2s
-【確】Arcana link  9: Fire leaf Atack move distance: 0.8m → 1.5m
-【確】Injection: mana/stamina 減少緩和
-【確】Injection Fire: [Fire leaf Atack: Damage 400% → 800%] [Ice windmill: Damage 450% → 675%]
-【確】Injection ICe : [Lightning Smash: 1200% → 1680%]
+Arcana link 10: Arcana skill CT短縮 1s → 2s
+Arcana link  9: Fire leaf Atack move distance: 0.8m → 1.5m
+Injection: mana/stamina 減少緩和
+Injection Fire: [Fire leaf Atack: Damage 400% → 800%] [Ice windmill: Damage 450% → 675%]
+Injection ICe : [Lightning Smash: 1200% → 1680%]
 Next add Injection の統合予定。
 
 ■ Dark mage
-【確】Arcana link 9: Dark mage skill damage増加（杖） 7% → 15%
-【確】Use Dorca: （range: 1.5 → 1）、（L chain: 2 → 1.5）、（storm: 4 → 3）
-【確】Range: [distance: 15m → 18m]
-【確】Lightning chain: [持続時間: 10.5s → 12.0s][Arcana link: 持続時間増加 3s → 5s][distance: 20m → 30m]
-【確】Lightning chain: [Chain Blade 切替え持続][Magic使用でドルカ消費なし]
+Arcana link 9: Dark mage skill damage増加（杖） 7% → 15%
+Use Dorca: （range: 1.5 → 1）、（L chain: 2 → 1.5）、（storm: 4 → 3）
+Range: [distance: 15m → 18m]
+Lightning chain: [持続時間: 10.5s → 12.0s][Arcana link: 持続時間増加 3s → 5s][distance: 20m → 30m]
+Lightning chain: [Chain Blade 切替え持続][Magic使用でドルカ消費なし]
 Lightning chain: メモ Defaut CT 20s
 
 ■ A S
