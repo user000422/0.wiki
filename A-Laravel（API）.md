@@ -4,6 +4,11 @@
 
 <br>
 
+# 注意点
+Laravelの非同期通信は「csrfトークン」を含めないと「419」エラーとなる。<br>
+
+<br>
+
 # ルーティング
 `routes/api.php`
 ```php
