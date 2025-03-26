@@ -27,6 +27,7 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 
   <!-- 変数をテンプレートに埋め込む（二重かっこで変数名を囲む）-->
   <p>{{$sample}}</p>
+  <input type="hidden" value="{{$sample}}">
 
   <!-- actionでコントローラーを実行 -->
   <form method="POST" action="/sample_post">
