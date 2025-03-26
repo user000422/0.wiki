@@ -5,7 +5,8 @@
 <br>
 
 # 注意点
-Laravelの非同期通信は「csrfトークン」を含めないと「419」エラーとなる。<br>
+Laravelの非同期通信はヘッダーに「csrfトークン」を含めないと「419」エラーとなる。<br>
+Laravelの非同期通信はヘッダーに「'Content-type': 'application/json'」を含めないと値が渡らない。<br>
 
 <br>
 
