@@ -208,13 +208,13 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 
 <br>
 
-| 名称 | クリダメ | 魔法マスタり | 錬金 |
+| 名称 | critical damage | 魔法マスタり | 錬金 |
 | --- | --- | --- | --- |
 | Brian・enders・crash 頭 | 3 | 2-5 | 2-5 |
 | Brian・enders・crash 手 | x | x | x |
 | Brian・enders・crash 靴 | x | x | x |
 
-| 名称 | クリダメ | 最大ダメ | ピア抵抗 |
+| 名称 | critical damage | 最大ダメ | ピア抵抗 |
 | --- | --- | --- | --- |
 | Brian・enders・intense 頭 | 3 | 4 | 2-5 |
 | Brian・enders・intense 手 | 3 | 3 | 2-5 |
