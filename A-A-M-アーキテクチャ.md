@@ -211,8 +211,9 @@ G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 | 名称 | critical damage | 魔法マスタり | 錬金 |
 | --- | --- | --- | --- |
 | Brian・enders・crash 頭 | 3 | 2-5 | 2-5 |
-| Brian・enders・crash 手 | x | x | x |
-| Brian・enders・crash 靴 | x | x | x |
+| Brian・enders・crash 手 | 3 | 0 | 2-5 |
+| Brian・enders・crash 服 | 4 | 2-5 | 2-5 |
+| Brian・enders・crash 靴 | 3 | 2-5 | 2-5 |
 
 | 名称 | critical damage | 最大ダメ | ピア抵抗 |
 | --- | --- | --- | --- |
