@@ -179,6 +179,7 @@ use Illuminate\Support\Facades\DB;
 // 基本型
 $users = DB::table('users')
     ->select('users.user_name')
+    ->selectRaw('COUNT(*) AS user_count'); // 素のSQLを記述する際に
     ->where('users.age', '>', '19')
     ->whereBetween('users.created_at', ['2024/01/01', '2024/12/31']) // BETWEEEN 第二引数:範囲
     ->whereIn('users.status', [1, 2]) // IN 第二引数:条件
