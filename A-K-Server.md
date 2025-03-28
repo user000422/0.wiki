@@ -53,6 +53,9 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 
 2024/10: Update Partner
   Japan: 2025/03/19（Delay 5か月）
+
+-----
+
 2024/10: Update Alchemy/Marionette
   Japan: 未（Delay 5か月以上）guns/ninjaと一緒に来る？
 
