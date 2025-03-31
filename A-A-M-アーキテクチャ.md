@@ -6,9 +6,11 @@ ES:zokuzoku > ES:senritu > セレニオス > BE<br>
 Ren解説: str1700少ない問題 転生時の年齢と才能<br>
 
 ```
+■ USA Roadmap
+Summer: G27 +（SG & BL）
+
 ■ Big Update Date 考察
 6/18: イルシャ出席
-5/21: 20周年 Happy weekend
 
 ■ G27 +（SG & BL）
 2025/06 同時と予想 他アルカナの改善も含めてすべてまとめて持ってくるはず
