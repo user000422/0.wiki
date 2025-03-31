@@ -1,6 +1,7 @@
 # 概要
 VSCodeからフォークされたAIエディターです。<br>
 強み: コードの中身を簡単にAIに渡せる。<br>
+おすすめサイト: https://note.com/nike_cha_n/n/ndf25541beba2<br>
 
 <br>
 
