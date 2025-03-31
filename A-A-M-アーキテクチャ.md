@@ -1,9 +1,13 @@
+
+```
+■ Task
 ★一旦メイジに全力しても良さそう 強烈な強化が確定しているし、今強くいられる。<br>
 
 ES:zokuzoku > ES:senritu > セレニオス > BE<br>
 ※Brian・enders・crash 服: 固い意志使用不可（鎧ではないため）<br>
 
 Ren解説: str1700少ない問題 転生時の年齢と才能<br>
+```
 
 ```
 ■ USA Roadmap
