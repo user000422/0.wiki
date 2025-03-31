@@ -3,6 +3,8 @@ VSCodeからフォークされたAIエディターです。<br>
 強み: コードの中身を簡単にAIに渡せる。<br>
 おすすめサイト: https://note.com/nike_cha_n/n/ndf25541beba2<br>
 
+Cursor Tab: オートコンプリート機能。Copilotよりも強力で、特に強力なメモリを活用し、完全な差分を提案してくれます。<br>
+
 <br>
 
 # コマンド
