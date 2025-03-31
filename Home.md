@@ -1,6 +1,8 @@
 https://m.mabinogi.nexon.com/m/main/index.asp<br>
 
 cursol cline 課金検討<br>
+CLINEに全部賭けろ https://zenn.dev/mizchi/articles/all-in-on-cline<br>
+
 水筒 加湿器 洗う<br>
 4/18 有休 早めの連絡<br>
 応用 着用 服 , 応用 勉強<br>
