@@ -1,5 +1,7 @@
 https://m.mabinogi.nexon.com/m/main/index.asp<br>
 
+メインキャラ限定
+
 cursol cline 課金検討<br>
 CLINEに全部賭けろ https://zenn.dev/mizchi/articles/all-in-on-cline<br>
 
