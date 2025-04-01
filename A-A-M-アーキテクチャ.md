@@ -6,6 +6,8 @@
 ■ Task
 Taiko募集: 木曜日みんなに参加状況を連絡すること
 
+https://mabinogi.nexon.co.jp/notice/integratedInfoBoardList.asp
+
 ファメス30: 142人（2025/03/31）
 カリアフはどこに誘導するまずはおばば（火鉢）: 南に誘導
 カリアフ自体は: 東に誘導 ※スプライト多い場合ずれていい
