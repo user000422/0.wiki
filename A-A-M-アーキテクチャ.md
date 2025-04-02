@@ -23,8 +23,6 @@
 ■ Task
 Taiko募集: 木曜日みんなに参加状況を連絡すること
 
-https://mabinogi.nexon.co.jp/notice/integratedInfoBoardList.asp
-
 ファメス30: 142人（2025/03/31）
 カリアフはどこに誘導するまずはおばば（火鉢）: 南に誘導
 カリアフ自体は: 東に誘導 ※スプライト多い場合ずれていい
@@ -143,6 +141,7 @@ Now: 5400枚 + 0枚（Material 0個）<br>
 番号は各URLで共有している（だから被ることがない）<br>
 | category | url |
 | --- | --- |
+| Notice List | https://mabinogi.nexon.co.jp/notice/integratedInfoBoardList.asp |
 | Notice & Item | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10074` |
 | Update | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10021` |
 | Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10090` |
