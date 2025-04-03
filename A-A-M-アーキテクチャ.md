@@ -11,7 +11,7 @@
 | ES | Efect | 相場 |
 | --- | --- | --- |
 | Diana | Pre 魔攻（3～5）   | |
-| Kelaino | Suf 魔攻（3～6）  | 100M |
+| Kelaino | Suf 魔攻（3～6）  | 120M |
 
 ```
 ■ Use NP
