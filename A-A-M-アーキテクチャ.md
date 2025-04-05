@@ -147,7 +147,7 @@ memo: 崩壊 130M 即売 03/10<br>
 **■crombas**<br>
 Material: coin:15,000 s（75 items）<br>
 1 week = coin:660（66 × 10周）。<br>
-Now: 5400枚 + 0枚（Material 0個）<br>
+Now: 6100枚 + 0枚（Material 0個）<br>
 ※6/30まで回るとしても 13,000枚程度で不足する。<br>
 
 番号は各URLで共有している（だから被ることがない）<br>
