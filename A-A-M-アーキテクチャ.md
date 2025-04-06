@@ -140,7 +140,7 @@ memo: 崩壊 130M 即売 03/10<br>
 
 | monster | coin(max) |
 | --- | --- |
-| Crocodile | 1,000 |
+| Crocodile, Lion | 1,000 |
 | White dragon | 2,500 |
 <br>
 
