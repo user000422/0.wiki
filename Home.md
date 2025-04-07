@@ -1,3 +1,4 @@
+■4月20日（日） 応用情報<br>
 ★歯医者 定期健診 4/x（x）xx:00-<br>
 Cursor 課金 アカウント作成<br>
 ★乾燥肌のクリーム変えること：　シソラ クリーム<br>
@@ -11,8 +12,6 @@ https://m.mabinogi.nexon.com/m/main/index.asp<br>
 青スーツ ズボン切<br>
 
 マウススタンド PCスタンド<br>
-
-■4月20日（日） 応用情報<br>
 
 12700 65ｗでも無制限でもシングルスレッド性能は大差なし。マルチになると大きく変わる。<br>
 出典: https://mogalabo-gaming.jp/core-i7-12700/<br>
