@@ -1,12 +1,13 @@
 ■4月20日（日） 応用情報<br>
 ★歯医者 定期健診 4/x（x）xx:00-<br>
+応用 着用 服 , 応用 勉強<br>
 Cursor 課金 アカウント作成<br>
 ★ランニング<br>
 
 https://m.mabinogi.nexon.com/m/main/index.asp<br>
 
 水筒 加湿器 洗う<br>
-応用 着用 服 , 応用 勉強<br>
+
 
 青スーツ ズボン切<br>
 
