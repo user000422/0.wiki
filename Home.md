@@ -1,7 +1,6 @@
 ■4月20日（日） 応用情報<br>
 ★歯医者 定期健診 4/x（x）xx:00-<br>
 Cursor 課金 アカウント作成<br>
-★乾燥肌のクリーム変えること：　シソラ クリーム<br>
 ★ランニング<br>
 
 https://m.mabinogi.nexon.com/m/main/index.asp<br>
