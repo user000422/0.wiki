@@ -156,6 +156,9 @@ $('#sample').off('click', function(){ /* inner */ }); // offメソッド イベ�
 
 $('#sample').on('click', function(){ /* inner */ }); // 対象がクリックされた時（マウスの左ボタン）
 
+// on 後から生成された要素は document 指定を行わないとクリックが効かない
+$(document).on("click", "#sample", function(){ /* inner */ });
+
 // ドラッグ＆ドロップ用
 $('#sample').on('mousedown', function(){ /* inner */ }); // 対象がクリックされた時（マウスの何らかのボタン）
 $('#sample').on('mouseup', function(){ /* inner */ });   // 対象がクリックされた状態からクリックが解除された時（マウスの何らかのボタン）
