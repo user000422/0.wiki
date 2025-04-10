@@ -39,6 +39,12 @@ public function index()
 
     // 201返却（登録の成功）※noContentのように独自メソッドは用意されていない
     return response()->json(null, 201);
+
+    // 500システムエラー
+    return response()->json([
+        'code'    => '',
+        'message' => '',
+    ], 500);
 }
 ```
 
