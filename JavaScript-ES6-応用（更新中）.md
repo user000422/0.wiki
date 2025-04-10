@@ -1,6 +1,6 @@
 # Fetch
 ```javascript
-// 一旦動いたものを張り付けただけ Laravel + blade + Javascript
+// かなり精度高い
     btn_login.addEventListener('click', function() {
 
         const email    = document.getElementById('email');    // メールアドレス
