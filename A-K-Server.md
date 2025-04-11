@@ -70,6 +70,9 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 
 2025/03: Arcana Big Update(EN/DM/AS/BR), ダンジョンアカウント制限(テフ、バス、ベルナ)
   Japan: predict: 2025/08 ナーフ前で来るのはおかしいからもう少し前かも 2025/06
+
+2025/04: Update デバフ（All KeepTime 300s Efect（SupportShot））
+  Japan: predict: 
 ```
 
 ```
