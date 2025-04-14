@@ -16,6 +16,15 @@
 
 <br>
 
+
+# コマンド
+```shell
+# バッチファイル作成
+php artisan make:command SampleBatch
+```
+
+<br>
+
 # 手動実行
 `protected $signature` の値に依存。<br>
 
