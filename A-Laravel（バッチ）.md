@@ -16,12 +16,14 @@
 
 <br>
 
-
 # コマンド
 ```shell
 # バッチファイル作成
 php artisan make:command SampleBatch
 ```
+
+**■オプション（引数）を利用する方法**<br>
+参考: https://qiita.com/shosho/items/af15ef1d94a0a7f34e8e<br>
 
 <br>
 
