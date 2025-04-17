@@ -72,6 +72,7 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
   Japan: predict: 2025/08 ナーフ前で来るのはおかしいからもう少し前かも 2025/06
 
 2025/04: Update デバフ（All KeepTime 300s Efect（SupportShot））
+  > デバフ efect 統合（狐 鯨）
   Japan: predict: 
 ```
 
