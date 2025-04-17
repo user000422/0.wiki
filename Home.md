@@ -1,7 +1,5 @@
-https://m.mabinogi.nexon.com/m/main/index.asp
-
-お知らせ<br>
-https://mabinogi.nexon.com/page/news/notice_list.asp
+お知らせ モバイルモードなので被害は少ない<br>
+https://m.mabinogi.nexon.com/m/main/index.asp<br>
 
 R02秋からやる<br>
 4/17-19頃<br>
