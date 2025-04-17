@@ -1,5 +1,8 @@
 https://m.mabinogi.nexon.com/m/main/index.asp
 
+お知らせ<br>
+https://mabinogi.nexon.com/page/news/notice_list.asp
+
 R02秋からやる<br>
 4/17-19頃<br>
 ■4月20日（日） 応用情報<br>
