@@ -21,8 +21,8 @@ Update 4/17
 
 ■ pierce robe
 > 行き止まり宝: ルンダHD上級、ルンダ上級、ペッカ中級HD
-型紙 Void robe（pierce 1）（男性用、女性用）공허의 로브
-型紙 Abyss robe（pierce 2）（男性用、女性用）심연의 로브
+型紙 pierce 1: Void robe（男性用、女性用）공허의 로브
+型紙 pierce 2: Abyss robe（男性用、女性用）심연의 로브
 型紙 Robe Of ドゥーム（男性用、女性用）（アップグレード用）파멸의 로브
 ```
 
