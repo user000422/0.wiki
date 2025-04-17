@@ -12,7 +12,7 @@
 
 ```
 ■ Use NP
-※Every month: 330（月1 Saiku）
+※Every month: 330（Saiku experience）
 3月: 4690(800 + 1390 + 2500)
 4月: 330(330 + 0)
 
