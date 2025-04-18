@@ -8,24 +8,6 @@ Night bringer: pierce Defaut 4<br>
 Night bringer: before lance charge damage 20%<br>
 
 ```
-Update 4/17
-■ Magic保護 弱体
-マグメルミッション: フルーア（16% 減少）、ケルン（21% 減少）
-ブリレフ: 古代の巨人、快適さの欠片（11% - 13% 減少）
-
-■ Magic防御 & Magic保護 弱体
-クロムバス: イルシャ、ギブネン（Magic防御: 12-15%）（Magic保護: 3-12%）
-グレンベルナ: カリアフ クロクアイド（Magic防御: 6-17%）（Magic保護: 8-12%）
-ブリレフ: 古い木のペタク、ブロンタナス、レネンのマイア（Magic防御: 6%）（Magic保護: 8%）
-
-■ pierce robe
-行き止まり宝: ルンダHD上級、ルンダ上級、ペッカ中級HD
-型紙 pierce 1: Void robe（male, female）공허의 로브
-型紙 pierce 2: Abyss robe（male, female）심연의 로브
-型紙 Robe Of ドゥーム（male, female）（アップグレード用）파멸의 로브
-```
-
-```
 Big Update 3/13 + 3/18 + 3/20
 
 ■ Brast Lancer
@@ -90,7 +72,27 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 
 2025/04: Update デバフ（All KeepTime 300s Efect（SupportShot））
   > デバフ efect 統合（狐 鯨）
+  > Magic防御 & Magic保護 弱体
+  > pierce robe
   Japan: predict: 
+```
+
+```
+Update 4/17
+■ Magic保護 弱体
+マグメルミッション: フルーア（16% 減少）、ケルン（21% 減少）
+ブリレフ: 古代の巨人、快適さの欠片（11% - 13% 減少）
+
+■ Magic防御 & Magic保護 弱体
+クロムバス: イルシャ、ギブネン（Magic防御: 12-15%）（Magic保護: 3-12%）
+グレンベルナ: カリアフ クロクアイド（Magic防御: 6-17%）（Magic保護: 8-12%）
+ブリレフ: 古い木のペタク、ブロンタナス、レネンのマイア（Magic防御: 6%）（Magic保護: 8%）
+
+■ pierce robe
+行き止まり宝: ルンダHD上級、ルンダ上級、ペッカ中級HD
+型紙 pierce 1: Void robe（male, female）공허의 로브
+型紙 pierce 2: Abyss robe（male, female）심연의 로브
+型紙 Robe Of ドゥーム（male, female）（アップグレード用）파멸의 로브
 ```
 
 ```
