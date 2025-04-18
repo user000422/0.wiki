@@ -23,8 +23,6 @@ https://m.mabinogi.nexon.com/m/main/index.asp<br>
 
 ランスの準備をしたい気持ちは分かるがまだ先なので目の前の課題を優先すること。準備しても箱装備出たら無駄になるよ。<br>
 ノートPCスタンド<br>
-AI Xアイコン<br>
-水筒洗う<br>
 
 初心者向け：AWS Route 53 を使い、お名前.com の独自ドメインを紐付けてブラウザからアクセスする検証<br>
 https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
