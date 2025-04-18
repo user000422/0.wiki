@@ -1,6 +1,8 @@
 お知らせ モバイルモードなので被害は少ない<br>
 https://m.mabinogi.nexon.com/m/main/index.asp<br>
 
+アダムスファミリー
+
 R02秋からやる<br>
 4/17-19頃<br>
 ■4月20日（日） 応用情報<br>
