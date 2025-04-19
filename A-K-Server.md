@@ -59,7 +59,7 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
   Japan: 未（Delay 5か月以上）guns/ninjaと一緒に来る？
 
 2024/11: Update guns/ninja
-2024/11: Update デバフ（ケラ30s、ヒュドラkeep）
+2024/11: Update デバフ（ケラ30s、ヒュドラkeep、フラガブリュ物理魔法化）
 
 2024/12: G27 / Sacred Guard
   Japan: predict: 2025/05
