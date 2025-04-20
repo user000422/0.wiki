@@ -1,11 +1,6 @@
 お知らせ モバイルモードなので被害は少ない<br>
 https://m.mabinogi.nexon.com/m/main/index.asp<br>
 
-アダムスファミリー
-
-R02秋からやる<br>
-4/17-19頃<br>
-■4月20日（日） 応用情報<br>
 ★歯医者 定期健診 4/x（x）xx:00-<br>
 応用 着用 服 , 応用 勉強<br>
 Cursor 課金 アカウント作成<br>
