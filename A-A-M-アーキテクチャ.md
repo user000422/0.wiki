@@ -121,7 +121,6 @@ memo: 崩壊 130M 即売 03/10<br>
 | Premium box | every day |
 | フィニー笛 | every day |
 | 王政 ES buy | every day |
-| Event 本のオーラ | every day |
 | テフ | |
 <br>
 
