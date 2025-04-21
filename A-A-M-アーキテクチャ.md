@@ -125,7 +125,7 @@ memo: 崩壊 130M 即売 03/10<br>
 | 項目 | detail |
 | --- | --- |
 | Title | every Friday |
-| combo card | Limit: 4/24 |
+| combo card | Limit: 5/24 |
 | 月1 saiku sample | next buy 5/16 |
 | ファメス追加キー | Limit |
 | 20周年バフ: 特別改造成功率上昇 | 5/2-5/4, 5/16-5/18（All） |
