@@ -64,8 +64,6 @@ VHD画像用にスクリーンショットでアイコンを切り取る（20%: 
 ES:zokuzoku > ES:senritu > セレニオス > BE
 ※Brian・enders・crash 服: 固い意志使用不可（鎧ではないため）
 
-Ren解説: str1700少ない問題 転生時の年齢と才能
-
 sprit : Marionette → Bowに移行<br>
 
 課金: 浪漫農場開墾券
