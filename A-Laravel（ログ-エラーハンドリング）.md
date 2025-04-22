@@ -16,6 +16,9 @@ public function index(Request $request)
     // 単純なログ出力の場合
     \Log::info('Authorization code:', ['code' => $request->code]);
     \Log::debug('message', ['name' => $name]);
+
+    // バインド
+    Log::info('Showing the user profile for user: {id}', ['id' => $id]);
 }
 ```
 
