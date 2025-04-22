@@ -167,16 +167,8 @@ class SampleController extends Controller
     return view('sample.index', [
         'sample_id' => $value,
     ]);
-  };
 
-  public function sample(Request $request)
-  {
-    // input: request値を取得。デフォルト値の設定も可能。
-    $sample_name = $request->input('input_name');
-    // all: request値を全て取得。
-    $sample_input = $request->all();
-
-    // redirect URL:https://sample-domain/sample
+    // 4.リダイレクト
     return redirect('sample');
   };
 
