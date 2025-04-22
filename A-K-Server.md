@@ -62,11 +62,10 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 2025/01: ★ Brast Lancer / Sacred Guard ★
   Japan: 2025/07/xx（Delay 6-7か月）
 
+2024/12: G27
+  Japan: predict: 2025/08（Delay 8か月）
+
 -----
-
-2024/12: G27 / Sacred Guard
-  Japan: predict: 2025/05
-
 2025/03: Arcana Big Update(EN/DM/AS/BR), ダンジョンアカウント制限(テフ、バス、ベルナ)
   Japan: predict: 2025/08 ナーフ前で来るのはおかしいからもう少し前かも 2025/06
 
