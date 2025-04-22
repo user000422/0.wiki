@@ -1,5 +1,8 @@
-
 ロードマップ: `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10116`<br>
+
+| 3（土）| 4（日）| 5（月）| 6（火）|
+| --- | --- | --- | --- |
+| 休 | 休 | 祝 | 祝 |
 
 | ES | Efect | 相場 |
 | --- | --- | --- |
