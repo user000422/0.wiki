@@ -1,4 +1,6 @@
 
+ロードマップ: `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10116`<br>
+
 | ES | Efect | 相場 |
 | --- | --- | --- |
 | Diana | Pre 魔攻（3～5）   | ○ |
