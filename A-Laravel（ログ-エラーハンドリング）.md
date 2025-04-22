@@ -9,9 +9,14 @@
 
 Controller<br>
 ```php
-// 単純なログ出力の場合
-\Log::info('Authorization code:', ['code' => $request->code]);
-\Log::debug('message', ['name' => $name]);
+use Illuminate\Support\Facades\Log;
+
+public function index(Request $request)
+{
+    // 単純なログ出力の場合
+    \Log::info('Authorization code:', ['code' => $request->code]);
+    \Log::debug('message', ['name' => $name]);
+}
 ```
 
 **■ログカスタム**<br>
