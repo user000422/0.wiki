@@ -1,4 +1,4 @@
-
+老人性血管腫
 
 お知らせ モバイルモードなので被害は少ない<br>
 https://m.mabinogi.nexon.com/m/main/index.asp<br>
