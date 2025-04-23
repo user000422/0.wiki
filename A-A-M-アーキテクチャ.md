@@ -1,3 +1,5 @@
+固定: 土 20:30<br>
+
 ロードマップ: `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10116`<br>
 
 | 3（土）| 4（日）| 5（月）| 6（火）|
