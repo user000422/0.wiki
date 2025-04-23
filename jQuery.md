@@ -26,7 +26,7 @@ JavaScript同様、IDへのアクセスが最も速い<br>
 // readyメソッド HTML読み込み後に実行 ※基本的にjQueryはreadyメソッドに記述すること
 $(document).ready(function() { /* inner */ });
 
-// readyメソッドは省略可
+// readyメソッドは省略可 ※jQuery3対応
 $(function() {
   // inner
 });
