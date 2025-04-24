@@ -59,8 +59,9 @@ sample.addEventListener('input', function() { /**/ });  // 即時
 // テキストボックスから外れたタイミング
 sample.addEventListener('blur', function() { /**/ });
 
-// 画面遷移系
+// 画面遷移系: jqueryの「$(function(){」と同等
 document.addEventListener('DOMContentLoaded', function() { /**/ }, false); // 画面遷移後画像以外のリソースが読み込まれた後
+// 画面遷移系
 window.addEventListener('load', function() { /**/ }, false); // 画面遷移後すべてのリソースが読み込まれた後
 
 // セレクトボックスの変更を検知
