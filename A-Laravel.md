@@ -157,6 +157,9 @@ class SampleController extends Controller
     $sample_name = $request->input('input_name');  // チェックボックスもこれでいい
     $sample_file = $request->file('sample_file');  // ファイルアップロードの場合は「file」
 
+    // 汎用コードの紹介 リクエストパラメータが存在する場合
+    if ($request->has('sample')) { /**/ }
+
     // 2.ビジネスロジックの実行
     $result = $service->sampleTasks($sample_name);
 
