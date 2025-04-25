@@ -63,7 +63,7 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
   Japan: 2025/07/xx（Delay 6-7か月）
 
 2024/12: G27
-  Japan: 2025/08（Delay 8か月）
+  Japan: 2025/08/xx（Delay 8か月）
 
 -----
 2025/03: Arcana Big Update(EN/DM/AS/BR), ダンジョンアカウント制限(テフ、バス、ベルナ)
@@ -73,6 +73,7 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
   > デバフ efect 統合（物理 魔法）（狐 鯨）
   > Magic防御 & Magic保護 弱体
   > pierce robe
+  > 4/24 MagicAtack仕様変更 ヴィヴァーチェMagic↑
   Japan: predict: 
 ```
 
