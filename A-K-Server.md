@@ -74,6 +74,8 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
   > 4/17 Magic防御 & Magic保護 弱体
   > 4/17 pierce robe
   > 4/24 MagicAtack仕様変更 ヴィヴァーチェMagic↑
+  > 4/24 メイジ: 
+  > 4/24 スティンガー: アルカナスキル倍率1.5倍 遠距離ボーナス廃止（0距離でも最大ボーナス）
   Japan: predict: 
 ```
 
