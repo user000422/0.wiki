@@ -26,9 +26,6 @@ R: 5/3 昼 バス予定<br>
 
 染色: 357点 = 探検経験値 35700
 
-人のフリ見て我がフリ直せ
-日曜外出予定のため土曜の0:00ログアウト予定
-
 macro: Set Wyvern is (Summon Friend オリドラ): (Call Wyvern) + (Summon Friend オリドラ)
 
 金土日: 手裏剣赤6段（保護石）
