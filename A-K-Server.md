@@ -71,8 +71,8 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 
 2025/04: Update デバフ（All KeepTime 300s Efect（SupportShot））
   > デバフ efect 統合（物理 魔法）（狐 鯨）
-  > Magic防御 & Magic保護 弱体
-  > pierce robe
+  > 4/17 Magic防御 & Magic保護 弱体
+  > 4/17 pierce robe
   > 4/24 MagicAtack仕様変更 ヴィヴァーチェMagic↑
   Japan: predict: 
 ```
@@ -98,8 +98,7 @@ Update 4/17
 ```
 ■種族 change ticket（2025下半期予定）
 
-■ブリレフ
-ピアス抵抗値を削除する可能性。（3層ボスが抵抗持っているがこれはどうなるかわからない）
+■ブリレフ 3層ボスのみピアス抵抗。
 
 ■戦闘時間が長い
 調整検討。
@@ -116,12 +115,7 @@ Update 4/17
 ■ナイトブリンガー
 片手斧（2025年上半期）
 
-■月光島改善 
-
 ■交易
 4月シーズン変更時に物々交換2品更新。
-
-■セット効果付きSP装備ゲーム内報酬に
-検討中。
 
 ```
