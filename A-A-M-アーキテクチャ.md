@@ -38,6 +38,7 @@ macro: Set Wyvern is (Summon Friend オリドラ): (Call Wyvern) + (Summon Frien
 ・Get マーリンBox
 ・航空交易 2PC 1PCログアウト作戦
 
+クジラ: ダイブは範囲攻撃（指定不要）ダイブ着地で消して良い。アイコンはスナイパーマーク
 ES: Fantastic pre 最大ダメージ8～15増加
 
 月: インテンス作成
