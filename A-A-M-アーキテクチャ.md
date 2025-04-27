@@ -1,5 +1,5 @@
 固定: 土 20:30<br>
-R: 5/3 昼 バス予定<br>
+R: 5/3 13:00- バス参加<br>
 
 ロードマップ: `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10116`<br>
 
