@@ -31,6 +31,8 @@ F: 休 5/10<br>
 
 macro: Set Wyvern is (Summon Friend オリドラ): (Call Wyvern) + (Summon Friend オリドラ)
 
+翼箱はハーフ翼狙いくらいの気持ちで。神比率要らん
+
 金土日: 手裏剣赤6段（保護石）
 
 ・鎌 エルグ（A）
