@@ -43,7 +43,8 @@ macro: Set Wyvern is (Summon Friend オリドラ): (Call Wyvern) + (Summon Frien
 ダークナイト: 死亡で再使用可状態になる。ラデカはならない。
 ES: Fantastic pre 最大ダメージ8～15増加
 
-月: インテンス作成
+月: ブリアン頭 作成
+トルバありなし: 行進曲 「25.33」→「25.71」
 王政ES
 
 セレニオスにソナタ貼り付けることで基本装備を音楽にできる
