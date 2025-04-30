@@ -33,7 +33,8 @@ macro: Set Wyvern is (Summon Friend オリドラ): (Call Wyvern) + (Summon Frien
 
 翼箱はハーフ翼狙いくらいの気持ちで。神比率要らん
 
-金土日: 手裏剣赤6段（保護石）
+★ 金土日: 手裏剣赤6段（保護石）
+★ 月: ブリアン頭 作成
 
 ・鎌 エルグ（A）
 ・手裏剣 熟練ハンマー
@@ -47,7 +48,7 @@ macro: Set Wyvern is (Summon Friend オリドラ): (Call Wyvern) + (Summon Frien
 ダークナイト: 死亡で再使用可状態になる。ラデカはならない。
 ES: Fantastic pre 最大ダメージ8～15増加
 
-月: ブリアン頭 作成
+
 トルバありなし: 行進曲 「25.33」→「25.71」
 トルバなし vs トルバ 細工1 : 行進曲 「25.33」→「27.85」
 王政ES
