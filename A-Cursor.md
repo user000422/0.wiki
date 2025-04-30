@@ -22,6 +22,12 @@ Cursor Tab: オートコンプリート機能。Copilotよりも強力で、特�
 
 <br>
 
+# チャット
+**■@web**
+技術関連以外の質問に対応。
+
+<br>
+
 # メモ
 **■おすすめモデル**<br>
 「claude-3.5-sonnet-YYYYMMDD」「o1-mini」<br>
