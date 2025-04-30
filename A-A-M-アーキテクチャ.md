@@ -159,6 +159,7 @@ Now: 8500枚 + 0枚（Material 0個）<br>
 ※6/30まで回るとしても 13,000枚程度で不足する。<br>
 
 番号は各URLで共有している（だから被ることがない）<br>
+現在のMAX値 ` 10130 ` <br>
 | category | url |
 | --- | --- |
 | Notice List | `https://mabinogi.nexon.co.jp/notice/integratedInfoBoardList.asp` |
