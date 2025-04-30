@@ -35,6 +35,7 @@ macro: Set Wyvern is (Summon Friend オリドラ): (Call Wyvern) + (Summon Frien
 
 ★ 金土日: 手裏剣赤6段（保護石）
 ★ 月: ブリアン頭 作成 ※グラマス裁縫
+★ 木: ソナタ抽出 セレニオスに貼る
 
 ・鎌 エルグ（A）
 ・手裏剣 熟練ハンマー
