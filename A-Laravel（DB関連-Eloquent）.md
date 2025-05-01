@@ -154,6 +154,7 @@ public function index()
 
     // update: 実践式
     // 自動で「updated_at」が更新される
+    // 戻り値: 更新したレコード件数
     $user = User::find($user_id); // まずは主キーで一意にする
     $count = $user->update(['name' => 'sakura']);
 
