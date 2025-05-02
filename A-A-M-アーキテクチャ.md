@@ -27,7 +27,6 @@ macro: Set Wyvern is (Summon Friend オリドラ): (Call Wyvern) + (Summon Frien
 
 翼箱はハーフ翼狙いくらいの気持ちで。神比率要らん
 
-★ 金土日: 手裏剣赤6段（保護石）
 ★ （STOP ベルナとセレニオスの相性悪い）月: ブリアン頭 進行 ※グラマス裁縫
 ★ 木: ソナタ抽出 セレニオスに貼る
 
