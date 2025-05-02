@@ -32,8 +32,6 @@ macro: Set Wyvern is (Summon Friend オリドラ): (Call Wyvern) + (Summon Frien
 
 ・鎌 エルグ（A）
 ・クーン Summon Friend 枠拡張
-・カリアフ: 80%でクジラ。
-・カリアフ: 60%で占星術（星）切りたい。60%でレイジオブウィングス。画像にも。
 ・4/20 Balloon(おうし座) 物々交換
 ・Get マーリンBox
 ・（優先順位 低）航空交易 2PC 1PCログアウト作戦
