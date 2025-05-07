@@ -52,10 +52,13 @@ macro: Set Wyvern is (Summon Friend オリドラ): (Call Wyvern) + (Summon Frien
 ・Balloon(おうし座) 物々交換
 ・Get マーリンBox
 ・（優先順位 低）航空交易 2PC 1PCログアウト作戦
+・（優先順位 低）丈夫な羊毛袋
+・（優先順位 低）サポートショット呪文書
+・sprit : Marionette → Bowに移行<br>
+・課金: 浪漫農場開墾券
+・半神CT減少 細工 or エコー
 
 ES: Fantastic pre 最大ダメージ8～15増加
-
-半神CT減少 細工 or エコー
 
 ファメス30: 142人（2025/03/31）
 ファメス30: 144人（2025/04/10）
@@ -68,20 +71,12 @@ ES: Fantastic pre 最大ダメージ8～15増加
 
 ---
 
-サポートショット呪文書
-
 ※エルグ優先度
 ベルナ視点: チェーン >> 手裏剣
 普段視点: 鎌 >> チェーン
 
 ES:zokuzoku > ES:senritu > セレニオス > BE
 ※Brian・enders・crash 服: 固い意志使用不可（鎧ではないため）
-
-sprit : Marionette → Bowに移行<br>
-
-課金: 浪漫農場開墾券
-
-丈夫な羊毛袋
 ```
 
 ```
