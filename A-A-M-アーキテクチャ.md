@@ -3,6 +3,7 @@ F: 休 5/10<br>
 ロードマップ: `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10116`<br>
 
 ```
+まさかの★ 落花の剣客の付髪 ★かなり良い
 波の鎮静, 真実のゴブレット, ウァードネ
 シューティングスター（フライングシューズ / ローラースケート）
 ```
