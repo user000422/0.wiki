@@ -12,6 +12,7 @@ F: 休 5/10<br>
 ・【優先度:高】Arcana Link 開放 炎の糸
 ・【優先度:高】Wand: Saiku: casting speed 20
 ・【優先度:高】Title 2次（スペシャル白のヒーラー、スペシャルコットンキャンディー）
+  > 購入タイミング: 土曜日決戦直前
 ・Need Life 4500（750 × 6）
 ・★★ Vivaceが生命線 ★★
 ・Accessories（行進曲）
