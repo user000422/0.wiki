@@ -3,6 +3,12 @@ F: 休 5/10<br>
 ロードマップ: `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10116`<br>
 
 ```
+波の鎮静（移動速度18％増加）
+真実のゴブレット（半神化の再使用待機時間が100秒減少）
+ウァードネ（半神化持続時間50秒増加）
+```
+
+```
 ■バード準備
 ・【優先度:高】Arcana Link 開放 炎の糸
 ・【優先度:高】Wand: Saiku: casting speed 20
