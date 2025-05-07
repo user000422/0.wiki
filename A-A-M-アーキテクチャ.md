@@ -4,10 +4,11 @@ F: 休 5/10<br>
 
 ```
 ■バード準備
-・Arcana Link 開放 炎の糸
+・【優先度:高】Arcana Link 開放 炎の糸
+・【優先度:高】Wand: Saiku: casting speed 20
+・【優先度:高】Title 2次（スペシャル白のヒーラー、スペシャルコットンキャンディー）
 ・Need Life 4500（750 × 6）
 ・★★ Vivaceが生命線 ★★
-・★★ Title 2次（スペシャル白のヒーラー、スペシャルコットンキャンディー）★★
 ・Accessories（行進曲）
 ・Accessories（神演奏 比率）
 ・Echo stone（神演奏 比率）
