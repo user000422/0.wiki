@@ -1,5 +1,7 @@
 F: 休 5/10<br>
 
+ロードマップ: `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10116`<br>
+
 ```
 ■バード準備
 ・Arcana Link 開放 炎の糸
@@ -18,12 +20,6 @@ F: 休 5/10<br>
 Why? ブラストランサー焦る必要がないのか？
 A. ブリレフ来るまで必要ないだろ？必要ある場面言うてみ？
 ```
-
-ロードマップ: `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10116`<br>
-
-| 3（土）| 4（日）| 5（月）| 6（火）|
-| --- | --- | --- | --- |
-| 休 | 休 | 祝 | 祝 |
 
 ```
 ■ Use NP
