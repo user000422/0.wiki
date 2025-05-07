@@ -37,7 +37,8 @@ macro: Set Wyvern is (Summon Friend オリドラ): (Call Wyvern) + (Summon Frien
 
 ★ （STOP ベルナとセレニオスの相性悪い）月: ブリアン頭 進行 ※グラマス裁縫
 
-・鎌 エルグ（A）
+・エルグ 手裏剣 S50
+・エルグ 鎌 A50
 ・クーン Summon Friend 枠拡張
 ・Balloon(おうし座) 物々交換
 ・Get マーリンBox
