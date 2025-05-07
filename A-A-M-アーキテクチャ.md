@@ -9,8 +9,8 @@ F: 休 5/10<br>
 ・★★ Vivaceが生命線 ★★
 ・★★ Title 2次（スペシャル白のヒーラー、スペシャルコットンキャンディー）★★
 ・Accessories（行進曲）
-・Accessories（神演奏比率）
-・Echo stone（神演奏比率）
+・Accessories（神演奏 比率）
+・Echo stone（神演奏 比率）
 クジラ…
 
 ・演奏用タイマー2つ用意
