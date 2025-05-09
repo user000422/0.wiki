@@ -47,11 +47,8 @@ CT [Line force CT: 24s → 20s] [Dust shot CT: 30s → 24s] [トライアサル�
 Korea
 Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 
-2024/08: New Destiny astrology
-  Japan: 2025/01/22（Delay 5か月）
-
-2024/10: Update Partner
-  Japan: 2025/03/19（Delay 5か月）
+[2024/08] New Destiny astrology: Japan: 2025/01/22（Delay 5か月）
+[2024/10] Update Partner:        Japan: 2025/03/19（Delay 5か月）
 
 -----
 
