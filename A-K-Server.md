@@ -62,6 +62,8 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 2024/12: G27
   Japan: 2025/08/xx（Delay 8か月）
 
+202x/xx: ブリレフ
+  Japan: 2025/xx/xx（Delay xか月）
 -----
 2025/03: Arcana Big Update(EN/DM/AS/BR), ダンジョンアカウント制限(テフ、バス、ベルナ)
   Japan: predict: 2025/08 ナーフ前で来るのはおかしいからもう少し前かも 2025/07
