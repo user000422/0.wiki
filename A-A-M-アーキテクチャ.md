@@ -159,7 +159,7 @@ memo: イウェカ速度靴（細工移動速度5） 54M 即売 04/25<br>
 Material: coin:15,000 s（75 items）<br>
 1 week = coin:660（66 × 10周）。<br>
 1 month = coin:2640（660 × 4周）。<br>
-Now: 9300枚 + 0枚（Material 0個）<br>
+Now: 10,000枚 + 0枚（Material 0個）<br>
 ※6/30まで回るとしても 13,000枚程度で不足する。<br>
 
 番号は各URLで共有している（だから被ることがない）<br>
