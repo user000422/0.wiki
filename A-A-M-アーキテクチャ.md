@@ -13,6 +13,7 @@
 ・【優先度:高】Arcana Link 開放 炎の糸
 ・【優先度:高】Wand: Saiku: casting speed 20
 ・Accessories（行進曲）
+・Accessories（ヴィヴァーチェ）
 ・Accessories（神演奏 比率）
 ・Echo stone（神演奏 比率）10億前後
 クジラ…
