@@ -12,7 +12,6 @@
 ・【優先度:高】DPS切り替え用の画像用意
 ・【優先度:高】Arcana Link 開放 炎の糸
 ・【優先度:高】Wand: Saiku: casting speed 20
-・【優先度:高】Title 2次（スペシャル白のヒーラー、スペシャルコットンキャンディー）
 ・Accessories（行進曲）
 ・Accessories（神演奏 比率）
 ・Echo stone（神演奏 比率）10億前後
