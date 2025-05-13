@@ -1,3 +1,12 @@
+# PowerShell で Docker操作
+```shell
+# コンテナに入る
+docker exec -it <コンテナID or コンテナ名> /bin/bash
+```
+
+
+<br>
+
 # Dockerfile（RHEL + PHP8.1 Laravelの下地）
 ```Dockerfile
 FROM redhat/ubi9:latest
