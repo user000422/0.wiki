@@ -10,9 +10,9 @@
 ■バード準備
 ・シャツボタン
 ・楽器染色
-・【優先度:高】ウィンドブラスト範囲細工
+・【優先度:高】Saiku: Wind Brast 範囲
+・【優先度:高】Saiku: Casting speed 20
 ・【優先度:高】Arcana Link 開放 炎の糸
-・【優先度:高】Wand: Saiku: casting speed 20
 ・Accessories（行進曲）
 ・Accessories（ヴィヴァーチェ）
 ・Accessories（神演奏 比率）
