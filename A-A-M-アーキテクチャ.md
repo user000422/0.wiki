@@ -8,7 +8,6 @@
 
 ```
 ■バード準備
-・シャツボタン
 ・楽器染色
 ・【優先度:高】Saiku: Wind Brast 範囲
 ・【優先度:高】Saiku: Casting speed 20
@@ -17,9 +16,6 @@
 ・Accessories（ヴィヴァーチェ）
 ・Accessories（神演奏 比率）
 ・Echo stone（神演奏 比率）10億前後
-クジラ…
-
-
 ```
 
 ```
@@ -123,7 +119,7 @@ memo: イウェカ速度靴（細工移動速度5） 54M 即売 04/25<br>
 | --- | --- |
 | Title | every Friday |
 | combo card | Limit: 5/24 |
-| 月1 saiku sample | next buy 5/16 |
+| 月1 saiku sample | next buy 6/17 |
 | ファメス追加キー | Limit |
 | 20周年バフ: 特別改造成功率上昇 | 5/16-5/18（All） |
 | 20周年バフ: エンチャント成功率増加 | 5/16-5/18（All） |
