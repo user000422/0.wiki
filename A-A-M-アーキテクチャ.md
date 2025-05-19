@@ -2,11 +2,6 @@
 ロードマップ: `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10116`<br>
 
 ```
-波の鎮静, 真実のゴブレット, ウァードネ
-シューティングスター（フライングシューズ / ローラースケート）
-```
-
-```
 ■バード準備
 ・楽器染色
 ・【優先度:高】Saiku: Wind Brast 範囲
