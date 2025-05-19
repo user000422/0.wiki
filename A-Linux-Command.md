@@ -21,7 +21,7 @@
 ssh root@000.000.000.000 # rootユーザで接続
 
 # ユーザ切り替え
-su - oracle # Oracleユーザに切り替え
+su - oracle # Oracleユーザに切り替え ※ハイフンが重要、ハイフンなしだとbash_profileを読まない
 sudo su # rootユーザに切り替え（パスワードは現在ユーザのパスワードでよい）
 sudo vi sample.txt # rootユーザでコマンド実行
 
