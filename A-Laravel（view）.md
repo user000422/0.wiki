@@ -108,7 +108,8 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 
         <title>@yield('title')</title>
 
-        @yield('css')
+        @stack('css')
+        @stack('scripts')
     </head>
     <body>
         @yield('content')
