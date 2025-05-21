@@ -53,8 +53,8 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 -----
 
 2024/10: Update Alchemy/Marionette
-2024/11: Update guns/ninja デバフ（ケラ30s、ヒュドラkeep、フラガブリュ物理魔法化）
-  Japan: 2025/05/xx（Delay 6-7か月）
+2024/11: Update guns/ninja デバフ（ケラ30s、ヒュドラkeep、フラガブリュ統一化）
+  Japan: 2025/05/21（Delay 6-7か月）
 
 2025/01: ★ Brast Lancer / Sacred Guard ★
   Japan: 2025/07/xx（Delay 6-7か月）
