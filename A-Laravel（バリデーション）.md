@@ -120,6 +120,11 @@ viewでエラーメッセージを設定。
 
 <br>
 
+# カスタムルール
+参考: https://laravel.com/docs/12.x/validation#custom-validation-rules<br>
+
+<br>
+
 # 応用
 ■パラメータでバリデーションルールを分けたい
 ```php
