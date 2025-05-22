@@ -144,6 +144,15 @@ bladeに埋め込む。ディレクトリを指定して作成している場合
 <x-sampleBlock />
 ```
 
+Componentクラス
+```php
+public function __construct()
+{
+    // viewに変数を渡す（bladeは {{ $user_id }}で受け取る ）
+    $this->user_id = 100;
+}
+```
+
 <br>
 
 # 応用（テーブルパターン）
