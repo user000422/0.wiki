@@ -123,6 +123,11 @@ viewでエラーメッセージを設定。
 # カスタムルール
 参考: https://laravel.com/docs/12.x/validation#custom-validation-rules<br>
 
+```shell
+# ルール作成
+php artisan make:rule EmailCustom
+```
+
 <br>
 
 # 応用
@@ -145,6 +150,3 @@ public function rules(): array
     return $rules;
 }
 ```
-
-
-
