@@ -38,13 +38,12 @@ macro: Set Wyvern is (Summon Friend オリドラ): (Call Wyvern) + (Summon Frien
 
 ・エルグ 手裏剣 S50
 ・エルグ 鎌 A50
-・クーン Summon Friend 枠拡張
-・Balloon(おうし座) 物々交換
+・交易: チャンピオン
 ・Get マーリンBox
 ・（優先順位 低）航空交易 2PC 1PCログアウト作戦
 ・（優先順位 低）丈夫な羊毛袋
 ・（優先順位 低）サポートショット呪文書
-・sprit : Marionette → Bowに移行<br>
+・sprit : Marionette → Bowに移行
 ・課金: 浪漫農場開墾券
 ・半神CT減少 細工 or エコー
 
