@@ -31,6 +31,15 @@ Cursor Tab: オートコンプリート機能。Copilotよりも強力で、特�
 
 <br>
 
+# .cursorignore
+Cursor無視ファイルリスト<br>
+プロジェクトルートに作成する。<br>
+
+```shell
+```
+
+<br>
+
 # メモ
 **■おすすめモデル**<br>
 「claude-3.5-sonnet-YYYYMMDD」「o1-mini」<br>
