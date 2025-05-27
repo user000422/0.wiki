@@ -31,6 +31,12 @@ Cursor Tab: オートコンプリート機能。Copilotよりも強力で、特�
 
 <br>
 
+# Project Rules
+中身は英語で記載すること（精度が上がる）。※要検証<br>
+「.cursorrules」は非推奨であり将来廃止される。<br>
+
+<br>
+
 # .cursorignore
 Cursor無視ファイルリスト<br>
 プロジェクトルートに作成する。<br>
