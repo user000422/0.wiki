@@ -134,14 +134,23 @@ php artisan make:component SampleBlock
 
 表示部分は `resources/views/components` 配下のファイルに記述する。
 ```html
+<!-- @props デフォルト値を設定することも可能 予約語に埋め込む -->
+@props([
+    'message' => 'デフォルトメッセージ',
+])
+
 <p>sample.</p>
 ```
 <br>
 
 bladeに埋め込む。ディレクトリを指定して作成している場合は `x-sampledir.sample` のような記述にする。
 ```html
-<!-- here -->
 <x-sampleBlock />
+
+<!-- コンポーネントにパラメータを渡すことも可能 -->
+<x-sampleBlock
+    message="ここに値"
+/>
 ```
 
 Componentクラス
