@@ -1,3 +1,15 @@
+# 導入
+**■Node.js**<br>
+インストール（2025/05時点: ver.22）
+
+**■Playwright**<br>
+インストール用フォルダを作成。<br>
+インストール用フォルダへ移動。<br>
+インストール `npm init playwright@latest` <br>
+> 全てEnterで良い<br>
+
+<br>
+
 # おすすめ言語
 **■TypeScript**<br>
 公式がトップにもってきてる。<br>
