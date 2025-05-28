@@ -24,6 +24,7 @@ AWS再受験無料プロモコード「?」※7月15日までに受験必須 8�
 
 **・Ping-t**<br>
 無料で500問 本番と比べて簡単<br>
+過去問サイトです。<br>
 Ping-tと似た問題が多く出る。見たことある問題が多く出る。<br>
 
 ・**公式模擬試験20問「AWS Certified Solutions Architect – Associate Official Practice Question Set」**<br>
