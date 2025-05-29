@@ -42,6 +42,10 @@ test('has title', async ({ page }) => {
 # 設定ファイル
 `playwright.config.ts`
 ```typescript
+// 対象ブラウザを設定（不要なブラウザ設定はコメントアウトすること）
+projects: [
+    // 割愛
+],
 ```
 
 # E2Eテスト
