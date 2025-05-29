@@ -39,6 +39,11 @@ test('has title', async ({ page }) => {
 
 <br>
 
+# 設定ファイル
+`playwright.config.ts`
+```typescript
+```
+
 # E2Eテスト
 ユーザーの使用シナリオに基づいて、アプリケーションの開始から終了までの全プロセスをテストする手法です。<br>
 
