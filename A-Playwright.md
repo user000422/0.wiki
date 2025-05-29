@@ -15,7 +15,7 @@
 # ★【基本】カレントをPlaywrightインストールフォルダにすること ※でないとインストールが始まる
 cd C:\Playwright
 
-# テスト実行（ブラウザ起動）
+# テスト実行（headed ブラウザ起動）
 npx playwright test --headed
 ```
 
