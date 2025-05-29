@@ -10,6 +10,14 @@
 
 <br>
 
+# コマンド
+```shell
+# テスト実行（ブラウザ起動）
+npx playwright test --headed
+```
+
+<br>
+
 # おすすめ言語
 **■TypeScript**<br>
 公式がトップにもってきてる。<br>
