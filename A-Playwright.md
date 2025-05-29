@@ -36,6 +36,9 @@ test('has title', async ({ page }) => {
     // スクリーンショット
     await page.screenshot({ path: 'sample.png' });
 
+    // クリック
+    await page.click(".modal-footer > button");
+
 });
 ```
 
