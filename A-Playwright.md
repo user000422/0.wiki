@@ -1,3 +1,9 @@
+# 概要
+**■TypeScript**<br>
+公式がトップにもってきてる。Laravel（Node.js）と相性が良い。<br>
+
+<br>
+
 # 導入
 **■Node.js**<br>
 インストール（2025/05時点: ver.22）
@@ -18,13 +24,6 @@ cd C:\Playwright
 # テスト実行（headed ブラウザ起動）
 npx playwright test --headed
 ```
-
-<br>
-
-# おすすめ言語
-**■TypeScript**<br>
-公式がトップにもってきてる。<br>
-Laravel（Node.js）と相性が良い。<br>
 
 <br>
 
