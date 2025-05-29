@@ -32,8 +32,10 @@ npx playwright test --headed
 import { test, expect } from '@playwright/test';
 
 test('has title', async ({ page }) => {
+
     // スクリーンショット
     await page.screenshot({ path: 'sample.png' });
+
 });
 ```
 
