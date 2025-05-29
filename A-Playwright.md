@@ -39,6 +39,8 @@ test('has title', async ({ page }) => {
     // クリック
     await page.locator('#btn-sample').click();
 
+    // 入力（テキストボックス）
+    await page.locator('#login-code').fill('Hello');
 });
 ```
 
