@@ -27,6 +27,18 @@ npx playwright test --headed
 
 <br>
 
+# 構文
+```typescript
+import { test, expect } from '@playwright/test';
+
+test('has title', async ({ page }) => {
+    // スクリーンショット
+    await page.screenshot({ path: 'sample.png' });
+});
+```
+
+<br>
+
 # E2Eテスト
 ユーザーの使用シナリオに基づいて、アプリケーションの開始から終了までの全プロセスをテストする手法です。<br>
 
