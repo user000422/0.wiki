@@ -12,6 +12,7 @@ php artisan make:view app
 ```
 
 Bladeテンプレートファイル命名規約 … `sample.blade.php` （[名].blade.php）<br>
+ファイル名はケバブケース（ベストプラクティスより）<br>
 Bladeのインデントはなぜ「半角スペース4つ」なのか。おそらくphpファイルだから…。<br>
 
 継承 … 共通で使用したいテンプレートを継承する機能<br>
