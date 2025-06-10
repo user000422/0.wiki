@@ -50,6 +50,9 @@ Cursor無視ファイルリスト<br>
 <br>
 
 # メモ
+**■良い使い方**<br>
+コメントだけ書いてタブに作らせる。<br>
+
 **■おすすめモデル**<br>
 「claude-3.5-sonnet-YYYYMMDD」「o1-mini」<br>
 
