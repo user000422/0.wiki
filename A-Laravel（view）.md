@@ -32,7 +32,7 @@ Bladeのインデントはなぜ「半角スペース4つ」なのか。おそ�
 
   <!-- actionでコントローラーを実行 -->
   <form method="POST" action="/sample_post">
-    {{ csrf_field() }} <!-- Laravelでは「CSRF対策」が必須のためformには「@csrf」の記述が必ず必要 -->
+    @csrf <!-- Laravelでは「CSRF対策」が必須のためformには「@csrf」の記述が必ず必要 -->
   </form>
 
 <!-- if ディレクティブ 条件によって表示内容を制御 -->
