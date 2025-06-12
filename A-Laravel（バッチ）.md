@@ -40,6 +40,8 @@ php artisan app:sample-batch
 https://readouble.com/laravel/11.x/ja/scheduling.html
 
 ```php
+use Illuminate\Support\Facades\Schedule;
+
 Artisan::command('inspire', function () {
     $this->comment(Inspiring::quote());
 })->purpose('Display an inspiring quote');
