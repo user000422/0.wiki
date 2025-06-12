@@ -51,3 +51,13 @@ Schedule::command('app:sample-batch')->daily();
 ```
 
 <br>
+
+# コーディング
+```php
+// app/Console/Commands/[サンプル].php
+
+// 引数パターン
+protected $signature = 'app:sample-batch {user_id?}';
+```
+
+<br>
