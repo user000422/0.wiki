@@ -43,6 +43,8 @@ https://readouble.com/laravel/11.x/ja/scheduling.html
 Artisan::command('inspire', function () {
     $this->comment(Inspiring::quote());
 })->purpose('Display an inspiring quote');
+
+Schedule::command('emails:send Taylor --force')->daily();
 ```
 
 <br>
