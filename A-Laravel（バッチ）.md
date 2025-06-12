@@ -10,9 +10,10 @@
 # 起動間隔
 | 名称 | 間隔 |
 | --- | --- |
+| daily | 毎日 00:00 |
 | everyMinute | 毎分 |
 | everyFiveMinutes | 5分 |
-| dailyAt('2:00')  | 毎日2:00 |
+| dailyAt('2:00')  | 毎日 2:00 |
 
 <br>
 
