@@ -39,7 +39,7 @@ php artisan app:sample-batch
 # スケジュール定義（routes/console.php）
 https://readouble.com/laravel/11.x/ja/scheduling.html
 
-```
+```php
 Artisan::command('inspire', function () {
     $this->comment(Inspiring::quote());
 })->purpose('Display an inspiring quote');
