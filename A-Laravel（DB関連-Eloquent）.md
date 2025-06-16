@@ -189,7 +189,8 @@ $users = DB::table('users')
     ->whereBetween('users.created_at', ['2024/01/01', '2024/12/31']) // BETWEEEN 第二引数:範囲
     ->whereIn('users.status', [1, 2]) // IN 第二引数:条件
     ->whereNotIn('users.status', [1, 2]) // IN 第二引数:条件
-    ->whereNull('users.note') // IS NULL
+    ->whereNull('users.note')    // IS NULL
+    ->whereNotNull('users.note') // IS NOT NULL
     ->orderBy('users.user_id', 'desc')
     ->groupBy('users.user_name')
     ->get();
