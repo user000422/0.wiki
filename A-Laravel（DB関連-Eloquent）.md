@@ -331,6 +331,18 @@ DB::transaction(function () use ($name, $email, $password) {
 
 <br>
 
+# 【応用】実行SQLのクエリを確認したい
+```php
+DB::enableQueryLog(); // クエリログ有効
+
+$query = User::query();
+$result = $query->get();
+
+Log::info(DB::getQueryLog()); // ログに出力
+```
+
+<br>
+
 # エラーハンドリング
 **■ページネーションの矢印が大きすぎる**<br>
 https://qiita.com/EasyCoder/items/192590b5605b4b267c30<br>
