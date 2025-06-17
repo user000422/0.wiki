@@ -11,6 +11,9 @@
 
 映画ドラマ探し
 
+おてがる配送
+https://paypayfleamarket.yahoo.co.jp/contents/shipping
+
 亀戸神社: 亀戸駅 → 都営バス（上２６）→ ゴール
 
 ・SUN
