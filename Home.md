@@ -24,7 +24,7 @@ https://paypayfleamarket.yahoo.co.jp/contents/shipping
 
 ■マビ忘れないこと
 交易チャンピオン 交易報酬
-染色
+ポーシャイヤリング
 
 夏休み
 9日（土）～17日（日）
