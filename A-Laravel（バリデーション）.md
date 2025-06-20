@@ -128,6 +128,14 @@ viewでエラーメッセージを設定。
 php artisan make:rule EmailCustom
 ```
 
+```php
+// $fail: エラーメッセージ
+if ($value == 1) {
+    $fail('1'は禁止です。);
+    return;
+}
+```
+
 <br>
 
 # 応用
