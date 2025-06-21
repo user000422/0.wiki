@@ -27,7 +27,8 @@ https://paypayfleamarket.yahoo.co.jp/contents/shipping
 18:00 - 
 
 ■マビ忘れないこと
-交易チャンピオン 交易報酬
+ギルドタイトル
+交易報酬
 ポーシャイヤリング
 
 夏休み
