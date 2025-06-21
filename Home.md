@@ -30,6 +30,7 @@ https://paypayfleamarket.yahoo.co.jp/contents/shipping
 ギルドタイトル
 交易報酬
 ポーシャイヤリング
+細工: セレニオス服、荒アクセ
 
 夏休み
 9日（土）～17日（日）
