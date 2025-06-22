@@ -29,6 +29,7 @@ https://paypayfleamarket.yahoo.co.jp/contents/shipping
 18:00 - 
 
 ■マビ忘れないこと
+BEサークレット: 鍛冶タイトル
 ギルドタイトル
 交易報酬
 ポーシャイヤリング
