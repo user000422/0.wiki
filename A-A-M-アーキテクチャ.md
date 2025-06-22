@@ -1,15 +1,5 @@
-
 ロードマップ: `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10116`<br>
 
-```
-■バード準備
-・【優先度:高】Saiku: Wind Brast 範囲
-・【優先度:高】Saiku: Casting speed 20
-・【優先度:高】Arcana Link 開放 炎の糸
-・Accessories（ヴィヴァーチェ）
-・Accessories（神演奏 比率）
-・Echo stone
-```
 
 ```
 ■ Mabi メモ
@@ -21,15 +11,7 @@
 ```
 
 ```
-Why? ブラストランサー焦る必要がないのか？
-A. ブリレフ来るまで必要ないだろ？必要ある場面言うてみ？
-```
-
-```
 ■ Use NP
-※Every month: 330（Saiku experience）
-5月: 9000(500 + 2500 + 3000 + 3000)
-
 macro: Set Wyvern is (Summon Friend オリドラ): (Call Wyvern) + (Summon Friend オリドラ)
 
 ★ （STOP ベルナとセレニオスの相性悪い）月: ブリアン頭 進行 ※グラマス裁縫
