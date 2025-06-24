@@ -59,6 +59,7 @@ public function rules()
     // numeric : 数字
     // max:num : 最大桁数
     // max:100 ※ intの場合のmaxは桁数ではなく数値の値
+    // max_digits:9 : intの場合の桁数
     // between:num_min,num_max : 桁数範囲指定
     return [
         'name' => 'required|max:16',
