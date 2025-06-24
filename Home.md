@@ -8,6 +8,9 @@
 
 耳栓
 
+ハイアール
+https://www.haier.com/jp/refrigerators/jr-n130c.shtml
+
 ★ yubike
 
 ■始発 7:34（起: 6:56, 家出: 7:24）
