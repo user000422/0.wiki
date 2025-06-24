@@ -58,6 +58,7 @@ public function rules()
     // required : 入力必須, nullable : 入力任意
     // numeric : 数字
     // max:num : 最大桁数
+    // max:100 ※ intの場合のmaxは桁数ではなく数値の値
     // between:num_min,num_max : 桁数範囲指定
     return [
         'name' => 'required|max:16',
