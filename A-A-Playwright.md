@@ -43,7 +43,16 @@ test('has title', async ({ page }) => {
     await page.locator('#login-code').fill('Hello');
 });
 ```
+<br>
 
+■ 並行実行
+```typescript
+test.describe('group1', () => {
+});
+
+test.describe('group2', () => {
+});
+```
 <br>
 
 # 設定ファイル
