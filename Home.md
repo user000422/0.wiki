@@ -24,6 +24,8 @@ https://paypayfleamarket.yahoo.co.jp/contents/shipping
 
 亀戸神社: 亀戸駅 → 都営バス（上２６）→ ゴール
 
+日比谷: 前売り券購入
+
 ・SUN
 10:00 - 12:00
 12:00 - 14:00 昼
