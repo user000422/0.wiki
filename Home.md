@@ -24,7 +24,7 @@ https://paypayfleamarket.yahoo.co.jp/contents/shipping
 
 亀戸神社: 亀戸駅 → 都営バス（上２６）→ ゴール
 
-日比谷: 前売り券購入
+日比谷: 7/4 発売 前売り券購入（赤座バージョン）
 
 ・SUN
 10:00 - 12:00
