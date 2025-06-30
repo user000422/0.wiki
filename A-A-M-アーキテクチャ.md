@@ -5,9 +5,9 @@ Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取�
 | part | name | saiku | ES | set efect |
 | --- | --- | --- | --- | --- |
 | Ax | | Windmill Damage | : Heavy rain | |
-| 頭 | BEI | | | Pierce resist |
+| 頭 | B intense | | | Pierce resist |
 | 手 | Imperial | Ax マスタリ Max Damage | | Rage impact |
-| Armor | BEI | | | Pierce resist |
+| Armor | B intense | | | Pierce resist |
 | Shoes | F Ranger | | | Move Speed |
 | Accessory | 古代角指輪 | Windmill Damage | : Taurus | |
 
