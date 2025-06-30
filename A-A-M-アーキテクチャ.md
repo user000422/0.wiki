@@ -4,7 +4,7 @@ Ax: エルグS50（A50） 最優先
 | part | name | saiku | set efect |
 | --- | --- | --- | --- |
 | 頭 | BE | | ピアス抵抗 |
-| 手 | インペリアル | Ax マスタリ Max Damage | rage impact |
+| 手 | インペリアル | Ax マスタリ Max Damage | Rage impact |
 | Armor | BE | | ピアス抵抗 |
 | Shoes | F Ranger | | Move Speed |
 | Accessory | 古代角指輪 | ウィンドミル Damage | |
