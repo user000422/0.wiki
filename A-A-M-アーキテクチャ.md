@@ -3,12 +3,12 @@
 Ax: エルグS50（A50） 最優先
 | part | name | saiku | set efect |
 | --- | --- | --- | --- |
-| Ax | | ウィンドミル Damage | |
+| Ax | | Windmill Damage | |
 | 頭 | BEI | | ピアス抵抗 |
 | 手 | Imperial | Ax マスタリ Max Damage | Rage impact |
 | Armor | BEI | | ピアス抵抗 |
 | Shoes | F Ranger | | Move Speed |
-| Accessory | 古代角指輪 | ウィンドミル Damage | |
+| Accessory | 古代角指輪 | Windmill Damage | |
 
 <br>
 
