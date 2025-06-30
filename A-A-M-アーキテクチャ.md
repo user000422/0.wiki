@@ -6,7 +6,7 @@ Ax: エルグS50（A50） 最優先
 | 頭 | BE | | ピアス抵抗 |
 | 手 | インペリアル | アックスマスタリ最大ダメージ | レイジインパクト |
 | Armor | BE | | ピアス抵抗 |
-| 足 | F Ranger | | Move Speed |
+| Shoes | F Ranger | | Move Speed |
 | Accessory | 古代角指輪 | ウィンドミルダメージ | |
 
 <br>
