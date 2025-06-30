@@ -33,6 +33,7 @@ https://paypayfleamarket.yahoo.co.jp/contents/shipping
 18:00 - 
 
 ■マビ忘れないこと
+盾染色
 BEサークレット: 王政鍛冶タイトル 鍛冶2次タイトル
   鍛冶グラマス才能 品質ポーション 品質装備
   ミスリル板と釘が全く足りなかった 1工程10%
