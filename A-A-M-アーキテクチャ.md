@@ -1,6 +1,6 @@
 
 ■**Sacred Guard**<br>
-斧: エルグS50 最優先（まずはA50）
+Ax: エルグS50（A50） 最優先
 | part | name | saiku | set efect |
 | --- | --- | --- | --- |
 | 頭 | BE | | ピアス抵抗 |
