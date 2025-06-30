@@ -35,9 +35,7 @@ test('has title', async ({ page }) => {
 
     // スクリーンショット
     await page.screenshot({ path: 'sample.png' });
-
-    // スクリーンショット（フルサイズ）
-    await page.screenshot({ path: 'sample.png', fullPage: true });
+    await page.screenshot({ path: 'sample.png', fullPage: true }); // フルサイズ
 
     // クリック ※ベストプラクティスより、「getByRole」で人間が認識するボタンの文字をベースにする（セレクタNG）
     await page.getByRole('button', { name: '検索' }).click();
