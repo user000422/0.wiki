@@ -10,6 +10,8 @@ Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取�
 | Shoes | F Ranger | | Move Speed |
 | Accessory | 古代角指輪 | Windmill Damage | |
 
+Echo: Silver: 半神CT減少
+
 <br>
 
 ```
