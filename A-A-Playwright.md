@@ -36,8 +36,8 @@ test('has title', async ({ page }) => {
     // スクリーンショット
     await page.screenshot({ path: 'sample.png' });
 
-    // クリック
-    await page.locator('#btn-sample').click();
+    // クリック ※ベストプラクティスより、「getByRole」で人間が認識するボタンの文字をベースにする（セレクタNG）
+    await page.getByRole('button', { name: '検索' }).click();
 
     // 入力（テキストボックス）
     await page.locator('#login-code').fill('Hello');
