@@ -1,5 +1,6 @@
 
 ■**Sacred Guard**<br>
+サポショセット<br>
 Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取引可能）
 | part | name | saiku | set efect |
 | --- | --- | --- | --- |
