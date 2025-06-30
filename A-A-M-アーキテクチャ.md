@@ -1,5 +1,9 @@
 ロードマップ: `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10116`<br>
 
+■**Sacred Guard**<br>
+| part | name | saiku | set efect |
+| --- | --- | --- | --- |
+| | | | |
 
 ```
 ■ Note
