@@ -3,6 +3,7 @@
 Ax: エルグS50（A50） 最優先
 | part | name | saiku | set efect |
 | --- | --- | --- | --- |
+| Ax | | | |
 | 頭 | BEI | | ピアス抵抗 |
 | 手 | Imperial | Ax マスタリ Max Damage | Rage impact |
 | Armor | BEI | | ピアス抵抗 |
