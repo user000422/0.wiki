@@ -42,10 +42,10 @@ test('has title', async ({ page }) => {
     // 入力（テキストボックス）
     await page.locator('#login-code').fill('Hello');
 
-    //【Check】URL確認（ページが指定された URL に移動されていることを確認）
+    //【アサーション】URL確認（ページが指定された URL に移動されていることを確認）
     await expect(page).toHaveURL('https://google.com');
 
-    //【Check】要素が表示されていることを確認
+    //【アサーション】要素が表示されていることを確認
     await expect(page.locator('#btn-sample')).toBeVisible();
 });
 ```
