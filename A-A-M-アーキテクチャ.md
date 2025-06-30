@@ -1,5 +1,6 @@
 
 ■**Sacred Guard**<br>
+鉄壁のアプデ後はほとんど無敵状態なので保護の優先度が下がった<br>
 サポショセット<br>
 Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取引可能）
 | part | name | saiku | ES | set efect |
