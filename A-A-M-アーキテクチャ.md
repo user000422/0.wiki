@@ -6,10 +6,10 @@ Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取�
 | --- | --- | --- | --- | --- |
 | Ax | | Windmill Damage | : Heavy rain | |
 | Shield | | | | |
-| 頭 | B intense | | | Pierce resist |
-| 手 | Imperial | Ax マスタリ Max Damage | | Rage impact |
-| Armor | B intense | | | Pierce resist |
-| Shoes | F Ranger | | | Move Speed |
+| 頭 | B intense | | | Pierce resist(5) |
+| 手 | Imperial | Ax マスタリ Max Damage | | Rage impact(10) |
+| Armor | B intense | | | Pierce resist(5) |
+| Shoes | F Ranger | | | Move Speed(10) |
 | Accessory | 古代角指輪 | Windmill Damage | : Taurus | |
 
 Echo: Silver: 半神CT減少
