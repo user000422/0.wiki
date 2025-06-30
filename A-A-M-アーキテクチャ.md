@@ -4,7 +4,7 @@
 Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取引可能）
 | part | name | saiku | ES | set efect |
 | --- | --- | --- | --- | --- |
-| Ax | | Windmill Damage | | |
+| Ax | | Windmill Damage | : Heavy rain | |
 | 頭 | BEI | | | Pierce resist |
 | 手 | Imperial | Ax マスタリ Max Damage | | Rage impact |
 | Armor | BEI | | | Pierce resist |
