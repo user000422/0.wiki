@@ -1,6 +1,6 @@
-ロードマップ: `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10116`<br>
 
 ■**Sacred Guard**<br>
+斧: エルグS50 最優先（まずはA50）
 | part | name | saiku | set efect |
 | --- | --- | --- | --- |
 | 頭 | BE | | ピアス抵抗 |
