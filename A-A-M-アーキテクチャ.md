@@ -31,6 +31,8 @@ Dark Night: 死亡で再使用可状態になる。ラデカはならない。
 
 神比率 7: 71%
 神比率 8: 73%
+
+Brian・enders・crash 服: 固い意志使用不可（鎧ではないため）
 ```
 
 ```
@@ -61,7 +63,6 @@ ES: Fantastic pre 最大ダメージ8～15増加
 普段視点: 鎌 >> チェーン
 
 ES:zokuzoku > ES:senritu > セレニオス > BE
-※Brian・enders・crash 服: 固い意志使用不可（鎧ではないため）
 ```
 
 ランス: 強烈なダウンバースト<br>
