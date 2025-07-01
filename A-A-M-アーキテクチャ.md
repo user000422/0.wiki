@@ -5,7 +5,8 @@
 Support Shot Set<br>
 Auto Guard: 重鎧/兜/ガントレット/金属ブーツ/盾<br>
 Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取引可能）<br>
-[エルグA50, 細工, ES, 通常改造] → [石改造] → [精霊]
+[エルグA50, 細工, ES, 通常改造] → [石改造] → [精霊]<br>
+絶対後悔しない準備: エルグ, BI作成, 
 | part | name | saiku | ES | set efect |
 | --- | --- | --- | --- | --- |
 | Ax | Celtic | Windmill damage | : Heavy rain | |
