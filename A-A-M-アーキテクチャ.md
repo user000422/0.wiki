@@ -5,7 +5,7 @@
 2s持続バフ鉄壁: 被ダメ90%現象、被弾でCTリセット<br>
 Support Shot Set<br>
 Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取引可能）<br>
-エルグA50 → 細工 → ES → 石改造
+[エルグA50, 細工, ES, 通常改造] → [石改造] → [精霊]
 | part | name | saiku | ES | set efect |
 | --- | --- | --- | --- | --- |
 | Ax | Celtic | Windmill damage | : Heavy rain | |
