@@ -115,9 +115,7 @@ memo: フォレスト靴（女性用 細工なし） 39M 即売 06/10<br>
 **■crombas**<br>
 Material: coin:15,000 s（75 items）<br>
 1 week = coin:660（66 × 10周）。<br>
-1 month = coin:2640（660 × 4周）。<br>
-Now: 11,000枚 + 0枚（Material 0個）<br>
-※6/30まで回るとしても 13,000枚程度で不足する。<br>
+Now: 2,000枚 + 0枚（Material 0個）<br>
 
 番号は各URLで共有している（だから被ることがない）<br>
 現在のMAX値 ` 10203 ` <br>
