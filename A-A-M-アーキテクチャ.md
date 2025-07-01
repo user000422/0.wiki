@@ -7,7 +7,7 @@ Support Shot Set<br>
 Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取引可能）
 | part | name | saiku | ES | set efect |
 | --- | --- | --- | --- | --- |
-| Ax | | Windmill damage | : Heavy rain | |
+| Ax | Celtic | Windmill damage | : Heavy rain | |
 | Shield | ○ Night B | Auto guard | | Windmill Damage(5) |
 | 頭 | B intense | | | Pierce resist(5) |
 | 手 | Imperial | Ax マスタリ Max Damage | | Rage impact(10) |
