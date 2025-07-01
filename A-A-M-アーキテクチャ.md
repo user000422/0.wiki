@@ -79,6 +79,7 @@ memo: ティカ キャス20 = 79M 即売<br>
 memo: 光の覚醒ct短縮20 = 50M TradeBoard<br>
 memo: 崩壊 130M 即売 03/10<br>
 memo: イウェカ速度靴（細工移動速度5） 54M 即売 04/25<br>
+memo: フォレスト靴（女性用 細工なし） 39M 即売 06/10<br>
 
 **■routine**
 | 項目 | detail |
