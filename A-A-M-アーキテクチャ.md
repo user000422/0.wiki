@@ -4,7 +4,8 @@
 細工は汎用能力や火力上げに役立つ方向に変えた方が良いのではという考えがあります。<br>
 2s持続バフ鉄壁: 被ダメ90%現象、被弾でCTリセット<br>
 Support Shot Set<br>
-Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取引可能）
+Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取引可能）<br>
+エルグA50 → 細工 → ES → 石改造
 | part | name | saiku | ES | set efect |
 | --- | --- | --- | --- | --- |
 | Ax | Celtic | Windmill damage | : Heavy rain | |
