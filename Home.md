@@ -33,6 +33,7 @@ https://paypayfleamarket.yahoo.co.jp/contents/shipping
 18:00 - 
 
 ■マビ忘れないこと
+★ 希望のエキス: 盾をR1に
 ★ 盾染色: （紫）微妙
 ★ レンタル（ケルティック斧）: 内容確認
 BEサークレット: 王政鍛冶タイトル 鍛冶2次タイトル
