@@ -30,7 +30,6 @@ https://paypayfleamarket.yahoo.co.jp/contents/shipping
 18:00 - 
 
 ■マビ忘れないこと
-ウイスキー栓抜き
 ★ 盾染色: （紫）微妙
 ★ レンタル（ケルティック斧）: 内容確認
 ★ インテンスデュラブルガード: 図面準備
