@@ -34,26 +34,31 @@ While Martyr's Consecration is active, Sacred Guardian skills recover 5% of dama
 While equipped with a One-handed Weapon and a Shield, Piercing +1 per stack of Defense / Magic Defense boost from Martyr's Consecration (up to +3)
 While Martyr's Consecration is active, decreases incoming damage from Martyr's Burden by 5% for every 200,000 damage (Up to 5 times per skill use).
 ---
-レベル1
+Level 1
 HP+200。
 累積防御力が上昇し、受けるダメージが最大ダメージの2%減少する。
-レベル2
+
+Level 2
 HP+100
 累積防御力が最大ダメージの5%増加する。
 「殉教者の奉献」発動中、200,000ダメージごとに「殉教者の重荷」から受けるダメージが5%減少する(スキル使用1回につき最大1回まで)
-レベル3
+
+Level 3
 HP+100
 累積防御力が最大ダメージの7%増加する。
 苦行の誓いと誓いの守護者の効果時間+10秒、挑発の持続時間+3秒
-レベル4
+
+Level 4
 HP+100
 累積防御力が最大ダメージの10%増加する。
 「殉教者の奉献」の発動中、200,000ダメージごとに「殉教者の重荷」から受けるダメージが5%減少する(スキル使用ごとに最大2回まで)。
-レベル5
+
+Level 5
 貫通抵抗+3。
 クリティカルダメージ+24%、片手武器とシールドを装備中。
 「殉教者の奉献」による防御/魔法防御ブーストのスタックごとにHP+300
-アーデント・アドバンスの半径がチャージの最大射程の30%増加。最小クールダウンが適用される範囲が、最小チャージ範囲だけ増加します。
+アーデント・アドバンスの半径がチャージの最大射程の30%増加。最小クールダウンが適用される範囲が、最小突進範囲だけ増加します。
+
 レベル6
 「ブロークンアーマー」のスタックごとに「ジャッジメント」ダメージ+2%を付与(「レンドアーマー」の使用により適用)。
 「殉教者の奉献」の発動中、200,000ダメージごとに「殉教者の重荷」から受けるダメージが5%減少する(スキル使用ごとに最大3回まで)。
