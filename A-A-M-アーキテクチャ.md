@@ -10,7 +10,7 @@ Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取�
 保護確保はエルグの寄与度が高いからエルグ依存すると良い
 | part | name | saiku | ES | set efect |
 | --- | --- | --- | --- | --- |
-| Ax | Celtic | Windmill damage | : Heavy rain | |
+| Ax | Celtic | ★ Windmill damage | : Heavy rain | |
 | Shield | Night B | Auto guard | | Windmill Damage(5) |
 | 頭 | B intense | Auto guard | | Pierce resist(5) |
 | 手 | Imperial | Ax mastery max damage | | Rage impact(10) |
