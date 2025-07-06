@@ -34,7 +34,9 @@ https://paypayfleamarket.yahoo.co.jp/contents/shipping
 TW: Arcun update
 https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 
-■マビ忘れないこと
+■忘れないこと
+★ぞくぞくES
+★ヴィヴァーチェアクセ
 ★ インテンスデュラブルガード: 図面準備
 ★ 切られた冬の結晶: 購入
 BEサークレット: 王政鍛冶タイトル 鍛冶2次タイトル
