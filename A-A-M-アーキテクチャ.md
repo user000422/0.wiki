@@ -12,9 +12,9 @@ Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取�
 | --- | --- | --- | --- | --- |
 | Ax | Celtic | ★ Windmill damage | : Heavy rain | |
 | Shield | Night B | Auto guard | 守護の : 大佐 | Windmill Damage(5) |
-| 頭 | B intense | Auto guard | 最大 : 最大 | Pierce resist(5) |
+| 頭 | B intense | [保護] or Auto guard | 最大 : 最大 | Pierce resist(5) |
 | 手 | Imperial | [Ax mastery] or [Atttack max damage] | 最大 : 最大 | Rage impact(10) |
-| Armor | B intense | Auto guard | 洗練 : 金城 | Pierce resist(5) |
+| Armor | B intense | [保護] or Auto guard | 洗練 : 金城 | Pierce resist(5) |
 | Shoes | F Ranger | 突進最大距離 | 最大 : 最大 | Move speed(10) |
 | Accessory | 古代角指輪 | Windmill damage or 保護 | 凶暴な : Taurus | |
 
