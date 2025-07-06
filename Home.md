@@ -29,6 +29,9 @@ https://paypayfleamarket.yahoo.co.jp/contents/shipping
 17:00 - 
 18:00 - 
 
+TW: Arcun update
+https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
+
 ■マビ忘れないこと
 ★ インテンスデュラブルガード: 図面準備
 ★ 切られた冬の結晶: 購入
