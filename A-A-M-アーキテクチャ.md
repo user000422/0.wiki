@@ -16,7 +16,7 @@ Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取�
 | 手 | Imperial | Ax mastery max damage | | Rage impact(10) |
 | Armor | B intense | Auto guard | | Pierce resist(5) |
 | Shoes | F Ranger | 突進最大距離 | | Move speed(10) |
-| Accessory | 古代角指輪 | Windmill damage | : Taurus | |
+| Accessory | 古代角指輪 | Windmill damage | 凶暴な or 覚醒した : Taurus | |
 
 Echo: Silver: 半神CT減少
 
