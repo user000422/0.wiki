@@ -25,12 +25,6 @@ https://paypayfleamarket.yahoo.co.jp/contents/shipping
 
 亀戸神社: 亀戸駅 → 都営バス（上２６）→ ゴール
 
-・SUN
-10:00 - 12:00
-12:00 - 14:00 昼
-17:00 - 
-18:00 - 
-
 TW: Arcun update
 https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 
