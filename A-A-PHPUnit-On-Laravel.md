@@ -27,6 +27,12 @@ PHPテストを行うためのフレームワーク<br>
 ```
 <br>
 
+# コマンド
+```shell
+# テスト作成（tests/Feature）
+php artisan make:test SampleTest
+```
+
 # [対象クラス名]Test.php（テストケース）
 ※PHPUnit 11実績のソース（ひな形）
 ```php
