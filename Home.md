@@ -29,7 +29,7 @@ TW: Arcun update
 https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 
 ★ Update: 7/16（水）
-★ クラッシュグローブ（OP1 ストーム20）
+★ クラッシュグローブ（OP1 ストーム18-20）
 ★ ぞくぞくES
 ★ ヴィヴァーチェアクセ（アクセR1 OP3 から）
 ★ ファメス
