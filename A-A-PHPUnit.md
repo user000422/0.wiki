@@ -26,7 +26,22 @@ PHPテストを行うためのフレームワーク<br>
 <br>
 
 # [対象クラス名]Test.php（テストケース）
-※PHPUnit4実績のソース（ひな形）
+※PHPUnit 11実績のソース（ひな形）
+```php
+<?php declare(strict_types=1);
+
+use PHPUnit\Framework\TestCase;
+
+class SampleTest extends TestCase
+{
+    protected function testSample()
+    {
+        $this->assertTrue(true);
+    }
+}
+```
+
+こちらはPHPUnit4
 ```php
 <?php
 require_once('/sample/targetClass.php'); // 対象クラスのパス
