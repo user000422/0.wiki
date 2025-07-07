@@ -31,6 +31,9 @@ PHPテストを行うためのフレームワーク<br>
 ```shell
 # テスト作成（tests/Feature）
 php artisan make:test SampleTest
+
+# テスト実行
+php artisan test tests/Feature/ExampleTest.php
 ```
 
 # [対象クラス名]Test.php（テストケース）
