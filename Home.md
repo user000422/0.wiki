@@ -28,6 +28,8 @@ https://paypayfleamarket.yahoo.co.jp/contents/shipping
 TW: Arcun update
 https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 
+細工キット: 7/7
+
 ★ Update: 7/16（水）
 ★ 優先度（高）: ヴィヴァーチェアクセ（アクセR1 OP3 から）
 ★ 優先度（高）: ぞくぞくES
