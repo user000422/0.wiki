@@ -28,15 +28,12 @@ https://paypayfleamarket.yahoo.co.jp/contents/shipping
 TW: Arcun update
 https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 
-■忘れないこと
-★ぞくぞくES
-★ヴィヴァーチェアクセ
-★ インテンスデュラブルガード: 図面準備
+★ ぞくぞくES
+★ ヴィヴァーチェアクセ
+★ インテンスデュラブル
 ★ 切られた冬の結晶: 購入
-BEサークレット: 王政鍛冶タイトル 鍛冶2次タイトル
-  鍛冶グラマス才能 品質ポーション 品質装備
-  ミスリル板と釘が全く足りなかった 1工程10%
-ギルド作成 ギルドタイトル
+鍛冶品質: 王政Title 鍛冶2次Title 鍛冶グラマス才能 品質ポーション 品質装備
+ミスリル板と釘が全く足りなかった 1工程10%
 交易報酬
 鎌: プラハン積んでいく
 
