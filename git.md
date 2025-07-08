@@ -117,6 +117,10 @@ git diff main sample_branche # ブランチ間の差分
 # .gitignore
 .gitignoreに記述されているファイルはaddやcommitがされません。<br>
 個人設定や共有の必要がないファイルを記述する。<br>
+```shell
+# 特定のディレクトリ配下のファイルを全て無視する
+sample/test/
+```
 
 <br>
 
