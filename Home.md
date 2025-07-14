@@ -32,6 +32,7 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 
 ★ Update: 7/16（水）
 ★ フアン報酬回収
+★ 炎の糸 売り
 ★ 優先度（高）: ヴィヴァーチェアクセ（アクセR1 OP3 から）
 ★ 優先度（高）: ぞくぞくES
 ★ クラッシュグローブ（OP1 ストーム18-20）
