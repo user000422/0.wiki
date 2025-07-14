@@ -53,17 +53,18 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 [2024/11] Update Guns/Ninja:         Japan: 2025/05/21（Delay 6か月）
 [2024/11] Update Debuf:              Japan: 2025/05/21（Delay 6か月）（ケラ30s、ヒュドラkeep、フラガブリュ統一化）
 [2024/11] Update Guild:              Japan: 2025/06/18
-[2024/11] Update New Arcana:         Japan: 2025/07/xx
------
+[2024/11] Update New Arcana:         Japan: 2025/07/xx（Delay 6か月）
+[2024/11] Update Update Arcana:      Japan: 2025/07/xx（Delay 4か月）（2025/03の大型update）
+[2024/11] Update Update Arcana:      Japan: 2025/07/16（Delay 2か月）（ENインジェクション統合、SB神比率改善）
 
-2025/01: ★ Brast Lancer / Sacred Guard ★
-  Japan: 2025/07/xx（Delay 6-7か月）
+-----
 
 2024/12: G27
   Japan: 2025/08/xx（Delay 8か月）
 
 202x/xx: ブリレフ
   Japan: 2025/xx/xx（Delay xか月）
+
 -----
 2025/03: Arcana Big Update(EN/DM/AS/BR), ダンジョンアカウント制限(テフ、バス、ベルナ)※入場自体が不可能に
   Japan: predict: 2025/08 ナーフ前で来るのはおかしいからもう少し前かも 2025/07
