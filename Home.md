@@ -31,7 +31,6 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 細工キット: 7/7
 
 ★ Update: 7/16（水）
-★ ミスティック鞄に詰め込み
 ★ フアン報酬回収
 ★ 炎の糸 売り
 ★ 優先度（高）: ヴィヴァーチェアクセ（アクセR1 OP3 から）
