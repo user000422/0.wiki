@@ -125,7 +125,7 @@ Material: coin:15,000 s（75 items）<br>
 Now: 2,000枚 + 0枚（Material 0個）<br>
 
 番号は各URLで共有している（だから被ることがない）<br>
-現在のMAX値 ` 10252 ` <br>
+現在のMAX値 ` 10296 ` <br>
 | category | url |
 | --- | --- |
 | Notice List | `https://mabinogi.nexon.co.jp/notice/infoBoardList.asp` |
@@ -133,7 +133,7 @@ Now: 2,000枚 + 0枚（Material 0個）<br>
 | Update | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10203` |
 | Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10249` |
 | Random box | `https://mabinogi.nexon.co.jp/shop/random.asp` |
-| Event | `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10124` |
+| Event | `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10296` |
 
 <br>
 
