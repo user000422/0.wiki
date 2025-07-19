@@ -40,6 +40,7 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 ★ クラッシュグローブ（OP1 ストーム18-20）
 ★ ファメス
 ★ インテンスデュラブル
+★ アルカナ炎の糸Box: 600個, 氷の糸BOX: 90個
 にゃー 累積カード
 ★ 切られた冬の結晶: 購入
 鍛冶品質: 王政Title 鍛冶2次Title 鍛冶グラマス才能 品質ポーション 品質装備
