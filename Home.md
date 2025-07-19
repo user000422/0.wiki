@@ -51,6 +51,7 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 0. 転生可能状態, 忘却1本, 転生ポ9本
 1. アルカナ切り替え
 2. フライハイBOX, アルカナ秘薬, 司祭グラマス, ディヴァインリンク
+※不要（ベルテン, 転生時60レベル）
 
 ■Box
 ・スペシャルダークフェアリー
