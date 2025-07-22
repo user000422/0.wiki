@@ -36,6 +36,7 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 細工キット: 7/7
 ★ 日課（コンボカード 転生ポ受け取り　神聖木の実）
 ★ ファメス
+★ 荒っぽいの代替ESはあるのか > ベルナ アクセ 末尾
 ★ カートに鹿
 ★ 優先度（高）: ぞくぞくES
 ★ クラッシュグローブ（OP1 ストーム18-20）
