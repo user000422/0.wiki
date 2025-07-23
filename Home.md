@@ -33,6 +33,8 @@ https://www.haier.com/jp/refrigerators/jr-n130c.shtml
 TW: Arcun update
 https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 
+バス50: coin 15枚（4人:60枚）
+
 細工キット: 7/7
 ★ ディヴァインブレイド売り
 ★ 水: 週間バフ選択
