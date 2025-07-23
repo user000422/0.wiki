@@ -34,6 +34,7 @@ TW: Arcun update
 https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 
 細工キット: 7/7
+★ ディヴァインブレイド売り
 ★ 水: 週間バフ選択
 ★ 日課（コンボカード 転生ポ受け取り　神聖木の実）
 ★ ファメス
