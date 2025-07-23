@@ -43,7 +43,7 @@ php artisan test tests/Feature/ExampleTest.php
 
 use PHPUnit\Framework\TestCase;
 
-class SampleTest extends TestCase
+final class SampleTest extends TestCase
 {
     protected function testSample()
     {
