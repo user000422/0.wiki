@@ -1,3 +1,5 @@
+https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10297
+
 30日間の有効期限がついています。
 | Date | detail | plan |
 | --- | --- | --- |
