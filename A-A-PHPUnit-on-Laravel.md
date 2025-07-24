@@ -45,6 +45,11 @@ use PHPUnit\Framework\TestCase;
 
 final class SampleTest extends TestCase
 {
+    protected function setUp(): void
+    {
+        parent::setUp(); // 必須
+    }
+
     protected function testSample()
     {
         $this->assertTrue(true);
