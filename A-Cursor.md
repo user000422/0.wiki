@@ -13,6 +13,12 @@ https://dev.classmethod.jp/articles/cursor-1-0-new-feature-review/<br>
 
 <br>
 
+# Dashboard（webマイページ）
+**■Usage**<br>
+Token使用量を確認。<br>
+
+<br>
+
 # コマンド
 チャットを開く: `Ctrl + L`<br>
 候補のソースを受け入れる: `tab`<br>
