@@ -16,7 +16,7 @@
 ---
 
 ## reincarnation potion
-
+週: 13個
 | 項目 | 個数 |
 | --- | --- |
 | Fly high（週） | 5 |
