@@ -34,6 +34,7 @@ TW: Arcun update
 https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 
 バス50: coin 15枚（4人:60枚）
+  7部屋目: エルフハイド
 
 細工キット: 7/7
 ★ 日課（コンボカード 転生ポ受け取り　神聖木の実）
