@@ -33,6 +33,7 @@ https://www.haier.com/jp/refrigerators/jr-n130c.shtml
 TW: Arcun update
 https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 
+バス30: coin 9枚（4人:36枚）
 バス50: coin 15枚（4人:60枚）
   7部屋目: エルフハイド
 
