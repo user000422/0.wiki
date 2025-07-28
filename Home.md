@@ -41,6 +41,7 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 細工キット: 7/7
 ★ 鍛冶王政
 ★ 日課（コンボカード 転生ポ受け取り　神聖木の実）
+★ 盾改造
 ★ 水: 週間バフ選択
 カートに鹿
 アルカナ炎の糸Box: 600個, 氷の糸BOX: 90個
