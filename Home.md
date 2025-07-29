@@ -46,6 +46,7 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 ★ 日課（コンボカード 転生ポ受け取り　神聖木の実）
 ★ 盾改造
 ★ 水: 週間バフ選択
+方向性: S50斧必須、保護ES特化必須、保護細工必須
 カートに鹿
 アルカナ炎の糸Box: 600個, 氷の糸BOX: 90個
 にゃー 累積カード
