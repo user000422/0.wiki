@@ -45,6 +45,7 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 ★ 鍛冶王政
 ★ 日課（コンボカード 転生ポ受け取り　神聖木の実）
 ★ 盾改造
+★ 古代黄金の角指輪
 ★ 水: 週間バフ選択
 方向性: S50斧必須、保護ES特化必須、保護細工必須
 カートに鹿
