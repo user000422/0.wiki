@@ -8,6 +8,9 @@
 大佐: 2
 ファメス遺跡: 保護11
 
+お知らせ一覧
+https://m.mabinogi.nexon.com/m/news/notice_list.asp
+
 
 歯医者: 定期健診 6月後半以降
 
