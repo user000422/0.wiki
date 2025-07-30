@@ -44,6 +44,7 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 バス50: coin 15枚（4人:60枚）
 
 細工キット: 7/7
+細工ランクアップ2倍イベント: 7/30 - 8/6
 ★ 水: 週間バフ選択
 ★ 鍛冶王政
 ★ 日課（コンボカード 転生ポ受け取り　神聖木の実）
