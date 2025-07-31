@@ -53,7 +53,7 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 ★ 日課（コンボカード 転生ポ受け取り　神聖木の実）
 ★ 鎧に熟練
 ★ 盾改造
-沈んだES　
+沈んだES（2.5G）, まっすぐな（1G）
 角指輪
 保護2次タイトル
 ★ BED鎧の細工保護狙い（OP3で）
