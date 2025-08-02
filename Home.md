@@ -54,7 +54,8 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 ★ 日課（コンボカード 転生ポ受け取り　神聖木の実）
 ★ 鎧に熟練
 ★ 盾改造
-★ 水: 週間バフ選択 ※フライハイBOXとAP2倍は重複しないから選ぶな
+★ 水: 週間バフ選択 [戦闘経験値3倍] [探検経験値2倍] [装備耐久緩和] [FREE] [FREE]
+  ※フライハイBOXとAP2倍は重複しないから選ぶな
 沈んだES（2.5G）, まっすぐな（1G）
 角指輪
 保護2次タイトル
