@@ -1,26 +1,3 @@
-■**Sacred Guard**<br>
-鉄壁のアプデ後はほとんど無敵状態なので保護の優先度が下がった。<br>
-細工は汎用能力や火力上げに役立つ方向に変えた方が良い。<br>
-2s持続バフ鉄壁: 被ダメ90%カット、被弾でCTリセット<br>
-Support Shot Set<br>
-Auto Guard: 重鎧/兜/ガントレット/金属ブーツ/盾<br>
-Ax: エルグS50（A50） 最優先, 強化順もエルグからでいい（取引可能）<br>
-[エルグA50, 細工, ES, 通常改造] → [石改造] → [精霊]<br>
-絶対後悔しない準備: エルグ, BI作成, 盾
-保護確保はエルグの寄与度が高いからエルグ依存すると良い
-| part | name | saiku | ES | set efect |
-| --- | --- | --- | --- | --- |
-| Ax | Celtic | ★ Windmill damage | : Heavy rain | |
-| Shield | Night B | Auto guard | 守護の : 大佐 | Windmill Damage(5) |
-| 頭 | B Durable | [保護] or Auto guard | 最大 : 最大 | Pierce resist(5) |
-| 手 | Imperial | [Ax mastery] or [Atttack max damage] | 最大 : 最大 | Rage impact(10) |
-| Armor | B Durable | [保護] or Auto guard | 洗練 : 金城 | Pierce resist(5) |
-| Shoes | F Ranger | ★ 突進最大距離 | 最大 : 最大 | Move speed(10) |
-| Accessory | [古代角指輪][パペット] | Windmill damage or 保護 | 凶暴な : Taurus | |
-
-Echo: Silver: 半神CT減少
-
-<br>
 
 ```
 ■ Note
