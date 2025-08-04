@@ -10,9 +10,9 @@
 
 ★08/04 memo
 太古: 60% count > ×即死 ○パーティ全体のライフ、ペアライフ消滅（ミッション失敗）
-kami: xxx
-hime: xxx
-deeru: xxx
+kami: tyuboss kataiishi, boss 剣 2種類しかない 覚えて後ろに逃げる
+hime: boss link keep enbers対策
+deeru: 95% en
 
 お知らせ一覧
 https://m.mabinogi.nexon.com/m/news/notice_list.asp
