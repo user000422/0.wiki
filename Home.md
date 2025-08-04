@@ -13,6 +13,7 @@
 kami: boss 剣 2種類しかない 覚えて後ろに逃げる
 hime: スプライト対策にバードはリンクキープで良い
 deeru: 95% en
+ボス戦バードの ベースルーティン: ベール→PTH連打→ベール戻ったらベール
 
 お知らせ一覧
 https://m.mabinogi.nexon.com/m/news/notice_list.asp
