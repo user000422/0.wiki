@@ -11,7 +11,7 @@
 ★08/04 memo
 太古: 60% count > ×即死 ○パーティ全体のライフ、ペアライフ消滅（ミッション失敗）
 kami: tyuboss kataiishi, boss 剣 2種類しかない 覚えて後ろに逃げる
-hime: boss link keep enbers対策
+hime: スプライト対策にバードはリンクキープで良い
 deeru: 95% en
 
 お知らせ一覧
