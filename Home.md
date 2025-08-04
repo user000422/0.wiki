@@ -8,6 +8,12 @@
 大佐: 2
 ファメス遺跡: 保護11
 
+★08/04 memo
+太古: 60% count > ×即死 ○パーティ全体のライフ、ペアライフ消滅（ミッション失敗）
+kami: xxx
+hime: xxx
+deeru: xxx
+
 お知らせ一覧
 https://m.mabinogi.nexon.com/m/news/notice_list.asp
 
