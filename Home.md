@@ -52,6 +52,7 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 太古ライン 2025/08 : 鹿無視 魔攻2000PS↑メイジ、魔攻1900PS並みメイジ、バード破滅なし鬼演奏
 
 ★★ 細工キット: 7/7
+★ BEサークレット 売
 ★ 細工（斧 → 鎧 → 魔サークレット）
 ★ 4PC テフ
 ★ 鍛冶王政: BEIグローブ 作成
