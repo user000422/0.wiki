@@ -54,6 +54,7 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 小人数攻略を目標とはしておりません
 向上心のある方
 みんなでギミックを理解しながら進める
+メインキャラ限定
 
 ★★ 細工キット: 7/7
 ★ BEサークレット 売
