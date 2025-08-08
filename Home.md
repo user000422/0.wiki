@@ -58,6 +58,7 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 みんなでギミックを理解しながら進める
 メインキャラ限定
 
+★ ウォーロードの画像投稿
 ★★ 細工キット: 8/8
 ★ BEサークレット 売
 ★ 細工（斧 → 鎧 → 魔サークレット）
