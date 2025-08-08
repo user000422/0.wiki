@@ -1,5 +1,11 @@
 https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10297
 
+**■ 水: 週間バフ選択**<br>
+[戦闘経験値3倍] [探検経験値2倍] [装備耐久緩和] [戦闘BOX] [FREE]<br>
+※フライハイBOXとAP2倍は重複しないから選ぶな<br>
+
+<br>
+
 30日間の有効期限がついています。
 | Date | detail | plan |
 | --- | --- | --- |
