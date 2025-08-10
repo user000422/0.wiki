@@ -49,6 +49,7 @@ https://www.haier.com/jp/refrigerators/jr-n130c.shtml
 メインキャラ限定
 
 ★★★★★ プラチナハンマー ★★★★★
+  鎌、ティカの木
 GP納入
 ★★★★★ コンボカード（サンダー）活性
 ★ 氷柱 1人以上隠れると無効に
