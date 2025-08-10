@@ -51,6 +51,7 @@ https://www.haier.com/jp/refrigerators/jr-n130c.shtml
 バス30ソロ: 必須
 復活の権能（レベル8）、占星術（集敵 7部屋目）
 
+ぼくらの
 ★★★★★ プラチナハンマー ★★★★★
   鎌、ティカの木
 GP納入
