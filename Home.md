@@ -1,6 +1,6 @@
 ```
 ■Schedule
-★Sメディア 7/7 ～ 7/27
+
 
 高級革: 1枚5万
 
@@ -23,13 +23,6 @@ claude code 課金
 白靴 売り
 部屋で試し履き1回のみ
 
-■Plan
-・追加スロット虎の巻
-占星術: 集敵 回復 バフ デバフ 回避
-手裏剣: 闇討ち 煙幕（デバフ）
-チェーン: アンカーラッシュ デスマーカー（デバフ）スピニングスラッシュ（生贄系ギミック）
-銃: クローザー フレンジー（打数稼ぎギミック）
-
 カジュアル革靴
 ブランドポーチ
 耳栓
@@ -43,9 +36,6 @@ https://www.haier.com/jp/refrigerators/jr-n130c.shtml
 
 亀戸神社: 亀戸駅 → 都営バス（上２６）→ ゴール
 
-TW: Arcun update
-https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
-
 バス30: coin 9枚（4人:36枚）
 バス50: coin 15枚（4人:60枚）
 
@@ -58,9 +48,9 @@ https://tw-event.beanfun.com/mabinogi/EventAD/EventAD.aspx?EventADID=13002
 みんなでギミックを理解しながら進める
 メインキャラ限定
 
+★★★★★ プラチナハンマー ★★★★★
 ★ ウォーロードの画像投稿
 ★★ 細工キット: 8/8
-★ BEサークレット 売
 ★ 細工（斧 → 鎧 → 魔サークレット）
 ★ 4PC テフ
 ★ 鍛冶王政: BEIグローブ 作成
