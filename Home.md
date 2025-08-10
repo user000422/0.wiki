@@ -49,6 +49,7 @@ https://www.haier.com/jp/refrigerators/jr-n130c.shtml
 メインキャラ限定
 
 ★★★★★ プラチナハンマー ★★★★★
+GP納入
 ★ ウォーロードの画像投稿
 ★★ 細工キット: 8/8
 ★ 細工（斧 → 鎧 → 魔サークレット）
