@@ -12,6 +12,7 @@
 https://m.mabinogi.nexon.com/m/news/notice_list.asp
 
 DER: 寒気スタックの除去が可能
+     レイジうてる時はうつ→自身とPT内のエレメンタルナイトのパワーアップ
 KMR: レイジ→アイスミル→ライスマ
 
 歯医者: 定期健診 6月後半以降
