@@ -11,7 +11,7 @@
 お知らせ一覧
 https://m.mabinogi.nexon.com/m/news/notice_list.asp
 
-DER: 寒気スタックの除去が可能
+DER: 犠牲の戒め→寒気スタックの除去が可能
      レイジうてる時はうつ→自身とPT内のエレメンタルナイトのパワーアップ
 KMR: レイジ→アイスミル→ライスマ
 
