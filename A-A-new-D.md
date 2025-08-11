@@ -11,10 +11,10 @@
 韓国コミュニティで集めた情報載せてます
 VCなし
 
-EN: ピアシング 7↑ atack 1900
-SS: ピアシング 7↑ atack 1800
-DD: ピアシング 9↑ ※mana piace込み, m atack 1750
-BR: ピアシング 9↑ atack 1900
+EN: ピアシング 7↑ atack 1950
+SS: ピアシング 7↑ atack 1850
+DD: ピアシング 9↑ ※mana piace込み, m atack 1800
+BR: ピアシング 9↑ atack 1950
 ※EN二刀、DDワンド 要相談
 
 SG:
