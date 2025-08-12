@@ -11,6 +11,7 @@
 お知らせ一覧
 https://m.mabinogi.nexon.com/m/news/notice_list.asp
 
+「二日酔いの プレイヤー」
 「禁酒に失敗した プレイヤー」
 「アルコール依存症 プレイヤー」
 
