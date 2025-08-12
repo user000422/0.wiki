@@ -12,6 +12,7 @@
 https://m.mabinogi.nexon.com/m/news/notice_list.asp
 
 「禁酒に失敗した プレイヤー」
+「アルコール依存症 プレイヤー」
 
 変身するとHPが大幅に上がるので寒気スタックに余裕が
 DER: 犠牲の戒め→寒気スタックの除去が可能
