@@ -38,6 +38,9 @@ git branch sample_branch # ブランチを作成
 # コミット前のファイルの変更を取り消したい（「discard changes」のような操作）
 git restore sample/sample.txt
 git checkout sample/sample.txt # こちらは実績はありますが古いコマンドなのでできれば上で検証してください
+
+# コミット前のファイルの変更を全て取り消したい（「discard changes」のような操作）
+git restore .
 ```
 
 ```shell
