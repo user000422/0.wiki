@@ -12,7 +12,7 @@
 VCなし
 
 EN: ピアシング 7↑ atack 1950
-SS: ピアシング 7↑ atack 1850
+SS: ピアシング 7↑ atack 1800
 DD: ピアシング 9↑ ※mana piace込み, m atack 1800
 BR: ピアシング 9↑ atack 1950
 ※EN二刀、DDワンド 要相談
