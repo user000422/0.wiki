@@ -12,6 +12,7 @@
 https://m.mabinogi.nexon.com/m/news/notice_list.asp
 
 バス90バースト: シュリーカーあてて膝つかせる
+echostone: 通常触媒の方が演奏出やすい
 
 スティンガーとエレナイのアポカリソロ動画探す
 
