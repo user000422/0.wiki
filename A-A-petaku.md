@@ -112,4 +112,53 @@ Vitaの寿命が0の場合、ゲートはクリアされます。
 [2] ミイラミサイルの場合、鉱物は一度衝突したとしても破壊されます。
 [3] Dark MeijiはLightningチェーンをオフにするのを忘れていました。または、Hydraなどの長期的な攻撃者がいます。
 [4] これは、移動速度を上げる以外に特別な効果がない議長のタイトルです。
+
+[2.](https://en.namu.wiki/w/%EA%B3%A0%EB%AA%A9%EC%9D%98%20%ED%8E%98%ED%83%80%ED%81%AC#toc) basic pattern
+There are two axes and knuckle foams. At first, he starts with an ax and changes weapons at a time. Since Sacrid Guard is essential, there are only a few things to watch out for if the guard is holding onto the perception of Petak. One is an ax form that can be attacked and continued to be attacked when it enters the range with an ax and [wielded](https://en.namu.wiki/w/%ED%9B%A8%EC%9C%88%EB%93%9C) .
+
+The most important thing to watch out for is the knuckle foam, which is more than 30 seconds of blue inner state if you are attacked by the knuckle foam , and it accumulates up to 10 stations. As the blue inner stacks accumulate, the damage you receive increases, and if 10 stacks accumulate, they will die instantly. This blue injuries are also overlapped in the ancient giant plates of the ancient giant gimmicks, and if the blanket is overlapped, several stacks can be accumulated and questioned.
+[3.](https://en.namu.wiki/w/%EA%B3%A0%EB%AA%A9%EC%9D%98%20%ED%8E%98%ED%83%80%ED%81%AC#toc) special pattern
+[3.1.](https://en.namu.wiki/w/%EA%B3%A0%EB%AA%A9%EC%9D%98%20%ED%8E%98%ED%83%80%ED%81%AC#toc) Continuous point (85%, 35%)
+After Summoning Fitaque summons four minerals throughout the map, one of the party members jumps and jumps. For the person who is pointed out, there is a blue effect, and after a certain period of time, the player jumps to the player's position, and the players within the range die instantly. The pattern can be broken through the minerals summoned by the petaque, and destroying the minerals creates a blurry shape , and a blurry player does not die immediately after being attacked by the petaque. The point is 4 times for 85% pattern and 8 times for 35% patterns.
+
+It is common for a person to destroy a mineral immediately, and the rest of the party members leave the distance from the pointed person, so that only the person who is pointed out receives a blurry shape buff and survives. Since the minerals are destroyed by a total of 5 strokes, the elves can be easily destroyed from a distance by bow.[[2]](https://en.namu.wiki/w/%EA%B3%A0%EB%AA%A9%EC%9D%98%20%ED%8E%98%ED%83%80%ED%81%AC#fn-2) Otherwise, it is equipped with dual guns so that minerals can be broken quickly. If the party member seems to be hard to hit five minerals just before the attack of the Fetaque attack , it can help you to hit one or two in advance. Just before the continuous point pattern, be careful not to remain, such as hydra, and be careful not to break the mineral by mistake.[[3]](https://en.namu.wiki/w/%EA%B3%A0%EB%AA%A9%EC%9D%98%20%ED%8E%98%ED%83%80%ED%81%AC#fn-3)
+
+The point is only one person at a time, but because it is random, the person who was pointed out may be considered a continuous. The person who is pointed out can reduce the occurrence of accidents by completing the mineral attraction as much as possible, or to stay still to avoid other party members. In addition, 35%of the scores are made, but it can be seen as exactly four minerals and four categories, and then four mines and four times.
+
+There is a way to easily pass this continuous point pattern. Invincible is to use an invincible moment when the petaque tries to start the gimmick, so that the invincibility of anchor rush, closure, transformation, half -lanea, and persona can be skipped without finding a person to be pointed out. If you know the appropriate timing, you can hand over all the continuous patterns of trees.
+[3.2.](https://en.namu.wiki/w/%EA%B3%A0%EB%AA%A9%EC%9D%98%20%ED%8E%98%ED%83%80%ED%81%AC#toc) Ancient giant (70%, 25%)
+If the petaque is corresponding, four ancient giants are summoned at 1, 5, 7, and 11 o'clock of the map. While the ancient giant is alive, the petaque is not damaged, and each ancient giant has a shield around it. You should be careful because this ancient giant attack can be caused by blue inner stacks. Therefore, it is necessary to set each player to establish each position so that the ancient giant does not attack.
+
+During this gimmick, there is a wide range of vortex effects around the petaque, and 500 damage to players within that range. In addition, since ancient giant can only attack ancient giant, it must be attracted to that position to kill ancient giant. The more you kill the ancient giant, the narrower the scope of the whirlpool.
+
+The general strategy method is to place 70%(25%) in advance at 5, 7, and 11 o'clock , and the remaining people go to 1 o'clock. Petaque is a dedicated mark by Sacrid Guard, and when the 1 o'clock is finished with all the ancient giant debuffs, the guard attracts the petaque to 1 o'clock to attack the ancient giant. In the meantime, at 5 o'clock, 7 o'clock, and 11 o'clock, they finish the debuff to the ancient giant in their position, and the main unit travels towards clockwise from 1:00 to 11:00 to kill ancient giant.
+
+If it is delayed to go to your own position, the inner phase is overlapped by the ancient giant's blanket attack, and the deal is only within the range of the petaque, so it is necessary to pay attention to the further and questioning of the petaque attack.
+[3.3.](https://en.namu.wiki/w/%EA%B3%A0%EB%AA%A9%EC%9D%98%20%ED%8E%98%ED%83%80%ED%81%AC#toc) Ancient will (55%, 15%)
+Is the power of ancient giant that much? Let the soul run ride! (55%)
+Prove useless! Right now, Miele Xian! (15%)
+Lenen
+Aka pizza pattern. After the petaque moves to the middle of the map, the entire map is divided into eight pizza -shaped fan -shaped zones, and a certain pattern of the zone explodes, and the player who has been exploded immediately. The player viewed by the Petak has a marker, and the order in which the blanket explodes in the pizza pattern is regular, but this rule is based on the player with the mark , so the position of the exploding plate may be different depending on the position of the player with the marker.
+
+The 55%and 15%pizza patterns are different, but in the last two patterns, the entire map explodes in the last time, so in order to survive, it is necessary to destroy the ancient will in the location of the central petaque map. If you destroy ancient will, one of the players will have a current will . Therefore, the attack of the pattern survives the empty space between the plates that burst into pizza, destroying the ancient will in the center, putting the current willing buff to all party members and surviving from the last floor.
+
+In theory, all party members can continue to attack and attack with anchors, but the majority of the strategy are to induce Sacrid Guard to be marked and move in a certain order so that 12 o'clock does not always explode until the last explosion. Therefore, when it is 55%and 15%, all party members except the guard must gather at 12 o'clock, and only the guards are marked with the guard only and move in the ordered order. Dealers must constantly destroy the ancient will in the center.
+
+In the last explosion that covers the entire map, the mark disappears, so the guard also receives the current will buff to survive. If the dealers have not properly destroyed the ancient will, the current will is not fully entered, and some of the party members die. In addition, this should be careful that melee dealers may be overly in the center of the map and can be lost and killed because of their current will. Usually the guard is wrong when it explodes before the last explosion, but if a person who dies in the last explosion occurs, he sees it as a dealer's fault.
+
+In the pizza pattern, the explosion takes a total of 10 times, and in order to prevent the explosion from occurring at 12 o'clock, the guard must move as follows.
+55% pizza pattern: 6 o'clock-9 o'clock-12 o'clock -3 o'clock-6 o'clock -9 o'clock -11 o'clock-12:12:
+15% pizza pattern: 12 o'clock -5 o'clock-12 o'clock -6 o'clock -12 o'clock-12:00-6 o'clock-9: -12:
+
+After the ancient will, the petaque is in a state of grocery.
+[4.](https://en.namu.wiki/w/%EA%B3%A0%EB%AA%A9%EC%9D%98%20%ED%8E%98%ED%83%80%ED%81%AC#toc) Clear and reward
+shit...
+at las...
+The end ...
+Petak
+If the vita's life is 0, the gate will be cleared. Fixed rewards are paid by Murias' holy water (impossible) and memory of memory , one box in the center, and the party leader can open it. The items in the box appear in the window, and each party bid is obtained by a person with a high number.
+
+When clearing the initial clearing, you get a title that destroys the orbit of the comet .[[4]](https://en.namu.wiki/w/%EA%B3%A0%EB%AA%A9%EC%9D%98%20%ED%8E%98%ED%83%80%ED%81%AC#fn-4)
+
+After clearing the gate, you can store the save point to two gates and enter the Brontanas even if you fail the two gate clear. After clearing the gateway and receiving rewards, a portal leads to the next gate on one map.
 ```
