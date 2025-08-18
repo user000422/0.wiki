@@ -115,7 +115,7 @@ Vitaの寿命が0の場合、ゲートはクリアされます。
 ```
 
 ```
-[2.](https://en.namu.wiki/w/%EA%B3%A0%EB%AA%A9%EC%9D%98%20%ED%8E%98%ED%83%80%ED%81%AC#toc) basic pattern
+[2.]basic pattern
 There are two axes and knuckle foams. At first, he starts with an ax and changes weapons at a time. Since Sacrid Guard is essential, there are only a few things to watch out for if the guard is holding onto the perception of Petak. One is an ax form that can be attacked and continued to be attacked when it enters the range with an ax and [wielded](https://en.namu.wiki/w/%ED%9B%A8%EC%9C%88%EB%93%9C) .
 
 The most important thing to watch out for is the knuckle foam, which is more than 30 seconds of blue inner state if you are attacked by the knuckle foam , and it accumulates up to 10 stations. As the blue inner stacks accumulate, the damage you receive increases, and if 10 stacks accumulate, they will die instantly. This blue injuries are also overlapped in the ancient giant plates of the ancient giant gimmicks, and if the blanket is overlapped, several stacks can be accumulated and questioned.
