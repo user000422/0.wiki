@@ -1,6 +1,7 @@
 ```
 ■ 80 40: Park's solidarity
   20秒以内に破壊する。
+  ディフェンススキル必須！？
 
 ■ 60: Sunae's barrier
 
