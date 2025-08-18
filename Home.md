@@ -11,6 +11,9 @@
 お知らせ一覧
 https://m.mabinogi.nexon.com/m/news/notice_list.asp
 
+お初です
+G27の長いストーリーを終わらせることが大きな壁になりそうですがよろしくです！
+
 バス90バースト: シュリーカーあてて膝つかせる
 echostone: 通常触媒の方が演奏出やすい
 
