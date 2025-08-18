@@ -7,6 +7,7 @@
 ■ 60: Sunae's barrier
 
 ■ 30: The tracks of the love
+ベン図
 
 ■ 15: Judgment of Love
 
