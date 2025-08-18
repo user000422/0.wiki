@@ -83,7 +83,9 @@ Miirの活力が15％に達すると、1つのマップに快適さの断片が�
 [4.](https://ja.namu.wiki/w/%EB%A0%88%EB%84%A8%EC%9D%98%20%EB%AF%B8%EC%9D%B4%EB%A5%B4#toc) その他
 最初の明確なゲートで[恋人の喜びを終えた](https://ja.namu.wiki/w/%EC%BB%A4%ED%94%8C%20%EB%B8%8C%EB%A0%88%EC%9D%B4%EC%BB%A4)タイトルを取得できます。さらに、1-3ゲートウェイをクリアすると、再試行せずにクリアすると愛の終わりのタイトルが得られます。
 時折、マップが明るくなりすぎるバグがあります。再接続を通じて解決できます。
+```
 
+```
 [3.](https://en.namu.wiki/w/%EB%A0%88%EB%84%A8%EC%9D%98%20%EB%AF%B8%EC%9D%B4%EB%A5%B4#toc) special pattern
 [3.1.](https://en.namu.wiki/w/%EB%A0%88%EB%84%A8%EC%9D%98%20%EB%AF%B8%EC%9D%B4%EB%A5%B4#toc) Park's solidarity (80%, 40%)
 Even one guy is the manure of my garden!
