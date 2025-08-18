@@ -1,5 +1,7 @@
 ```
 ■ 80 40: Park's solidarity
+  20秒以内に破壊する。
+
 ■ 60: Sunae's barrier
 
 [1.](https://ja.namu.wiki/w/%EB%A0%88%EB%84%A8%EC%9D%98%20%EB%AF%B8%EC%9D%B4%EB%A5%B4#toc) 概要
