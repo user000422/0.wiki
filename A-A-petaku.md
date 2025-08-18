@@ -112,7 +112,9 @@ Vitaの寿命が0の場合、ゲートはクリアされます。
 [2] ミイラミサイルの場合、鉱物は一度衝突したとしても破壊されます。
 [3] Dark MeijiはLightningチェーンをオフにするのを忘れていました。または、Hydraなどの長期的な攻撃者がいます。
 [4] これは、移動速度を上げる以外に特別な効果がない議長のタイトルです。
+```
 
+```
 [2.](https://en.namu.wiki/w/%EA%B3%A0%EB%AA%A9%EC%9D%98%20%ED%8E%98%ED%83%80%ED%81%AC#toc) basic pattern
 There are two axes and knuckle foams. At first, he starts with an ax and changes weapons at a time. Since Sacrid Guard is essential, there are only a few things to watch out for if the guard is holding onto the perception of Petak. One is an ax form that can be attacked and continued to be attacked when it enters the range with an ax and [wielded](https://en.namu.wiki/w/%ED%9B%A8%EC%9C%88%EB%93%9C) .
 
