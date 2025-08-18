@@ -171,5 +171,68 @@ crash落したミネラルの破片は、 12時、 3時、 6時、 9時の終わ
 ```
 
 ```
+[3.](https://en.namu.wiki/w/%EB%B8%8C%EB%A1%A0%ED%83%80%EB%82%98%EC%8A%A4#toc) special pattern
+[3.1.](https://en.namu.wiki/w/%EB%B8%8C%EB%A1%A0%ED%83%80%EB%82%98%EC%8A%A4#toc) Sprints of storms (90%, 75%, 60%)
+File:Brontanas J...
+The core of Brontanas strategy with a common jumper rope pattern. Brontanas' life power must proceed with 90%, 75%, 60%, 40%, and 20%. There are only three runs from 90%to 60%, but in the 40%to 20%section, three runs are faster and after sprinting.
 
+When the pattern begins, Bronnas falls down the forefoot, pushes the player, moves to the center of the map, and begins to run. The price is made quickly after the player pointed out one player. The player who is hit by a runaway dies instantly. The past seats are permanently formed of pollutants, and the pollution zone burns during the rush pattern and immediately kills the player. The wider the contaminated area made of ridges, the narrower the area to progress afterwards, and the space for more and more to fight is narrower, so the players must be united and moved to the minimum to minimize the pollution zone.
+
+The waterway runs three times in a row, and after once, the minerals fall to the players. The player who hit this minerals is rigid or pushed, so if he cannot cope, he may not be able to avoid the next run. Therefore, 'Shield of Trust' or 'Characteristic willingness' when proceeding with a rush pattern. It uses skills such as 'martial arts of death' to minimize stiffness, or care for St. Bard to avoid stiffness.
+
+It is often used to avoid rashes, and if you move on the border of the sprint, you may be able to get rush due to the ambiguous judgment, so you can move around at a distance of one person from the boundary. Anchor rushes may not be used, such as wrong manage or clicking the state icon of party members. Running, not an anchor rush, is enough to avoid racing. The march is naturally needed and it is stable to get the effect of the shield of trust.
+
+Just before the start of the rush pattern, Brontanas takes the forefoot, so when the rush begins, it is not possible to join, causing a disaster or a pollution, so it can be avoided with an invincible group or St. Bard should be careful. In addition, since one of the players is pointed out, it is important to move together with the party members because the people who are in a hurry move first before the rushing line is laid and the people behind them can be very dangerous.
+
+There are various ways to attack patterns, but the current formal strategy is to start in the direction of about 9:30 and move toward clockwise. To proceed with the 50% vortex pattern to be described later, enough space must be secured at 12, 3, 6 o'clock, and 9 o'clock, so the space must be avoided.
+
+File:Brontanas 1...
+As a result, 90% of the lines start at 9:30, and 75% of the price will start at the end of the 90% rush, so the contamination is laid up to 11 o'clock. Then, as shown in the figure above, the contaminated zone will be installed, and all four directions to perform 50% gimmicks can be safely proceeded without contamination.
+[3.2.](https://en.namu.wiki/w/%EB%B8%8C%EB%A1%A0%ED%83%80%EB%82%98%EC%8A%A4#toc) Whirlwind of the end (50%)
+File:Brontanas C...
+Brontanas' pattern is triggered when the vitality of 50%.
+
+When the pattern begins, after a certain time, Brontanas will be drastically dashed in the horizontal or vertical direction toward each player position. Unlike the runner -up of one player at once, it is performed simultaneously for various players in various directions, and over time, it is faster and virtually inevitable.
+
+At the beginning of this pattern, mineral fragments that have fallen throughout the battlefield are generated, and the idea is that "the faint light is in the crashed mineral fragments, and the energy is resonated." The crashed mineral fragments are located at the ends of 12 o'clock , 3 o'clock , 6 o'clock , and 9 o'clock , and the circular range is displayed around it, and when a player enters the range, the energy from the mineral fragments is strongly resonated and resonates. If you avoid the crashed mineral fragments and endure a certain amount of time, you will not be damaged from the rush of Brontanas in the state of the protective wave with the thought wave of "resonant energy is full of energy."
+
+In other words, this pattern's breaking method is to resonate with the crashed mineral fragments when it reaches 50%and avoid Bronas' sustainability dash until the shield is created. A total of four mineral fragments must have one player within the range, and the protective film is created only when the mineral fragment is resonated with 30 seconds . If the player is all in the four -way debris, only 7.5 seconds must be held, and if it is not in one -way debris, it should be avoided from Brontanas's dash.
+
+The protective film can also be received within the range of mineral fragments, and after the protective film is created, the player around the mineral fragment can receive a protective film, but the protective film does not occur immediately, and requires a slight interval. Therefore, a player who comes in or dies outside the range should not be relieved immediately because of the creation of a protective film.
+
+The most widely used strategy is to go to the crashed mineral debris and move to a specific rules as soon as it is 50%before it is divided before 50%. Two people in each direction should be divided into two people in each direction and the direction to avoid each other.
+
+The reason is that the rush of Brontanas, which is caused by vertical horizontal horizontal, can occur simultaneously to each player, so that the rush to the players of the symmetrical positions overlap. Since the rush is done from the end of the map, the horizontal line is shared at 3 o'clock and 9 o'clock, and at 12 and 6 o'clock, the vertical line can be shared with each other. Of course, the players in the same area should not be able to split as much as possible to ensure the space to avoid.
+
+File:Brontanas 5...
+If the party members in the same area or the party members in the symmetrical direction are divided, there are several strings as shown above, and there is no space to avoid. In this case, we have no choice but to react as quickly as possible and to avoid it in an empty space with skills such as anchor rush and gravity tailline. Therefore, it is necessary to wait and wait with skills such as Shield of Trust and Shadow Hide to react as quickly as possible.
+
+File:Brontanas 5...
+Therefore, the area around the mineral debris is divided into virtual rows and columns as shown above, and then waiting at the promised position and moving one space is mainly used. Move to your own position before it reaches 50%, but should be waiting around for a drop in breath. It is determined to be the starting point of the black place that is easy to understand, but it does not matter if it is symmetrical.
+
+File:Brontanas 5...
+The starting location is 1, 2, 6, 6, and 9 o'clock at 12 o'clock, but 1 at 9 o'clock, but 3 o'clock and 6 o'clock can be made in the same horizontal row and 12 o'clock and 6 o'clock. Afterwards, if you move one space every time you have a rushing line, you can minimize the case where you have more than two lines at a time. When the horizontal and vertical lines occur simultaneously, the physical and judgment are very important because it must be moved diagonally and if the sum is incorrect or the pattern occurs.
+
+In general, at 3 o'clock, Sacred Guard and St. Bard are located, and if there are two St. Bard, the rest of St. Bard goes to 12 o'clock with another dealer. At 12 o'clock at 12 o'clock, the contaminated pattern is formed and blocked, so it is necessary to take the care of Seva, but if you move well with the anchor rush or the gravity tayhand pole that has become a streets, it is possible without care.
+
+If you are far from Brontanas while waiting for 50%, you should avoid it. In addition, attention is needed because it may not be able to enter mineral fragments due to the flew to Brontanas' last attack at 50%in the direction of Brontanas.
+[3.3.](https://en.namu.wiki/w/%EB%B8%8C%EB%A1%A0%ED%83%80%EB%82%98%EC%8A%A4#toc) Running storms (40%, 20%)
+The same as the previous sprint pattern, but the gap between the sprint and the sprint is much shorter. If you think about the previous run, you will be stepped on the hooves and kill it immediately, so you have to avoid it quickly. The area using the Breath is not immediately contaminated, but after a certain time, it becomes a pollution area, and it can cause great damage to the right, so you have to escape as soon as possible.
+
+Breath is cast in the form of a fan in the center, so it is advantageous to avoid getting close to the center after the skipping rope is finished. This is because the distance itself is different. After rushing, Brontanas lands in the middle, and the moment of turning his head is the moment of using the breath, so he waits until he turns his head, and as soon as he turns it, he quickly escapes using a mobile. Like the rash, if you move in advance, the breath can be laid on the previous player, so the contaminated area can be widened, and if the pollution zone is widened, the space to fight is very narrow.
+
+In the early stages, even if they died on the contamination because they could not avoid the rash, the flames were resurrected, and St. Bard could release minerals and save the dead party members. In particular, if you die at the beginning of the rush, it is impossible to save one Seva, and two people cross each other, releasing minerals, and only approaching until the range reaches near the dead player. If a really essential party member or a lot of dealers at a time is not dead, it can be safe for the rest of the survivors.
+
+File:Brontanas  ...]
+After 40% rush and 20% sprint, most of the battlefields are polluted as above. Afterwards, he was fighting with Brontanas in a narrow space. There is no special pattern, but the space is very narrow, so you have to take your breath especially, so the gimmick party member believes in Seva and holds a breath or fights with all. Using a strong will, you can get hit by Bronas and reduce the risk of entering the pollution zone.
+My gift ...
+miir
+
+If you kill Brontanas, you will hear Miir's voice and clear the second stage. Clearing all the contaminants will disappear, and the portal is headed to three stages.
+[4.](https://en.namu.wiki/w/%EB%B8%8C%EB%A1%A0%ED%83%80%EB%82%98%EC%8A%A4#toc) etc
+During the rush pattern, you need to check the rushing line, but if the rush line is not visible because of the various blankets, the effect can be simplified and can be identified more comfortably. However, if you blink in the first and third stages of simplifying effects in the second stage and solving the effect simplification, you may need to be careful because an accident may occur.
+You can get a title that is not shaken by the hoof when clearing the first stage of the Brie Lech .
+Since I can't [speak](https://en.namu.wiki/w/%EB%A7%90#1.2) because I can't [speak](https://en.namu.wiki/w/%EB%A7%90(%EB%8F%99%EB%AC%BC)) , there is no metabolism except the sound of the horse when the special pattern begins, and I hear Miir's voice at the beginning and end of the battle.
+[[1]](https://en.namu.wiki/w/%EB%B8%8C%EB%A1%A0%ED%83%80%EB%82%98%EC%8A%A4#rfn-1) The boss of the Bridet Dungeon does not actually exist, but rather a stronger reproduction of the battle that occurred in Bridech.
+[[2]](https://en.namu.wiki/w/%EB%B8%8C%EB%A1%A0%ED%83%80%EB%82%98%EC%8A%A4#rfn-2) Dark Mage can be performed to some extent by receiving a buff buff, and if Seva is two, one of Seba may be in charge of gimmick.
 ```
