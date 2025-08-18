@@ -6,6 +6,10 @@
 
 ■ 60: Sunae's barrier
 
+■ 30: The tracks of the love
+
+■ 15: Judgment of Love
+
 [1.](https://ja.namu.wiki/w/%EB%A0%88%EB%84%A8%EC%9D%98%20%EB%AF%B8%EC%9D%B4%EB%A5%B4#toc) 概要
 庭の所有者の真の力を見せてください！
 ゲーム[マビノギ](https://ja.namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0)のモンスター。 G27 Comfort Gardenの最後のボスであり、G27をクリアした後、Brie Lech Dungeonの3ゲートのボスとして登場します。[[1]](https://ja.namu.wiki/w/%EB%A0%88%EB%84%A8%EC%9D%98%20%EB%AF%B8%EC%9D%B4%EB%A5%B4#fn-1)それは、レネンのミールの力を吸収することによるものです。通常はMiirと呼ばれますが、Miirではありませんが、Lenenは体であり、Miirの力のみを使用しています。
