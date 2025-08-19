@@ -244,9 +244,14 @@ However, if there is a player in a certain number in one circle, the players wil
 ---
 
 [3.3.] The tracks of the love (30%)
-When Miir's vitality reaches 30%, a large whirlwind is created in the center of the map and a ray moves. At this time, Miir points out one person, flees at a high speed, and causes great damage to the path. If the majority of other party members look at Miir and stand in front of the person who is pointed out, the damage will be reduced and the troubles of the person and Miir begins. The person who is pointed out should be hit by the left and right of the keys, and the other party members must proceed with the struggle to win the struggle. If he succeeds in struggling, Miid falls into the Grogi for a certain period of time, and the whirlwinds in the middle are gradually headed to where Miir is.
+When Miir's vitality reaches 30%, a large whirlwind is created in the center of the map and a ray moves.
+At this time, Miir points out one person, flees at a high speed, and causes great damage to the path.
+If the majority of other party members look at Miir and stand in front of the person who is pointed out, the damage will be reduced and the troubles of the person and Miir begins.
+The person who is pointed out should be hit by the left and right of the keys, and the other party members must proceed with the struggle to win the struggle.
+If he succeeds in struggling, Miid falls into the Grogi for a certain period of time, and the whirlwinds in the middle are gradually headed to where Miir is.
 
-Since this pattern is repeated until 25%of Miir's vitality is 25%, the pattern ends immediately if it has succeeded in reducing Miir's vitality to 25%before the whirlwind is approaching, but if it fails, Miir flies again, a new whirlwind is created in the middle, and the same pattern is repeated. Once moved, the whirlwind remains on the map until the pattern ends.
+Since this pattern is repeated until 25%of Miir's vitality is 25%, the pattern ends immediately if it has succeeded in reducing Miir's vitality to 25%before the whirlwind is approaching, but if it fails, Miir flies again, a new whirlwind is created in the middle, and the same pattern is repeated.
+Once moved, the whirlwind remains on the map until the pattern ends.
 
 
 [3.4.] Judgment of Love (15%)
