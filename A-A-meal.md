@@ -11,6 +11,7 @@ Lenen's Miir
 
 ■ 30: The tracks of the love
 ベン図
+各破片それぞれライフを10%-20%まで削り、調整後同時に倒す。
 
 ■ 15: Judgment of Love
 ```
