@@ -194,19 +194,29 @@ In this case, one of the party members will be previewed on the debris of differ
 
 The New Right Update has added bonus damage to each device, and the boss physical strength is increased accordingly, while Halo's health is much easier to destroy.
 
-
+---
 
 [3.2.] Sunae's barrier (60%)
 Dear Lenen. I can hide my body in my wings.
 thank you My dear Miir.
-Ben diagram pattern. After Miir moves to the center of the map, he becomes invincible, and the three -comfort fragments around Miir return to the clockwise. There are circular areas around each of the fragments of the comfort, and the three circles overlap are the same as the Bend diagram. If you are outside the Bendeir Gram, the new punishment will fall and there will be traces of the new punishment, and if the traces of the new punishment are 50, the clear will immediately fail. In addition, the traces of the new punishment remain on the map until clear, and if there is a player on the trace, it will continue to damage it, so when the pattern begins, it must immediately enter the circular area.
 
-If each circle enters the area of ​​the overlapping intersection, it dies immediately, and when moving to attack the fragments of three comfort, it is necessary to surpass the intersection area by mobility.
+Ben diagram pattern.
+After Miir moves to the center of the map, he becomes invincible, and the three -comfort fragments around Miir return to the clockwise.
+There are circular areas around each of the fragments of the comfort, and the three circles overlap are the same as the Bend diagram.
+If you are outside the Bendeir Gram, the new punishment will fall and there will be traces of the new punishment, and if the traces of the new punishment are 50, the clear will immediately fail.
+In addition, the traces of the new punishment remain on the map until clear, and if there is a player on the trace, it will continue to damage it, so when the pattern begins, it must immediately enter the circular area.
 
-When the fragments of the comfort are destroyed, the circle of the area is no longer rotated, and the remaining comfort fragments rotate in the opposite direction. Therefore, since the intersection section becomes wider, it is necessary to destroy other comfort fragments as soon as possible. If it is not destroyed in time, it will inevitably avoid body out of the area and accumulate new bees.
+If each circle enters the area of the overlapping intersection, it dies immediately, and when moving to attack the fragments of three comfort, it is necessary to surpass the intersection area by mobility.
 
-The strategy of the pattern is that the vitality of each comfort fragment is cut into 10% to 20%, and all three fragments are destroyed at once when all three debris remains a little. Normally, two players are placed in one fragment of comfort, and the main unit remains in the remaining comfort fragments. However, if there is a player in a certain number in one circle, the players will fall off the lightning, so the left alone players will cope with stiffness through firm will.
+When the fragments of the comfort are destroyed, the circle of the area is no longer rotated, and the remaining comfort fragments rotate in the opposite direction.
+Therefore, since the intersection section becomes wider, it is necessary to destroy other comfort fragments as soon as possible.
+If it is not destroyed in time, it will inevitably avoid body out of the area and accumulate new bees.
 
+The strategy of the pattern is that the vitality of each comfort fragment is cut into 10% to 20%, and all three fragments are destroyed at once when all three debris remains a little.
+Normally, two players are placed in one fragment of comfort, and the main unit remains in the remaining comfort fragments.
+However, if there is a player in a certain number in one circle, the players will fall off the lightning, so the left alone players will cope with stiffness through firm will.
+
+---
 
 [3.3.] The tracks of the love (30%)
 When Miir's vitality reaches 30%, a large whirlwind is created in the center of the map and a ray moves. At this time, Miir points out one person, flees at a high speed, and causes great damage to the path. If the majority of other party members look at Miir and stand in front of the person who is pointed out, the damage will be reduced and the troubles of the person and Miir begins. The person who is pointed out should be hit by the left and right of the keys, and the other party members must proceed with the struggle to win the struggle. If he succeeds in struggling, Miid falls into the Grogi for a certain period of time, and the whirlwinds in the middle are gradually headed to where Miir is.
