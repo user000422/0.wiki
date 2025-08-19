@@ -13,12 +13,13 @@ Lenen's Miir
 
 ■ 15: Judgment of Love
 
-[1.](https://ja.namu.wiki/w/%EB%A0%88%EB%84%A8%EC%9D%98%20%EB%AF%B8%EC%9D%B4%EB%A5%B4#toc) 概要
+概要
 庭の所有者の真の力を見せてください！
-ゲーム[マビノギ](https://ja.namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0)のモンスター。 G27 Comfort Gardenの最後のボスであり、G27をクリアした後、Brie Lech Dungeonの3ゲートのボスとして登場します。[[1]](https://ja.namu.wiki/w/%EB%A0%88%EB%84%A8%EC%9D%98%20%EB%AF%B8%EC%9D%B4%EB%A5%B4#fn-1)それは、レネンのミールの力を吸収することによるものです。通常はMiirと呼ばれますが、Miirではありませんが、Lenenは体であり、Miirの力のみを使用しています。
+G27 Comfort Gardenの最後のボスであり、G27をクリアした後、Brie Lech Dungeonの3ゲートのボスとして登場します。
+それは、レネンのミールの力を吸収することによるものです。
+通常はMiirと呼ばれますが、Miirではありませんが、Lenenは体であり、Miirの力のみを使用しています。
 
-テーマソングは「良い恋人に恵まれています」。
-[2.](https://ja.namu.wiki/w/%EB%A0%88%EB%84%A8%EC%9D%98%20%EB%AF%B8%EC%9D%B4%EB%A5%B4#toc) 基本パターン
+基本パターン
 新剣
 翼を左右に振るうミールのパターン。攻撃は2〜6回連続して続き、攻撃されたプレイヤーが硬直またはダウンしてすぐに対処すると大きなダメージを与える可能性があります。ヒットしているように見える動きのために、[キムチ](https://ja.namu.wiki/w/%EA%B9%80%EC%B9%98%EC%8B%B8%EB%8C%80%EA%B8%B0)という名前のユーザー間のニックネームとも呼ばれます。新しい剣の端にぶつかると、ミールの羽スタックが蓄積します。
 恵みの後
