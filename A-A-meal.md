@@ -10,6 +10,7 @@ Lenen's Miir
 ■ 60: Sunae's barrier
 ベン図
 各破片それぞれライフを10%-20%まで削り、調整後同時に倒す。
+[固い意思]
 
 ■ 30: The tracks of the love
 
