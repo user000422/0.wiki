@@ -13,6 +13,7 @@ Lenen's Miir
 [固い意思]
 
 ■ 30: The tracks of the love
+  ガードはディフェンスしとくだけ？
 
 ■ 15: Judgment of Love
 ```
