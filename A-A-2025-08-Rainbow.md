@@ -14,6 +14,19 @@ MMO ロジックの活用に慣れた人は、おそらくすでにこれを解�
 マビの陽気なコーディング方法を考えると、レプラコーンがスポーンするにはミッションの最後にソロになるだけでよいようです。兄と私は、Other Alchemists Elite と Revived Illusion を一生懸命運営しました。ボス戦に入る前にミッションを離れたが、2回ともレプラコーンがスポーンした。私も党を去った。ボスが死ぬ前にミッションから抜け出すだけでいいかもしれませんが、ゲームが私がそこにいることを思い出す前に、どこまでプッシュできるかを確認する理由が見当たりませんでした。
 
 これまでのところ、ボスをソロでプレイできるのであれば、ダメージがまだ十分でない場合、イベントでより難しいコンテンツを作成するのに適した方法のように思えます。今週の技術を完結させるには、お互いにもっと走らなければなりませんが、一人でやるよりは早いです。
+
+ーーー
+So far (obviously before the change), I've seen way more dappers in rahm simply because they are done way faster and more often. From what it felt like, rahm was 5%, tech 7.5%, and crom 10%. These rates (what it felt like, idk actual) didn't make any sense considering the gap in difficulty between these dungeons.
+
+I think capping uladh dungeons wasn't the move and simply reducing the odds a bit and increasing the odds from limited content by a lot. If I were a dev, crom would be 25%, tech 15% and rahm 4%. I think people should still get to have their dappers in rahm at a non abysmal rate, but just a little less often. With the event running, we can run 4 rahms a day, and then we get vip for free, which means at minimum 9 on Friday and an additional 0-9 every other day (I believe it averages to 1.5). This means that without any additional characters (or boxes I haven't considered), we can get about 50 rahms a week.
+
+Currently, with the sheer amount of passes, I've seen more dappers in rahm than either of the other contents, and that doesn't seem right. Harder stuff should be better rewards. I understand they want to give aspiring players a chance to quickly gear but in reality only a small percentage of players will get a usable item, the rest will still benefit from a few million selling the crom materials that drop from dappers but it won't come close to the head start that the few lottery winners get.
+
+If they wanted it to be a catch-up event, they should've given a choice for which weapon, etc, not just made it a lottery. This is a fomo event that's caused and going to cause a lot of stress for normal players who can't seem to get a drop, and in October when the event ends and they still haven't gotten one I can see (and already have seen) a great amount of spite and stress driven from this.
+
+There's also the matter of players looking at a gift horse in the mouth and expecting to be fed without any effort. If you look at bugles, almost all day it's whales this swipers that, it's like in their head they aren't aware that the game was completely playable before this hand out event and putting this very temporary surge of items into the drop tables is unhealthy as they'll get used to it then go right back to complaining in dunby because they don't feel like grinding like the rest of us. A lot of players think that it's impossible to get strong and geared without cheating in one way or another, and that's just not true. The game is easier now than it has ever been, and getting into the position to do the hardest dungeons is less and less gear intensive aside from one new dungeon.
+
+One final point in my rant no one asked for is that a wide range of players seem to have the misconception that an erg50s nb weapon will make them brie ready. There is so much more that goes into your kit that amplifies your abilities as a character that they're going to be truly disappointed when they go test their dps at raids and end up last place with one of the strongest weapons in the game.
 ```
 
 ```
