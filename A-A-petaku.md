@@ -176,3 +176,9 @@ When clearing the initial clearing, you get a title that destroys the orbit of t
 
 After clearing the gate, you can store the save point to two gates and enter the Brontanas even if you fail the two gate clear. After clearing the gateway and receiving rewards, a portal leads to the next gate on one map.
 ```
+```
+basic pattern
+There are two axes and knuckle foams. At first, he starts with an ax and changes weapons at a time. Since Sacrid Guard is essential, there are only a few things to watch out for if the guard is holding onto the perception of Petak. One is an ax form that can be attacked and continued to be attacked when it enters the range with an ax and [wielded](https://en.namu.wiki/w/%ED%9B%A8%EC%9C%88%EB%93%9C) .
+
+The most important thing to watch out for is the knuckle foam, which is more than 30 seconds of blue inner state if you are attacked by the knuckle foam , and it accumulates up to 10 stations. As the blue inner stacks accumulate, the damage you receive increases, and if 10 stacks accumulate, they will die instantly. This blue injuries are also overlapped in the ancient giant plates of the ancient giant gimmicks, and if the blanket is overlapped, several stacks can be accumulated and questioned.
+```
