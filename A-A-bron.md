@@ -274,3 +274,16 @@ Since I can't [speak](https://en.namu.wiki/w/%EB%A7%90#1.2) because I can't [spe
 [[1]](https://en.namu.wiki/w/%EB%B8%8C%EB%A1%A0%ED%83%80%EB%82%98%EC%8A%A4#rfn-1) The boss of the Bridet Dungeon does not actually exist, but rather a stronger reproduction of the battle that occurred in Bridech.
 [[2]](https://en.namu.wiki/w/%EB%B8%8C%EB%A1%A0%ED%83%80%EB%82%98%EC%8A%A4#rfn-2) Dark Mage can be performed to some extent by receiving a buff buff, and if Seva is two, one of Seba may be in charge of gimmick.
 ```
+
+```
+[2.](https://en.namu.wiki/w/%EB%B8%8C%EB%A1%A0%ED%83%80%EB%82%98%EC%8A%A4#toc) basic pattern
+Brontanas' basic pattern is simple. If Sacrid Guard is holding properly, the rest of the party members, except Gimmick Party members who manage the breath to be described later, will be stuck to Bronnas. In general, you will attack the player in front of you, but if you hit it properly, it will cause a lot of damage, so it's a good idea to fight near Brontanas's hind feet.
+
+Occasionally, Bronnas is struggling to go away as far as possible when running, and because of the nature of the bridges surrounded by a circular wall, if you are on the wall, there is no distance no matter how much Bronnas runs. However, if you fail to manage aggro and run towards Gimmick Party members, or if you fall from the wall, you will run to far away and return.
+
+Brontanas uses a 'breath' pattern to be described later if there is a player far from him, so he has a dedicated gimmick party who falls off from the headquarters, or fights with Bronnas to avoid using a breath pattern.
+
+The case is distinguished by the result of the breath, and the blanket is randomly generated, and the gauge is sometimes kicked at a slow speed. If Brontanas succeeds in inducing the meteorite direction when running, Bronnas is headed and collapsed in the meteorite.
+
+At the beginning of the first time, he moves to 9 o'clock in consideration of 90% sprint patterns, and then fights with Bronnas by positioning in consideration of the next rush pattern. If the battle between Bronas and the main bonus is somewhat located, it is possible to put the deal on Bronnas as much as possible through the snow that sees the characteristics and the defense/protection reduction graph.
+```
