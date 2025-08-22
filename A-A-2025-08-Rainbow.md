@@ -18,7 +18,12 @@ MMO ロジックの活用に慣れた人は、おそらくすでにこれを解�
 ーーー
 So far (obviously before the change), I've seen way more dappers in rahm simply because they are done way faster and more often. From what it felt like, rahm was 5%, tech 7.5%, and crom 10%. These rates (what it felt like, idk actual) didn't make any sense considering the gap in difficulty between these dungeons.
 
-I think capping uladh dungeons wasn't the move and simply reducing the odds a bit and increasing the odds from limited content by a lot. If I were a dev, crom would be 25%, tech 15% and rahm 4%. I think people should still get to have their dappers in rahm at a non abysmal rate, but just a little less often. With the event running, we can run 4 rahms a day, and then we get vip for free, which means at minimum 9 on Friday and an additional 0-9 every other day (I believe it averages to 1.5). This means that without any additional characters (or boxes I haven't considered), we can get about 50 rahms a week.
+ウルラのダンジョンに上限をかけるのは適切な判断ではなかったと思います。
+単に確率を少し下げるのではなく、限定コンテンツからの確率を大幅に上げるべきだったと思います。
+もし私が開発者だったら、バスは25%、テフは15%、ルンダは4%にします。
+ルンダは少しだけドロップ率を下げた形でイベントを維持すべきだと考えます。
+With the event running, we can run 4 rahms a day, and then we get vip for free, which means at minimum 9 on Friday and an additional 0-9 every other day (I believe it averages to 1.5).
+This means that without any additional characters (or boxes I haven't considered), we can get about 50 rahms a week.
 
 Currently, with the sheer amount of passes, I've seen more dappers in rahm than either of the other contents, and that doesn't seem right. Harder stuff should be better rewards. I understand they want to give aspiring players a chance to quickly gear but in reality only a small percentage of players will get a usable item, the rest will still benefit from a few million selling the crom materials that drop from dappers but it won't come close to the head start that the few lottery winners get.
 
