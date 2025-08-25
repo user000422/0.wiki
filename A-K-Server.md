@@ -20,15 +20,15 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 [2024/11] Update Update Arcana:      Japan: 2025/07/16（Delay 4か月）（2025/03の大型update）
 [2024/05] Update Update Arcana:      Japan: 2025/07/16（Delay 2か月）（ENインジェクション統合、SB神比率改善）
 [2024/05] Update Magic atack:        Japan: 2025/07/16（Delay 2か月）（MagicAtack仕様変更 ヴィヴァーチェMagic）
+[2024/04] Update debuff unify:       Japan: 2025/08/20（Delay 4か月）（デバフ統一 持続時間改善）
 [2024/04] Update pierce robe:        Japan: 2025/xx/xx（Delay xか月）
-[2024/04] Update debuff unify:       Japan: 2025/xx/xx（Delay xか月）（デバフ統一 持続時間改善）
 -----
 
 2024/12: G27
-  Japan: 2025/08/xx（Delay 8か月）
+  Japan: 2025/08/20（Delay 8か月）
 
-202x/xx: ブリレフ
-  Japan: 2025/xx/xx（Delay xか月）
+202x/xx: ブリーレフ
+  Japan: 2025/09/xx（Delay xか月）
 
 -----
 
