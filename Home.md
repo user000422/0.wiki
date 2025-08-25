@@ -9,6 +9,11 @@
 Red: 23（精製石やり直すこと +6で妥協する）
 Blue: 20で42超えてたら育成続行。未満は分解。
 
+BlastLaner ElementalKnight max damage差:
+ソードmastary分 -20
+NB武器差 -xx
+ES差 -xx
+
 ファメス遺跡: 保護11
 
 disco 123層バード連絡
