@@ -12,7 +12,7 @@ Blue: 20で42超えてたら育成続行。未満は分解。
 BlastLaner ElementalKnight max damage差:
 ソードmastary分 -20
 NB武器差 -xx
-ES差 -xx
+ES差 -xx ※DownBurst
 
 ファメス遺跡: 保護11
 
