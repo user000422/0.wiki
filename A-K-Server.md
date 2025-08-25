@@ -1,7 +1,5 @@
 
 ```
-Big Update 3/13 + 3/18 + 3/20
-
 ■ Dungeon limit
 報酬limit アカウントShare（テフ、バス、ベルナ）。上限は既存のまま。追加ticket（NPC販売）。
 ```
