@@ -20,7 +20,7 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 [2024/11] Update Update Arcana:      Japan: 2025/07/16（Delay 4か月）（2025/03の大型update）
 [2024/05] Update Update Arcana:      Japan: 2025/07/16（Delay 2か月）（ENインジェクション統合、SB神比率改善）
 [2024/05] Update Magic atack:        Japan: 2025/07/16（Delay 2か月）（MagicAtack仕様変更 ヴィヴァーチェMagic）
-[2024/04] Update debuff unify:       Japan: 2025/08/20（Delay 4か月）（デバフ統一 持続時間改善）
+[2024/04] Update debuff unify:       Japan: 2025/08/20（Delay 4か月）（デバフ統一 持続時間改善 保護弱体）
 [2024/04] Update pierce robe:        Japan: 2025/xx/xx（Delay xか月）
 -----
 
@@ -55,10 +55,6 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 
 ```
 Update 4/17
-■ Magic保護 弱体
-マグメルミッション: フルーア（16% 減少）、ケルン（21% 減少）
-ブリレフ: 古代の巨人、快適さの欠片（11% - 13% 減少）
-
 ■ Magic防御 & Magic保護 弱体
 クロムバス: イルシャ、ギブネン（Magic防御: 12-15%）（Magic保護: 3-12%）
 グレンベルナ: カリアフ クロクアイド（Magic防御: 6-17%）（Magic保護: 8-12%）
@@ -76,14 +72,4 @@ Update 4/17
 
 ■追加装備スロット
 切り替えディレイ改善を予定。（3月中）
-
-■メインストリーム
-スキップ券
-
-■ぬいぐるみカバン
-移動速度の改善
-
-■交易
-4月シーズン変更時に物々交換2品更新。
-
 ```
