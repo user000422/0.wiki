@@ -15,7 +15,7 @@ Lenen's Miir
 [固い意思]
 
 ■ 30: The tracks of the love
-  ガードはディフェンスしとくだけ？
+  ディフェンス
 
 ■ 15: Judgment of Love
 「フラグメント」担当を事前に決めておく
