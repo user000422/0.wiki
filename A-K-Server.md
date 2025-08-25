@@ -22,6 +22,7 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 [2024/12] Update G27:                Japan: 2025/08/20（Delay 8か月）
 [2025/xx] Update brilech:            Japan: 2025/09/17（Delay xか月）
 [2024/04] Update pierce robe:        Japan: 2025/xx/xx（Delay xか月）
+
 -----
 
 2025/07/10: New Rise
