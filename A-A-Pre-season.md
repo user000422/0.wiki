@@ -18,15 +18,5 @@ https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10297
 | 強靭さ（レベル） | [忘却の秘薬 * 2] [ウルラ/影/ベルテンエリート通行証選択ボックス * 2] |
 | 熟練度（才能） | [ペット転生ポ] [幸運の改造石選択ボックス * 2] |
 
----
-
-## reincarnation potion
-週: 13個
-| 項目 | 個数 |
-| --- | --- |
-| Fly high（週） | 5 |
-| Fly high（日） | 7（1 * 7）　|
-| On time（週） | 1 |
-
 
 
