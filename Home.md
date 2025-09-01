@@ -28,7 +28,9 @@ fom, crt誘う:
 Apocary: 2m30s
 en, br: 2050
 as, dd: 1900
+
 sg: protection: 180
+Gate1 Petak: 55%, 15% 予習済
 
 disc編集:
   bron: 疾走 死んだらギミック終わるまで復活しないこと（疾走跡の汚染地帯の色が緑になるまで待機）
