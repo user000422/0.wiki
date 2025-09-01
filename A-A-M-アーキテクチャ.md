@@ -1,6 +1,11 @@
 
 ```
 ■ Note
+
+■ rate
+100M = 6,500円 ～ 6,800円
+High quolity Saiku: 170円（2.5M）
+
 Dark Night: 死亡で再使用可状態になる。ラデカはならない。
 
 ・特性切り替えで切れる特性
@@ -109,18 +114,10 @@ Now: 2,000枚 + 0枚（Material 0個）<br>
 ケルト神話（アイルランド神話） 伝承 魔法 冬 オーロラ 宝石 戯曲 聖<br>
 アイルランド神話「フェアリー」にエルフ関連の登場人物が多い<br>
 
-**■rate**<br>
-100M = 6,500円 ～ 6,800円<br>
-High quolity Saiku: 170円（2.5M）<br>
-
 **■Ruin Bow**<br>
 エルグ転移（転移後も専用化はされない） → `Saiku` → `ES: Souhaku` → `Red stone`<br>
 「Abyssal Orb x 8」「Blazing Flame Essence x 5」「Ominous Ore x 3」<br>
 「Abyssal Orb x 5」「Blazing Flame Essence x 1」「Ominous Ore x 1」<br>
-
-そろそろ特性切り替えを視野に<br>
-闇討ち中にイクリプス貼れる<br>
-G600: チェーンタブ > ドルカコンバ > 全体タブ<br>
 
 <br>
 
