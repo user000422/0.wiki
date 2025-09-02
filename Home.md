@@ -28,7 +28,7 @@ fom, crt誘う:
 
 Apocary: 2m30s
 
-sg: protection: 185（buff なし）
+sg: protection: 190（buff なし）
 Gate1 Petak: 55%, 15% 予習済
 
 disc編集:
