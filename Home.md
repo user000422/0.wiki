@@ -27,10 +27,8 @@ fom, crt誘う:
 今5人集まってる感じ。
 
 Apocary: 2m30s
-en, br: 2050
-as, dd: 1900
 
-sg: protection: 180
+sg: protection: 185
 Gate1 Petak: 55%, 15% 予習済
 
 disc編集:
