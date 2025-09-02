@@ -26,7 +26,7 @@ Black: 覚醒は高級触媒
 Blue: 覚醒は低級触媒
 Blue: 20で42超えてたら育成続行。未満は分解。
 
-fom, crt, virsa誘う:
+fom, crt, virsa, dango誘う:
 固定決まってたりしますか。
 今5人集まってる感じ。
 
