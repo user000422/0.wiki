@@ -26,10 +26,17 @@ fom, crt誘う:
 固定決まってたりしますか。
 今5人集まってる感じ。
 
+-----
+・Common
+GB VHD cleared
+
+・Damage
 Apocary: 2m30s
 
-sg: protection: 190（buff なし）
+・SG
+protection: 190（buff なし）
 Gate1: 55%, 15% 予習済
+-----
 
 disc編集:
   bron: 疾走 死んだらギミック終わるまで復活しないこと（疾走跡の汚染地帯の色が緑になるまで待機）
