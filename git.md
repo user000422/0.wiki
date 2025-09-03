@@ -157,7 +157,7 @@ git clone https://github.com/ユーザー名/リポジトリ名
 <br>
 
 **ファイル権限変更差分を無視**<br>
-```git
+```shell
 # 設定確認
 git config --get --local  core.filemode
 
