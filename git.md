@@ -156,6 +156,16 @@ git clone https://github.com/ユーザー名/リポジトリ名
 ```
 <br>
 
+**ファイル権限変更差分を無視**<br>
+```git
+# 設定確認
+git config --get --local  core.filemode
+
+# 変更（False）
+git config --local core.fileMode false
+```
+<br>
+
 **ローカルリポジトリを作成し、リモートへ登録する方法（途中）**<br>
 ```shell
 cd フォルダ位置パス
