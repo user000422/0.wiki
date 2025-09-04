@@ -38,7 +38,7 @@ Black: 覚醒は高級触媒
 Blue: 覚醒は低級触媒
 Blue: 20で42超えてたら育成続行。未満は分解。
 
-dng誘う
+dng byo 誘う
 
 -----
 ・Common
