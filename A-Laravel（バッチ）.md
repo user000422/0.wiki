@@ -17,6 +17,13 @@
 
 <br>
 
+# スケジュール実行するにはcronの設定が必要
+```shell
+* * * * * cd /path-to-your-project && php artisan schedule:run >> /dev/null 2>&1
+```
+
+<br>
+
 # コマンド
 ```shell
 # バッチファイル作成
