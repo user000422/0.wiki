@@ -39,8 +39,6 @@ Black: 覚醒は高級触媒（通常:水アルケミ20）
 Blue: 覚醒は低級触媒
 Blue: 20で42超えてたら育成続行。未満は分解。
 
-dng 誘う
-
 -----
 ・Common
 GB VHD cleared
