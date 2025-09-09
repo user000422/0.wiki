@@ -14,6 +14,9 @@
 
 高級革: 1枚5万
 
+disc:
+  youtube用 韓国語共有「ブリレフ」
+
 bron 50%:
   12時: ボロボロゾーン gyf
   3時: guard, bard
