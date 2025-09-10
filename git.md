@@ -166,11 +166,11 @@ git config --local core.fileMode false
 ```
 <br>
 
-マージ後、そのマージを取り消したくなった
+**マージ後、そのマージを取り消したくなった**
 ```shell
 git revert -m 1 コミットID
 ```
-
+<br>
 
 **ローカルリポジトリを作成し、リモートへ登録する方法（途中）**<br>
 ```shell
