@@ -24,7 +24,7 @@ Wep（Efect 20/20 + Got Efect 10/10）, Acce（Got Efect 3/3 + 3/3）, Echo（Go
 Wep（Got Efetct 10/10）, Acce（Got Efect 3/3 + Got 3/3）, Echo（Efetc 20/20）
 
 ■ Ast
-法王: 0:0.4秒減少, 30:1秒減少
+法王（CT減少）: 0:0.4s, 20:0.8s, 30:1s
 
 ■ Soul liberate lyra
 [純度の高い強化剤 * 90][覚醒した力の粉 * 300][覚醒した力の結晶 * 300][覚醒した力の欠片 * 300][目覚めた力の精髄 * 600]
