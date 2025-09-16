@@ -119,13 +119,23 @@ Sinchang
 ---
 
 God's miracle
-Miir summons a circular lightning sphere.
-This lightning sphere becomes smaller instead of a certain damage when it touches the player, and it becomes smaller when it comes to the player and eventually disappears.
-However, if you do not destroy the lightning sphere for a certain time, it will explode and give a huge damage to the entire map.
+プラズマボールを召喚する。
+一定時間内にプラズマボールを破壊しないと爆発し、マップ全体に大きなダメージを与える。
+プラズマボールはプレイヤーに触れると一定ダメージを与える代わりに縮小し、プレイヤーに近づくほどさらに小さくなり、最終的に消滅する。
 
-Therefore, when the lightning spheres are summoned, the players must be rubbed in the corner, and because 60% before the lightning sphere is stopped until the lightning sphere disappears, it is slowly destroyed and stable in place. However, after 60%, the pattern is changed to the installer, so the sphere can summon Miir and take individual actions. As a result, the risk of the pattern has risen significantly, and from that time, the sphere must be quickly extinguished. Sacred Guards are very excited to mark all of these spheres. When using Eclipse of Wings, it can be a useful choice if the situation is not possible because the situation is not possible.
+Therefore, when the lightning spheres are summoned, the players must be rubbed in the corner, and because 60% before the lightning sphere is stopped until the lightning sphere disappears, it is slowly destroyed and stable in place.
+However, after 60%, the pattern is changed to the installer, so the sphere can summon Miir and take individual actions.
+As a result, the risk of the pattern has risen significantly, and from that time, the sphere must be quickly extinguished.
+Sacred Guards are very excited to mark all of these spheres.
+When using Eclipse of Wings, it can be a useful choice if the situation is not possible because the situation is not possible.
+
 God's Advent
-After casting, Miir is targeted at the distant party member of Miir, and the leap attack is attacked, and while Miir is in the air, he cannot attack. In addition, there is an additional red point in the center of the Warning sign, which is enough to stand up if you are hit outside, but if you are attacked at a red point, it will cause a high damage.[2] Although it is not much different from the teleportation pattern of other bosses, in the 40% pattern of Miir to be described later, the mourning at the top is one of the most troublesome factors that burst the party, such as the miracle of the gods, and it is very careful because Miir can directly attack the party members of the university. As a side note, if the entire party member is close to Miir, the pattern is rarely used.
+After casting, Miir is targeted at the distant party member of Miir, and the leap attack is attacked, and while Miir is in the air, he cannot attack.
+In addition, there is an additional red point in the center of the Warning sign, which is enough to stand up if you are hit outside, but if you are attacked at a red point, it will cause a high damage.
+Although it is not much different from the teleportation pattern of other bosses, in the 40% pattern of Miir to be described later, the mourning at the top is one of the most troublesome factors that burst the party, such as the miracle of the gods, and it is very careful because Miir can directly attack the party members of the university.
+As a side note, if the entire party member is close to Miir, the pattern is rarely used.
+
+---
 
 2.1. Miir's feathers
 If you are attacked by some Miir's attacks, the stack of Miir's feathers will accumulate. If feather stacks are accumulated, Miir's attack will be fixed to 300 per 1 stack, which ignores mana shields and directly damage life. The feathers accumulate up to 5 stacks, so each time Miir's attack is hit once, it will cause a fixed damage of up to 1500.
