@@ -114,8 +114,9 @@ Sinchang
 その後、[blanket]ゲージが上昇すると攻撃が発動されます。
 強力なダメージも問題ですが、床の攻撃範囲の外側に避けた場合は、ターゲットの中心に既存の床の攻撃範囲が表示されます。
 その範囲内にプレイヤーが到達するまで繰り返し行われ、[ヘイロー]の回数分発生し、床の攻撃範囲のプレイヤーに大きなダメージを与える。
-Therefore, when the gauge rises, it must cope with the pattern by using an invincible machine such as anchor rush in the floorboard, or other party members may be in danger.
-Although the size of the storm of faith (windmill) and the blanket is similar, the gauge of the gauge is a little slower than the storm of faith, so it can be distinguished even if a new window is activated around Miir.
+アンカーラッシュでよけること。
+
+---
 
 God's miracle
 Miir summons a circular lightning sphere.
