@@ -123,11 +123,13 @@ God's miracle
 一定時間内にプラズマボールを破壊しないと爆発し、マップ全体に大きなダメージを与える。
 プラズマボールはプレイヤーに触れると一定ダメージを与える代わりに縮小し、プレイヤーに近づくほどさらに小さくなり、最終的に消滅する。
 
-Therefore, when the lightning spheres are summoned, the players must be rubbed in the corner, and because 60% before the lightning sphere is stopped until the lightning sphere disappears, it is slowly destroyed and stable in place.
-However, after 60%, the pattern is changed to the installer, so the sphere can summon Miir and take individual actions.
-As a result, the risk of the pattern has risen significantly, and from that time, the sphere must be quickly extinguished.
-Sacred Guards are very excited to mark all of these spheres.
-When using Eclipse of Wings, it can be a useful choice if the situation is not possible because the situation is not possible.
+プラズマボールが召喚された際、プレイヤーは隅に押し込まれ、雷球消滅までの60%間は停止状態となるため、ゆっくりと破壊されながら安定して留まる。
+しかし60%以降、パターンが設置者に変更されるため、球体はミールを召喚し個別行動を取れるようになる。
+結果としてギミックの危険度が大幅に上昇し、60%以降からはプラズマボールを迅速に消滅させる必要がある。
+セイクリッドガードはこれらのプラズマボール全てにマークを付けることに非常に熱心だ。
+「イクリプス」は有用な選択肢となり得る。
+
+---
 
 God's Advent
 After casting, Miir is targeted at the distant party member of Miir, and the leap attack is attacked, and while Miir is in the air, he cannot attack.
