@@ -20,6 +20,7 @@ Dark Night: 死亡で再使用可状態になる。ラデカはならない。
 0:5%, 1:28% , 2:43%, 3:52%, 4:59%, 5:64%, 6:68%, 7:71%, 8:74% ※3は52%検証済
 
 ■ Music Best
+楽器（神効果 10/10, 神比率 3/6）
 Wep（Efect 20/20 + Got Efect 10/10）, Acce（Got Efect 3/3 + 3/3）, Echo（Got 6/6）
 Wep（Got Efetct 10/10）, Acce（Got Efect 3/3 + Got 3/3）, Echo（Efetc 20/20）
 
