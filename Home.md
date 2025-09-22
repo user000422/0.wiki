@@ -64,11 +64,7 @@ Cart: にゃー,オリドラ,フォックス,鹿
 お知らせ一覧
 https://m.mabinogi.nexon.com/m/news/notice_list.asp
 
-2025/07/30: 北米: 箱: ひやり亡霊 ぞくぞく戦慄
-
 つるされた男 : 25
-
-★★ キャラ大量に増やしていいかも
 
 claude code 課金
 
