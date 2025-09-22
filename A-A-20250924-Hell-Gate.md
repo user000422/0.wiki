@@ -19,7 +19,7 @@
 ```
 ■CN mabi
 魔法アクセの効果
-4629
-38-48
-26-36
+Magic Atack > p:46, s:29
+Zokuzoku: 38-48
+Senritsu: 26-36
 ```
