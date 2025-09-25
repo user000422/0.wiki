@@ -3,7 +3,9 @@
 
 **■ Task（weekly）**<br>
 テフドゥイン: 15周（ソロ）<br>
+Crombas: 10周（ソロ）<br>
 
+<br>
 
 # Leprechaun
 
