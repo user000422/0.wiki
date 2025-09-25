@@ -5,6 +5,11 @@
 Tech Duinn: 15周（one person）<br>
 Crombas: 10周（one person）<br>
 
+| | |
+| --- | --- |
+| Crombas | |
+| Tech Duinn | |
+
 <br>
 
 # Leprechaun
