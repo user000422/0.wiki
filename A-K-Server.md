@@ -38,8 +38,8 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
   > 年齢によるレベルアップ時ステータス増加廃止（均一化）
 2025/07/31: New Arcana(Test server)
 2025/08/12: New Arcana(Main server)
-2025/09/11: Update EchoStone
-2025/09/25: EchoStone(追加スロット)
+2025/09/11: Update EchoStone(シードフィナハ)
+2025/09/25: Update EchoStone(追加スロット)
 ```
 
 ```
