@@ -20,22 +20,22 @@
 | Dungeon | 週間遭遇回数 |
 | --- | --- |
 | ウルラ | 15 |
-| テフドゥイン | 15 |
-| クロムバス | 10 |
+| Tech Duinn | 15 |
+| Crombas | 10 |
 
-1.宝物を探し求める巨大レプラコーン<br>
-ケルティック装備（最高品質 + 7段 + 細工1 + A50）<br>
+1.宝物 Leprechaun<br>
+Celtic（Max quality + 7段 + Saiku1 + A50）<br>
 
 2.Silver Leprechaun<br>
-ケルティック装備（最高品質 + 7段 + 細工1 + S40）<br>
+Celtic（Max quality + 7段 + Saiku1 + S40）<br>
 ギアス装備<br>
 
 3.Gold Leprechaun<br>
-ペルシウス装備（最高品質 + 7段 + 細工1 + S45）<br>
+ペルシウス装備（Max quality + 7段 + Saiku1 + S45）<br>
 アルギア装備<br>
 
 4.宝石 Leprechaun<br>
-ナイトブリンガー装備（最高品質 + 7段 + 細工1 + S50）<br>
+ナイトブリンガー装備（Max quality + 7段 + Saiku1 + S50）<br>
 バス素材、意地悪いネコの玉<br>
 フルーアの涙<br>
 イルシャのドロップベル<br>
