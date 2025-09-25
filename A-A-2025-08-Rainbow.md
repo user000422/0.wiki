@@ -2,8 +2,8 @@
 2025年9月24日(水)メンテナンス後 ～ 2025年11月19日(水)メンテナンス前まで
 
 **■ Task（weekly）**<br>
-テフドゥイン: 15周（ソロ）<br>
-Crombas: 10周（ソロ）<br>
+テフドゥイン: 15周（one person）<br>
+Crombas: 10周（one person）<br>
 
 <br>
 
