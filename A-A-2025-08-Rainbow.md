@@ -2,13 +2,11 @@
 2025年9月24日(水)メンテナンス後 ～ 2025年11月19日(水)メンテナンス前まで
 
 **■ Task（weekly）**<br>
-Tech Duinn: 15周（one person）<br>
-Crombas: 10周（one person）<br>
 
-| | |
+| Dungeon | Task |
 | --- | --- |
-| Crombas | |
-| Tech Duinn | |
+| Crombas | 15（one person） |
+| Tech Duinn | 10（one person） |
 
 <br>
 
