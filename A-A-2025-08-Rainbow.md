@@ -7,6 +7,7 @@
 | --- | --- |
 | Crombas | 15（one person） |
 | Tech Duinn | 10（one person） |
+| ウルラ | 15（one person） |
 
 <br>
 
