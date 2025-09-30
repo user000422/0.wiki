@@ -2,11 +2,11 @@
 
 **■ Task（weekly）**<br>
 
-| Dungeon | Task |
-| --- | --- |
-| Crombas | 10（one person） |
-| Tech Duinn | 15（one person） |
-| ウルラ | 15（one person） |
+| Dungeon | Task | |
+| --- | --- | --- |
+| Crombas | 10（one person） | 金～日 |
+| Tech Duinn | 15（one person） | Every day |
+| ウルラ | 15（one person） | Every day |
 
 <br>
 
