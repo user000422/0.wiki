@@ -4,7 +4,7 @@
 
 | Dungeon | Task | |
 | --- | --- | --- |
-| Crombas | 10（one person） | 金～日 |
+| Crombas | 10（one person） | FRI～SUN |
 | Tech Duinn | 15（one person） | Every day |
 | ウルラ | 15（one person） | Every day |
 
