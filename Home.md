@@ -28,7 +28,7 @@ SPEC: 翔 天 零
 手紙
 靴磨き
 docomo: 先に記載しておく クリアファイル用意 ボールペン用意
-表参道
+表参道 ディナー 個室
 
 ■ Stock investment
 Soft bank
