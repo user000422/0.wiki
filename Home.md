@@ -28,6 +28,7 @@ SPEC: 翔 天 零
 手紙
 靴磨き
 docomo: 先に記載しておく クリアファイル用意 ボールペン用意
+御茶ノ水　御茶ノ水ソラシティ
 
 ■ Stock investment
 Soft bank
