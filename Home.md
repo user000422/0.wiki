@@ -33,6 +33,8 @@ docomo: 先に記載しておく クリアファイル用意 ボールペン用�
 
 一軒目食事メイン 二件目バー/居酒屋
 
+Xiaomi15tpro選ばない理由: felica位置
+
 ■ Stock investment
 Soft bank
 カジュアルゲーム流行ると気づいたゲーム会社が覇権とるため株検討
