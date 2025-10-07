@@ -14,6 +14,8 @@ Laravel バージョン https://laravelversions.com/ja<br>
 
 Laravel標準のアーキテクチャ : https://note.com/kurogoma939/n/n6623d7002690<br>
 
+Laravelベストプラクティス: https://github.com/alexeymezenin/laravel-best-practices/blob/master/japanese.md<br>
+
 実行速度は遅い。<br>
 
 **■経験者談**<br>
