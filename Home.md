@@ -29,6 +29,7 @@ MNP前の最終月の料金は、基本的に日割りにはなりません。
 mabi メンバーシップ維持
 ★ 細工優先度: セレニオス（ヒーリング回復量） > デスマーカー20
 北米: 11月NewRise確定 https://www.nexon.com/mabinogi/news/32244/removal-of-apocalypse-raid-subject-theta
+12月からコンボカードは本当にバトルメンバーシップで無期限
 
 ・3層ヘイロー
 コーギー採用
