@@ -13,6 +13,7 @@ New Rise前
 ```
 7/10 NEW RISE
 https://mabitem.memo.wiki/d/%b4%da%bb%aa/%a4%aa%c3%ce%a4%e9%a4%bb2025%2d07#content_2_13
+https://mabitem.memo.wiki/d/NEW%20RISE20250717kr
 ■ ネアル
 毎週メンテナンス後に「ネアル」を10個獲得。
 冒険家印章で毎日1個購入可能。
