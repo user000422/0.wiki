@@ -1,6 +1,8 @@
 ```
 ■ Schedule
 
+メンバーシップ維持
+
 UQ: 長袖, スウェット
 ウォッシュタオル: カバン
 長袖インナー（ベージュ
@@ -21,7 +23,7 @@ UQ: 長袖, スウェット
 
 Title 黄色の変異体の欠片（60日）
 ★★★ 王政ES ★★★
-mabi メンバーシップ維持
+メンバーシップ維持
 ★ 細工優先度: セレニオス（ヒーリング回復量） > デスマーカー20
 北米: 11月NewRise確定 https://www.nexon.com/mabinogi/news/32244/removal-of-apocalypse-raid-subject-theta
 12月からコンボカードは本当にバトルメンバーシップで無期限
