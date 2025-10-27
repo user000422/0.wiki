@@ -41,18 +41,18 @@ https://mabitem.memo.wiki/d/NEW%20RISE20250717kr
 クラーケン: 1エリア + BOSS
 
 ■ Crombas
-Reward: Weapons（ケルティック、ペルシウス、ナイトブリンガー）、リファインド防具
+Reward: Weapons（Celtic, ペルシウス、Nightブリンガー）、リファインド防具
 選択式: 50 or 100
 50: room2 + イルシャ + room1 + ギブネン
 100: room3 + 悪霊部屋 + イルシャ + room1 + ギブネン
 
 ■ GlenVerna
 Taiko: Room3(Rabbit × 1) BOSS変更なし。
-Reward: Weapons（ケルティック、ペルシウス、ナイトブリンガー）、リファインド防具
+Reward: Weapons（Celtic, ペルシウス、Nightブリンガー）、リファインド防具
 
 ■ Grade(weapons)
 Master > Epic > Elite > Rare > Normal
-Weapons: ケルティック、ペルシウス、ナイトブリンガー、ソウルリバレート。
+Weapons: Celtic, ペルシウス、Nightブリンガー、ソウルリバレート。
 防具: リファインド、アルギア、ブリアン。
 
 例）ナイトブリンガーウォーロード
