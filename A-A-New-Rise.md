@@ -47,7 +47,7 @@ Reward: Weapons（ケルティック、ペルシウス、ナイトブリンガ�
 100: room3 + 悪霊部屋 + イルシャ + room1 + ギブネン
 
 ■ GlenVerna
-Taiko: Room3(Rabit × 1) BOSS変更なし。
+Taiko: Room3(Rabbit × 1) BOSS変更なし。
 Reward: Weapons（ケルティック、ペルシウス、ナイトブリンガー）、リファインド防具
 
 ■ Grade(weapons)
