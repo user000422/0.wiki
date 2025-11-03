@@ -25,7 +25,7 @@ JT 10株
 Title 黄色の変異体の欠片（60日）
 ★★★ 王政ES ★★★
 メンバーシップ維持
-★ 細工優先度: セレニオス（ヒーリング回復量） > デスマーカー20
+★ 細工優先度: デスマーカー20
 北米: 11月NewRise確定 https://www.nexon.com/mabinogi/news/32244/removal-of-apocalypse-raid-subject-theta
 12月からコンボカードは本当にバトルメンバーシップで無期限
 
