@@ -29,6 +29,7 @@ Title 黄色の変異体の欠片（60日） & 絶命エンチャ
 ★ 細工優先度: デスマーカー20
 北米: 11月NewRise確定 https://www.nexon.com/mabinogi/news/32244/removal-of-apocalypse-raid-subject-theta
 12月からコンボカードは本当にバトルメンバーシップで無期限
+凝縮された力の欠片1個 = Coin 20個
 
 ・3層ヘイロー
 コーギー採用
