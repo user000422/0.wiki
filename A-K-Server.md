@@ -41,6 +41,8 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 2025/09/11: Update EchoStone(シードフィナハ)
 2025/09/25: Update EchoStone(追加スロット)
 2025/11/06: Test Server > brileteth Gate4
+   最小入場装備レベルは1200 強化スティンガー
+2025/12/06: エタニティー戦闘テスト開始（募集したミレシアンで）
 ```
 
 ```
