@@ -1,8 +1,6 @@
 ```
 ■ Schedule
 
-日清食品ホールディングス（2897）: 10株 未
-
 日本成長戦略本部　投資促進策
 https://www.jiji.com/jc/article?k=2025110400113&g=eco
 
