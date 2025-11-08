@@ -18,6 +18,7 @@ https://www.jiji.com/jc/article?k=2025110400113&g=eco
 11月28日: MNP LINMO切替
 
 11月: ふるさと納税
+> 4,400,000
 
 スマホすらっくログイン
 
