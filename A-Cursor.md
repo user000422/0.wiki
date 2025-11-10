@@ -13,6 +13,12 @@ https://dev.classmethod.jp/articles/cursor-1-0-new-feature-review/<br>
 
 <br>
 
+# Model
+Composer1: 精度良い 安い
+Sonnet4.5: 精度良い 高すぎる
+
+<br>
+
 # Dashboard（webマイページ）
 **■Usage**<br>
 Token使用量を確認。<br>
