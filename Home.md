@@ -4,7 +4,7 @@
 日本成長戦略本部　投資促進策
 https://www.jiji.com/jc/article?k=2025110400113&g=eco
 
-Dd55555
+Gg5ggggg_ ←記号も
 
 30歳からでも戦える分野
 研究・エンターテイメント
