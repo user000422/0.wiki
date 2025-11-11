@@ -2,9 +2,6 @@
 ```
 ■ Note
 
-■ Grand C
-3: berna & Bri
-
 ■ rate
 100M = 6,500円 ～ 6,800円
 High quolity Saiku: 170円（2.5M）
