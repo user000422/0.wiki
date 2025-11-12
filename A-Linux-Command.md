@@ -227,6 +227,7 @@ chmod -R 777 /tmo # ディレクトリ配下を全て変更
 
 # chown 権限所持者変更
 chown sampleuser /tmp/sample.txt
+chown sampleuser/samplegrp /tmp/sample.txt # 所有者とグループを同時に変更
 chown -R sampleuser /tmp # -R ディレクトリ配下すべて変更
 
 # chgrp 権限所持グループ変更
