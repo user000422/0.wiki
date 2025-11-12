@@ -20,22 +20,11 @@ Elin冒険日誌（Cait Sith 笛） 2/20 - 3/20
 [2024/05] Update Magic atack:        Japan: 2025/07/16（Delay 2か月）（MagicAtack仕様変更 ヴィヴァーチェMagic）
 [2024/04] Update debuff unify:       Japan: 2025/08/20（Delay 4か月）（デバフ統一 持続時間改善 保護弱体）
 [2024/12] Update G27:                Japan: 2025/08/20（Delay 8か月）
-[2025/xx] Update brilech:            Japan: 2025/09/17（Delay xか月）
+[2025/01] Update brilech:            Japan: 2025/09/17（Delay 8か月）
 [2024/04] Update pierce robe:        Japan: 2025/xx/xx（Delay xか月）
-
+[2024/07] New Rise:                  Japan: 2025/11/19（Delay 4か月）ダンジョン改変 装備等級 細工
 -----
 
-2025/07/10: New Rise
-  > ダンジョン改変（ネアル テフ上限撤廃 クロムバス緩和 ベルナ緩和 アルビ輝く玉ダンジョン）
-  > 装備等級 装備継承 ナイトブリンガー（ヒールワンド 片手斧）
-  > アルカナ切り替え AP10
-  > 細工改善（ランク撤廃）
-  > リファインド改善
-  > 
-2025/07/24:
-  > ステータス均一化（種族差廃止）
-  > 学会支援緩和
-  > 年齢によるレベルアップ時ステータス増加廃止（均一化）
 2025/07/31: New Arcana(Test server)
 2025/08/12: New Arcana(Main server)
 2025/09/11: Update EchoStone(シードフィナハ)
