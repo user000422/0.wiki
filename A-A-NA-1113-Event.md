@@ -1,4 +1,32 @@
 ```
+Dunbarton Dwellers Compact Doll Bag Box
+Dunbarton Dwellers Doll Bag Box
+Bag Size: 13x13
+Bag Inventory Size
+Compact: 4x2
+Non-compact: 4x3
+Doll Summon Time: 150 min.
+Summoning Effects:
+Min. Damage +21
+Max. Damage +24
+Strength +20
+Dexterity +20
+Intelligence +20
+Will +20
+Luck +20
+Critical +7
+Magic Protection +8
+Magic Defense +8
+Protection +8
+Defense +8
+Magic Attack +10
+Music Buff Effect +1
+Music Buff Duration +8
+Movement Speed +3%
+Collects Gold, Ore, Gems, Weaving/Sheep Shearing, Tailoring Materials, Artifacts, Shyllien Ecology, Rare Mineralogy, Fynni Gems, Herbs, Commerce
+```
+
+```
 マスタープラン:ニューライズイベント
 大規模なアップデートには、より大きなマスタープランイベントが必要です!より強力なバフ、新しい報酬、そして別のフェルグセウス武器を獲得するチャンス!詳細は後述!
 
