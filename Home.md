@@ -1,6 +1,8 @@
 ```
 ■ Schedule
 
+11/17 午前休
+
 日本成長戦略本部　投資促進策
 https://www.jiji.com/jc/article?k=2025110400113&g=eco
 
