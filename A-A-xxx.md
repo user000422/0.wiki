@@ -69,7 +69,9 @@ Several dungeons have been rehauled to help streamline growth for Milletians as 
 
 Hardmode Adv. Uladh Dungeons (Alby, Ciar, and Rundal)
 
-The entry system into the Hardmode Advanced Dungeons has been updated.
+--- --- --- --- ---
+
+■ HDダンジョンの入場システム更新
 Passes are no longer needed to enter any of the 3 dungeons.
 When standing on the altar, clicking the Goddess Statue will now prompt players to either deposit 1 Gold or to drop an item that can be offered for entry.
 With this change, the Hardmode Normal versions of Alby, Ciar, and Rundal dungeons have been removed.
