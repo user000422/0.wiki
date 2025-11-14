@@ -1,15 +1,12 @@
 ```
 Dunbarton Dwellers Bag
-Bag Size: 13x13
-Bag Inventory Size: 4x2
+Bag Size: 13x13, Bag Inventory Size: 4x2
 Doll Summon Time: 150 min.
 
-Max. Damage +24
+Max Damage +24, Magic Attack +10
 Str Dex Int Will Luck +20
 Critical +7
-Magic Protection, Magic Defense +8
-Protection, Defense +8
-Magic Attack +10
+Protection, Defense, Magic Protection, Magic Defense +8
 Music Buff Effect +1
 Music Buff Duration +8
 Movement Speed +3%
