@@ -3,15 +3,15 @@
 
 11/17 午前休
 
+U-Nextキャンペーン: 今回のリトライキャンペーン登録期限 11/26
+区Paypayキャンペーン: https://www.city.adachi.tokyo.jp/s-shinko/7adachi-premium.html
+
 日本成長戦略本部　投資促進策
 https://www.jiji.com/jc/article?k=2025110400113&g=eco
 
 Gg5ggggg_ ←記号も
 
-30歳からでも戦える分野
-研究・エンターテイメント
-
-マスク
+30歳からでも戦える分野: 研究・エンターテイメント
 
 1959 + 16（マント）+ 23（見守る）= 1998
 
