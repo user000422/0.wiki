@@ -8,6 +8,8 @@
 
 韓国 newrise 武器等級後のブリレフ上方修正感想
 https://arca.live/b/breaking/142124501?keyword=%EB%B8%8C%EB%A6%AC%EB%A0%88%ED%9D%90&p=10
+ヘイローは上方修正されない…！
+https://arca.live/b/breaking/142089988?keyword=%EB%B8%8C%EB%A6%AC%EB%A0%88%ED%9D%90&p=10
 
 反省点:
 60%集合してスタート（離れてると神罰受ける
