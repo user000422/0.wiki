@@ -1,7 +1,13 @@
+# 概要
+CI/CDは [ビルド] → [テスト] → [リリース] までを自動化します。<br>
+
+CI（Continuous Integration）… 継続的インテグレーション<br>
+
+CD（Continuous delivery）… 継続的デリバリー<br>
+
+<br>
+
+
 ```
-CI/CDは [ビルド] → [テスト] → [リリース] までを自動化します。
 
-CI（Cxxxx）= 継続的インテグレーション
-
-CD（Cxxx）= 継続的デリバリー
 ```
