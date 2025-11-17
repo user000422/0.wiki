@@ -3,7 +3,7 @@
 
 11/17 午前休
 
-月: パフューム作り アルビ不完全
+月: パフューム作り アルビ不完全 アポカリプス
 
 U-Nextキャンペーン: 今回のリトライキャンペーン登録期限 11/26
 区Paypayキャンペーン: https://www.city.adachi.tokyo.jp/s-shinko/7adachi-premium.html
