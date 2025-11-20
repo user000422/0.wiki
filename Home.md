@@ -1,11 +1,15 @@
 ```
 ■ Schedule
 
-[再度木人検証]
+★★★ 11月20日: MNP LINMO切替 ★★★
+
+★★★ U-Nextキャンペーン: 今回のリトライキャンペーン登録期限 11/26 ★★★
+
+[ 再度木人検証 ]
 
 マクロキーボード オルカン額見直し
 
-ガシ: 急所貫通 歪曲 フラガ 状態支援 + 精霊 星 > 崩壊
+ガシ: 急所貫通 歪曲 状態支援 星 > 崩壊
 
 韓国 newrise 武器等級後のブリレフ上方修正感想
 https://arca.live/b/breaking/142124501?keyword=%EB%B8%8C%EB%A6%AC%EB%A0%88%ED%9D%90&p=10
@@ -18,7 +22,7 @@ https://arca.live/b/breaking/142089988?keyword=%EB%B8%8C%EB%A6%AC%EB%A0%88%ED%9D
 ヘイローうさぎ当てない怠慢
 必須細工: 足闇討ち持続 手裏剣枚数
 
-U-Nextキャンペーン: 今回のリトライキャンペーン登録期限 11/26
+
 区Paypayキャンペーン: https://www.city.adachi.tokyo.jp/s-shinko/7adachi-premium.html
 
 日本成長戦略本部　投資促進策
@@ -41,7 +45,7 @@ Gg5ggggg_ ←記号も
 
 
 
-11月28日: MNP LINMO切替
+
 
 11月: ふるさと納税
 > 4,400,000
