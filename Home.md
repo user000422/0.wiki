@@ -5,7 +5,7 @@
 
 ★★★ U-Nextキャンペーン: 今回のリトライキャンペーン登録期限 11/26 ★★★
 
-区Paypayキャンペーン: https://www.city.adachi.tokyo.jp/s-shinko/7adachi-premium.html
+12月 区Paypayキャンペーン: https://www.city.adachi.tokyo.jp/s-shinko/7adachi-premium.html
 政府 投資促進策: https://www.jiji.com/jc/article?k=2025110400113&g=eco
 
 ★★★ メディア11月: 11月3日（月）- 23日（日）★★★
