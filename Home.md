@@ -28,7 +28,7 @@ Gg5ggggg_ ←記号も
 
 ■ Routine
 Day: [ 光る玉 3 ] [ Premium box ] [ フィニー笛 ]
-Week: [ ネアル 10 ] [ Glenn Bearna easy 3 ] [ アルバントーテム ]
+Week: [ ネアル 10 ] [ Glenn Bearna easy 3 ] [ Crom Bas ] [ アルバントーテム ]
 火曜: [ 冒険家の印章 パフューム ]
 
 サブ: [クジラ受け取り] [次元跳躍イベ EN選択]
