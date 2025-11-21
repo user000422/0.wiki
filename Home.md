@@ -6,14 +6,19 @@
 ★★★ U-Nextキャンペーン: 今回のリトライキャンペーン登録期限 11/26 ★★★
 
 区Paypayキャンペーン: https://www.city.adachi.tokyo.jp/s-shinko/7adachi-premium.html
+政府 投資促進策: https://www.jiji.com/jc/article?k=2025110400113&g=eco
 
-日本成長戦略本部　投資促進策
-https://www.jiji.com/jc/article?k=2025110400113&g=eco
+★★★ メディア11月: 11月3日（月）- 23日（日）★★★
 
 Gg5ggggg_ ←記号も
 
 30歳からでも戦える分野: 研究・エンターテイメント
 
+11月: ふるさと納税
+> 4,400,000
+
+美容院: 11月09日（日）16:00
+歯医者: 定期検診 1月10日以降
 ```
 
 ```
@@ -44,11 +49,7 @@ https://arca.live/b/breaking/142089988?keyword=%EB%B8%8C%EB%A6%AC%EB%A0%88%ED%9D
 ヘイローうさぎ当てない怠慢
 必須細工: 足闇討ち持続 手裏剣枚数
 
-
-
-
 1992 + 16（マント）+ 23（見守る）= 2031
-
 
 ファメス
 ノーザン全部位作成
@@ -56,24 +57,12 @@ https://arca.live/b/breaking/142089988?keyword=%EB%B8%8C%EB%A6%AC%EB%A0%88%ED%9D
 ウォッシュタオル: カバン
 プール: 水着 キャップ ゴーグル
 
-★★★ メディア11月: 11月3日（月）- 23日（日）★★★
-
-
-
-
-
-11月: ふるさと納税
-> 4,400,000
-
 iPhone17:
   ケース: NIMASO https://nimaso.co.jp/products/iphone-17-series-case-ss
   フィルム: NIMASO https://nimaso.co.jp/collections/iphone-17-screen-protectors/products/iphone-17-series-screen-protector-auto-dust-removal-frame
   アクションボタン: 位置情報オンオフ
 
 スマホすらっくログイン
-
-美容院: 11月09日（日）16:00
-歯医者: 定期検診 1月10日以降
 
 メンバーシップ維持
 ★ 細工優先度: デスマーカー20 > 闇討ち持続 足 > 手裏剣 大地陣 枚数> アンカーラッシュ 足
