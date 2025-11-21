@@ -4,8 +4,20 @@
 ★★★ 11月20日: MNP LINMO切替 ★★★
 
 ★★★ U-Nextキャンペーン: 今回のリトライキャンペーン登録期限 11/26 ★★★
+
+区Paypayキャンペーン: https://www.city.adachi.tokyo.jp/s-shinko/7adachi-premium.html
+
+日本成長戦略本部　投資促進策
+https://www.jiji.com/jc/article?k=2025110400113&g=eco
+
+Gg5ggggg_ ←記号も
+
+30歳からでも戦える分野: 研究・エンターテイメント
+
 ```
+
 ```
+■ MBNG
 [ アルバントーテム ] [ アポカリ特性削除 ] [ 防具の細工移転料金把握 ] [ ベルナ3周 ]
 サブアカウントでクジラ受け取り。
 
@@ -33,14 +45,7 @@ https://arca.live/b/breaking/142089988?keyword=%EB%B8%8C%EB%A6%AC%EB%A0%88%ED%9D
 必須細工: 足闇討ち持続 手裏剣枚数
 
 
-区Paypayキャンペーン: https://www.city.adachi.tokyo.jp/s-shinko/7adachi-premium.html
 
-日本成長戦略本部　投資促進策
-https://www.jiji.com/jc/article?k=2025110400113&g=eco
-
-Gg5ggggg_ ←記号も
-
-30歳からでも戦える分野: 研究・エンターテイメント
 
 1992 + 16（マント）+ 23（見守る）= 2031
 
