@@ -27,13 +27,12 @@ Gg5ggggg_ ←記号も
 [ 特性並び替え マクロ設定 ] [ 防具の細工移転 ]
 
 ■ Routine
-Day: [ 光る玉 3 ] [ Premium box ] [ フィニー笛 ]
+Day: [ 光る玉 3: サブ込み ] [ Premium box ] [ フィニー笛 ]
 Week: [ ネアル 10 ] [ Glenn Bearna easy 3 ] [ Crom Bas ] [ アルバントーテム ]
 火曜: [ 冒険家の印章 パフューム ]
 
 サブ: [クジラ受け取り] [次元跳躍イベ EN選択]
 
-8kill8kill
 
 メンバーシップ維持
 細工キット: 11/12
