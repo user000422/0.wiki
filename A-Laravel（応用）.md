@@ -252,3 +252,7 @@ LaravelおよびPHPのバージョンを最新にすること。<br>
 
 <br>
 
+バイパス設定（シークレットキーでメンテ中も標準画面へアクセス可能）<br>
+https://readouble.com/laravel/11.x/ja/configuration.html<br>
+<br>
+
