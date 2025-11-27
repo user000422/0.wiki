@@ -7,6 +7,8 @@ CD（Continuous delivery）… 継続的デリバリー<br>
 
 <br>
 
+**■料金**<br>
+xxxxx<br>
 
 ```
 
