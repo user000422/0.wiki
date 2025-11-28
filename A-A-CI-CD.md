@@ -5,6 +5,9 @@ CI（Continuous Integration）… 継続的インテグレーション<br>
 
 CD（Continuous delivery）… 継続的デリバリー<br>
 
+**CI/CDの導入メリット**<br>
+ヒューマンエラーを防ぐことができる。<br>
+
 <br>
 
 **■料金**<br>
