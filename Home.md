@@ -24,6 +24,8 @@ Gg5ggggg_ ←記号も
 日大シラバス検索: https://syllabus.dld.nihon-u.ac.jp/student
 
 30歳からでも戦える分野: 研究・エンターテイメント
+
+2026/07 LINEMOキャンペーン Paypayポイント10,000
 ```
 
 ```
