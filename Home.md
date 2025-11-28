@@ -27,7 +27,7 @@ Gg5ggggg_ ←記号も
 ```
 ■ MBNG Routine
 Day: [ 光る玉 3: サブ込み ] [ Premium box ] [ フィニー笛 ]
-Week: [ ネアル 10 ] [ Glenn Bearna easy 3 ] [ Crom Bas ] [ アルバントーテム ]
+Week: [ ネアル 10 ] [ Glenn Bearna × 3 ] [ Crom Bas 4PC × 10 ] [ アルバントーテム ]
 火曜: [ 冒険家の印章 パフューム ]
 
 29日～30日: レベリング（メンバーシップ対策）
