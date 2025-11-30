@@ -36,7 +36,11 @@ name: sample
 
 # イベント
 on: push
+
+# ジョブ（複数ジョブ可能）
 jobs:
+
+  # 1つ目のジョブ
   hello:
     runs-on: ubuntu-latest
     steps:
