@@ -21,3 +21,25 @@ name: ワークフロー名
 on:
 ```
 <br>
+
+# GitHub Actions
+汎用的なワークフローエンジン<br>
+
+**■ワークフローファイル**<br>
+yaml形式のワークファイルをリポジトリへ追加するだけで実行可能。
+
+配置 `.github/workflows` ※ここ以外へ配置しても動作しません。<br>
+
+```
+name: ワークフロー名
+on: push
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello, world"
+```
+<br>
+
+
+
