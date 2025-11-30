@@ -30,8 +30,11 @@ yaml形式のワークファイルをリポジトリへ追加するだけで実�
 
 配置 `.github/workflows` ※ここ以外へ配置しても動作しません。<br>
 
-```
-name: ワークフロー名
+```yaml
+# ワークフロー名
+name: sample
+
+# イベント
 on: push
 jobs:
   hello:
