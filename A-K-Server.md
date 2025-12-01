@@ -19,11 +19,11 @@ Korea
 [2024/04] Update debuff unify:       Japan: 2025/08/20（Delay 4か月）（デバフ統一 持続時間改善 保護弱体）
 [2024/12] Update G27:                Japan: 2025/08/20（Delay 8か月）
 [2025/01] Update brilech:            Japan: 2025/09/17（Delay 8か月）
-[2024/04] Update pierce robe:        Japan: 2025/xx/xx（Delay xか月）
-[2024/07] New Rise:                  Japan: 2025/11/19（Delay 4か月）ダンジョン改変 装備等級 細工
+[2025/04] Update pierce robe:        Japan: 2025/xx/xx（Delay xか月）
+[2025/07] New Rise:                  Japan: 2025/11/19（Delay 4か月）ダンジョン改変 装備等級 細工
+[2025/08] Update New Arcana:         Japan: 2025/12/xx（Delay 4か月）
 -----
 
-2025/07/31: New Arcana(Test server)
 2025/08/12: New Arcana(Main server)
 2025/09/11: Update EchoStone(シードフィナハ)
 2025/09/25: Update EchoStone(追加スロット)
