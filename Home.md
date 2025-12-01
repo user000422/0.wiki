@@ -34,7 +34,7 @@ https://www.sbishinseibank.co.jp/lp/cam_welcome.html?intcid=sbihyper_fes_2509_bt
 
 ```
 ■ MBNG Routine
-Day: [ 光る玉 3: サブ込み ] [ Premium box ] [ フィニー笛 ]
+Day: [ 光る玉 3 ] [ Premium box ] [ フィニー笛 ]
 Week: [ ネアル 10 ] [ Glenn Bearna × 3 ] [ Crom Bas 4PC × 10 ] [ アルバントーテム ]
 火曜: [ 冒険家の印章 パフューム ]
 
