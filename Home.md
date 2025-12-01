@@ -15,7 +15,7 @@
 12月 区Paypayキャンペーン: https://www.city.adachi.tokyo.jp/s-shinko/7adachi-premium.html
 政府 投資促進策: https://www.jiji.com/jc/article?k=2025110400113&g=eco
 
-Gg5ggggg_ ←記号も
+
 
 オルカン額見直し: 月2万に
 
@@ -128,6 +128,8 @@ iPhone17:
 
 REGALベルト
 https://www.regal.co.jp/shop/g/gTS89B______B_______/
+
+Gg5ggggg_ ←記号も
 
 ヘッドセット
 
