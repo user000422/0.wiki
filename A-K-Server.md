@@ -1,10 +1,5 @@
 
 ```
-■ Dungeon limit
-報酬limit アカウントShare（テフ、バス、ベルナ）。上限は既存のまま。追加ticket（NPC販売）。
-```
-
-```
 Korea
 [2024/08] New Destiny astrology:     Japan: 2025/01/22（Delay 5か月）
 [2024/10] Update Partner:            Japan: 2025/03/19（Delay 5か月）
