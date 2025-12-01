@@ -15,8 +15,6 @@
 12月 区Paypayキャンペーン: https://www.city.adachi.tokyo.jp/s-shinko/7adachi-premium.html
 政府 投資促進策: https://www.jiji.com/jc/article?k=2025110400113&g=eco
 
-
-
 オルカン額見直し: 月2万に
 
 美容院: 11月09日（日）16:00
