@@ -67,7 +67,7 @@ memo: Echo stone（ヒュドラ保護13） 150M 即売 09/29
 **■装備種類**
 | series | head | hand |
 | --- | --- | --- |
-| Ultimate geass | 帽子 | 手袋 |
+| Ultimate geass | 帽子 | Gloves |
 | Brian intense | 兜 | Gauntlet |
 <br>
 
