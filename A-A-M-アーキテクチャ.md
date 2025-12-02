@@ -18,7 +18,7 @@ Dark Night: 死亡で再使用可状態になる。ラデカはならない。
 
 ■ Music Best
 楽器（Efect 20, Got Efect 10）
-楽器（Got Efect 10, Got ratio 3～6）
+楽器（Got Efect 10, Got ratio 6）
 
 ■ Ast
 法王（CT減少）: 0:0.4s, 20:0.8s, 30:1s
