@@ -68,7 +68,7 @@ memo: Echo stone（ヒュドラ保護13） 150M 即売 09/29
 | シリーズ | 頭 | 手 |
 | --- | --- | --- |
 | Ultimate Geass | 帽子 | 手袋 |
-| B intense | 兜 | ガントレット |
+| Brian intense | 兜 | ガントレット |
 <br>
 
 **■schedule**
