@@ -95,8 +95,6 @@ New Rise レベリング:
 デバフ更新: スターサイン
 デバフ: 裏面
 
-継承: ウィングシューズ 欠片90消費
-
 韓国 newrise 武器等級後のブリレフ上方修正感想
 https://arca.live/b/breaking/142124501?keyword=%EB%B8%8C%EB%A6%AC%EB%A0%88%ED%9D%90&p=10
 ヘイローは上方修正されない…！
