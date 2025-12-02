@@ -58,17 +58,17 @@ memo: Echo stone（ヒュドラ保護13） 150M 即売 09/29
 ```
 <br>
 
-**■ Erg 経験値（改造 stone）**
+**■ Erg exp（改造 stone）**
 | Lv.1 | Lv.2 | Lv.3 |
 | --- | --- | --- |
 | 6,111 | 11,426 | 23,987 |
 <br>
 
 **■装備種類**
-| シリーズ | 頭 | 手 |
+| series | head | hand |
 | --- | --- | --- |
 | Ultimate geass | 帽子 | 手袋 |
-| Brian intense | 兜 | ガントレット |
+| Brian intense | 兜 | Gauntlet |
 <br>
 
 **■schedule**
