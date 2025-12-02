@@ -79,16 +79,7 @@ Erg exp 150（ドロップ品）
 | --- | --- | --- | --- |
 | Ultimate geass | 帽子 | Gloves | Heavy boots　|
 | Brian intense | 兜 | Gauntlet | Heavy boots |
-| Brian intense | | | |
-<br>
-
-**■schedule**
-| 項目 | detail |
-| --- | --- |
-| Title | every Friday |
-| combo card | Limit: 6/24 |
-| 月1 saiku sample | next buy 6/17 |
-| ファメス追加キー | Limit |
+| Brian crash | 帽子 | Gloves | |
 <br>
 
 | monster | coin(max) |
