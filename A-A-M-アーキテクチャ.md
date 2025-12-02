@@ -65,22 +65,6 @@ memo: Echo stone（ヒュドラ保護13） 150M 即売 09/29
 エリン冒険日誌（1か月間 競売場手数料30%割引クーポン フェニックスの笛）<br>
 PreSeason: 2024/07/17<br>
 
-**■routine**
-| 項目 | detail |
-| --- | --- |
-| ファメス | every month |
-| | |
-| GlenVerna | every week（Sat） |
-| Crombas | every week（Sat） |
-| Apocalypse | every week（Wed） |
-| 物々交換 | every week |
-| | |
-| Premium box | every day |
-| フィニー笛 | every day |
-| 王政 ES buy | every day |
-| テフ | |
-<br>
-
 **■schedule**
 | 項目 | detail |
 | --- | --- |
