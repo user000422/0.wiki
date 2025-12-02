@@ -57,5 +57,9 @@ stepsは複数指定可能。<br>
 
 <br>
 
+# Actions（アクション）
+**■GitHub Marketplace**<br>
+アクションを探すことができる。<br>
+https://github.com/marketplace<br>
 
 
