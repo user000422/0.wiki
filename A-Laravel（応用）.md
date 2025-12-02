@@ -256,3 +256,8 @@ LaravelおよびPHPのバージョンを最新にすること。<br>
 https://readouble.com/laravel/11.x/ja/configuration.html<br>
 <br>
 
+メンテナンスモード時はスケジュールが止まる。<br>
+メンテナンス時もスケジュールを実行したい場合は `Schedule::command('emails:send')->evenInMaintenanceMode();` <br>
+
+<br>
+
