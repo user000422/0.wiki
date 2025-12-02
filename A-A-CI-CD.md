@@ -41,6 +41,7 @@ on: push
 jobs:
   # 1つ目のジョブ
   hello:
+    # ランナー（ジョブの実行環境）
     runs-on: ubuntu-latest
     steps:
       - run: echo "Hello, world"
