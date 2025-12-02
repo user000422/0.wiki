@@ -45,6 +45,11 @@ jobs:
     steps:
       - run: echo "Hello, world"
 ```
+
+**■steps**<br>
+stepsは複数指定可能。<br>
+シェルコマンドの実行とアクションの呼び出しが可能。<br>
+
 <br>
 
 
