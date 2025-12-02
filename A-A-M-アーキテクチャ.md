@@ -75,10 +75,10 @@ Erg exp 150（ドロップ品）
 <br>
 
 **■装備種類**
-| series | head | hand |
+| series | head | hand | shoes |
 | --- | --- | --- |
-| Ultimate geass | 帽子 | Gloves |
-| Brian intense | 兜 | Gauntlet |
+| Ultimate geass | 帽子 | Gloves | |
+| Brian intense | 兜 | Gauntlet | Heavy boots |
 <br>
 
 **■schedule**
