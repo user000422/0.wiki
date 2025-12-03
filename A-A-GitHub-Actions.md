@@ -1,14 +1,5 @@
 # 概要
-CI/CDは [ビルド] → [テスト] → [リリース] までを自動化します。<br>
-
-CI（Continuous Integration）… 継続的インテグレーション<br>
-
-CD（Continuous delivery）… 継続的デリバリー<br>
-
-**■CI/CDの導入メリット**<br>
-ヒューマンエラーを防ぐことができる。<br>
-
-<br>
+汎用的なワークフローエンジン<br>
 
 **■料金**<br>
 パブリックリポジトリの場合は無料。<br>
@@ -17,17 +8,7 @@ CD（Continuous delivery）… 継続的デリバリー<br>
 
 <br>
 
-```yml
-name: ワークフロー名
-
-on:
-```
-<br>
-
-# GitHub Actions
-汎用的なワークフローエンジン<br>
-
-**■ワークフローファイル**<br>
+# ワークフローファイル
 yaml形式のワークファイルをリポジトリへ追加するだけで実行可能。
 
 配置 `.github/workflows` ※ここ以外へ配置しても動作しません。<br>
@@ -63,5 +44,3 @@ stepsは複数指定可能。<br>
 **■GitHub Marketplace**<br>
 アクションを探すことができる。<br>
 https://github.com/marketplace<br>
-
-
