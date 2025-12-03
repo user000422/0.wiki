@@ -38,6 +38,11 @@ push … git push<br>
 
 ```yaml
 on: push
+
+# push はフィルターを使用して細かく制御することができる
+on: push
+  branches:
+    - main
 ```
 
 <br>
