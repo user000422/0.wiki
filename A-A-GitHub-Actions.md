@@ -54,6 +54,7 @@ stepsは複数指定可能。<br>
 
 ```yaml
 steps:
+  - name: Sample Step
   - run: echo "Hello, world"
 ```
 
