@@ -24,10 +24,12 @@ on: push
 jobs:
   # 1つ目のジョブ
   hello:
+    name: Sample Job
     # ランナー（ジョブの実行環境 ubuntu、windows、macの3種類から選択）
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Hello, world"
+      - name: Sample step
+        run: echo "Hello, world"
 ```
 
 <br>
