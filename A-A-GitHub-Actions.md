@@ -30,9 +30,15 @@ jobs:
       - run: echo "Hello, world"
 ```
 
+<br>
+
 ■on<br>
 起動イベントを指定する。複数イベントの指定も可能。<br>
 push … git push<br>
+
+```yaml
+on: push
+```
 
 <br>
 
