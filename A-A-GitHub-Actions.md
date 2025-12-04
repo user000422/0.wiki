@@ -31,7 +31,11 @@ jobs:
     name: Sample Job
     # ランナー（ジョブの実行環境 ubuntu、windows、macの3種類から選択）
     runs-on: ubuntu-latest
+
     steps:
+      # 2023頃 v4 導入
+      - uses: actions/checkout@v4
+
       - name: Sample step
         run: echo "Hello, world"
 ```
