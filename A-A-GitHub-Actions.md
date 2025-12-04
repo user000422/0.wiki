@@ -50,6 +50,12 @@ on: push
 on: push
   branches:
     - main
+
+# プルリクエスト
+on:
+  pull_request:
+    types:
+      - opened
 ```
 
 <br>
