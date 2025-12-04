@@ -85,5 +85,28 @@ https://github.com/marketplace<br>
 
 # （応用）PHPUnit
 ```yaml
+jobs:
+  test:
+    name: Test Job
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: oci8, pdo_oci, mbstring
+
+      - name: Install Composer
+        run: composer install --no-interaction --prefer-dist
+
+      - name: Copy env
+        run: cp .env.example .env
+
+      - name: Generate key
+        run: php artisan key:generate
 ```
+
+CIでは「そのスイートにあるテストは全部回す」が普通です。※GPT5.1<br>
 <br>
