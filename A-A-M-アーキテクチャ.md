@@ -129,78 +129,7 @@ Now: 2,000枚 + 0枚（Material 0個）<br>
 ケルト神話（アイルランド神話） 伝承 魔法 冬 オーロラ 宝石 戯曲 聖<br>
 アイルランド神話「フェアリー」にエルフ関連の登場人物が多い<br>
 
-**■Ruin Bow**<br>
-エルグ転移（転移後も専用化はされない） → `Saiku` → `ES: Souhaku` → `Red stone`<br>
-「Abyssal Orb x 8」「Blazing Flame Essence x 5」「Ominous Ore x 3」<br>
-「Abyssal Orb x 5」「Blazing Flame Essence x 1」「Ominous Ore x 1」<br>
-
 <br>
-
-**■Saiku**<br>
-
-| 部位 | 優先度 | set effect | effect |
-| --- | --- | --- | --- |
-| 頭 | | B intense | crash ショット範囲 |
-| 頭 | | | フレイマー持続 |
-| 頭 | | Magic Power | スターサインスプレッド範囲 |
-| 頭 | | B intense | lance charge CT |
-|||||
-| 手 | | 攻撃速度 | デスマーカー増加 |
-| 手 | | B intense | lance charge damage |
-| 手 | | B intense | マグナムショット damage |
-| 手 | STOP | セレニオス | マグナムショット damage |
-|||||
-| 体 | | | revolve shock範囲 |
-| 体 | | セレニオス | 遠距離攻撃最大 |
-|||||
-| 足 | STOP | move speed | グラビテーショナルプル範囲 |
-| 足 | | move speed | アンカー距離 |
-| 足 | ★ | move speed | ウィンドブラスト範囲 |
-| 足 | | move speed | アルケミマスタリ（火 or 水）|
-| 足 | | move speed | 保護 5 |
-|||||
-| アクセ | | 荒っぽい | lance charge damage |
-| アクセ | STOP | 荒っぽい | smash damage |
-| アクセ | | 荒っぽい | マグナムショット damage |
-| アクセ | STOP | | ヴィヴァーチェ魔法詠唱 |
-
-<br>
-
-**■Brast Lancer**<br>
-
-| skill | efect | 細工 |
-| --- | --- | --- |
-| Focus edge | 2連突き | |
-| Impact crash | 一直線上の敵を攻撃 | クロスバスターダメージ |
-| Spiral vortex | 範囲薙ぎ払い 3000% | クローザーダメージ |
-| Charge Assault | 突進 | lance charge 突進距離 |
-| Over drive | 爆発突き 直方形状 | lance charge |
-| Annihilation | 奥義 | lance charge |
-
-<br>
-
-**■Brast Lancer**
-| part | name | saiku | set efect |
-| --- | --- | --- | --- |
-| 頭 | B intense | lance charge CT | max damage 4 |
-| 体 | | | |
-| 手 | imperial | lance charge damage | rage impact |
-| 足 | move speed | | |
-| アクセ | 荒っぽい | lance charge damage | |
-
-<br>
-
-**■Elemental knight**
-| part | name | saiku | smash |
-| --- | --- | --- | --- |
-| 頭 | Thames Plate | | 3 |
-| 体 | マジェ | | 7 |
-| 手 | imperial | | |
-| 足 | move speed | | |
-| アクセ | 荒っぽい | | |
-
-■**Sacred Guard**<br>
-ケルティックロイヤルバトルアックス + 盾（ペルシウス or ナイトブリンガー）<br>
 
 **■ジャーナル**<br>
 初級: 600点（1回 +30点）<br>
