@@ -87,7 +87,7 @@ https://github.com/marketplace<br>
 ```yaml
 jobs:
   test:
-    name: Test Job
+    name: Sample Job
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -98,12 +98,15 @@ jobs:
           php-version: '8.3'
           extensions: oci8, pdo_oci, mbstring
 
+      # 【Laravel】Composerのインストール
       - name: Install Composer
         run: composer install --no-interaction --prefer-dist
 
+      # 【Laravel】envのコピー
       - name: Copy env
         run: cp .env.example .env
 
+      # 【Laravel】キーの作成
       - name: Generate key
         run: php artisan key:generate
 ```
