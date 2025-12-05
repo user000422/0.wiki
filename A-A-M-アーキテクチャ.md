@@ -89,6 +89,12 @@ Erg exp 150（ドロップ品）
 | Brian crash | Hat | Gloves | shoes |
 <br>
 
+**Crombas coin**
+| Easy | Basic |
+| --- | --- |
+| | 22 |
+<br>
+
 | monster | coin(max) |
 | --- | --- |
 | Crocodile, Lion | 1,000 |
