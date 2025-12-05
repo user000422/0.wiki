@@ -89,7 +89,8 @@ Erg exp 150（ドロップ品）
 | Brian crash | Hat | Gloves | shoes |
 <br>
 
-**Crombas coin**
+**Crombas coin**<br>
+Material: coin:15,000 s（75 items）
 | Easy | Basic |
 | --- | --- |
 | | 22 |
@@ -100,11 +101,6 @@ Erg exp 150（ドロップ品）
 | Crocodile, Lion | 1,000 |
 | White dragon | 2,500 |
 <br>
-
-**■crombas**<br>
-Material: coin:15,000 s（75 items）<br>
-1 week = coin:660（66 × 10周）。<br>
-Now: 2,000枚 + 0枚（Material 0個）<br>
 
 番号は各URLで共有している（だから被ることがない）<br>
 現在のMAX値 ` 10553 ` <br>
