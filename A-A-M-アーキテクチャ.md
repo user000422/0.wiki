@@ -81,7 +81,7 @@ Erg exp 150（ドロップ品）
 | 3,899 | 9,214 | 21,775 | 51,458 |
 <br>
 
-**■Type of Equipment**
+**Type of Equipment**
 | series | head | hand | legs |
 | --- | --- | --- | --- |
 | Ultimate geass | Hat | Gloves | Heavy boots　|
