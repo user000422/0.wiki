@@ -33,6 +33,9 @@ jobs:
     # ランナー（ジョブの実行環境 ubuntu、windows、macの3種類から選択）
     runs-on: ubuntu-latest
 
+    # タイムアウト（すべてのワークフローに必ず設定すること ※デフォルトが360分のため）
+    timeout-minutes: 1
+
     steps:
       # 2023頃 v4 導入
       - uses: actions/checkout@v4
