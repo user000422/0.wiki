@@ -59,6 +59,7 @@ on: push
 # プルリクエスト
 on:
   pull_request:
+    # アクティビティタイプ
     types:
       - opened
 ```
@@ -72,6 +73,9 @@ stepsは複数指定可能。<br>
 ```yaml
 steps:
   - name: Sample Step
+
+  # アクション「checkout」: リポジトリからソースの連携が可能になります
+  - uses: actions/checkout@v4
   - run: echo "Hello, world"
 ```
 
