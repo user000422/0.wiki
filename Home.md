@@ -26,6 +26,8 @@ http://paypay.ne.jp/event/tokyo-adachi-city-gift-vouchers-20251210
 1人最大10口まで購入可能
 ※つまり1口「1,200円」お得なチケット。MAXで「12,000円」お得。
 ※B券の対象店舗は限定的なためそこが落とし穴。良く調べること。
+対象店舗: https://2tsupay.com/paypay-adachi-2/
+A券 ベルクス
 
 政府 投資促進策: https://www.jiji.com/jc/article?k=2025110400113&g=eco
 
