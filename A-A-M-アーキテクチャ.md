@@ -98,6 +98,12 @@ Erg exp 150（ドロップ品）
 | Brian crash | Hat | Gloves | shoes |
 <br>
 
+ブリーレフ
+| 1回 | 5回 | 8回 |
+| --- | --- | --- |
+| 100,000 | 1,000,000 | 5,000,000 |
+
+
 **Crombas coin**<br>
 Material: coin:15,000 s（75 items）
 | Easy | Basic |
