@@ -4,22 +4,22 @@ Rewards can be received once per day, and reset at 7:00 AM PST.
 Each prize roll costs 100 points and will showcase 5 prizes with a rank (S, A, B, or C).
 If you don’t like your current rewards, you can return them and get Research Points refunded back.
 Refunded values are based on each reward’s rank.
-Note: You can only return Rank S returns 3 times each real life day, which reset daily at 7:00 AM PST.
-When accepting your rewards, you’ll be provided a list of your items!
-If you accept the current rewards, you cannot earn more Research Points or claim more rewards until 7:00 AM PST the following day.
+注意: ランク S のリターンは現実世界では 1 日に 3 回のみリターンでき、毎日午前 7 時 (太平洋標準時) にリセットされます。
+報酬を受け取る際に、アイテムのリストが提供されます。
+現在の報酬を承諾した場合、翌日の午前 7:00 (太平洋標準時) まで、追加の研究ポイントを獲得したり、追加の報酬を請求したりすることはできません。
 
 
 Reward List
 
 Rank S
 (Very Low Probability)
-Nightbringer Weapon Box (Sturdy)**
-Nightbringer Weapon Box (Fine)**
-Nightbringer Weapon Box (Exquisite)**
-Protective Level 7 Red Upgrade Stone (Event)
-Protective Level 7 Blue Upgrade Stone (Event)
-Lucky Step 6 Red Upgrade Stone
-Lucky Step 6 Blue Upgrade Stone
+Nightbringer Weapon Box (Sturdy)
+Nightbringer Weapon Box (Fine)
+Nightbringer Weapon Box (Exquisite)
+保護の赤い改造石7段
+保護の青い改造石7段
+幸運の赤い改造石6段
+幸運の青い改造石6段
 Rainbow Experience Fruit (Level 200)
 Glimmering Golden Supplement
 Special Artifact (5000%)
