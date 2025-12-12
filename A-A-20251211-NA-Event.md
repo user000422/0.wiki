@@ -31,13 +31,13 @@ Rank A
 保護の赤い改造石6段
 保護の青い改造石6段
 耐久度上昇のクリスタルハンマー
-Notorious Magic Powder (Event)
+ES用[優れた]魔法の粉
 AP 150 Potion
-Baltane Mission Crystal (x3)
+ベルテンミッションクリスタル（3倍）
 Mysterious Spirit Stone (300%)
-Pet Golden Experience Fruit (1000%)
+ペット経験値上昇の実 (1000%)
 Skill Training Seal (50)
-Golden Experience Fruit (2000%)
-Special Artifact (1000%)
+経験値上昇の実 (2000%)
+探検経験値上昇の欠片 (1000%)
 Finest Amplification Catalyst (Event)
 ```
