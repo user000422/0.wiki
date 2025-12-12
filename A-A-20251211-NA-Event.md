@@ -25,9 +25,9 @@ Glimmering Golden Supplement
 Special Artifact (5000%)
 
 Rank A
-Basic Erg Unlock 1st ~ 3rd Slot Material
-Intermediate Erg Unlock 1st ~ 3rd Slot Material
-Advanced Erg Unlock 1st ~ 3rd Slot Material
+初級エルグ解放素材 1等級～3等級
+中級エルグ解放素材 1等級～3等級
+上級エルグ解放素材 1等級～3等級
 Protective Level 6 Red Upgrade Stone (Event)
 Protective Level 6 Blue Upgrade Stone (Event)
 Crystal Hammer of Durability
