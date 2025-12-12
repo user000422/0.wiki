@@ -1,7 +1,8 @@
 ```
-Possible rewards are divided into four ranks: S, A, B, and C. You’ll have a chance to receive each of these ranks when rolling for your prizes!
-Rewards can be received once per day, and reset at 7:00 AM PST.
-Each prize roll costs 100 points and will showcase 5 prizes with a rank (S, A, B, or C).
+獲得できる報酬はS、A、B、Cの4つのランクに分かれています。
+賞品獲得のためにロールすると、各ランクの報酬を獲得するチャンスがあります！
+報酬は 1 日に 1 回受け取ることができ、太平洋標準時午前 7 時にリセットされます。
+各賞品ロールの費用は 100 ポイントで、ランク (S、A、B、または C) が付いた 5 つの賞品が表示されます。
 If you don’t like your current rewards, you can return them and get Research Points refunded back.
 Refunded values are based on each reward’s rank.
 注意: ランク S のリターンは現実世界では 1 日に 3 回のみリターンでき、毎日午前 7 時 (太平洋標準時) にリセットされます。
