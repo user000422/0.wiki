@@ -20,7 +20,7 @@ Nightbringer Weapon Box (Exquisite)
 保護の青い改造石7段
 幸運の赤い改造石6段
 幸運の青い改造石6段
-Rainbow Experience Fruit (Level 200)
+200レベル増加木の実
 Glimmering Golden Supplement
 Special Artifact (5000%)
 
