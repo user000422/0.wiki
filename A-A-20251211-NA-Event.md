@@ -30,7 +30,7 @@ Rank A
 上級エルグ解放素材 1等級～3等級
 保護の赤い改造石6段
 保護の青い改造石6段
-Crystal Hammer of Durability
+耐久度上昇のクリスタルハンマー
 Notorious Magic Powder (Event)
 AP 150 Potion
 Baltane Mission Crystal (x3)
