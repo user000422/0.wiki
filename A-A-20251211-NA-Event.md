@@ -39,5 +39,5 @@ Mysterious Spirit Stone (300%)
 Skill Training Seal (50)
 経験値上昇の実 (2000%)
 探検経験値上昇の欠片 (1000%)
-Finest Amplification Catalyst (Event)
+エルグ経験値カタリスト
 ```
