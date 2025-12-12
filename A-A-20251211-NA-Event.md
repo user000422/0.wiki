@@ -28,8 +28,8 @@ Rank A
 初級エルグ解放素材 1等級～3等級
 中級エルグ解放素材 1等級～3等級
 上級エルグ解放素材 1等級～3等級
-Protective Level 6 Red Upgrade Stone (Event)
-Protective Level 6 Blue Upgrade Stone (Event)
+保護の赤い改造石6段
+保護の青い改造石6段
 Crystal Hammer of Durability
 Notorious Magic Powder (Event)
 AP 150 Potion
