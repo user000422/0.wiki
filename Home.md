@@ -97,15 +97,7 @@ New Rise レベリング:
 ウォッシュタオル: カバン
 プール: 水着 キャップ ゴーグル
 
-iPhone17:
-  ケース: NIMASO https://nimaso.co.jp/products/iphone-17-series-case-ss
-  フィルム: NIMASO https://nimaso.co.jp/collections/iphone-17-screen-protectors/products/iphone-17-series-screen-protector-auto-dust-removal-frame
-  アクションボタン: 位置情報オンオフ
-
 スマホすらっくログイン
-
-REGALベルト
-https://www.regal.co.jp/shop/g/gTS89B______B_______/
 
 Gg5ggggg_ ←記号も
 
@@ -119,12 +111,7 @@ TIMEX
 はかりめ あなご　＞　目印: みつこしライオン像
 銀座 ちかみつ 六丁目　お肉ユッケ > 目印: 東銀座（駅
 
-一軒目食事メイン 二件目バー/居酒屋
-
 盾染色
-強制落ち: 9/28 14:51, 15:05
-
-グルーミー1本買っておく
 
 ■ EchoStone 8/24
 青Echo育て中
@@ -146,9 +133,6 @@ Blue: 20で42超えてたら育成続行。未満は分解。
 https://www.haier.com/jp/refrigerators/jr-n130c.shtml
 
 亀戸神社: 亀戸駅 → 都営バス（上２６）→ ゴール
-
-バス30: coin 9枚（4人:36枚）
-バス50: coin 15枚（4人:60枚）
 
 太古ライン 2025/08 : deer無視 魔攻2100PS↑メイジ、魔攻1900PS並みメイジ、バード破滅なし鬼演奏
 
