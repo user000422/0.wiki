@@ -1,4 +1,7 @@
 ```
+メインサーバ導入
+https://mabitem.memo.wiki/d/%b4%da%bb%aa/%a4%aa%c3%ce%a4%e9%a4%bb2025%2d12
+
 [生活協会]
 タラに[生活協会]が追加されます。
 
