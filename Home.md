@@ -36,6 +36,8 @@ https://mabitem.memo.wiki/d/%b4%da%bb%aa/%a4%aa%c3%ce%a4%e9%a4%bb2025%2d12
 
 SBI新生銀行キャンペーン
 https://www.sbishinseibank.co.jp/lp/cam_welcome.html?intcid=sbihyper_fes_2509_btn_10
+
+Dbun pass:kB2dm3nh
 ```
 
 ```
