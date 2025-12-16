@@ -17,7 +17,7 @@ Max Level 30.
 **基本専門効果**
 | Type | ボーナス（Lv.5）|
 | --- | --- |
-| Animal | 採集1s短縮（Egg、Milk）|
+| Animal | 採集1s短縮（Egg, Milk）|
 | Plant | Plant類採集成功率15%up（細工と競合）|
 | 鉱物 | 鉱物採集成功率15%up（細工と競合）|
 | 健康 | |
