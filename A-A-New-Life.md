@@ -20,5 +20,6 @@ Max Level 30.
 | Animal | 採集1s短縮（Egg, Milk）|
 | Plant | Plant類採集成功率15%up（細工と競合）|
 | 鉱物 | 鉱物採集成功率15%up（細工と競合）|
-| 健康 | |
-| | |
+| 健康 | Cooking Quality(5)up |
+| 裁縫 | 紡織と裁縫成功率5%up（細工と競合）|
+| 工学 | |
