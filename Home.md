@@ -42,7 +42,7 @@ Dbun pass:kB2dm3nh
 
 ```
 ■ MBNG Routine
-Day: [ 光る玉 3 ] [ Premium box ] [ フィニー笛 ] [ ブラックコンボカード ]
+Day: [ 光る玉 3 ] [ Premium box ] [ フィニー笛 ] [ ブラックコンボカード ] [ エリン探求生活 ]
 Week: [ ネアル 10 ] [ Glenn Bearna × 3 ] [ Crom Bas 4PC × 10 ] [ アルバントーテム ]
 火曜: [ 冒険家の印章 パフューム ]
 
