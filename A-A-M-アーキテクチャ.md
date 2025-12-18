@@ -90,7 +90,7 @@ Erg exp 150（ドロップ品）
 | --- | --- | --- | --- |
 | Ultimate geass | Hat | Gloves | Heavy boots　|
 | Brian intense | Helmet | Gauntlet | Heavy boots |
-| Brian crash | Hat | Gloves | shoes |
+| Brian crash | Hat | Gloves | Shoes |
 <br>
 
 **ブリーレフ**
