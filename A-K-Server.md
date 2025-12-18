@@ -17,6 +17,7 @@ Korea
 [2025/04] Update pierce robe:        Japan: 2025/xx/xx（Delay xか月）
 [2025/07] New Rise:                  Japan: 2025/11/19（Delay 4か月）ダンジョン改変 装備等級 細工
 [2025/08] Update New Arcana:         Japan: 2025/12/17（Delay 4か月）
+[2025/09] Update EchoStone:          Japan: xxxx/xx/xx（Delay xか月）
 -----
 
 2025/09/11: Update EchoStone(シードフィナハ)
