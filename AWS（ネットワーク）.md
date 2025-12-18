@@ -24,6 +24,9 @@ VPC外のS3やDynamoDBにインターネットゲートウェイを経由せず�
 EC2を同じ構成で複数のアベイラビリティゾーンに配置できる。<br>
 ロードバランサーの選び方 … http/httpsは「Application Load Balancer」、それ以外は「Network Load Balancer」<br>
 
+料金体系: 時間単位。<br>
+
+
 <br>
 
 # Route53
