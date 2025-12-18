@@ -19,7 +19,6 @@ Korea
 [2025/08] Update New Arcana:         Japan: 2025/12/17（Delay 4か月）
 -----
 
-2025/08/12: New Arcana(Main server)
 2025/09/11: Update EchoStone(シードフィナハ)
 2025/09/25: Update EchoStone(追加スロット)
 2025/11/06: Test Server > brileteth Gate4
