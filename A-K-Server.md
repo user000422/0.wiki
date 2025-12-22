@@ -60,22 +60,9 @@ Update 12/11
 ```
 
 ```
-Update 4/17
-■ Magic防御 & Magic保護 弱体
-クロムバス: イルシャ、ギブネン（Magic防御: 12-15%）（Magic保護: 3-12%）
-グレンベルナ: カリアフ クロクアイド（Magic防御: 6-17%）（Magic保護: 8-12%）
-ブリレフ: 古い木のペタク、ブロンタナス、レネンのマイア（Magic防御: 6%）（Magic保護: 8%）
-
 ■ pierce robe
 行き止まり宝: ルンダHD上級、ルンダ上級、ペッカ中級HD
 型紙 pierce 1: Void robe（male, female）공허의 로브
 型紙 pierce 2: Abyss robe（male, female）심연의 로브
 型紙 Robe Of ドゥーム（male, female）（アップグレード用）파멸의 로브
-```
-
-```
-■種族 change ticket（2025下半期予定）
-
-■追加装備スロット
-切り替えディレイ改善を予定。（3月中）
 ```
