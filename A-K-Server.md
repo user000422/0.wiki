@@ -23,7 +23,6 @@ Korea
 2025/09/11: Update EchoStone(シードフィナハ)
 2025/09/25: Update EchoStone(追加スロット)
 2025/11/06: Test Server > brileteth Gate4
-   最小入場装備レベルは1200 強化スティンガー
 2025/11/20: Main Server > brileteth Gate4
             クロムバス緩和: 悪霊部屋削除、ロナウン拘束なし、イルシャ爪即死なし、ギブネン雑魚召喚数上限6
             楽器特殊改造
