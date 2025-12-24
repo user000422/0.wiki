@@ -17,9 +17,8 @@
 オルカン額見直し: 月2万に
 
 iPhone17 整備:
-不要アプリの削除
-Tontimeログイン
-モバイルPASMO
+不要アプリの削除（）
+準備（Tontime Gmail モバイルPASMO LINE 連絡帳）
 
 1月30日（金）: 新年会
 
