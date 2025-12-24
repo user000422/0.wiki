@@ -17,8 +17,9 @@
 オルカン額見直し: 月2万に
 
 iPhone17 整備:
-不要アプリの削除（）
-準備（Tontime Gmail モバイルPASMO LINE 連絡帳）
+不要アプリの削除（iMovie Numbers Pages Keynote Watch FaceTime ミュージック iTunes Store
+ポッドキャスト ヒント ホーム 友達を探す コンパス iBooks）
+準備（Tontime Gmail モバイルPASMO LINE 連絡帳 アラーム 5ch yahooニュース クレカタッチ登録 paypay）
 
 1月30日（金）: 新年会
 
