@@ -13,7 +13,7 @@ Piercing: 1<br>
 | Mana-Saturated Spin Gear | 2 | |
 | Pure Fused Hillwen Alloy | 2 | |
 | Honed Blade | 10 | |
-| Enchanted Blade | 24 | Green刃のFragment MagicStone |
+| Enchanted Blade | 24 | GreenBladeFragment MagicStone |
 | Battleworn Covering | 20 | Tech Duinn Material |
 <br>
 
