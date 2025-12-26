@@ -4,6 +4,7 @@ Max Damage: 139-149<br>
 Piercing: 1 + 3（mod）<br>
 
 ピュアジェムストーンは今からでも作れる、価格固定のため後悔もしない。<br>
+いくつ必要 > 最低限: 20個 + 2個<br>
 
 <br>
 
@@ -37,3 +38,13 @@ Piercing: 1 + 3（mod）<br>
 | Pure Gemstone | 1 | |
 | 鋭く結晶化した鉱物の欠片 | 6 | Tech Duinn Material |
 <br>
+
+**Material（Pure Gemstone）**
+| name | num | cost |
+| --- | --- | --- |
+| Enchanted Melding Agent | 3 | NPC 1.5M（500,000×3）|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+<br>
+
