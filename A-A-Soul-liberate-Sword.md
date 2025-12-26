@@ -20,7 +20,7 @@ https://wiki.mabinogiworld.com/view/Soul_Liberator_Sword<br>
 | name | num | cost |
 | --- | --- | --- |
 | Orange Memory Fragment | 3 | |
-| Aragonite | 10 | |
+| Aragonite | 10 | XM（xM×10）|
 | Enchanted Melding Agent | 5 | 2.5M（500,000×5）|
 | Pure Gemstone | 2 | etc |
 <br>
