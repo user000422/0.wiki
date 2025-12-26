@@ -48,3 +48,5 @@ Piercing: 1 + 3（mod）<br>
 | 純度の高い強化剤 | 10 | 分解 |
 <br>
 
+弓: https://mabitem.memo.wiki/d/%c1%f5%c8%f7/%b1%f3%b3%d6%c9%f0%b4%ef/%b5%dd/%a5%bd%a5%a6%a5%eb%a5%ea%a5%d0%a5%ec%a1%bc%a5%c8%a5%dc%a5%a6<br>
+
