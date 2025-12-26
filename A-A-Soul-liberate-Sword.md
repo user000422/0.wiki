@@ -35,7 +35,7 @@ Piercing: 1 + 3（mod）<br>
 **Material（Mana-Saturated Spin Gear）**
 | name | num | cost |
 | --- | --- | --- |
-| 鋭い刃の欠片 | 5 | Bri Material |
+| 鈍い刃の欠片 | 5 | 15M（3M×5） |
 | Enchanted Melding Agent | 1 | NPC 500,000 |
 | Pure Gemstone | 1 | |
 | 鋭く結晶化した鉱物の欠片 | 6 | Tech Duinn Material |
