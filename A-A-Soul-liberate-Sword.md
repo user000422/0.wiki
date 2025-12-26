@@ -21,6 +21,6 @@ https://wiki.mabinogiworld.com/view/Soul_Liberator_Sword<br>
 | --- | --- | --- |
 | Orange Memory Fragment | 3 | |
 | Aragonite | 10 | |
-| Enchanted Melding Agent | 5 | NPC（475,000？）|
-| Pure Gemstone | 2 |  |
+| Enchanted Melding Agent | 5 | NPC（500,000）|
+| Pure Gemstone | 2 | etc |
 <br>
