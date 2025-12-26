@@ -1,6 +1,6 @@
 https://wiki.mabinogiworld.com/view/Soul_Liberator_Sword<br>
 
-Piercing: 1 + 3（改造）<br>
+Piercing: 1 + 3（mod）<br>
 
 <br>
 
