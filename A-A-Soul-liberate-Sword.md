@@ -8,6 +8,7 @@ https://wiki.mabinogiworld.com/view/Soul_Liberator_Sword<br>
 | --- | --- | --- |
 | Bri Leith Core | 5 | |
 | Bri Leith Essence | 10 | |
+| Brilliant Memory Crystal | 10 | |
 | | | |
 | | | |
 
