@@ -7,4 +7,7 @@ Material
 | name | num | cost |
 | --- | --- | --- |
 | Bri Leith Core | 5 | |
+| Bri Leith Essence | 10 | |
 | | | |
+| | | |
+
