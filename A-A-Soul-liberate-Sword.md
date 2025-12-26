@@ -1,0 +1,6 @@
+
+Material
+| name | num | cost |
+| --- | --- | --- |
+| | | |
+| | | |
