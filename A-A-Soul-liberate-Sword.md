@@ -1,5 +1,6 @@
-
 https://wiki.mabinogiworld.com/view/Soul_Liberator_Sword<br>
+
+Piercing: 1<br>
 
 <br>
 
