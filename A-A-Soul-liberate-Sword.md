@@ -11,7 +11,7 @@ Piercing: 1 + 3（mod）<br>
 | Bri Leith Core | 5 | 25億（5億×5）|
 | Bri Leith Essence | 10 | 50億（5億×10）|
 | Brilliant Memory Crystal | 10 | ↓ |
-| Mana-Saturated Spin Gear | 2 | |
+| Mana-Saturated Spin Gear | 2 | ↓ |
 | Pure Fused Hillwen Alloy | 2 | |
 | Honed Blade | 10 | |
 | Enchanted Blade | 24 | GreenBladeFragment MagicStone |
@@ -24,5 +24,14 @@ Piercing: 1 + 3（mod）<br>
 | Orange Memory Fragment | 3 | xM（xM×3）※Ball=25 |
 | Aragonite | 10 | xM（xM×10）※Ball=3 |
 | Enchanted Melding Agent | 5 | NPC 2.5M（500,000×5）|
-| Pure Gemstone | 2 | etc |
+| Pure Gemstone | 2 | |
+<br>
+
+**Material（Mana-Saturated Spin Gear）**
+| name | num | cost |
+| --- | --- | --- |
+| 鋭い刃の欠片 | 5 | Bri Material |
+| 魔力が宿る融合剤 | 1 | |
+| Pure Gemstone | 1 | |
+| 鋭く結晶化した鉱物の欠片 | 6 | Tech Duinn Material |
 <br>
