@@ -19,7 +19,7 @@ https://wiki.mabinogiworld.com/view/Soul_Liberator_Sword<br>
 **Material（Brilliant Memory Crystal）**
 | name | num | cost |
 | --- | --- | --- |
-| Orange Memory Fragment | 3 | xM（xM×10）|
+| Orange Memory Fragment | 3 | xM（xM×3）|
 | Aragonite | 10 | xM（xM×10）|
 | Enchanted Melding Agent | 5 | 2.5M（500,000×5）|
 | Pure Gemstone | 2 | etc |
