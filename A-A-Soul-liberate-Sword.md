@@ -6,7 +6,7 @@ https://wiki.mabinogiworld.com/view/Soul_Liberator_Sword<br>
 **Materials**
 | name | num | cost |
 | --- | --- | --- |
-| Bri Leith Core | 5 | |
+| Bri Leith Core | 5 | 25億（5億×5）|
 | Bri Leith Essence | 10 | |
 | Brilliant Memory Crystal | 10 | |
 | | | |
