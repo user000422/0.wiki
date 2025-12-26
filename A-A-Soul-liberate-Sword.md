@@ -31,7 +31,7 @@ Piercing: 1 + 3（mod）<br>
 | name | num | cost |
 | --- | --- | --- |
 | 鋭い刃の欠片 | 5 | Bri Material |
-| 魔力が宿る融合剤 | 1 | |
+| Enchanted Melding Agent | 1 | NPC 500,000 |
 | Pure Gemstone | 1 | |
 | 鋭く結晶化した鉱物の欠片 | 6 | Tech Duinn Material |
 <br>
