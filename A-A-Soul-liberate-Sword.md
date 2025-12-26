@@ -14,7 +14,7 @@ Piercing: 1<br>
 | Pure Fused Hillwen Alloy | 2 | |
 | Honed Blade | 10 | |
 | Enchanted Blade | 24 | |
-| Battleworn Covering | 20 | |
+| Battleworn Covering | 20 | Tech Material |
 <br>
 
 **Material（Brilliant Memory Crystal）**
