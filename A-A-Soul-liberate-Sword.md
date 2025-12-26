@@ -12,5 +12,6 @@ https://wiki.mabinogiworld.com/view/Soul_Liberator_Sword<br>
 | Mana-Saturated Spin Gear | 2 | |
 | Pure Fused Hillwen Alloy | 2 | |
 | Honed Blade | 10 | |
-| | | |
+| Enchanted Blade | 24 | |
+| Battleworn Covering | 20 | |
 
