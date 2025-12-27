@@ -118,6 +118,9 @@ Gg5ggggg_ ←記号も
 
 ヘッドセット
 
+マクロキーボード ソフトウェアダウンロード
+https://drive.google.com/drive/folders/1bvQ4usdVAJd6rRhIxRQeIBcOMWSRjVal
+
 カスクストレングス
 焼肉うしごろ 池袋店: 雰囲気100点 味100点 接客100点
 
