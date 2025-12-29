@@ -20,7 +20,7 @@
 オルカン額見直し: 月2万に
 
 iPhone17 整備:
-準備（Tontime モバイルPASMO LINE 連絡帳 地図 アラーム 5ch yahooニュース クレカタッチ登録 paypay ポニークリーニングアプリ）
+準備（Tontime モバイルPASMO LINE 連絡帳 地図 アラーム 5ch yahooニュース クレカタッチ登録 ポニークリーニングアプリ）
 Gmail: 二段階認証を6aからiPhone17へ
 
 1月30日（金）: 新年会
