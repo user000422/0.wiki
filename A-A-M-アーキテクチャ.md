@@ -51,6 +51,7 @@ Void robe（piace 1）:
 
 ```
 memo: 光の覚醒ct短縮20 = 50M TradeBoard
+memo: 青エコー石 楽器演奏効果20 = 15億 TradeBoard
 memo: 崩壊 130M 即売 03/10
 memo: ティカ casting(20) = 79M 即売
 memo: ティカ casting(18) = 89M 2week売 08/04
