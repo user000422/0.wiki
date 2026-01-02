@@ -40,6 +40,10 @@ https://www.sbishinseibank.co.jp/lp/cam_welcome.html?intcid=sbihyper_fes_2509_bt
 Dbun pass:kB2dm3nh
 ```
 
+| now | 残りgold換算 |
+| --- | --- |
+| 5/140 | 67.5億（0.5億×135） |
+
 ```
 ■ MBNG Routine
 Day: [ 光る玉 3 ] [ Premium box ] [ フィニー笛 ] [ エリン探求生活 ]
