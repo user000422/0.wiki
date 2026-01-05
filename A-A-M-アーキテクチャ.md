@@ -2,7 +2,7 @@
 <b>■ Holy water</b>
 | head | hands | body | legs | acs A | acs B | weapon |
 | --- | --- | --- | --- | --- | --- | --- |
-| 19 | 20 | 28 | 27 | 18 | 0 | |
+| 19 | 20 | 28 | 27 | 18 | 0 | 0 |
 <br>
 
 ```
