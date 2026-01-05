@@ -1,6 +1,6 @@
 
 <b>■ Holy water</b>
-| head | hands | body | legs | アクセ | アクセ |
+| head | hands | body | legs | accessories A | accessories B |
 | --- | --- | --- | --- | --- | --- |
 | 19 | 20 | 28 | 27 | 18 | 0 |
 <br>
