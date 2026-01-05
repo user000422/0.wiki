@@ -44,7 +44,7 @@ Dbun pass:kB2dm3nh
 | --- | --- |
 | 6 / 140 | 67億（0.5億×134） |
 
-| Brí Leith Ball |
+| Brí Leith ball |
 | --- |
 | 117 / 1,500 |
 
