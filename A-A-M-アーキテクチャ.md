@@ -58,6 +58,11 @@ Void robe（piace 1）:
 ケットーシー: 防御と保護を１下げる（重複5）
 https://ja.namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0/%ED%8E%AB#s-3.6.13
 
+■ 最大ダメージ集計（2026/01）
+EN: 2800
+DD: 2400
+AS: 2600
+BL: 2700
 
 ■ Dual weapon EN の強み
 バッシュスタック。
