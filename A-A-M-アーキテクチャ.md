@@ -1,8 +1,8 @@
 
 <b>■ Holy water</b>
-| head | hands | body | legs | acs A | acs B |
-| --- | --- | --- | --- | --- | --- |
-| 19 | 20 | 28 | 27 | 18 | 0 |
+| head | hands | body | legs | acs A | acs B | weapon |
+| --- | --- | --- | --- | --- | --- | --- |
+| 19 | 20 | 28 | 27 | 18 | 0 | |
 <br>
 
 ```
