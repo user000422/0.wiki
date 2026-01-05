@@ -40,9 +40,13 @@ https://www.sbishinseibank.co.jp/lp/cam_welcome.html?intcid=sbihyper_fes_2509_bt
 Dbun pass:kB2dm3nh
 ```
 
-| now | 残りgold換算 |
+| 崩壊エキス | 残りgold換算 |
 | --- | --- |
 | 6/140 | 67億（0.5億×134） |
+
+| 玉 |
+| --- |
+| 117 |
 
 ```
 ■ MBNG Routine
