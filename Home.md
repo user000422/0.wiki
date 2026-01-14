@@ -1,7 +1,7 @@
 ```
 ■ Schedule
 
-ハンカチ入れる
+https://mabi.labanyu.com/t/kr-server-talk/4
 
 鎌倉シャツ
 
