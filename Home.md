@@ -1,8 +1,6 @@
 ```
 ■ Schedule
 
-https://mabi.labanyu.com/t/kr-server-talk/4
-
 鎌倉シャツ
 
 ★ 1月19日（月）有休　★
