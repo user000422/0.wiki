@@ -212,6 +212,12 @@ ALTER SYSTEM SET db_cache_size = 150M;
 ```
 <br>
 
+## INDEX
+```sql
+CREATE INDEX sample_index ON sample_table (DIAGENTCODE) TABLESPACE "USERS";
+```
+<br>
+
 ## FLASHBACK（フラッシュバック）
 ```sql
 -- DROP TABLE を取り消す
