@@ -17,11 +17,9 @@ Korea
 [2025/04] Update pierce robe:        Japan: 2025/xx/xx（Delay xか月）
 [2025/07] New Rise:                  Japan: 2025/11/19（Delay 4か月）
 [2025/08] Update New Arcana:         Japan: 2025/12/17（Delay 4か月）
-[2025/09] Update EchoStone:          Japan: 2026/xx/xx（Delay xか月）
+[2025/09] Update EchoStone:          Japan: 2026/01/21（Delay 4か月）
 -----
 
-2025/09/11: Update EchoStone(シードフィナハ)
-2025/09/25: Update EchoStone(追加スロット)
 2025/11/06: Test Server > brileteth Gate4
 2025/11/20: Main Server > brileteth Gate4
             クロムバス緩和: 悪霊部屋削除、ロナウン拘束なし、イルシャ爪即死なし、ギブネン雑魚召喚数上限6
