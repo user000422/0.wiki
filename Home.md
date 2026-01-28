@@ -1,7 +1,6 @@
 ```
 ■ Schedule
 
-disco 金×
 ワセリン（口まわり）
 鎌倉シャツ
 
@@ -51,7 +50,6 @@ Dbun pass:kB2dm3nh
 Day: [ 光る玉 3 ] [ Premium box ] [ フィニー笛 ]
 Week: [ ネアル 10 ] [ Glenn Bearna × 3 ] [ Crom Bas 4PC × 10 ] [ アルバントーテム ]
 
-1月28日: 透明羽
 2月13日: 細工キット
 
 今は67.16 神とラッパで68.46
