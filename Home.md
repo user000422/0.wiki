@@ -24,6 +24,13 @@ Gmail: 二段階認証を6aからiPhone17へ
 歯医者: 定期検診 1月10日以降
 
 政府 投資促進策: https://www.jiji.com/jc/article?k=2025110400113&g=eco
+9101 日本郵船
+NTT
+JT
+三菱重工
+武田薬品
+日本郵政
+9023 東京地下鉄
 
 日大シラバス検索: https://syllabus.dld.nihon-u.ac.jp/student
 
