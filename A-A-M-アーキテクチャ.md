@@ -172,7 +172,7 @@ Material: coin:15,000 s（75 items）
 <br>
 
 番号は各URLで共有している（だから被ることがない）<br>
-現在のMAX値 ` 10649 ` <br>
+現在のMAX値 ` 10653 ` <br>
 | category | url |
 | --- | --- |
 | Notice List | `https://mabinogi.nexon.co.jp/notice/infoBoardList.asp` |
@@ -180,7 +180,7 @@ Material: coin:15,000 s（75 items）
 | Update | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10638` |
 | Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10649` |
 | Random box | `https://mabinogi.nexon.co.jp/shop/random.asp` |
-| Event | `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10600` |
+| Event | `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10653` |
 
 <br>
 
