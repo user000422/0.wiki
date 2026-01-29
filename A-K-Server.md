@@ -32,6 +32,9 @@ Korea
 2025/12/11: New Life Main server > wiki別ページ
 2026/01/15: G28 Part1
 2026/01/15: Test server: デバフ改善（統合）、ペット同時召喚
+2026/01/29: Main server: デバフ改善（統合）、ペット同時召喚
+  https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893308
+2026/01/29: Test server: New Arcana
 
 2025/11/9: 生放送
   ブリレフ玉で精髄購入
