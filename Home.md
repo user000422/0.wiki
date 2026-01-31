@@ -57,6 +57,7 @@ Dbun pass:kB2dm3nh
 Day: [ 光る玉 3 ] [ Premium box ] [ フィニー笛 ]
 Week: [ ネアル 10 ] [ Glenn Bearna × 3 ] [ Crom Bas 4PC × 10 ] [ アルバントーテム ]
 
+出席簿エンチャ保護→戦慄
 2月13日: 細工キット
 
 今は67.16 神とラッパで68.46
