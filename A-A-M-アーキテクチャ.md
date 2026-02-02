@@ -1,8 +1,14 @@
 
-<b>■ Holy water</b>
+<b>■ Holy water</b><br>
+Magic Damage
 | head | hands | body | legs | acs A | acs B | weapon |
 | --- | --- | --- | --- | --- | --- | --- |
 | 19 | 20 | 28 | 27 | 18 | 0 | 0 |
+
+Max Damage
+| head | hands | body | legs | acs A | acs B | weapon |
+| --- | --- | --- | --- | --- | --- | --- |
+| 30 | - | - | - | - | - | - |
 <br>
 
 ```
