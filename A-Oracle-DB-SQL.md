@@ -214,7 +214,17 @@ ALTER SYSTEM SET db_cache_size = 150M;
 
 ## INDEX
 ```sql
-CREATE INDEX sample_index ON sample_table (DIAGENTCODE) TABLESPACE "USERS";
+CREATE INDEX sample_index ON sample_table (sample_col) TABLESPACE "USERS";
+
+-- 統計情報取得（create後行うこと）
+BEGIN
+  DBMS_STATS.GATHER_TABLE_STATS(
+    ownname => 'スキーマ名',
+    tabname => 'インデックスを貼る対象テーブル名',
+    cascade => TRUE
+  );
+END;
+/
 ```
 <br>
 
