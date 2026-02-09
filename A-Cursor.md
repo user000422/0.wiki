@@ -11,6 +11,8 @@ Cursor Tab: オートコンプリート機能。Copilotよりも強力で、特�
 Cursor 1.0 で追加された非同期 AI エージェントやCursor AgentによるPRレビューなどの新機能を一通り試してみた<br>
 https://dev.classmethod.jp/articles/cursor-1-0-new-feature-review/<br>
 
+学生アカウントで登録すると 無料でPro版 が使えます。<br>
+
 <br>
 
 # Model
