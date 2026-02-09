@@ -26,8 +26,8 @@ Piercing: 1 + 3（mod）<br>
 **Material（Brilliant Memory Crystal）**
 | name | num | cost |
 | --- | --- | --- |
-| Orange Memory Fragment | 3 | 180M（60M×3）※Ball=25 |
-| Aragonite | 10 | 50M（5M×10）※Ball=3 |
+| Orange Memory Fragment | 3 | 180M（60M×3） |
+| Aragonite | 10 | 50M（5M×10） |
 | Enchanted Melding Agent | 5 | NPC 2.5M（500,000×5）|
 | Pure Gemstone | 2 | |
 <br>
