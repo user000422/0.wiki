@@ -13,8 +13,8 @@ Piercing: 1 + 3（mod）<br>
 **Materials**
 | name | num | cost |
 | --- | --- | --- |
-| Bri Leith Core | 5 | 30億（6億×5）|
-| Bri Leith Essence | 10 | 60億（6億×10）|
+| Bri Leith Core | 5 | 20億（4億×5）|
+| Bri Leith Essence | 10 | 40億（4億×10）|
 | Brilliant Memory Crystal | 10 | ↓ |
 | Mana-Saturated Spin Gear | 2 | ↓ |
 | Pure Fused Hillwen Alloy | 2 | |
