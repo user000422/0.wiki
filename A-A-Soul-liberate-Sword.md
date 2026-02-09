@@ -35,7 +35,7 @@ Piercing: 1 + 3（mod）<br>
 **Material（Mana-Saturated Spin Gear）**
 | name | num | cost |
 | --- | --- | --- |
-| 鈍い刃の欠片 | 5 | 10M（2M×5） |
+| 鈍い刃の欠片 | 5 | 5M（1M×5） |
 | Enchanted Melding Agent | 1 | NPC 500,000 |
 | Pure Gemstone | 1 | |
 | 鋭く結晶化した鉱物の欠片 | 6 | Tech Duinn Material |
