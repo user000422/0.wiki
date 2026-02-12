@@ -18,6 +18,7 @@ Korea
 [2025/07] New Rise:                  Japan: 2025/11/19（Delay 4か月）
 [2025/08] Update New Arcana:         Japan: 2025/12/17（Delay 4か月）
 [2025/09] Update EchoStone:          Japan: 2026/01/21（Delay 4か月）
+[2025/11] Update Contents:           Japan: 2026/0x/xx（Delay xか月）（クロムバス緩和 楽器特殊改造 セイントバード スティンガー）
 -----
 
 2025/11/06: Test Server > brileteth Gate4
