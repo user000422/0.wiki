@@ -59,7 +59,7 @@ Dbun pass:kB2dm3nh
 
 | Brí Leith ball |
 | --- |
-| 171 / 1,500 |
+| 175 / 1,500 |
 
 ```
 ■ MBNG Routine
