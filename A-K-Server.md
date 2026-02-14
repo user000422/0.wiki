@@ -36,6 +36,11 @@ Korea
 2026/01/29: Main server: デバフ改善（統合）、ペット同時召喚
   https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893308
 2026/01/29: Test server: New Arcana
+2026/02/11: Main server: G28 Part2 + New Arcana
+            ブリーレフ3層クリア 130万ゴールド、4層クリア 150万ゴールド
+            バスイージーにバス素材追加、ベルナイージーに残骸結晶追加、ナイトブリンガーミニチュア実装
+            宝石スタック化、錬金結晶スタック10000
+            アルカナ糸ゴールドコスト半減
 
 2025/11/9: 生放送
   ブリレフ玉で精髄購入
