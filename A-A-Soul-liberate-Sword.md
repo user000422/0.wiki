@@ -3,6 +3,9 @@ https://wiki.mabinogiworld.com/view/Soul_Liberator_Sword<br>
 Max Damage: 139-149<br>
 Piercing: 1 + 3（mod）<br>
 
+等級（改変前）: 1025<br>
+等級（改変後）: 512<br>
+
 水曜日レネンから購入のアレは集めておく。<br>
 
 ピュアジェムストーンは今からでも作れる、価格固定のため後悔もしない。<br>
