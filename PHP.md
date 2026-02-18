@@ -13,6 +13,7 @@
 | ビジネスロジック（Model） | DAOを実行 |
 | DAO（Model） | SQL処理担当 |
 | テンプレート（View） | HTML 表示を担当 |
+<br>
 
 【PHP】2026年の今こそPHPを始めるとき！ ※2026年おすすめ理由<br>
 https://qiita.com/rana_kualu/items/47872fec2c39e9415e67<br>
