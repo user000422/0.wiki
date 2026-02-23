@@ -7,6 +7,10 @@
 **■省略形について**<br>
 誰でも理解可能な省略形は使用して良い。（document = doc）<br>
 
+■限界値を含める時は「min」と「max」を使う。<br>
+例）MAX_ITEMS_IN_CART<br>
+
+
 ```
 ```
 <br>
