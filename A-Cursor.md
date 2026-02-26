@@ -2,7 +2,9 @@
 VSCodeからフォークされたAIエディターです。<br>
 強み: コードの中身を簡単にAIに渡せる。<br>
 
-公式ドキュメント（ルール）: https://docs.cursor.com/context/rules<br>
+■公式ドキュメント（ルール）: https://docs.cursor.com/context/rules<br>
+AI エージェントの品質を決めるのはプロンプトではなく“振る舞い定義ファイル”だった<br>
+  https://qiita.com/kajikawa256/items/8e770189e4c4d5dfad19<br>
 
 おすすめサイト: https://note.com/nike_cha_n/n/ndf25541beba2<br>
 
