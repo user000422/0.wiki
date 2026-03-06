@@ -23,6 +23,8 @@ Spring Bootでは、Javaのアノテーションと自動設定によって、�
 
 # 開発
 **■IDE**<br>
+IntelliJ IDEA … 海外では頭10個くらい抜けたシェア。有料は高額。<br>
+
 Spring Tool Suite … Eclipseベースの統合開発環境<br>
 
 「Eclipse」には、「Spring Boot」が標準搭載されているため、「Eclipse」をインストールするとあわせて「Spring Boot」の開発環境の構築も行えます。<br>
