@@ -15,13 +15,9 @@ Spring Bootでは、Javaのアノテーションと自動設定によって、�
 毎日java触ってるプロ米国人のチュートリアル
 ```
 1 - [https://start.spring.io/ ](https://start.spring.io/)で、プロジェクト作る
-
 2 - SpringBoot にインポート
-
 3 - Spring 内で依存関係を追加/削除 (または MVN リポジトリに直接アクセス)。
-
 4 - Postgres でちょっと DB 作る
-
 5 - コード書く
 ```
 
