@@ -63,6 +63,9 @@ https://www.sbishinseibank.co.jp/lp/cam_welcome.html?intcid=sbihyper_fes_2509_bt
   ここで情報が消えてたらカードも作れそうだし、時効援用もこのタイミング
 
 Dbun pass:kB2dm3nh
+
+現在の日本のITやSI問題を素晴らしい視点で解説 多重下請け構造の問題
+https://www.youtube.com/watch?v=68fIGIzBKzU
 ```
 
 | 崩壊 essence | 残りgold換算 |
