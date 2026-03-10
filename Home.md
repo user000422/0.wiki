@@ -71,14 +71,6 @@ Dbun pass:kB2dm3nh
 https://www.youtube.com/watch?v=68fIGIzBKzU
 ```
 
-| 崩壊 essence | 残りgold換算 |
-| --- | --- |
-| 0 / 140 | 49億（0.35億×140） |
-
-| Brí Leith ball |
-| --- |
-| 179 / 1,500 |
-
 ```
 ■ MBNG
 解像度: 2300 * 1440
