@@ -22,8 +22,9 @@ Spring Bootでは、Javaのアノテーションと自動設定によって、�
 <br>
 
 # 開発
-**■IDE**<br>
-IntelliJ IDEA … 海外では頭10個くらい抜けたシェア。有料は高額。<br>
+**■IDE（IntelliJ IDEA）**<br>
+海外では頭10個くらい抜けたシェア。有料は高額。<br>
+Git連携がとても便利。<br>
 
 Spring Tool Suite … Eclipseベースの統合開発環境<br>
 
