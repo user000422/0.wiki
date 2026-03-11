@@ -30,7 +30,8 @@ Spring Tool Suite … Eclipseベースの統合開発環境<br>
 「Eclipse」には、「Spring Boot」が標準搭載されているため、「Eclipse」をインストールするとあわせて「Spring Boot」の開発環境の構築も行えます。<br>
 
 **■テンプレートエンジン**<br>
-Thymeleaf<br>
+Thymeleaf … SpringBootのデファクトスタンダード。<br>
+対抗は「JSP」「Freemarker」だが、デファクトスタンダードに勝るものはないでしょう？<br>
 
 <br>
 
