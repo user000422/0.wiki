@@ -10,7 +10,7 @@ Spring Bootでは、Javaのアノテーションと自動設定によって、�
 
 <br>
 
-# 毎日java触ってるプロ米国人のチュートリアル
+**■毎日java触ってるプロ米国人のチュートリアル**
 ```
 1 - [https://start.spring.io/ ](https://start.spring.io/)で、プロジェクト作る
 2 - SpringBoot にインポート
