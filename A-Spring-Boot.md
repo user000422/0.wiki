@@ -28,4 +28,13 @@ IntelliJ IDEA … 海外では頭10個くらい抜けたシェア。有料は高
 Spring Tool Suite … Eclipseベースの統合開発環境<br>
 
 「Eclipse」には、「Spring Boot」が標準搭載されているため、「Eclipse」をインストールするとあわせて「Spring Boot」の開発環境の構築も行えます。<br>
+
+<br>
+
+**■ディレクトリ構成**
+| | Path |
+| --- | --- |
+| xxx | `src/main/java` |
+| xxx | `src/main/resources` |
+
 <br>
