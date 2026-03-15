@@ -2,6 +2,7 @@
 新規アプリケーション作成は（よほど特殊な専門コンポーネントじゃない限り）、Spring Boot推奨。<br>
 日本の各IT業態のプロジェクトにおいても新規開発なら間違いなく「Spring Boot」。<br>
 銀行・保険・大企業で多用。企業システム向け。<br>
+2026/01 現場ベテラン「今だとAPIとバッチで採用することが多い。」<br>
 
 https://spring.io/projects/spring-boot#support
 | ver | Java | OSSサポート終了 | エンタープライズサポート終了 |
