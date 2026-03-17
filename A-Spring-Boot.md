@@ -40,6 +40,7 @@ Spring Bootでは、Javaのアノテーションと自動設定によって、�
 **■IDE（IntelliJ IDEA）**<br>
 海外では頭10個くらい抜けたシェア。有料は高額。<br>
 Git連携がとても便利。<br>
+無料版はVue.jsのプラグインに対応していない。<br>
 
 Spring Tool Suite … Eclipseベースの統合開発環境<br>
 
