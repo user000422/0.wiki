@@ -88,6 +88,9 @@ https://www.youtube.com/watch?v=68fIGIzBKzU
 ```
 Gg5ggggg_ ←記号も
 
+【2026年3月】エンジニア求人約250万件を分析して技術スタックの需要を可視化してみた
+https://qiita.com/jobmore/items/fed3e6b85ac82cd90853
+
 ヘッドセット
 
 カスクストレングス
