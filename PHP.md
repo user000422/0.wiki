@@ -18,6 +18,8 @@
 【PHP】2026年の今こそPHPを始めるとき！ ※2026年おすすめ理由<br>
 https://qiita.com/rana_kualu/items/47872fec2c39e9415e67<br>
 
+2025以降のモダンPHP開発では型を意識すること。必ず指定すること。<br>
+
 **myadminへアクセス** … URL ` http://localhost/phpmyadmin/index.php `<br>
 
 ## 導入
