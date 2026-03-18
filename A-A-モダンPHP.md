@@ -10,12 +10,14 @@ https://qiita.com/zeeeeen/items/ac44862eff69e83eb446<br>
 
 ```php
 // 関数の戻り値の型指定
-public function getAge(): int {
+public function getAge(): int
+{
   return 18;
 }
 
 // 真偽値型 boolより厳格 ※PHP8.2
-public function isSample(): true {
+public function isSample(): true
+{
   return true;
 }
 ```
