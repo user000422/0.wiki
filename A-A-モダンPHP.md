@@ -23,9 +23,13 @@ public function isSample(): true
   return true;
 }
 ```
+<br>
 
-Enums
+**Enums**
 ```php
+enum SampleStatus: string {
+  case Active = 'active';
+}
 ```
 
 <br>
