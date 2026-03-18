@@ -1,0 +1,18 @@
+# 概要
+PHP8<br>
+
+PHP8系で追加された新機能まとめ（8.0〜8.3）実務で使える機能を厳選<br>
+https://qiita.com/zeeeeen/items/ac44862eff69e83eb446<br>
+
+<br>
+
+# プログラミング
+
+```php
+// 真偽値型 boolより厳格 ※PHP8.2
+function isSample(): true {
+  return true;
+}
+```
+
+<br>
