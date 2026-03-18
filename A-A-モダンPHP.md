@@ -24,4 +24,8 @@ public function isSample(): true
 }
 ```
 
+Enums
+```php
+```
+
 <br>
