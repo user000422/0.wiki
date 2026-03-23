@@ -30,6 +30,9 @@ Ping-tと似た問題が多く出る。見たことある問題が多く出る�
 ・**公式模擬試験20問「AWS Certified Solutions Architect – Associate Official Practice Question Set」**<br>
 xxx<br>
 
+★ 2026/03 Qiita体験 pingTおすすめ<br>
+https://qiita.com/nikke_hikage/items/02db2f61413a89d50091<br>
+
 ・徹底攻略 AWS認定 ソリューションアーキテクト − アソシエイト教科書 第3版［SAA-C03］対応<br>
 定番の対策本 よく使用されている 巻末の問題集は本番と比べて簡単<br>
 
