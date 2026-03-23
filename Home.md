@@ -111,6 +111,7 @@ https://www.haier.com/jp/refrigerators/jr-n130c.shtml
 ■ 美容院: 家→目的地: 30m
 https://beauty.hotpepper.jp/slnH000581126/
 
+他のエンジニアの指導、品質管理、進捗管理といった責任を持った経験
 ```
 
 真理: 人間は電気信号の反応
