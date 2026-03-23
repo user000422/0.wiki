@@ -6,6 +6,9 @@ Git管理。<br>
 # その他
 作業者の作業スピードが速くなる → 大量のレビューが来る → レビュアー過労死<br>
 
+Cursor・Windsurf・Claude Code — 「どれが最強か」より「いつ何を使うか」を考える【2026年春版】<br>
+https://qiita.com/AI-SKILL-LAB/items/e9ebe3e44e6d51935a21<br>
+
 【GitHub】GitHubは低品質なユーザによるContributeを拒否する仕様を検討・実装中<br>
 https://qiita.com/rana_kualu/items/78fdef38b201985cb0d9<br>
 
