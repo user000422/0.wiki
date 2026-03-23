@@ -11,6 +11,9 @@ CIは多くの場合、自動テストと静的解析を組み込みます。（
 
 静的解析おすすめは「actionlint」（書籍より）<br>
 
+GitHub Actions チートシート<br>
+https://qiita.com/Hurry_Fox/items/c6e63c26621a63c3a11d<br>
+
 <br>
 
 # ワークフローファイル
