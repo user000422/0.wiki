@@ -19,6 +19,9 @@ https://dev.classmethod.jp/articles/cursor-1-0-new-feature-review/<br>
 
 # Model
 ```
+■ Cost（高 低）
+Opus4.6 > GPT-5.4 > Composer2
+
 Composer1: 精度良い 安い ※Sonnet4.5より正しい回答していた
 Sonnet4.5: 精度良い 高すぎる
 ```
