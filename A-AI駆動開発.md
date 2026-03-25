@@ -3,9 +3,15 @@ Git管理。<br>
 
 <br>
 
-# その他
+# 課題
 作業者の作業スピードが速くなる → 大量のレビューが来る → レビュアー過労死<br>
 
+「約9割の開発者がAIツールで遅くなっている」は本当か ── AI開発ツールの生産性パラドックスを検証する<br>
+https://qiita.com/nogataka/items/d0fd2f4a9aedd01eba5c<br>
+
+<br>
+
+# その他
 Cursor・Windsurf・Claude Code — 「どれが最強か」より「いつ何を使うか」を考える【2026年春版】<br>
 https://qiita.com/AI-SKILL-LAB/items/e9ebe3e44e6d51935a21<br>
 
