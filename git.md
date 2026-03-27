@@ -100,7 +100,9 @@ git stash # 変更を退避
 git stash apply # 直近で退避していた変更をブランチに適用
 
 # diff
+git diff sample/sample.html # ファイルの差分
 git diff main sample_branche # ブランチ間の差分
+git diff --stat # 差分ファイル一覧
 ```
 
 <br>
