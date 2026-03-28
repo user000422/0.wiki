@@ -1,5 +1,11 @@
 ```
 ■ 技術トレンド
+ZOZO 中途 550万～900万:
+  Spring Boot, AWS, Docker, SQL Server, GitHub Actions, Claude Code
+  Java（Spring Boot）を利用したAPI設計・実装経験
+  RDBMSを利用した設計・実装経験
+  Gitを利用したチーム開発経験
+
 味の素 募集要項 テックリード 1400万円 〜 1500万円:
   AWS, GCPなどCloudを利用したサービス開発経験 3年以上
   ビジネスメンバーと円滑にコミュニケーションできる能力
