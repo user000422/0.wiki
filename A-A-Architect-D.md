@@ -6,6 +6,12 @@ ZOZO 中途 550万～900万:
   RDBMSを利用した設計・実装経験
   Gitを利用したチーム開発経験
 
+Teamラボ 700万円～:
+  Kotlin、Spring Boot, Laravel、Ruby、Go 、React, Vue.js, MySQL, DynamoDB, PostgreSQL
+  AWS, GCP
+  クライアントの要望を踏まえたシステムの提案、見積もり、要件定義、設計、開発、保守運用
+  開発環境の整備、システム全体の開発方針、アーキテクチャの策定
+
 味の素 募集要項 テックリード 1400万円 〜 1500万円:
   AWS, GCPなどCloudを利用したサービス開発経験 3年以上
   ビジネスメンバーと円滑にコミュニケーションできる能力
