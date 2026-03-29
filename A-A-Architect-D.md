@@ -5,6 +5,12 @@ Note シニアエンジニア 800万～1200万:
   プロジェクトの目的達成のためにステークホルダーを巻き込みながら解決した経験
   拡張性、セキュリティ、処理速度など非機能要件も意識してコーディングができる
 
+ヤプリ バックエンド:
+  AWS, TypeScript, Node.js, React, Vite, MySQL, Docker, Playwright
+  CMS, CDN
+  プロダクト開発における技術選定やアーキテクチャ設計のご経験
+  フルスタックエンジニアとしてのご経験（フロントエンドからバックエンドまで）
+
 ZOZO 中途 550万～900万:
   Spring Boot, AWS, Docker, SQL Server, GitHub Actions, Claude Code
   Java（Spring Boot）を利用したAPI設計・実装経験
