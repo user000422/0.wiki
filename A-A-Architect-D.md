@@ -1,7 +1,9 @@
 ```
 ■ 技術トレンド
 Note シニアエンジニア 800万～1200万:
-  Git/Github, AWS, Unixコマンド+サーバ構築, SQL Index 
+  Git/Github, AWS, Unixコマンド+サーバ構築, SQL Index
+  プロジェクトの目的達成のためにステークホルダーを巻き込みながら解決した経験
+  拡張性、セキュリティ、処理速度など非機能要件も意識してコーディングができる
 
 ZOZO 中途 550万～900万:
   Spring Boot, AWS, Docker, SQL Server, GitHub Actions, Claude Code
