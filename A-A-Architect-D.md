@@ -1,5 +1,8 @@
 ```
 ■ 技術トレンド
+Note シニアエンジニア 800万～1200万:
+  Git/Github, AWS, Unixコマンド+サーバ構築, SQL Index 
+
 ZOZO 中途 550万～900万:
   Spring Boot, AWS, Docker, SQL Server, GitHub Actions, Claude Code
   Java（Spring Boot）を利用したAPI設計・実装経験
