@@ -1,6 +1,6 @@
 
 **■変更反映**<br>
-<br>
+`php artisan config:clear`<br>
 
 
 ```
