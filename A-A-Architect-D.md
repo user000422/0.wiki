@@ -41,6 +41,10 @@ NRI テックリード:
   AWS, Azure, GCP
   Java, Python, Go, Node.js, Docker, CI/CD
 
+DMM テックリード:
+  AWS, GCP
+  Go, Next.js, MySQL, Github Actions, Redis
+
 Note シニアエンジニア 800万～1200万:
   AWS
   Git/Github, Unixコマンド+サーバ構築, SQL Index, CI, Docker
