@@ -1,5 +1,5 @@
 ```
-■ 中途採用から見る重要スキル（ソフトスキル）
+■ 中途採用から見る求められるスキル（ソフトスキル）
 
 ・★★ ワークアラウンドな対応に終始せず、問題の真因に対して垣根を作らず踏み込んでいける
 
@@ -23,21 +23,24 @@
 ```
 
 ```
-■ 中途採用から見る重要スキル（会社別技術スタック）
+■ 中途採用から見る求められるスキル（会社別技術スタック）
 
 Note シニアエンジニア 800万～1200万:
-  Git/Github, AWS, Unixコマンド+サーバ構築, SQL Index, CI, Docker
+  AWS
+  Git/Github, Unixコマンド+サーバ構築, SQL Index, CI, Docker
 
 ヤプリ リードエンジニア:
-  AWS, TypeScript, Node.js, React, Vite, MySQL, Docker, Playwright
+  AWS
+  TypeScript, Node.js, React, Vite, MySQL, Docker, Playwright
   CMS, CDN
 
 ZOZO 中途 550万～900万:
-  Spring Boot, AWS, Docker, SQL Server, Git, GitHub Actions, Claude Code
+  AWS
+  Spring Boot, Docker, SQL Server, Git, GitHub Actions, Claude Code
 
 Teamラボ 700万円～:
-  Kotlin、Spring Boot, Laravel、Ruby、Go 、React, Vue.js, MySQL, DynamoDB, PostgreSQL
   AWS, GCP
+  Kotlin、Spring Boot, Laravel、Ruby、Go 、React, Vue.js, MySQL, DynamoDB, PostgreSQL
 
 味の素 募集要項 テックリード 1400万円 〜 1500万円:
   AWS, GCPなどCloudを利用したサービス開発経験 3年以上
