@@ -15,7 +15,7 @@ https://laravel.com/docs/13.x/configuration
 https://zenn.dev/oz006/articles/df348297791aae
 ```
 
-```
+```shell
 # ■ DB
 # Oracleの場合
 
