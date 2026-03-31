@@ -16,8 +16,12 @@ https://zenn.dev/oz006/articles/df348297791aae
 ```
 
 ```
+# セッション Cookieを「HTTPS」通信でしか送らない設定
 SESSION_SECURE_COOKIE=true
+
+# セッション JavaScriptからそのセッションCookieを読めなくする設定
 SESSION_HTTP_ONLY=true
+
 SESSION_SAME_SITE=lax
 SESSION_EXPIRE_ON_CLOSE=true
 ```
