@@ -155,11 +155,12 @@ git clone https://github.com/ユーザー名/リポジトリ名
 <br>
 
 **ファイル権限変更差分を無視**<br>
+ファイルの権限変更を差分として判定してほしくない場合に。<br>
 ```shell
-# 設定確認
-git config --get --local  core.filemode
+# 設定確認（デフォルトは「true」）
+git config --get --local core.filemode
 
-# 変更（False）
+# 変更（Falseに変更）
 git config --local core.fileMode false
 ```
 <br>
