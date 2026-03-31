@@ -1,6 +1,9 @@
 ```
 ■ Schedule
 
+Claude Code
+https://claude.ai/login
+
 人格的実在、非人格的実在について要点をまとめる。
 それぞれの項目から宗教的実在をひとつずつ選び詳しく述べよ。
 
