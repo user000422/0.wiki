@@ -1,11 +1,8 @@
 ```
 ■ Schedule
 
-Claude Code
-https://claude.ai/login
-
-人格的実在、非人格的実在について要点をまとめる。
-それぞれの項目から宗教的実在をひとつずつ選び詳しく述べよ。
+Claude Codeのログインと認証設定：ProプランとAPI課金の違い
+https://zenn.dev/tmasuyama1114/books/claude_code_basic/viewer/login-and-authentication
 
 指顔毛
 スーツウエスト直し ボタン欠け ※アプリインストール
