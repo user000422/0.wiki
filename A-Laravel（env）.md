@@ -15,6 +15,27 @@ https://laravel.com/docs/13.x/configuration
 https://zenn.dev/oz006/articles/df348297791aae
 ```
 
+```
+# ■ DB
+# Oracleの場合
+
+DB_CONNECTION=oracle
+DB_HOST=xx.xx.xx.xx
+DB_PORT=1521
+
+# DBサービス名
+DB_SERVICE_NAME=SAMPLE_DB
+
+# xxx
+DB_DATABASE=CHARLE_EMPLEXEMEC
+
+# スキーマ
+DB_USERNAME=SAMPLE_S
+DB_PASSWORD=PASSWORD1234
+
+DB_CHARSET=AL32UTF8
+```
+
 ```shell
 # セッション（記載中）
 SESSION_DRIVER=file
