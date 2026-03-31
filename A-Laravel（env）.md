@@ -11,4 +11,8 @@ https://zenn.dev/oz006/articles/df348297791aae
 ```
 
 ```
+SESSION_SECURE_COOKIE=true
+SESSION_HTTP_ONLY=true
+SESSION_SAME_SITE=lax
+SESSION_EXPIRE_ON_CLOSE=true
 ```
