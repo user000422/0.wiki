@@ -17,6 +17,7 @@ https://zenn.dev/oz006/articles/df348297791aae
 
 ```shell
 # セッション Cookieを「HTTPS」通信でしか送らない設定
+# HTTP経路があるとその経路でエラー
 SESSION_SECURE_COOKIE=true
 
 # セッション JavaScriptからそのセッションCookieを読めなくする設定
