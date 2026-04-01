@@ -1,13 +1,13 @@
 ```
 ■ Schedule
 
+美容院: 4月5日（日）17:00
+
 Claude Codeのログインと認証設定：ProプランとAPI課金の違い
 https://zenn.dev/tmasuyama1114/books/claude_code_basic/viewer/login-and-authentication
 
 指顔毛
 スーツウエスト直し ボタン欠け ※アプリインストール
-
-美容院: 4月5日（日）17:00
 
 ・リリース
 4月12日（日）PM出社 12:00-18:00
