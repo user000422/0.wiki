@@ -1,6 +1,6 @@
 ログローテーション設定 `/etc/logrotate.d` の配下<br>
 
-```
+```shell
 /var/log/sample/sample.log {
     daily # ローテーション間隔（daily:毎日, weekly:毎週, monthly:毎月）
     rotate 14 # 保持する世代数
