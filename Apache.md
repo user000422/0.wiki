@@ -145,6 +145,7 @@ RewriteRule ^(.*)$ $1.html [L]
     daily # ローテーション間隔（daily:毎日, weekly:毎週, monthly:毎月）
     rotate 14 # 保持する世代数
     size 100M # 上限サイズ（超えたらローテート）
+    compress # ローテート済みのファイルをgzipで圧縮
 }
 ```
 
