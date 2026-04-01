@@ -138,9 +138,14 @@ RewriteRule ^(.*)$ $1.html [L]
 <br>
 
 # logrotate.d
-ログローテーション設定 `/etc/logrotate.d`
+ログローテーション設定 `/etc/logrotate.d` の配下 <br>
 
 ```shell
+/var/log/sample/sample.log {
+    daily # 毎日ローテート
+    rotate 14 # 保持する世代数
+    size 100M # 上限サイズ（超えたらローテート）
+}
 ```
 
 <br>
