@@ -146,6 +146,7 @@ RewriteRule ^(.*)$ $1.html [L]
     rotate 14 # 保持する世代数
     size 100M # 上限サイズ（超えたらローテート）
     compress # ローテート済みのファイルをgzipで圧縮
+    missingok # ログファイルが存在しない場合エラーとしない
 }
 ```
 
