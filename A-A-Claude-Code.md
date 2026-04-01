@@ -1,6 +1,6 @@
 
 ```shell
-# xxx
+# 対話セッションを開始
 claude
 
 
