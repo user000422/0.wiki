@@ -147,6 +147,7 @@ RewriteRule ^(.*)$ $1.html [L]
     size 100M # 上限サイズ（超えたらローテート）
     compress # ローテート済みのファイルをgzipで圧縮
     missingok # ログファイルが存在しない場合エラーとしない
+    create 0640 apache apache # ローテート後に空ファイルを作成（ユーザ, グループ）
 }
 ```
 
