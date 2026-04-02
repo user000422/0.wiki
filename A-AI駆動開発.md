@@ -27,10 +27,6 @@ https://qiita.com/AI-SKILL-LAB/items/e9ebe3e44e6d51935a21<br>
 https://qiita.com/rana_kualu/items/78fdef38b201985cb0d9<br>
 
 **■Claude codeは大規模開発に向かないの？**<br>
-はい全く向きません。プロジェクト全体を把握しきれないのでスパゲティコードが量産されていく。<br>
-コンテキスト量が多すぎて対応しきれない。<br>
-小規模や小さなサービスを最速で作るのには向いている。<br>
-「使い方が悪いのでは？」とかほざく無能には「Cursorって知ってる？」で完封。<br>
 https://www.youtube.com/shorts/GQY7aJUSC5s<br>
 <br>
 
