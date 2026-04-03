@@ -1,7 +1,7 @@
 
 ****■ダウンロード****
 ```php
-public function showFile(string $filePath)
+public function sample(string $filePath)
 {
     $filePath = storage_path($filePath);
 
