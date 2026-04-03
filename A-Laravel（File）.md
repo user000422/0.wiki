@@ -5,8 +5,9 @@ public function sample(string $filePath)
 {
     $filePath = storage_path($filePath);
 
-    // 出力バッファをクリア
+    // バッファが開始されているか確認
     while (ob_get_level() > 0) {
+        // バッファを削除
         ob_end_clean();
     }
 
