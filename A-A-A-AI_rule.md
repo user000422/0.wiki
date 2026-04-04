@@ -12,7 +12,7 @@
 The Art of Readable Code（リーダブルコード）の考えをベースに
 Laravelベストプラクティスの考えをベースに
 
-Gir
+Git
 カレントディレクトリとdevを比較。修正分のレビュー
 
 ```
