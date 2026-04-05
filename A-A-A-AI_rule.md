@@ -1,6 +1,6 @@
 チャットでこのファイルを選択してEnter押すだけ
 
-`code review .md`
+`code review .md` `pr-review.md`
 
 ```
 # すべて英語で書く
