@@ -1,4 +1,4 @@
-チャットでこのファイルを選択してEnter押すだけ
+チャットでこのファイルを選択してEnter押すだけ ← 2025中期に実用例ある<br>
 
 `code review .md` `pr-review.md`<br>
 `your-project/.claude/commands/review.md`<br>
