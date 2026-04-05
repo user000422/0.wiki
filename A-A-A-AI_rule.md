@@ -4,7 +4,8 @@
 `your-project/.claude/commands/review.md`<br>
 
 
-https://note.com/tasty_dunlin998/n/n379a43706200
+https://note.com/tasty_dunlin998/n/n379a43706200<br>
+https://www.acceluniverse.com/blog/developers/2026/01/cursor-prep-knowledge.html#heading6<br>
 
 ```
 # すべて英語で書く
