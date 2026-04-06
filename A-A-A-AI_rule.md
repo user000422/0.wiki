@@ -30,6 +30,5 @@ https://mcusoft.files.wordpress.com/2015/04/the-art-of-readable-code.pdf
 
 Laravel best practices:
 https://github.com/alexeymezenin/laravel-best-practices
----
 
 ```
