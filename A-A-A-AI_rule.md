@@ -17,7 +17,9 @@ https://www.acceluniverse.com/blog/developers/2026/01/cursor-prep-knowledge.html
 修正はしないで。解説だけ。
 
 The Art of Readable Code（リーダブルコード）の考えをベースに
-Laravelベストプラクティスの考えをベースに
+
+Laravel best practicesの考えをベースに
+https://github.com/alexeymezenin/laravel-best-practices
 
 Git
 カレントディレクトリとdevを比較。修正分のレビュー
