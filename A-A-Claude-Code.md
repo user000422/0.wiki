@@ -42,8 +42,6 @@ claude
 # Security guide
 # 1. Yes, I trust this folder
 1 Enter
-
-
 ```
 
 ```
@@ -56,7 +54,11 @@ echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc && source ~/.bashrc
 
 # 対話セッションを開始
 claude
+```
+<br>
 
-
+```
+# Exit
+exit
 ```
 <br>
