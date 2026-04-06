@@ -62,3 +62,19 @@ claude
 exit
 ```
 <br>
+
+WSL連携メモ vi compose.yaml
+```
+services:
+  ap:
+    build: ./
+    container_name: sample-ap
+    ports:
+      - 8080:80
+    tty: true
+    volumes:
+      - ~/.claude:/root/.claude
+    networks:
+      - app-net
+```
+
