@@ -57,7 +57,7 @@ claude
 ```
 <br>
 
-```
+```shell
 # Exit
 exit
 ```
