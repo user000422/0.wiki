@@ -24,10 +24,11 @@ Git 差分:
 [dev] と current
 ---
 
----
-The Art of Readable Code（リーダブルコード）の考えをベースに
+# Reference
+The Art of Readable Code:
+https://mcusoft.files.wordpress.com/2015/04/the-art-of-readable-code.pdf
 
-Laravel best practicesの考えをベースに
+Laravel best practices:
 https://github.com/alexeymezenin/laravel-best-practices
 ---
 
