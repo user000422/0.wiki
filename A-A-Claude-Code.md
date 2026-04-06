@@ -41,4 +41,18 @@ claude
 
 
 ```
+
+```
+■ WSL（Ubuntuの場合）
+# インストール（Linux）
+curl -fsSL https://claude.ai/install.sh | bash
+
+# Pathの設定
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc && source ~/.bashrc
+
+# 対話セッションを開始
+claude
+
+
+```
 <br>
