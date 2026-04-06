@@ -11,6 +11,12 @@ https://qiita.com/zeeeeen/items/ac44862eff69e83eb446<br>
 # プログラミング
 
 ```php
+// 基本型
+public function getSample(string $message): string
+{
+    //
+}
+
 // 関数の戻り値の型指定
 public function getAge(): int
 {
