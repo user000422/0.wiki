@@ -39,6 +39,10 @@ curl -fsSL https://claude.ai/install.sh | bash
 # 対話セッションを開始
 claude
 
+# Security guide
+# 1. Yes, I trust this folder
+1 Enter
+
 
 ```
 
