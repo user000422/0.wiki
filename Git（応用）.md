@@ -1,6 +1,6 @@
 ```shell
 # Git hooks
-# .git/hooks
+# スクリプトディレクトリ: .git/hooks
 xxxxx
 ```
 <br>
