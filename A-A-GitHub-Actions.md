@@ -16,6 +16,16 @@ https://qiita.com/Hurry_Fox/items/c6e63c26621a63c3a11d<br>
 
 <br>
 
+# Secrets
+API キーやパスワードなどの機密情報を安全に管理するための機能です。
+
+`Github` → 上部の`Settings` → サイドバー → `Actions`<br>
+
+**■ New repository secret（新規登録）**<br>
+
+
+<br>
+
 # ワークフローファイル
 yaml形式のワークファイルをリポジトリへ追加するだけで実行可能。
 
