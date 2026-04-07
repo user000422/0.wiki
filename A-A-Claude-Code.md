@@ -1,35 +1,10 @@
-
-【テンプレあり】Claude Code × DevContainerで作る、個人開発の最強プロジェクト管理術<br>
-https://zenn.dev/uri_lab_417/articles/95dc930a9124de<br>
-
-devcontainerからclaudeにログインできない<br>
-https://qiita.com/itsmekodox/items/9f0c0af9aaa0bc6d7b42<br>
-
-```
-Dockerコンテナ接続でClaude使ってるんだけど
-毎回初回のClaude認証でこの承認するクリックしても反応しないのはなぜだろう。
-
-承認後にセッションバインディング（遷移元のチェック）のためにリダイレクトされるとき、
-コンテナに阻まれてうまくいってない気がしますね〜
-
---local みたいなオプションなかったでしたっけ？
-そっち使わないとダメなケースな気がします。
-
-自動で開くブラウザだと承認クリックできないんで毎回URLコピペして別タブで承認してますｗ
-
-おお！--localオプションというのはコンテナ接続のオプションです？
-私VSCode使ってるんですが毎回どれ使うか探してしまう..多分開き方が違うんだろうな。。
-
-いえ、Claude Codeの認証コマンドのオプションで、リダイレクト効かない環境向けのやつがなかったかなと。
-うろ覚えなので調べていただけると🙏
-無かったら別タブが正解ですｗ
-
-なるほど！ありがとうございます！
-```
-
+# 概要
 Claude Codeを使用するには Max or Proプラン必須。<br>
 
 https://status.claude.com<br>
+
+【テンプレあり】Claude Code × DevContainerで作る、個人開発の最強プロジェクト管理術<br>
+https://zenn.dev/uri_lab_417/articles/95dc930a9124de<br>
 
 Claude Code入門 #1: インストールから使える初期設定まで<br>
 https://qiita.com/dai_chi/items/6fec068d23caadea53df<br>
@@ -71,9 +46,8 @@ claude
 ```
 <br>
 
-```shell
-# Exit
-exit
-```
-<br>
+# CLAUDE.md
+最初に作成しよう。<br>
+作成場所はプロジェクトルートディレクトリ。<br>
 
+<br>
