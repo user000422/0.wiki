@@ -16,5 +16,11 @@ UEFIはBIOSの後継。しかし前代の癖でBIOSと呼ばれることが多�
 cat /proc/cpuinfo # CPU情報
 cat /proc/meminfo # メモリ情報
 
+# /sys 仮想ファイルシステム
+
+# シャットダウン 安全に停止させる
+shutdown
+shutdown -r now # シャットダウン後、すぐ再起動
+
 ```
 <br>
