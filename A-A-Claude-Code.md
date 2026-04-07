@@ -45,6 +45,10 @@ curl -fsSL https://claude.ai/install.sh | bash
 # 対話セッションを開始
 claude
 
+# コツ https://zenn.dev/uri_lab_417/articles/95dc930a9124de
+# ターミナルに表示されるURLをブラウザで開く → F12 → 承認
+# リロードが止まらない場合は F12のネットワーク → http://localhost:41241/callback?code=[ここをコピーして使う]
+
 # Security guide
 # 1. Yes, I trust this folder
 1 Enter
@@ -68,26 +72,4 @@ claude
 exit
 ```
 <br>
-
-WSL連携メモ vi compose.yaml
-```
-services:
-  ap:
-    build: ./
-    container_name: sample-ap
-    ports:
-      - 8080:80
-    tty: true
-    volumes:
-      - ${HOME}/.claude:/root/.claude-host:ro
-    networks:
-      - app-net
-```
-```shell
-# マウント後
-
-mkdir -p /root/.claude
-cp -r /root/.claude-host/* /root/.claude/
-curl -fsSL https://claude.ai/install.sh | bash
-```
 
