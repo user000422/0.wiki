@@ -21,7 +21,7 @@ API キーやパスワードなどの機密情報を安全に管理するため�
 登録した値は暗号化されます。<br>
 ワークフローで変数として使用できる。<br>
 
-`Github` → 上部の`Settings` → サイドバー → `Actions`<br>
+`Github` → 上部の[Settings] > サイドバー > [Actions]<br>
 
 **■ New repository secret（新規登録）**<br>
 
