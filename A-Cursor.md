@@ -24,6 +24,8 @@ Opus4.6 > GPT-5.4 > Composer2
 
 Composer1: 精度良い 安い ※Sonnet4.5より正しい回答していた
 Sonnet4.5: 精度良い 高すぎる
+
+Composer2: 2026/03 自称「Claude Opus 4.6」を上回る。
 ```
 
 <br>
