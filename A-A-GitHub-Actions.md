@@ -23,6 +23,10 @@ API キーやパスワードなどの機密情報を安全に管理するため�
 
 **■ New repository secret（新規登録）**<br>
 
+**■ ワークフローで使用する**<br>
+```yaml
+  API_KEY: ${{ secrets.SAMPLE_API_KEY }} # ${{ シークレットキーを参照 }}
+```
 
 <br>
 
