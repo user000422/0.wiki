@@ -17,7 +17,8 @@ https://qiita.com/Hurry_Fox/items/c6e63c26621a63c3a11d<br>
 <br>
 
 # Secrets
-API キーやパスワードなどの機密情報を安全に管理するための機能です。
+API キーやパスワードなどの機密情報を安全に管理するための機能です。<br>
+ワークフローで変数として使用できる。<br>
 
 `Github` → 上部の`Settings` → サイドバー → `Actions`<br>
 
