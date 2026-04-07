@@ -3,10 +3,17 @@ Gitのアクションをフックしスクリプトを自動実行する。<br>
 
 Git hooksスクリプトディレクトリ `.git/hooks`<br>
 ファイル名の「.sample」を外すとスクリプトとして機能します。<br>
+用意されているものと、標準なのに用意されていないものがあります。<br>
 
 | スクリプト | フック |
 | --- | --- |
 | post-merge | `git merge` `git pull` |
+
+```shell
+# post-merge を作成。
+
+```
+<br>
 
 
 <br>
