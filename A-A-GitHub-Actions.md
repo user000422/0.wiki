@@ -57,6 +57,7 @@ jobs:
   hello:
     name: Sample Job
     # ランナー（ジョブの実行環境 ubuntu、windows、macの3種類から選択）
+    # ubuntu-latest: Unitテストの実行、EC2へデプロイ等 ※基本的に「ubuntu-latest」で問題ない
     runs-on: ubuntu-latest
 
     # タイムアウト（すべてのワークフローに必ず設定すること ※デフォルトが360分のため）
