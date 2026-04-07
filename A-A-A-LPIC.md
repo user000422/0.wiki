@@ -10,10 +10,9 @@
 ■ BIOS/UEFI
 UEFIはBIOSの後継。しかし前代の癖でBIOSと呼ばれることが多い。
 
-/dev
-デバイス関連ディレクトリ
+# /dev デバイス関連
 
-/proc デバイス情報
+# /proc デバイス情報
 cat /proc/cpuinfo # CPU情報
 cat /proc/meminfo # メモリ情報
 
