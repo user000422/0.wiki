@@ -1,4 +1,7 @@
 
+【テンプレあり】Claude Code × DevContainerで作る、個人開発の最強プロジェクト管理術<br>
+https://zenn.dev/uri_lab_417/articles/95dc930a9124de<br>
+
 devcontainerからclaudeにログインできない<br>
 https://qiita.com/itsmekodox/items/9f0c0af9aaa0bc6d7b42<br>
 
