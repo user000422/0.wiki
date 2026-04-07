@@ -1,4 +1,7 @@
 
+devcontainerからclaudeにログインできない<br>
+https://qiita.com/itsmekodox/items/9f0c0af9aaa0bc6d7b42<br>
+
 ```
 Dockerコンテナ接続でClaude使ってるんだけど
 毎回初回のClaude認証でこの承認するクリックしても反応しないのはなぜだろう。
