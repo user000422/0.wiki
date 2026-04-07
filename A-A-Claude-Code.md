@@ -73,7 +73,7 @@ services:
       - 8080:80
     tty: true
     volumes:
-      - ~/.claude:/root/.claude
+      - ${HOME}/.claude:/root/.claude-host:ro
     networks:
       - app-net
 ```
