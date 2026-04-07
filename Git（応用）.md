@@ -14,6 +14,10 @@ Git hooksスクリプトディレクトリ `.git/hooks`<br>
 touch .git/hooks/post-merge
 chmod 775 .git/hooks/post-merge
 ```
+```shell
+# post-merge 例
+xxxxx.
+```
 <br>
 
 
