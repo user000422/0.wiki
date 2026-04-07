@@ -39,6 +39,8 @@ docker container run sample  # イメージからコンテナを作成し起動
 
 # docker-compose.yml の更新を反映
 docker-compose up -d
+docker-compose up -d sample-service # コンテナ指定で実行
+
 
 # compose 「docker-compose.yml」でDockerを起動
 # -d バックグラウンド起動
