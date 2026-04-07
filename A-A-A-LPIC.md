@@ -1,4 +1,4 @@
-```
+```shell
 
 ■試験情報
 101 102 どちらから受験しても合格しても良い。
@@ -12,6 +12,10 @@ UEFIはBIOSの後継。しかし前代の癖でBIOSと呼ばれることが多�
 
 /dev
 デバイス関連ディレクトリ
+
+/proc デバイス情報
+cat /proc/cpuinfo # CPU情報
+cat /proc/meminfo # メモリ情報
 
 ```
 <br>
