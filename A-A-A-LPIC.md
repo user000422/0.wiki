@@ -12,7 +12,7 @@ UEFIはBIOSの後継。しかし前代の癖でBIOSと呼ばれることが多�
 
 # /dev デバイス関連
 
-# /proc デバイス情報
+# /proc デバイス情報 仮想ファイルシステム
 cat /proc/cpuinfo # CPU情報
 cat /proc/meminfo # メモリ情報
 
