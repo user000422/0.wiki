@@ -1,7 +1,8 @@
-```shell
 # Git hooks
-# スクリプトディレクトリ: .git/hooks
-# ファイル名の「.sample」を外すとスクリプトとして機能します。
-xxxxx
-```
+Gitのアクションをフックしスクリプトを実行する。<br>
+
+Git hooksスクリプトディレクトリ `.git/hooks`<br>
+ファイル名の「.sample」を外すとスクリプトとして機能します。<br>
+
+
 <br>
