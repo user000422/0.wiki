@@ -15,7 +15,7 @@ touch .git/hooks/post-merge
 chmod 775 .git/hooks/post-merge
 ```
 ```shell
-# post-merge 例
+# post-merge 例 テキストファイルの所有者を変更
 #!/usr/bin/sh
 chown apache:apache /sample/sample.txt
 ```
