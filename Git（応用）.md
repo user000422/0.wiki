@@ -11,7 +11,7 @@ Git hooksスクリプトディレクトリ `.git/hooks`<br>
 
 ```shell
 # post-merge を作成。
-
+touch .git/hooks/post-merge
 ```
 <br>
 
