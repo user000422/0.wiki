@@ -17,7 +17,7 @@ chmod 775 .git/hooks/post-merge
 ```shell
 # post-merge 例
 #!/usr/bin/sh
-#
+chown apache:apache /sample/sample.txt
 ```
 <br>
 
