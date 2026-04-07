@@ -48,7 +48,7 @@ claude
 # コツ https://zenn.dev/uri_lab_417/articles/95dc930a9124de
 # ターミナルに表示されるURLをブラウザで開く → F12 → 承認
 # リロードが止まらない場合は F12のネットワーク → http://localhost:41241/callback?code=[ここをコピーして使う]
-# ★ ターミナルに出力されているURLをコピーして利用するとうまくいく
+# ★ ターミナルに出力されているURLをコピーして利用するとブラウザからうまくコールバックしてくれる
 
 # Use Claude code's terminal setup?
 yes
