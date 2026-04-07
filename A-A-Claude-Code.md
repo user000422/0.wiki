@@ -77,8 +77,8 @@ services:
     networks:
       - app-net
 ```
-```
-マウント後
+```shell
+# マウント後
 
 mkdir -p /root/.claude
 cp -r /root/.claude-host/* /root/.claude/
