@@ -77,4 +77,10 @@ services:
     networks:
       - app-net
 ```
+```
+マウント後
+
+mkdir -p /root/.claude
+cp -r /root/.claude-host/* /root/.claude/
+```
 
