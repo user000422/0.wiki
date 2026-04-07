@@ -49,6 +49,9 @@ claude
 # ターミナルに表示されるURLをブラウザで開く → F12 → 承認
 # リロードが止まらない場合は F12のネットワーク → http://localhost:41241/callback?code=[ここをコピーして使う]
 
+# Use Claude code's terminal setup?
+yes
+
 # Security guide
 # 1. Yes, I trust this folder
 1 Enter
