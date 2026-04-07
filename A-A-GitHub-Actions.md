@@ -111,6 +111,19 @@ steps:
 
 <br>
 
+## 環境変数
+```yaml
+jobs:
+  run:
+    # 環境変数定義
+    env:
+      SAMPLE_MESSAGE: hello # 環境変数設定
+    steps:
+      - run: echo "${SAMPLE_MESSAGE}" # 環境変数参照
+```
+
+<br>
+
 # Actions（アクション）
 **■GitHub Marketplace**<br>
 アクションを探すことができる。<br>
