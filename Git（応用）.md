@@ -16,7 +16,8 @@ chmod 775 .git/hooks/post-merge
 ```
 ```shell
 # post-merge 例
-xxxxx.
+#!/usr/bin/sh
+#
 ```
 <br>
 
