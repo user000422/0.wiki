@@ -26,5 +26,7 @@ cat /proc/meminfo # メモリ情報
 shutdown
 shutdown -r now # シャットダウン後、すぐ再起動
 
+systemctl start postfix.service
+
 ```
 <br>
