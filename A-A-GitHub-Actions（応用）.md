@@ -9,3 +9,13 @@ steps:
 ```
 <br>
 
+## AWS関連
+```yaml
+steps:
+  # CLI設定
+  - name: AWS set Credentials
+    uses: aws-actions/configure-aws-credentials@v4
+    with:
+```
+<br>
+
