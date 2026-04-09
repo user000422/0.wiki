@@ -25,8 +25,11 @@ cat /proc/meminfo # メモリ情報
 # シャットダウン 安全に停止させる
 shutdown
 shutdown -r now # シャットダウン後、すぐ再起動
+```
 
-systemctl start postfix.service
-
+```
+# systemctl
+# サービスやユニットを管理
+systemctl start [サービス名]
 ```
 <br>
