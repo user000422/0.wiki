@@ -6,13 +6,6 @@ https://status.claude.com<br>
 【テンプレあり】Claude Code × DevContainerで作る、個人開発の最強プロジェクト管理術<br>
 https://zenn.dev/uri_lab_417/articles/95dc930a9124de<br>
 
-Claude Code入門 #1: インストールから使える初期設定まで<br>
-https://qiita.com/dai_chi/items/6fec068d23caadea53df<br>
-
-Claude Code × CI/CD｜コードレビュー・テスト・デプロイを自動化するパイプライン設計<br>
-Github Actions<br>
-https://start-link.jp/hubspot-ai/ai/claude-code-practice/claude-code-cicd-automation<br>
-
 ```shell
 # インストール（Linux）
 curl -fsSL https://claude.ai/install.sh | bash
@@ -31,9 +24,6 @@ yes
 # Security guide
 # 1. Yes, I trust this folder
 1 Enter
-
-# 対話セッションを開始
-claude
 ```
 <br>
 
@@ -45,5 +35,10 @@ claude
 CLAUDE.mdはすべてのセッションで読み込まれるため、広く適用されるもののみを含めます。<br>
 ドメイン知識またはときどきのみ関連するワークフローについては、代わりに skills を使用します。<br>
 より精度を高めたいのであれば、100行（1500単語）程度に収めるのが良さそうです。<br>
+
+<br>
+
+# SKILL.md
+xxxx.<br>
 
 <br>
