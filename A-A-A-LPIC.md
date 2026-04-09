@@ -27,7 +27,7 @@ shutdown
 shutdown -r now # シャットダウン後、すぐ再起動
 ```
 
-```
+```shell
 # systemctl
 # サービスやユニットを管理
 systemctl start [サービス名]
