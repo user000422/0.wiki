@@ -43,6 +43,9 @@ echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc && source ~/.bashrc
 
 # 対話セッションを開始
 claude
+
+# CLAUDE.mdの作成
+/init
 ```
 <br>
 
