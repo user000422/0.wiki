@@ -13,10 +13,8 @@ curl -fsSL https://claude.ai/install.sh | bash
 # 対話セッションを開始
 claude
 
-# コツ https://zenn.dev/uri_lab_417/articles/95dc930a9124de
-# ターミナルに表示されるURLをブラウザで開く → F12 → 承認
-# リロードが止まらない場合は F12のネットワーク → http://localhost:41241/callback?code=[ここをコピーして使う]
-# ★ ターミナルに出力されているURLをコピーして利用するとブラウザからうまくコールバックしてくれる
+# https://zenn.dev/uri_lab_417/articles/95dc930a9124de
+# ★Dockerの場合: ターミナルに出力されているURLをコピーして利用するとブラウザからうまくコールバックしてくれる
 
 # Use Claude code's terminal setup?
 yes
