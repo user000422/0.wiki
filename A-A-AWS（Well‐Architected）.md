@@ -10,5 +10,33 @@ https://aws.amazon.com/jp/architecture/well-architected<br>
 
 <br>
 
+## 運用上の優秀性
+
+<br>
+
+## セキュリティ
+
+<br>
+
+## 信頼性
+
+<br>
+
+## パフォーマンス効果
+
+<br>
+
+## コスト最適化
+
+<br>
+
+## 持続可能性
+
+<br>
+
+
+
+
+
 
 
