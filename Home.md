@@ -3,7 +3,6 @@
 
 今優先的に読む本: Laravel Lpic Git
 
-日曜: 2:00 SPIRAL
 ToT出勤押すこと　出勤表に書くこと
 ToT退勤おすこと　出勤表に書くこと
 
