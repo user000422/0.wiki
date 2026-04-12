@@ -10,8 +10,9 @@ https://aws.amazon.com/jp/architecture/well-architected<br>
 
 <br>
 
-**■ 運用上の優秀性**<br>
-
+**■ 運用上の優秀性（Operational Excellence）**<br>
+チームの編成、ワークロードの設計、ワークロードの大規模な運用、経時的な進化のためのベストプラクティスです。<br>
+Cloudformationを用いてインフラ構築をコードとして実行することで、自動化、省力化、人為的なミスの防止。<br>
 
 **■ セキュリティ**<br>
 
