@@ -15,6 +15,8 @@ https://aws.amazon.com/jp/architecture/well-architected<br>
 Cloudformationを用いてインフラ構築をコードとして実行することで、自動化、省力化、人為的なミスの防止。<br>
 システムの更新は可能な限り「小規模」に、定期的に実行することが求められる。<br>
 運用手順を定期的に改善する。<br>
+障害のシミュレートを行い、障害を予測する。<br>
+
 
 **■ セキュリティ**<br>
 
