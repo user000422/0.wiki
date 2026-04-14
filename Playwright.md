@@ -27,6 +27,13 @@ npx playwright test --headed
 
 <br>
 
+## playwright.config.ts
+```typescript
+
+```
+
+<br>
+
 # 構文
 ```typescript
 import { test, expect } from '@playwright/test';
