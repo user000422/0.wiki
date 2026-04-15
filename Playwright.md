@@ -23,6 +23,8 @@ cd C:\Playwright
 
 # テスト実行（headed ブラウザ起動）
 npx playwright test --headed
+# UIモード実行
+npx playwright test --ui
 ```
 
 <br>
