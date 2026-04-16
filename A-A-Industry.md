@@ -38,6 +38,8 @@ Saasの死 注意 AIによる
 Salesforce
 SmartHR
 Sansan
-freee
+freee（会計
+Slack
+
 
 ```
