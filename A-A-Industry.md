@@ -29,3 +29,15 @@
 ・生成AI活用開発
 ・クラウドアーキテクト
 ```
+
+```
+■サブスクリプション
+
+Saasの死 注意 AIによる
+
+Salesforce
+SmartHR
+Sansan
+freee
+
+```
