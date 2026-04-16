@@ -6,7 +6,7 @@ BEGIN
     job_type        => 'PLSQL_BLOCK',
     job_action      => q'[
       BEGIN
-        EXECUTE IMMEDIATE 'UPDATE sample_table SET xx = xx WHERE xxx = xxx'; -- SQL
+        EXECUTE IMMEDIATE 'UPDATE sample_table SET xx = xx WHERE xxx = xxx';
       END;
     ]',
     start_date      => SYSTIMESTAMP,
