@@ -1,4 +1,5 @@
-## PL/SQL（拡張SQL）
+拡張SQL。<br>
+
 **DECLARE** … 宣言部 変数などを定義<br>
 **BEGIN～END** … 処理部<br>
 
