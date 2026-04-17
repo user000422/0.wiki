@@ -1,6 +1,8 @@
 ```
 ■ Schedule
 
+土: 通販現状（16:55）の確認で終わり slack監視
+
 今優先的に読む本: Laravel Lpic Git
 
 指顔毛
