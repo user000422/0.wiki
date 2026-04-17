@@ -1,4 +1,5 @@
 ## SQLをループ実行
+実行後かならずジョブを削除すること。
 ```sql
 BEGIN
   DBMS_SCHEDULER.CREATE_JOB (
