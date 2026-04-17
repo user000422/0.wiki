@@ -31,6 +31,7 @@ https://qiita.com/nogataka/items/d0fd2f4a9aedd01eba5c<br>
 # セキュリティインシデント
 「.env」ファイルをコミット。<br>
 APIキーをソースコードに書き込んでコミット。<br>
+AIがGitを操作する際は要注意。<br>
 
 <br>
 
