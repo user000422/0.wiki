@@ -28,6 +28,11 @@ https://qiita.com/nogataka/items/d0fd2f4a9aedd01eba5c<br>
 
 <br>
 
+# セキュリティインシデント
+「.env」ファイルをコミット。<br>
+
+<br>
+
 # その他
 Cursor・Windsurf・Claude Code — 「どれが最強か」より「いつ何を使うか」を考える【2026年春版】<br>
 https://qiita.com/AI-SKILL-LAB/items/e9ebe3e44e6d51935a21<br>
