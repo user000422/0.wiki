@@ -59,6 +59,9 @@ VSCode: ターミナルを縦にして右に配置。<br>
 # context情報確認
 /context
 
+# contextクリア 開放
+# やり取りが一区切りついたら必ず行うこと
+/clear
 ```
 
 <br>
