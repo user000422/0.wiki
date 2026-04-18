@@ -37,6 +37,9 @@ git checkout sample/sample.txt # こちらは実績はありますが古いコ�
 
 # コミット前のファイルの変更を全て取り消したい（「discard changes」のような操作）
 git restore .
+
+# アンステージ
+git restore --staged sample/test.txt
 ```
 
 ```shell
