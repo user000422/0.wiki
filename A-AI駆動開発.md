@@ -16,6 +16,7 @@ HTML: インラインスタイルを使用しない。<br>
 2026/04/18: 決定版 Vscode（cloudecode）+ webサーチはGPT<br>
 
 vibe code cleanup specialist<br>
+https://note.com/k_kunimitsu/n/n6eadbc4a7659<br>
 
 自分で開発できない人がどうやってAIのアプトプットを判断するの？問題<br>
 
