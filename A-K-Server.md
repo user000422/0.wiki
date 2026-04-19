@@ -41,9 +41,9 @@ Korea
             バスイージーにバス素材追加、ベルナイージーに残骸結晶追加、ナイトブリンガーミニチュア実装
             宝石スタック化、錬金結晶スタック10000
             アルカナ糸ゴールドコスト半減
-2026/04/xx: Test Server > バード、ガード 大幅改変
-2026/04/xx: Test Server > skill「集中挑発」大幅仕様変更
-2026/04/xx: Test Server > Update brileteth
+2026/04/16: Test Server > バード、ガード 大幅改変
+2026/04/16: Test Server > skill「集中挑発」大幅仕様変更
+2026/04/16: Test Server > Update brileteth
   Gate1: ピザパターン大幅緩和
   Gate4: 80%40% 大幅緩和
   Other…
