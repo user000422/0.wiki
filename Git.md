@@ -14,10 +14,13 @@
 
 <br>
 
-# 基本コマンド
+## 確認
 ```shell
-# status 状態確認
+# 状態確認
 git status
+
+# ログ確認
+git log
 ```
 
 ## ブランチ操作
@@ -79,9 +82,6 @@ git config --global user.name "○○○○"        #ユーザーネーム設定
 git config --global user.email "○○○○@○○○○"  #メールアドレス設定 
 git config --global --list                  #リスト表示
 git config user.name                        #ユーザーネーム表示
-
-# log ログ
-git log  #ログ確認
 
 # リポジトリ作成
 cd targetDir     #作成場所のディレクトリ名
