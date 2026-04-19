@@ -17,9 +17,9 @@
 ## 確認
 ```shell
 # 状態確認（3種類の状態）
-# 1. add後、commitされていないファイル
-# 2. addされていないファイル（変更後）
-# 3. 
+# 1. Changes to be committed.       ※add後、commitされていないファイル
+# 2. Changes not staged for commit. ※addされていないファイル（変更後）
+# 3. Untracked files. ※？
 git status
 
 # ログ確認
