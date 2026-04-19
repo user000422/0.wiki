@@ -1,8 +1,6 @@
 ```
 ■ Schedule
 
-土: 出荷実績16:20-DS受注の19：15まで slack監視
-
 今優先的に読む本: Laravel Lpic Git
 
 指顔毛
