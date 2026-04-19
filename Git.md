@@ -49,7 +49,7 @@ git restore --staged sample/test.txt
 git reset --soft HEAD^
 
 # 戻す コミット後の状態からファイルの編集まで戻す ※ファイルの編集も消える
-git reset --soft HEAD^
+git reset --hard HEAD^
 ```
 
 ```shell
