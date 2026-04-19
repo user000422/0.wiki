@@ -20,27 +20,25 @@
 git status
 ```
 
+## ブランチ操作
 ```shell
 # branch ブランチ操作
 git branch    # ブランチ一覧表示（ローカル）
 git branch -r # ブランチ一覧表示（リモート）
 
-git checkout sample_branch # ブランチ切り替え
+# ブランチ切り替え
+git switch sample_branch
 
 git branch sample_branch # ブランチを作成
 ```
 
 ## git restore
 ```shell
-# コミット前のファイルの変更を取り消したい（「discard changes」のような操作）
+# コミット前のファイルの変更を取り消す（「discard changes」のような操作）
 git restore sample/sample.txt
-git checkout sample/sample.txt # こちらは実績はありますが古いコマンドなのでできれば上で検証してください
 
-# コミット前のファイルの変更を全て取り消したい（「discard changes」のような操作）
+# コミット前のファイルの変更を全て取り消す（「discard changes」のような操作）
 git restore .
-
-# アンステージ
-git restore --staged sample/test.txt
 ```
 
 ## git reset
@@ -91,12 +89,6 @@ git init             # .git サブディレクトリ作成
 
 # show コミット一覧
 git show sample_commit_ID --name-only # ファイル名のみの一覧
-
-# checkout チェックアウト
-git checkout samplebranch
-
-# reset 直前のコミットを取り消す
-git reset --soft HEAD^
 
 # revert コミットを取り消すコミットを作成
 # ※実行後vi状態になるので`:wq`で抜ける
