@@ -30,6 +30,7 @@ git checkout sample_branch # ブランチ切り替え
 git branch sample_branch # ブランチを作成
 ```
 
+## git restore
 ```shell
 # コミット前のファイルの変更を取り消したい（「discard changes」のような操作）
 git restore sample/sample.txt
