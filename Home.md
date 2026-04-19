@@ -57,11 +57,7 @@ https://zenn.dev/hiroms/articles/bc23e9a8bf82b0
 東京ポイントアプリ: 2月8日（日）ポイント付与状況確認 → PayPay対応待ち期間へ
   dポイント → Amazon使用可
 
-
-
-鎌倉シャツ
 ロッソノービレ（デュヒューザー）
-チャミスル
 
 靴磨き: No.3
 
@@ -76,9 +72,9 @@ Gmail: 二段階認証を6aからiPhone17へ
 
 ■視聴
 Onepiece s2
+Doomsday
 
 技術書:
-  リーダブルコード
   Webを支える技術
 
 ビットコイン ※配当もないし税金も高い 買うな
