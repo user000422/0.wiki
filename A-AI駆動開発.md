@@ -15,6 +15,8 @@ HTML: インラインスタイルを使用しない。<br>
 # 課題
 2026/04/18: 決定版 Vscode（cloudecode）+ webサーチはGPT<br>
 
+vibe code cleanup specialist<br>
+
 自分で開発できない人がどうやってAIのアプトプットを判断するの？問題<br>
 
 作業者の作業スピードが速くなる → 大量のレビューが来る → レビュアー過労死<br>
