@@ -42,6 +42,7 @@ git restore .
 git restore --staged sample/test.txt
 ```
 
+## git reset
 ```shell
 # 戻す コミット後の状態から「ステージング状態」に戻す
 # 実例）プッシュする前に他の人にプッシュされた
