@@ -18,6 +18,7 @@
 **■拡張機能**<br>
 | 拡張機能 | 説明 |
 | --- | --- |
+| Git Lens | Git連携 |
 | Intelephense | PHPコード解析 |
 | Remote - WSL | WSL連携 |
 | Remote - SSH | SSH接続 左下に接続用緑ボタン |
