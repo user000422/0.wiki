@@ -16,6 +16,7 @@
 <br>
 
 **■拡張機能**<br>
+とりあえず「Dev Containers」があればDockerコンテナへ接続できる。<br>
 | 拡張機能 | 説明 |
 | --- | --- |
 | Git Lens | Git連携 |
