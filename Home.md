@@ -1,6 +1,8 @@
 ```
 ■ Schedule
 
+笑顔　ありがとう
+
 無印: 靴下 下着 乳液？
 
 今優先的に読む本: Laravel Lpic Git
