@@ -1,6 +1,8 @@
 ```
 ■ Schedule
 
+無印: 靴下 下着
+
 今優先的に読む本: Laravel Lpic Git
 
 指顔毛
