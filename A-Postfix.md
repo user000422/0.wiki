@@ -42,3 +42,13 @@ inet_protocols =
 `/etc/postfix/master.cf`<br>
 
 <br>
+
+■テスト送信
+```shell
+sendmail sample@gmail.com <<EOF
+Subject: Send test
+From: sample@gmail.com
+本文
+Postfix Success.
+EOF
+```
