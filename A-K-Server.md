@@ -19,6 +19,8 @@ Korea
 [2025/08] Update New Arcana:         Japan: 2025/12/17（Delay 4か月）
 [2025/09] Update EchoStone:          Japan: 2026/01/21（Delay 4か月）
 [2025/11] Update Contents:           Japan: 2026/0x/xx（Delay xか月）（クロムバス緩和 楽器特殊改造 セイントバード スティンガー）
+[2026/01] Update debuff:             Japan: 2026/04/22（Delay 3か月）
+※傾向: メインストリームやアルカナやダンジョンは半年遅れ、その他デバフ等改善はめっちゃ早い
 -----
 
 2025/11/06: Test Server > brileteth Gate4
@@ -29,11 +31,9 @@ Korea
             スティンガー強化
 2025/11/29: 大型アップデート配信 Test Server
             生活改変 シーズンプロフェッショナル効果 タル農場 鍛冶裁縫ミニゲーム緩和
-2025/12/06: エタニティー戦闘テスト開始（募集したミレシアンで）
 2025/12/11: New Life Main server > wiki別ページ
 2026/01/15: G28 Part1
-2026/01/15: Test server: デバフ改善（統合）、ペット同時召喚
-2026/01/29: Main server: デバフ改善（統合）、ペット同時召喚
+
   https://mabinogi.nexon.com/page/news/notice_view.asp?id=4893308
 2026/01/29: Test server: New Arcana
 2026/02/11: Main server: G28 Part2 + New Arcana
