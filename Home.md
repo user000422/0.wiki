@@ -1,6 +1,8 @@
 ```
 ■ Schedule
 
+鼻 血 手術。
+
 今優先的に読む本: Laravel Lpic Git
 
 指顔毛
