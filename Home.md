@@ -1,7 +1,7 @@
 ```
 ■ Schedule
 
-鼻 血 手術。
+老人性血管腫 手術
 
 今優先的に読む本: Laravel Lpic Git
 
