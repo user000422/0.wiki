@@ -11,6 +11,7 @@
 クリーニング: コート
 
 4月29日（水） J:COMディズニープラス: 4月29日（水）までに解約すること Jcom側フォームから解約すること？
+  解約ページ: https://www2.myjcom.jp/join/form/pc/login.php?service=disneyplus_cancel&state=
 
 4月29日（水）: 祝日
 
