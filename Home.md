@@ -40,6 +40,10 @@ LINEMO週穫祭 銀魂総動員コラボキャンペーン第2弾 結果発表 4
 プライベート:
   ウエストバッグ（アークテリクス）、服、靴、遊び用靴下
 
+デジタル庁 AI源内 Github:
+https://github.com/digital-go-jp/genai-web
+https://github.com/digital-go-jp/genai-ai-api
+
 【コスパ重視】メンズにおすすめのTシャツブランド7つを紹介【安くて良いもの】
 https://www.maa-kun.com/osusume-cospa-tshirt/#toc2
 
