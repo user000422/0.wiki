@@ -8,8 +8,7 @@ https://qiita.com/zeeeeen/items/ac44862eff69e83eb446<br>
 
 <br>
 
-# プログラミング
-
+## 関数
 ```php
 // 基本型
 public function getSample(string $message): string
@@ -31,7 +30,13 @@ public function isSample(): true
 ```
 <br>
 
-**Enums**
+## 比較
+```php
+// 「===」で比較すること
+if ($sample === $input) { return false; }
+```
+
+## Enums
 ```php
 enum SampleStatus: string {
   case Active = 'active';
