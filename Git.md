@@ -80,6 +80,9 @@ git commit --allow-empty -m "メッセージ" # 空コミット（ブランチ�
 # push プッシュ
 git push
 
+# merge
+git merge BRANCH_NAME
+
 # config 設定
 git config --global user.name "○○○○"        #ユーザーネーム設定
 git config --global user.email "○○○○@○○○○"  #メールアドレス設定 
