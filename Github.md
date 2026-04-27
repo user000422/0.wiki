@@ -12,4 +12,6 @@ git merge 自分のブランチ<br>
 
 `:wq` で終わり<br>
 
+git push<br>
+
 <br>
