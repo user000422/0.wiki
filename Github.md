@@ -2,19 +2,20 @@
 
 **■事前準備**
 ```shell
-マージ先予定のブランチへスイッチ。<br>
+# マージ先予定のブランチへスイッチ
 
-git pull<br>
+# xxxxx
+git pull
 
-自分のブランチへ戻る<br>
+# 自分のブランチへ戻る
 
-git merge 自分のブランチ<br>
+# xxxxx
+git merge [自分のブランチ]
+#「Please enter a commit message to explain why this merge is necessary, especially if it merges an updated upstream into a topic branch.」
+# :wq で終わり
 
-「Please enter a commit message to explain why this merge is necessary, especially if it merges an updated upstream into a topic branch.」<br>
-
-`:wq` で終わり<br>
-
-git push<br>
+# xxxxx
+git push
 ```
 
 <br>
