@@ -23,7 +23,7 @@ table { border-collapse: collapse; }
 ■ 2026/03<br>
 `::nth-child()` `:has()` の使用率・認知度が大幅に上昇し、基本スキルになっている。<br>
 
-■ 2026/04 モダンCSSリセット記事
+■ 2026/04 モダンCSSリセット記事<br>
 https://qiita.com/Yudai-HARA/items/e403bbfd4d584a0ce04f<br>
 
 デジタル庁サイトのデザイン変遷の面白さ https://qiita.com/mu_tomoya/items/14cd7c7ca4c6d1af96ca<br>
