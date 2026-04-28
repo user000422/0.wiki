@@ -8,6 +8,7 @@
 git pull
 
 # 自分のブランチへ戻る
+git switch [自分のブランチ]
 
 # xxxxx
 git merge [自分のブランチ]
