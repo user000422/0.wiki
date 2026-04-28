@@ -308,6 +308,14 @@ yum deplist zip # deplist パッケージの依存関係一覧を表示
 ```
 <br>
 
+## FTP
+```shell
+ftp 000.000.000.000 # FTP先サーバのIP
+ftp > cd /sample # FTP先サーバで移動
+ftp > lcd /tmp # local cd 自身のサーバの階層移動
+ftp > put test.txt # 自身のサーバのファイルを転送
+```
+
 # 応用
 ```shell
 # 特定の拡張子以外のファイルに対してgrep（find + grep）
