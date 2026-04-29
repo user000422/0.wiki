@@ -13,8 +13,6 @@
 4月29日（水） J:COMディズニープラス: 4月29日（水）までに解約すること Jcom側フォームから解約すること？
   解約ページ: https://www2.myjcom.jp/join/form/pc/login.php?service=disneyplus_cancel&state=
 
-4月30日（木）: Claude Code課金
-
 GW: 保守携帯 ON Slack確認すること
 
 5月2日（土）: ワイシャツ受け取り（バッグ持っていくこと）※引き換え証も
