@@ -5,6 +5,10 @@
 
 6人PT（推奨）:
   2刀エレナイ ピアス11
+
+■ アップデート
+ピザ緩和
+https://arca.live/b/mabi/167954483?category=%EC%A0%95%EB%B3%B4%28%EC%A0%9C%EB%B3%B4%29&p=1
 ```
 
 ```
