@@ -81,7 +81,7 @@ https://zenn.dev/hiroms/articles/bc23e9a8bf82b0
 
 ロッソノービレ（デュヒューザー）
 
-靴磨き: No.3
+靴磨き: No.3 → No.1
 
 大学レポート
 
