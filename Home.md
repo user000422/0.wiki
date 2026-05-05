@@ -56,6 +56,8 @@ GW: 2日（土）～6日（水）※7日（木）から仕事
   フィットサイズの薄い青シャツも良い
   ショルダーバッグ　ハーフムーン ウエストバッグ（アークテリクス）、服、靴、遊び用靴下
 
+災害対策: 耳栓
+
 デジタル庁 AI源内 Github:
 https://github.com/digital-go-jp/genai-web
 https://github.com/digital-go-jp/genai-ai-api
