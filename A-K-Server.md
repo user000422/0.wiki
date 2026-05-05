@@ -7,7 +7,7 @@ Korea
 [2024/11] Update Guns/Ninja:         Japan: 2025/05/21（Delay 6か月）
 [2024/11] Update Debuf:              Japan: 2025/05/21（Delay 6か月）（ケラ30s、ヒュドラkeep、フラガブリュ統一化）
 [2024/11] Update Guild:              Japan: 2025/06/18
-[2024/11] Update New Arcana:         Japan: 2025/07/16（Delay 6か月）
+[2024/11] Update New Arcana:         Japan: 2025/07/16（Delay 6か月）Guard + Lancer
 [2024/11] Update Update Arcana:      Japan: 2025/07/16（Delay 4か月）（2025/03の大型update）
 [2024/05] Update Update Arcana:      Japan: 2025/07/16（Delay 2か月）（ENインジェクション統合、SB神比率改善）
 [2024/05] Update Magic atack:        Japan: 2025/07/16（Delay 2か月）（MagicAtack仕様変更 ヴィヴァーチェMagic）
@@ -16,7 +16,7 @@ Korea
 [2025/01] Update brilech:            Japan: 2025/09/17（Delay 8か月）
 [2025/04] Update pierce robe:        Japan: 2025/xx/xx（Delay xか月）
 [2025/07] New Rise:                  Japan: 2025/11/19（Delay 4か月）
-[2025/08] Update New Arcana:         Japan: 2025/12/17（Delay 4か月）
+[2025/08] Update New Arcana:         Japan: 2025/12/17（Delay 4か月）Gun + Alchemy
 [2025/09] Update EchoStone:          Japan: 2026/01/21（Delay 4か月）
 [2025/11] Update Contents:           Japan: 2026/02/25（Delay 3か月）（クロムバス緩和 楽器特殊改造 セイントバード スティンガー）
 [2026/01] Update debuff:             Japan: 2026/04/22（Delay 3か月）（デバフ統合 アッパーヒュドラデスマ）
