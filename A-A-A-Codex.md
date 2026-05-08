@@ -22,9 +22,14 @@ dnf install -y npm
 
 <br>
 
+# 基本操作
+
 ```shell
 # 起動
 codex
+
+# モデルの切り替え
+/model
 ```
 
 <br>
