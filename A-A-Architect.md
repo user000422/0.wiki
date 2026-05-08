@@ -103,5 +103,6 @@ https://www.youtube.com/watch?v=3cpFGAN-u30
 
 上野（中町通り なかちょう）:
   SWEETS Lawson曲がる
-  UNITED 8,000円 歩いて交差点渡ったとこ ピンク
+  PRINCESS1世 4,000 少し古い 歩いて交差点渡ったとこ すぐ角
+  UNITED 8,000 歩いて交差点渡ったとこ ピンク
 ```
