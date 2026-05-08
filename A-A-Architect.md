@@ -102,6 +102,6 @@ https://www.youtube.com/watch?v=3cpFGAN-u30
 渋谷: 109→メガドンキ方面より西 円山町 密集
 
 上野（中町通り なかちょう）:
-
+  SWEETS Lawson曲がる
 
 ```
