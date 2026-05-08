@@ -6,7 +6,10 @@ OpenAIが開発したコード生成に特化したAIエンジン。<br>
 # 導入
 
 ```shell
+# Codex インストール
 npm i -g @openai/codex
+# Codex バージョン確認
+codex --version
 
 # node未導入の場合
 # 2026/05 ver.22 を選択
