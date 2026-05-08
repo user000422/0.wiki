@@ -13,3 +13,10 @@ dnf module list nodejs # 確認
 ```
 
 <br>
+
+```shell
+# 起動
+codex
+```
+
+<br>
