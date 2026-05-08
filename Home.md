@@ -63,6 +63,10 @@ Ff5fffff_
 https://github.com/digital-go-jp/genai-web
 https://github.com/digital-go-jp/genai-ai-api
 
+■ Go使う理由
+主にマイクロサービス向け。
+リソース消費が省エネだから低スペックコンテナで運用可能。
+
 【コスパ重視】メンズにおすすめのTシャツブランド7つを紹介【安くて良いもの】
 https://www.maa-kun.com/osusume-cospa-tshirt/#toc2
 
