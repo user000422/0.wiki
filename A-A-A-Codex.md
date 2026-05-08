@@ -13,6 +13,8 @@ npm i -g @openai/codex
 dnf module enable nodejs:22
 dnf install nodejs
 node -v
+# npm インストール
+dnf install -y npm
 ```
 
 <br>
