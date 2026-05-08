@@ -11,7 +11,7 @@ npm i -g @openai/codex
 # node未導入の場合
 # 2026/05 ver.22 を選択
 dnf module enable nodejs:22
-
+dnf install nodejs
 ```
 
 <br>
