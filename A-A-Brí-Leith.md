@@ -18,6 +18,7 @@ https://arca.live/b/mabi/167954483?category=%EC%A0%95%EB%B3%B4%28%EC%A0%9C%EB%B3
 
 ```
 ■ 報酬改変（2026/05）
+https://www.nexon.com/mabinogi/news/40433/community-event-br-leith-abyss-of-doubt-challenges
 3層から: 遺物（魔法の斧, 吟遊詩人のマント）
 4層から: ES（ひやり, 亡霊, ぞくぞく, 戦慄）
 ```
