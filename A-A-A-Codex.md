@@ -23,6 +23,7 @@ dnf install -y npm
 <br>
 
 # 基本操作
+altで改行。<br>
 
 ```shell
 # 起動
@@ -38,6 +39,9 @@ codex
 /status
 
 /clear # 会話のリセット
+
+# ファイル指定
+@sample/test.txt
 ```
 
 <br>
