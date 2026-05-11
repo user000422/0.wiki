@@ -28,6 +28,9 @@ dnf install -y npm
 # 起動
 codex
 
+# AGENTS.md 作成
+/init
+
 # モデルの切り替え
 /model
 
