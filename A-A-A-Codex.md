@@ -29,6 +29,9 @@ altで改行。<br>
 # 起動
 codex
 
+# バージョンアップデート
+npm i -g @openai/codex@latest
+
 # AGENTS.md 作成
 /init
 
