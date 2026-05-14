@@ -40,6 +40,7 @@ GPT white 999g9999
 
 8/28: Madoka
 12月: Doomsday
+2026年内: mabi mobile
 ```
 
 ```
