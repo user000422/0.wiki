@@ -1,7 +1,7 @@
 ```
 ■ Schedule
 
-靴: USA9 27mm
+reebok: USA9 27mm
 靴磨き ビジネスバッグ
 
 5冊本売れる: ダンボールが必要
