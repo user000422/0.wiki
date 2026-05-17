@@ -38,6 +38,7 @@
 ```
 ■ Note
 
+結論: 友達をつくるところから
 skm ra-men誘う
 
 Ff5fffff_
