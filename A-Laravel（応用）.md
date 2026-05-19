@@ -6,6 +6,9 @@ LaravelでどのようにrouteとControllerを設計するかの一つの解と�
 クエリビルダや生のSQLクエリよりもEloquentを優先して使い、配列よりもコレクションを優先する。<br>
 <br>
 
+トランザクションはリポジトリ層に置くな。コントローラーに置け。<br>
+リポジトリに設置すると複数処理（更新して登録して～）に対応できなくなるぞ。<br>
+
 # Http（外部APIと連携）
 外部連携用ツール postman https://www.postman.com/<br>
 Laravel 7 までは `guzzle` が必須だったが7以降は不要になった。<br>
