@@ -20,13 +20,11 @@ Korea
 [2025/09] Update EchoStone:          Japan: 2026/01/21（Delay 4か月）
 [2025/11] Update Contents:           Japan: 2026/02/25（Delay 3か月）（クロムバス緩和 楽器特殊改造 セイントバード スティンガー）
 [2026/01] Update debuff:             Japan: 2026/04/22（Delay 3か月）（デバフ統合 アッパーヒュドラデスマ）
+[2025/11] Update brilech Gate4:      Japan: 2026/05/20（Delay 6か月）
 ※傾向: メインストリームやアルカナやダンジョンは半年遅れ、その他デバフ等改善はめっちゃ早い
 ※夏のプレシーズン: アルカナはプレシーズン開始時（7月）に実装。ブリーレフはプレシーズン終了日（9月）に実装された。
 -----
 
-2026/05/06: China [brileteth Gate4] [brileteth ES（亡霊 ぞくぞく）]
-
-2025/11/06: Test Server > brileteth Gate4
 2025/11/29: 大型アップデート配信 Test Server
             生活改変 シーズンプロフェッショナル効果 タル農場 鍛冶裁縫ミニゲーム緩和
 2025/12/11: New Life Main server > wiki別ページ
