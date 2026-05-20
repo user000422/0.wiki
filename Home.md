@@ -5,8 +5,6 @@
 
 
 
-改札左 17F
-
 ブルーフロント芝浦 Tower S 30階 2026/10上旬予定
 
 reebok: USA9 27mm
@@ -45,6 +43,8 @@ reebok: USA9 27mm
 
 ```
 ■ Note
+
+改札左 17F
 
 結論: 友達をつくるところから
 skm ra-men誘う
