@@ -30,6 +30,8 @@
 ```
 ■ Note
 
+SPACEX IPO 6/頭
+
 エポス
 色んな支払いを少しづつ集約していく:
   LINEMO ディズニープラス Amazonプライム
