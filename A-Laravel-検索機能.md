@@ -5,6 +5,7 @@
 
 # バックエンド
 ```php
+$users = $query->paginate(10)->withQueryString();
 ```
 
 <br>
