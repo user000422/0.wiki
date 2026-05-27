@@ -6,6 +6,9 @@
 # バックエンド
 ```php
 $users = $query->paginate(10)->withQueryString();
+
+// 相対リンクに（これがないとプロトコル付きリンクになる ※ロードバランサー対応で困った）
+$users = $query->paginate(10)->withPath(request()->getPathInfo())->withQueryString();
 ```
 
 <br>
