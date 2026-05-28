@@ -88,6 +88,12 @@ php artisan serve --port=8080  # ポート指定（指定なしの場合は 8000
 
 # ルート（ルーティング）一覧を表示
 php artisan route:list
+
+# キャッシュクリア
+# ※実績 本番環境で実行しても問題なし（キャッシュは消えるので次回読み込みのみ遅くなる）
+php artisan config:clear
+php artisan route:clear
+php artisan view:clear
 ```
 ```shell
 # アプリケーションのディレクトリでコマンドを実行すること
