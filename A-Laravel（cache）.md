@@ -13,7 +13,9 @@ php artisan config:clear # キャッシュをクリア
 php artisan route:cache # キャッシュを使用
 php artisan route:clear # キャッシュをクリア
 
-php artisan cache:clear
+# キャッシュ（アプリケーション）
+php artisan cache:clear # キャッシュをクリア
+
 php artisan optimize:clear
 ```
 <br>
