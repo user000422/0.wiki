@@ -1,12 +1,14 @@
 ## コマンド
 ```shell
+# キャッシュ（blade）
+php artisan view:cache # キャッシュを使用
+php artisan view:clear # キャッシュをクリア
+
 # キャッシュを使用
 php artisan config:cache
 php artisan route:cache
-php artisan view:cache
 
-# キャッシュクリア
-php artisan view:clear
+
 php artisan cache:clear
 
 # キャッシュクリア（config）
