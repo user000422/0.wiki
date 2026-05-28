@@ -9,9 +9,11 @@ php artisan view:clear # キャッシュをクリア
 php artisan config:cache # キャッシュを使用
 php artisan config:clear # キャッシュをクリア
 
-php artisan route:cache
+# キャッシュ（routes）
+php artisan route:cache # キャッシュを使用
+php artisan route:clear # キャッシュをクリア
+
 php artisan cache:clear
-php artisan route:clear
 php artisan optimize:clear
 ```
 <br>
