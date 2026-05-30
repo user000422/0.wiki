@@ -24,6 +24,7 @@
 
 5月18日（金）: 勤務先移転
 
+7 : jojorands
 8/28: Madoka
 12月: Doomsday
 2026年内: mabi mobile
