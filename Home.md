@@ -37,8 +37,8 @@ SPACEX IPO 6/頭
 
 エポス
 色んな支払いを少しづつ集約していく:
-  LINEMO Amazonプライム
-  済: PASMO Disney+
+  Amazonプライム
+  済: LINEMO PASMO Disney+
 
 reebok: USA9 27mm
 靴磨き ビジネスバッグ
