@@ -11,6 +11,7 @@ php artisan view:clear # キャッシュをクリア
 
 # キャッシュ（config .env）
 # .envの設定を更新
+# .envの読み込みを高速化
 php artisan config:cache # キャッシュを使用
 php artisan config:clear # キャッシュをクリア
 
