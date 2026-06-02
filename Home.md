@@ -43,6 +43,9 @@ SPACEX IPO 6/頭
 reebok: USA9 27mm
 靴磨き ビジネスバッグ
 
+C:\Users\名前_名前\AppData
+仕事PC ここのディレクトリ50GB（実際は 170GB（Docker関連） + 50GB）使ってるから削りたい
+
 改札左 17F
 ブルーフロント芝浦 Tower S 30階 2026/10上旬予定
 
