@@ -6,6 +6,7 @@
 ## コマンド
 ```shell
 # キャッシュ（blade）
+# ※下記操作後、必ず「chown -R [アプリ実行ユーザ]:[アプリ実行グループ] storage/framework/views」を実行すること
 php artisan view:cache # キャッシュを使用
 php artisan view:clear # キャッシュをクリア
 
