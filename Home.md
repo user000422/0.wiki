@@ -38,8 +38,8 @@ SPACEX IPO 6/頭
 
 エポス
 色んな支払いを少しづつ集約していく:
-  Amazonプライム OPENAI
-  済: LINEMO PASMO Disney+
+  OPENAI
+  済: LINEMO PASMO Disney+ Amazonプライム
   ※電気は口座振替割があるのでカード非推奨
 
 reebok: USA9 27mm
