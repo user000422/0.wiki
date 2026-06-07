@@ -4,6 +4,7 @@
 医者とれる日休む 8日も候補　雨の日も候補
 
 老人性血管腫 手術: 皮膚科 → レーザー除去
+  新橋汐留 小林クリニック https://kobayashi-c.jp/ ※土 ～18:00 可 WEB予約
   日本橋Fレーザークリニック https://www.nihonbashi-f-laser.com ※土日可 電話予約のみ
 前売り券 購入: TOHOシネマズ
 
