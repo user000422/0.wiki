@@ -127,8 +127,6 @@ Doomsday
 
 30歳からでも戦える分野: 研究・エンターテイメント
 
-2026/07 LINEMOキャンペーン Paypayポイント10,000
-
 SBI新生銀行キャンペーン
 https://www.sbishinseibank.co.jp/lp/cam_welcome.html?intcid=sbihyper_fes_2509_btn_10
 
