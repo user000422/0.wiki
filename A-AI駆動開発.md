@@ -20,6 +20,9 @@ HTML: インラインスタイルを使用しない。<br>
 <br>
 
 # 課題
+2026/6/8 GitHub Copilotへの見解<br>
+https://qiita.com/yahari/items/4b07a9177714b6f4e6cb<br>
+
 2026/04/18: 決定版 Vscode（cloudecode）+ webサーチはGPT<br>
 
 vibe code cleanup specialist<br>
