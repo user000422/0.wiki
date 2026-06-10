@@ -38,6 +38,8 @@ zippo
 ```
 ■ Note
 
+gocho: 1万くらいだしてもいい 助かってる
+
 SPACEX IPO 6/頭
 
 エポス
