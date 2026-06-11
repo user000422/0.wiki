@@ -1,6 +1,6 @@
 ## 実用関数
 ****■SUBSTITUTE****<br>
-SUBSTITUTE(元の文字列,検索する文字列,置き換える文字列)<br>
+SUBSTITUTE(元の文字列, 検索する文字列, 置き換える文字列)<br>
 
 <br>
 
