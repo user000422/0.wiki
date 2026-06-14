@@ -1,14 +1,13 @@
 ```
 ■ Schedule
 
-老人性血管腫 Ｖビームレーザー
-
-zippo
-
 6/16 : リモート
 
-ひつじ探偵団: https://eiga.com/movie/105793
+Soldier#001
 
+老人性血管腫 Ｖビームレーザー
+zippo
+ひつじ探偵団: https://eiga.com/movie/105793
 布団処分
 
 6月8日（月）～ : Sメディア「史学概論」
