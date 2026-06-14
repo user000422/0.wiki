@@ -5,6 +5,8 @@
 
 Soldier#001
 
+歯間ブラシとフロスを両方使う
+
 老人性血管腫 Ｖビームレーザー
 zippo
 ひつじ探偵団: https://eiga.com/movie/105793
