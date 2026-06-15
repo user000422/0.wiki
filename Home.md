@@ -2,6 +2,7 @@
 ■ Schedule
 
 6/16 : リモート
+  7:00 ToT + 開始連絡
 
 Soldier#001
 
