@@ -1,7 +1,7 @@
 ```
 ■ Schedule
 
-Soldier#001
+7/31（必着）: 卒業届
 
 歯間ブラシとフロスを両方使う
 
@@ -43,6 +43,8 @@ SPACEX IPO 6/頭
   OPENAI
   済: LINEMO PASMO Disney+ Amazonプライム
   ※電気は口座振替割があるのでカード非推奨
+
+Soldier#001
 
 reebok: USA9 27mm
 靴磨き ビジネスバッグ
