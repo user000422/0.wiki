@@ -48,6 +48,9 @@ Piercing: 4 = 1（武器 NB）+ 3（ローブ）<br>
 Piercing: 9 = 4（武器 SR 未改造）+ 2（武器 ES）+ 3（ローブ）<br>
 Piercing: 11 = 4（武器 SR 未改造）+ 2（武器 ES）+ 3（ローブ）+ 2（Accessories）※つまり武器はピアシングなし<br>
 ※バーレスクと逃げるの差: バーレスク（30）, 逃げる（37-46）<br>
+細工全体: 韓国プロ「このアルカナは非常に細工による影響が小さい。」
+頭細工: 韓国プロ「不要」
+疾走CT細工: 韓国プロ「15はだめ無理にでも16にしなさい。足とアクセで16にしなさい。」
 | | | Saiku | ES |
 | --- | --- | --- | --- |
 | ハンドル | | Sprint damage | |
@@ -55,7 +58,7 @@ Piercing: 11 = 4（武器 SR 未改造）+ 2（武器 ES）+ 3（ローブ）+ 2
 | Ultimate geass grove | 手袋 | Marionette max bonus | - |
 | 軽鎧 | 軽鎧 | Marionette max damage | - | - | 消えた / 軌跡 |
 | Ultimate geass boots | 靴 | Sprint CT | - |
-| Accessories | - | 優先度低 | - |
+| Accessories | - | Sprint CT | - |
 <br>
 
 ## Forbidden Alchemist
