@@ -34,7 +34,7 @@ zippo
 ```
 ■ Note
 
-FLY HIGH:
+FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
   Coin: 14,000
 
   COMBO CARD 選択BOX: 200coin
