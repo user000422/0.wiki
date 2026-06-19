@@ -38,6 +38,7 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
   Coin: 14,000
 
   COMBO CARD 選択BOX: 200coin
+  ラッパ（垢2個制限）: 150coin
 
   転生potion かき集めて重ねて維持（週7個 30コイン = 週210コイン）
   ※BINGO: 転生potion × 2個
