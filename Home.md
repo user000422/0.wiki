@@ -37,8 +37,10 @@ zippo
 FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
   Coin: 14,000
 
+  ↓ 合計 = 1,400 coin
   COMBO CARD 選択BOX: 200 coin
   ラッパ（垢2個制限）: 300 coin（150 * 2）
+  ARCN 10種炎の結び選択ボックス(10個セット)（垢1個制限）: 900 coin
 
   転生potion かき集めて重ねて維持（週7個 30コイン = 週210コイン）
   ※BINGO: 転生potion × 2個
@@ -46,7 +48,9 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
 
   フライング level 成長支援box（1時間 経験値30倍 転生ポ1つ入っている）40coin
 
-  ARCN 10種炎の結び選択ボックス(10個セット)
+  ARCN 10種炎の結び選択box: 100coin 週3個
+  ARCN 10種凍りついた炎の結び選択box: 100coin 週1個
+
   ※オンタイム: 炎の結びBOX*5個 + 凍りついた炎の結びBOX*2個
 ---
   ★ ARCN2倍ポーション併用の場合は: 転生ポーション * 20で済む
