@@ -43,7 +43,8 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
   ARCN 10種炎の結び選択ボックス(10個セット)（垢1個制限）: 900 coin
 
   転生potion かき集めて重ねて維持（週7個 30コイン = 週210コイン）
-  ★ 毎週購入した場合 = 2,520 coin（12周 * 210 coin（7個））※84個 こんなに要らないので減らす？
+  ★ 毎週購入した場合 = 2,310 coin（11周 * 210 coin（7個））※77個
+  ↑ 1周目は購入しないことにする 反映済
 
   ※BINGO: 転生potion × 2個
   ※ARCN適合者から転生potion獲得可能
