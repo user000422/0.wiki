@@ -36,6 +36,9 @@ git branch -r # ブランチ一覧表示（リモート）
 git switch sample_branch
 
 git branch sample_branch # ブランチを作成
+
+# ブランチ削除（ローカル）
+git branch -d sample_branch
 ```
 
 ## git restore
