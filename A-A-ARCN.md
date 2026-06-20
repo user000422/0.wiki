@@ -1,6 +1,8 @@
 ```
 アルカナ「아르카나」
 
+4層: 雄叫び普通に使うから錬金魔法論外。
+
 6/11: 格闘 レイジインパクトに依存しなくなった
 2026/04: ドロップベルなし人形 ブリーレフソロ突破 https://www.youtube.com/watch?v=-C9dN2AsF0g
 
@@ -61,33 +63,6 @@ Piercing: 11 = 4（武器 SR 未改造）+ 2（武器 ES）+ 3（ローブ）+ 2
 | 軽鎧 | 軽鎧 | Marionette max damage | - | - | 消えた / 軌跡 |
 | Ultimate geass boots | 靴 | Sprint CT | - |
 | Accessories | - | Sprint CT | - |
-<br>
-
-## Forbidden Alchemist
-記憶の欠片（橙）<br>
-シリンダーは赤改造<br>
-装備構成は確定。<br>
-3人4層はウォーターキャノン使ってた。<br>
-P3装備: 頭（BEC）、手（BEC）、体（ソサエティー）、足（クレシダ）※バフ無し 火水Dam 2170<br>
-
-| | | Saiku |
-| --- | --- | --- |
-| シリンダー | 武器 | Water cannon max damage |
-| BEC circlet | 帽子 | Flamer keep |
-| BEC grove | 手袋 | ヒートバスター max damage |
-| ソサエティー | 軽鎧 | レイン Water cannon |
-| リファイン ドクレシダ boots | 靴 | Water Alchemy 効率 |
-| Accessories | - | 優先度低 |
-
-錬金ダメージ（素手で900程度あった）<br>
-345 = 200（ARCN Link bonus）+ 50（ERG S50）+ 30（精霊 10 + 20）+ 50（Set efect）+ 15（GM 水15）<br>
-105 = 50（NB efect）+ 55（NB改造）<br>
-15 = Title（0（ヒートバスター） + 15（21周年）） ※調和のアイコン ヒートバスターが鉄板<br>
-234 = ES 頭（30 15）+ 手（30 12）+ 体（20 15）+ 足（30 12）+ アクセ（15 20）+ アクセ（15 20）<br>
-100 = 30（ES 蒸留された 水30）+ 70（ES 狐雨 水70）<br>
-100 = 30（ES 蒸留された 水30）+ 70（ES 狐雨 水70）<br>
-400 = 聖水（50 8か所）<br>
-
 <br>
 
 ## EN
