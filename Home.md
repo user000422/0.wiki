@@ -1,6 +1,8 @@
 ```
 ■ Schedule
 
+https://www.jfa.jp/samuraiblue/worldcup_2026/tv.html
+
 7/31（必着）: 卒業届
 
 歯間ブラシとフロスを両方使う
