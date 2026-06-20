@@ -87,6 +87,8 @@ Max Damage: 50 = boots ES 26（run） + 24（cat）<br>
 
 とりあえず 最大2400 ピアス4（破滅 + NB剣）を目指す形に
 
+読め: 台湾トップ<br>
+https://www.youtube.com/watch?v=4ZYcqmJW1_I<br>
 ---
 
 **■ SG**<br>
