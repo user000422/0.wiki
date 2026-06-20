@@ -56,6 +56,8 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
   ARCN 10種凍りついた炎の結び選択box: 100coin 週1個
 
   ※オンタイム: 炎の結びBOX*5個 + 凍りついた炎の結びBOX*2個
+
+  60レベル転生でAP354獲得
 ---
   ★ ARCN2倍ポーション併用の場合は: 転生ポーション * 20で済む
   ★ ARCN適合者から転生ポーション獲得可能
