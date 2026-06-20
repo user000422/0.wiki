@@ -59,11 +59,12 @@ Piercing: 11 = 4（武器 SR 未改造）+ 2（武器 ES）+ 3（ローブ）+ 2
 | Sword | Max Damage | - |
 | ★ BEI circlet | | |
 | ★ Imperial glove | Sword mastery | |
-| セレニオス | Down Attack | |
+| セレニオス | - | |
 | テムズboots | Down Attack | Smash Efect |
 | Accessories | Max Damage | |
 
 2025/01/08: ダメージ効率: 連続攻撃（1.8%） > 最大ダメ（1.75%）、レイジ増加（1.69）> クリダメ（1.51%）<br>
+慣れるとわかる ダウンアタックなんて基本攻撃パターンに組み込まない。<br>
 
 Max Damage: 250 = ARCN Lv.5 + ARCN Lv.8<br>
 Max Damage: 58 = Title（33 + 25（SP優雅））<br>
