@@ -54,12 +54,12 @@ Piercing: 11 = 4（武器 SR 未改造）+ 2（武器 ES）+ 3（ローブ）+ 2
 ## EN
 | | Saiku | |
 | --- | --- | --- |
-| Sword | Max Damage | |
+| Sword | Max Damage | - |
 | ★ BEI circlet | | |
 | ★ Imperial glove | Sword mastery | |
-| Society | Down Attack | |
-| テムズboots | Down Attack |  |
-| Accessories | Max Damage（2-6） | |
+| セレニオス | Down Attack | |
+| テムズboots | Down Attack | Smash Efect |
+| Accessories | Max Damage | |
 
 2025/01/08: ダメージ効率: 連続攻撃（1.8%） > 最大ダメ（1.75%）、レイジ増加（1.69）> クリダメ（1.51%）<br>
 2025/12: 個人的には: インテンス頭 アルギア手足 ロイヤルソサエティー<br>
