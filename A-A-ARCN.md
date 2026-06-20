@@ -54,9 +54,9 @@ Piercing: 11 = 4（武器 SR 未改造）+ 2（武器 ES）+ 3（ローブ）+ 2
 ## EN
 | | Saiku | Max damage | Critical damage | ES |
 | --- | --- | --- | --- | --- |
-| Sword | Max Damage（2-20） | | | |
-| BEI circlet | - | - | - | |
-| Imperial glove | 〇 Sword mastery | - | - | |
+| Sword | Max Damage | | | |
+| ★ BEI circlet | - | - | - | |
+| ★ Imperial glove | Sword mastery | - | - | |
 | Society | Down Attack | - | - | |
 | テムズboots | Down Attack | - | - | |
 | Accessories | Max Damage（2-6） | - | - | |
