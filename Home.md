@@ -34,6 +34,8 @@ zippo
 ```
 ■ Note
 
+基本: 連続攻撃 固い意志 フラガラッハ 急所貫通 裏面
+
 6/17（水）- 9/16（水）
 FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
   Coin: 14,000
