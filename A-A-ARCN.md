@@ -89,6 +89,7 @@ Max Damage: 50 = boots ES 26（run） + 24（cat）<br>
 
 読め: 台湾トップ<br>
 https://www.youtube.com/watch?v=4ZYcqmJW1_I<br>
+
 ---
 
 **■ SG**<br>
