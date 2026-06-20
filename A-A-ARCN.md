@@ -72,6 +72,9 @@ Max Damage: 20 = Erg A50 ※S50=25<br>
 Max Damage: 48 = Accessories（（ES 荒っぽい24 *2））<br>
 Max Damage: 50 = boots ES 26（run） + 24（cat）<br>
 
+■エルグ<br>
+S50 2本必要。S20は星屑のためA経由で作成する事。<br>
+
 ソウル剣 1本目はピアス改造で良い。2本目は最大改造。<br>
 
 装備スロットの右側に装備した武器の最大ダメージ(改造/細工/エンチャント/エルグ/聖水)は、<br>
