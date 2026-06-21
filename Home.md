@@ -1,7 +1,9 @@
 ```
 ■ Schedule
 
-ATM 出勤
+ATM 出金
+
+外国株式 → 為替取引 → 200ドル購入 → SPCX購入
 
 https://www.jfa.jp/samuraiblue/worldcup_2026/tv.html
 
