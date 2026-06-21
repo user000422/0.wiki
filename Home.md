@@ -1,6 +1,8 @@
 ```
 ■ Schedule
 
+ATM 出勤
+
 https://www.jfa.jp/samuraiblue/worldcup_2026/tv.html
 
 7/31（必着）: 卒業届
