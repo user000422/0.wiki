@@ -73,8 +73,6 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
 344.52 = 30（イベント）、4（選択バフ）、1.5（グラマス司祭）、1.45（リンク）、1.2（プレミアムパッケ）、1.1（人形カバン）
 ---
 
-gocho: 1万くらいだしてもいい 助かってる
-
 エポス
 色んな支払いを少しづつ集約していく:
   OPENAI
