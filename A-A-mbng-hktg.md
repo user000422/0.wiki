@@ -117,4 +117,8 @@ https://drive.google.com/drive/folders/1bvQ4usdVAJd6rRhIxRQeIBcOMWSRjVal
 
 沈んだES（2.5G）, まっすぐな（1G）
 交易報酬
+
+■名前色
+#ffffff もちろん見えない
+#cccccc 見ずらい
 ```
