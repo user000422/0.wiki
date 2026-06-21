@@ -77,8 +77,8 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
 
 エポス
 色んな支払いを少しづつ集約していく:
-  OPENAI
-  済: LINEMO PASMO Disney+ Amazonプライム
+  
+  済: LINEMO PASMO Disney+ Amazonプライム OPENAI
   ※電気は口座振替割があるのでカード非推奨
 
 Soldier#001
