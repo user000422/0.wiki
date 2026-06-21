@@ -34,6 +34,9 @@ zippo
 ```
 ■ Note
 
+期限付きのARCN 10種炎の結び選択box = 50個 * 5 = 250 = レベル3までしか上がらない
+
+
 6/17（水）- 9/16（水）
 FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
   Coin: 14,000
