@@ -29,6 +29,7 @@ zippo
 5月18日（金）: 勤務先移転
 
 7 : jojorands
+6/2x: vivant2
 7/31: スパイダーマン BND
 8/28: Madoka
 12月: Doomsday
@@ -38,8 +39,7 @@ zippo
 ```
 ■ Note
 
-期限付きのARCN 10種炎の結び選択box = 50個 * 5 = 250 = レベル3までしか上がらない
-
+期限付きのARCN 10種炎の結び選択box = 50個 * 5box = 炎の結び250個 = レベル3までしか上がらない
 
 6/17（水）- 9/16（水）
 FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
@@ -84,7 +84,6 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
 
 エポス
 色んな支払いを少しづつ集約していく:
-  
   済: LINEMO PASMO Disney+ Amazonプライム OPENAI
   ※電気は口座振替割があるのでカード非推奨
 
