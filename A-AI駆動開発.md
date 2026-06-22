@@ -20,6 +20,9 @@ HTML: インラインスタイルを使用しない。<br>
 <br>
 
 # 課題
+2026/6/22 Claude Code vs Codex CLI どっちを選ぶべき？違いと使い分けを解説<br>
+https://zenn.dev/tmasuyama1114/books/claude_code_basic/viewer/claude-code-vs-codex-cli<br>
+
 2026/6/8 GitHub Copilotへの見解<br>
 https://qiita.com/yahari/items/4b07a9177714b6f4e6cb<br>
 
