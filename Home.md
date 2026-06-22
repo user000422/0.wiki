@@ -5,7 +5,7 @@ ATM 出金
 
 外国株式 → 為替取引 → 200ドル購入 → SPCX購入
 
-https://www.jfa.jp/samuraiblue/worldcup_2026/tv.html
+FIFA: https://www.jfa.jp/samuraiblue/worldcup_2026/tv.html
 
 7/31（必着）: 卒業届
 
@@ -14,6 +14,7 @@ https://www.jfa.jp/samuraiblue/worldcup_2026/tv.html
 老人性血管腫 Ｖビームレーザー
 zippo
 布団処分
+夏服 もう1着購入
 
 6月8日（月）～ : Sメディア「史学概論」
   注文済 必携教科書『歴史を冒険するために 歴史と歴史学をめぐる講義』
@@ -23,12 +24,12 @@ zippo
 
 7月11日（土）15:00: 美容院（パーマ）
 
+8月11日（火）～ 8月11日（木）: 夏期 スクーリング
+
 前回: 6月6日（土）17:00
 ※パーマはシャンプーできないので土曜日にすること
 
-5月18日（金）: 勤務先移転
-
-7 : jojorands
+7/xx : jojorands
 6/2x: vivant2
 7/31: スパイダーマン BND
 8/28: Madoka
@@ -96,8 +97,9 @@ reebok: USA9 27mm
 C:\Users\名前_名前\AppData
 仕事PC ここのディレクトリ50GB（実際は 170GB（Docker関連） + 50GB）使ってるから削りたい
 
-改札左 17F
-ブルーフロント芝浦 Tower S 30階 2026/10上旬予定
+5月18日（金）: 勤務先移転 改札左 17F
+
+2026/10上旬予定: ブルーフロント芝浦 Tower S 30階 
 
 結論: 友達をつくるところから
 skm ra-men誘う
