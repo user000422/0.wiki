@@ -5,6 +5,7 @@
 12回:「義民伝承」について調べて、どのような例があるか、簡潔に書いてください。
 
 ATM 出金
+誕生日プレゼント
 
 FIFA: https://www.jfa.jp/samuraiblue/worldcup_2026/tv.html
 
