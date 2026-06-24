@@ -3,6 +3,8 @@
 
 Laravel レートリミット
 
+IPA 安全なウェブサイトの作り方 https://www.ipa.go.jp/security/vuln/websecurity/about.html<br>
+
 11回:「歴史修正主義」について調べて、どのような内容かを簡潔に書いてください。
 12回:「義民伝承」について調べて、どのような例があるか、簡潔に書いてください。
 
