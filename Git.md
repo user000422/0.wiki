@@ -5,8 +5,10 @@
 | main | 永続管理 マージのみ許可 本番環境ブランチ |
 | develop | 開発の軸 マージのみ許可 |
 | feature | 開発者個人別 最終的にdevelopにマージ |
-
 <br>
+
+GitHub Flowは本当に良いのか？（リバート等）<br>
+https://blog.nightonly.com/2024/11/03/github-flow%E3%81%AF%E6%9C%AC%E5%BD%93%E3%81%AB%E8%89%AF%E3%81%84%E3%81%AE%E3%81%8B%EF%BC%9F<br>
 
 **チェリーピック** … 特定のコミットのみ反映させる<br>
 
