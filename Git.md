@@ -62,6 +62,16 @@ git reset --soft HEAD^
 git reset --hard HEAD^
 ```
 
+## git cherry-pick
+```shell
+# mainブランチへ特定のコミットをチェリーピックする場合
+git switch main
+git pull
+git cherry-pick [コミットハッシュ]
+git push
+git switch 元のブランチへ戻る
+```
+
 ```shell
 # clone クローン
 # カレントディレクリにクローン（リポジトリディレクトリが作成される（カレントにリポジトリが展開されるわけではなくリポジトリディレクトリの中で展開））
