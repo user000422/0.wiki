@@ -10,6 +10,7 @@ Laravel レートリミット
 
 ATM 出金
 誕生日プレゼント
+除湿機
 
 FIFA: https://www.jfa.jp/samuraiblue/worldcup_2026/tv.html
 
