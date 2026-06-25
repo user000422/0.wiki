@@ -3,9 +3,7 @@
 
 Laravel レートリミット
 
-Wasp top 10
-
-IPA 安全なウェブサイトの作り方 https://www.ipa.go.jp/security/vuln/websecurity/about.html<br>
+求められるもの: セキュリティ + API応用 + 二段階認証
 
 11回:「歴史修正主義」について調べて、どのような内容かを簡潔に書いてください。
 12回:「義民伝承」について調べて、どのような例があるか、簡潔に書いてください。
