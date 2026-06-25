@@ -70,6 +70,13 @@ git pull
 git cherry-pick [コミットハッシュ]
 git push
 git switch 元のブランチへ戻る
+
+# マージコミットをチェリーピックする場合
+git switch main
+git pull
+git cherry-pick -m 1 [コミットハッシュ]
+git push
+git switch 元のブランチへ戻る
 ```
 
 ```shell
