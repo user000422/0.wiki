@@ -175,6 +175,17 @@ SELECT * FROM DUAL;
 ```
 <br>
 
+## Trigger
+```sql
+-- ステータスの確認
+SELECT owner, trigger_name, table_name, status FROM all_triggers;
+
+-- 状態変更
+ALTER TRIGGER [trigger_name] ENABLE;  -- 有効化
+ALTER TRIGGER [trigger_name] DISABLE; -- 無効化
+```
+<br>
+
 # TABLE
 ```sql
 -- CREATE TABLE
