@@ -102,6 +102,8 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
 
 Soldier#001
 
+グラフィックボード: 4060 5070 人気
+
 reebok: USA9 27mm
 靴磨き ビジネスバッグ
 
