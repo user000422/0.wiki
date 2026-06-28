@@ -51,6 +51,9 @@ zippo
 ラッパ取引可であれば大量に集めておきたい。
 期限付きのARCN 10種炎の結び選択box = 50個 * 5box = 炎の結び250個 = レベル3までしか上がらない
 
+ベルテン通行証: ファーガシウス 5個, ビンゴ 2個
+ベルテンクリスタル: ファーガシウス 10個
+
 6/17（水）- 9/16（水）
 FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
   Coin: 14,000
