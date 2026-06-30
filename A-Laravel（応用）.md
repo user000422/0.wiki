@@ -54,7 +54,7 @@ $data = $response->json();
 
 ```php
 // session 取得
-// $sesdata = $request->session()->get('session_name');
+$sesdata = $request->session()->get('session_name'); // どちらでも良いが Controllerはこちら推奨
 $sesdata = session('session_name');
 
 // session 保存
