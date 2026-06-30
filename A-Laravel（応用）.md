@@ -60,6 +60,9 @@ $sesdata = session('session_name');
 // session 保存
 // $request->session()->put('session_name', $value);
 session()->put('session_name', $value);
+
+// session 削除
+$request->session()->forget('session_name');
 ```
 
 ```php
