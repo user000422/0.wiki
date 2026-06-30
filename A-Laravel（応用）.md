@@ -54,10 +54,12 @@ $data = $response->json();
 
 ```php
 // session 取得
-$sesdata = $request->session()->get('session_name');
+// $sesdata = $request->session()->get('session_name');
+$sesdata = session('session_name');
 
 // session 保存
-$request->session()->put('session_name', $value);
+// $request->session()->put('session_name', $value);
+session()->put('session_name', $value);
 ```
 
 ```php
