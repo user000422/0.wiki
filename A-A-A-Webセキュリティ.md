@@ -19,5 +19,7 @@ Webアプリケーションの脆弱性を検出するための無料のオー�
 
 ## Laravel
 ```
-ドキュメントルートは必ず「/var/www/html/project/public」にすること。「/var/www/html/project」だと.env等にアクセスされます。
+■ ドキュメントルート
+ドキュメントルートは必ず「/var/www/html/project/public」にすること。
+「/var/www/html/project」だと.env等にアクセスされます。
 ```
