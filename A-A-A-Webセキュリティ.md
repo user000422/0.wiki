@@ -16,3 +16,8 @@ Webアプリケーションの脆弱性を検出するための無料のオー�
 ○: 「ログイン情報が正しくありません」
 
 ```
+
+## Laravel
+```
+ドキュメントルートは必ず「/var/www/html/project/public」にすること。「/var/www/html/project」だと.env等にアクセスされます。
+```
