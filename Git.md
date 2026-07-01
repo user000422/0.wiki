@@ -79,6 +79,15 @@ git push
 git switch 元のブランチへ戻る
 ```
 
+## git revert
+```git
+# 特定のコミットを取り消す（pushされたもの）
+git revert [コミットハッシュ]
+# エディターはそのまま抜ける 「:q」
+# エディターの見方「changes to be committed」が変更対象のファイルになる。
+git push # 最後にpush
+```
+
 ```shell
 # clone クローン
 # カレントディレクリにクローン（リポジトリディレクトリが作成される（カレントにリポジトリが展開されるわけではなくリポジトリディレクトリの中で展開））
@@ -117,10 +126,6 @@ git init             # .git サブディレクトリ作成
 
 # show コミット一覧
 git show sample_commit_ID --name-only # ファイル名のみの一覧
-
-# revert コミットを取り消すコミットを作成
-# ※実行後vi状態になるので`:wq`で抜ける
-git revert [コミットID]
 
 # stash コミットを行わず変更を退避
 git stash # 変更を退避
