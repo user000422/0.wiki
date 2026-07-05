@@ -28,7 +28,7 @@ zippo
 ※パーマはシャンプーできないので土曜日にすること
 
 7/xx : jojorands
-6/2x: vivant2
+7/26: vivant2
 7/31: スパイダーマン BND
 8/28: Madoka
 12月: Doomsday
