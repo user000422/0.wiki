@@ -32,7 +32,7 @@ zippo
 7/31: スパイダーマン BND
 8/28: Madoka
 12月: Doomsday
-2026年内: mabi mobile
+2026年内: mabi mobile: TW:7/22
 ```
 
 ```
