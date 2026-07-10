@@ -4,6 +4,8 @@ OpenAIが開発したコード生成に特化したAIエンジン。<br>
 Codexの許可がめんどくさい！なぜ毎回承認を求められる？YES地獄を安全にスキップする具体策<br>
 https://ai-rise.net/column/codex-approval-bypass/<br>
 
+レビュー？ `/codex:review`<br>
+
 <br>
 
 # 導入
