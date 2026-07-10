@@ -5,6 +5,7 @@ Codexの許可がめんどくさい！なぜ毎回承認を求められる？YES
 https://ai-rise.net/column/codex-approval-bypass/<br>
 
 レビュー？ `/codex:review`<br>
+https://qiita.com/tomada/items/6c11d5c4750ba2724fdf<br>
 
 <br>
 
