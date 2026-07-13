@@ -1,6 +1,9 @@
 ```
 ■ Schedule
 
+Web Application Firewall 読本
+https://www.ipa.go.jp/archive/security/vuln/waf.html
+
 Tシャツ: Yahooショッピング
 
 7月6日（月）～ : Sメディア「英米文学」
