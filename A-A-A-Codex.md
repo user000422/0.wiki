@@ -58,3 +58,13 @@ npm i -g @openai/codex@latest
 ## AGENTS.md
 
 <br>
+
+## 承認が手間すぎる
+dockerの設定を見直すのが適切な対応であるが、下記で一時対応可能。（セッション内のみ）
+```shell
+/permissions
+
+Full access
+```
+
+<br>
