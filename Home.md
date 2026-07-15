@@ -4,6 +4,7 @@
 Web Application Firewall 読本
 https://www.ipa.go.jp/archive/security/vuln/waf.html
 
+reebok: USA9 27mm
 Tシャツ: Yahooショッピング
 
 7月6日（月）～ : Sメディア「英米文学」
@@ -26,6 +27,7 @@ zippo
 布団処分
 夏服 もう1着購入
 歯間ブラシとフロスを両方使う
+プライベート革靴
 積み本: [オライリー WebAPI] [Github Actions] [IPA情報セキュリティ]
 
 論文:
@@ -65,7 +67,6 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
 
   転生potion かき集めて重ねて維持（週7個 30コイン = 週210コイン）
   ★ 毎週購入した場合 = 2,310 coin（11周 * 210 coin（7個））※77個
-  ↑ 1周目は購入しないことにする 反映済
 
   ※BINGO: 転生potion × 2個
   ※ARCN適合者から転生potion獲得可能
@@ -100,11 +101,8 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
   済: LINEMO PASMO Disney+ Amazonプライム OPENAI
   ※電気は口座振替割があるのでカード非推奨
 
-Soldier#001
-
 グラフィックボード: 4060 5070 人気
 
-reebok: USA9 27mm
 靴磨き ビジネスバッグ
 
 C:\Users\名前_名前\AppData
@@ -114,16 +112,11 @@ C:\Users\名前_名前\AppData
 
 2026/10上旬予定: ブルーフロント芝浦 Tower S 30階 
 
-結論: 友達をつくるところから
-skm ra-men誘う
-
 エポスカード ゴールド: インビテーション経由で申し込めば永年年会費無料
 
 Ff5fffff_
 
 26話終わり
-
-ビジネスバッグ（軽いの欲しい）:「ブリーフケース レザー」
 
 プライベート:
   無地黒Tシャツが最強
@@ -136,11 +129,6 @@ Ff5fffff_
 https://github.com/digital-go-jp/genai-web
 https://github.com/digital-go-jp/genai-ai-api
 
-■ Go使う理由
-主にマイクロサービス向け。
-コンパイルが早い。サイズが小さい。メモリ消費がJavaより遥かに少ない。
-リソース消費が省エネだから低スペックコンテナで運用可能。
-
 【コスパ重視】メンズにおすすめのTシャツブランド7つを紹介【安くて良いもの】
 https://www.maa-kun.com/osusume-cospa-tshirt/#toc2
 
@@ -151,7 +139,6 @@ https://qiita.com/S4nTo/items/66f8339bfc6ad61b25b4
 https://zenn.dev/hiroms/articles/bc23e9a8bf82b0
 
 歴史背景からLaravelにはVue
-プライベート革靴
 
 改めて気づいた Webデザインレイアウト得意なのは圧倒的な強みだった…対抗が本当にいない…
 土日繁華街怪しい道歩き
