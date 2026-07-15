@@ -4,6 +4,7 @@
 Web Application Firewall 読本
 https://www.ipa.go.jp/archive/security/vuln/waf.html
 
+モニターの箱捨てる
 reebok: USA9 27mm
 Tシャツ: Yahooショッピング
 
