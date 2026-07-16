@@ -62,6 +62,12 @@ git reset --soft HEAD^
 git reset --hard HEAD^
 ```
 
+## git merge
+```shell
+# 指定したブランチの変更を現在のブランチに統合します
+git merge <ブランチ名>
+```
+
 ## git cherry-pick
 ```shell
 # mainブランチへ特定のコミットをチェリーピックする場合
@@ -110,9 +116,6 @@ git commit --allow-empty -m "メッセージ" # 空コミット（ブランチ�
 
 # push プッシュ
 git push
-
-# merge
-git merge BRANCH_NAME
 
 # config 設定
 git config --global user.name "○○○○"        #ユーザーネーム設定
