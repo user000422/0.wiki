@@ -1,6 +1,8 @@
 ```
 ■ Schedule
 
+定期: 7/21から
+
 Web Application Firewall 読本
 https://www.ipa.go.jp/archive/security/vuln/waf.html
 
