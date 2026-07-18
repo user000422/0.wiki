@@ -4,6 +4,7 @@
 定期: 7/21から
 
 Amaプラ 東映オンデマンド: 7/20解約する事 ７日間だけど
+  → 対応済み 7/25までは見て良いらしい
 
 Web Application Firewall 読本
 https://www.ipa.go.jp/archive/security/vuln/waf.html
