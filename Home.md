@@ -31,6 +31,8 @@ zippo
 プライベート革靴
 積み本: [オライリー WebAPI] [Github Actions] [IPA情報セキュリティ]
 
+発達障害の人の趣味の見つけ方: https://dd-career.com/blog/biwako1_20260612/
+
 論文:
 倫理より稼ぎの世の中
 自分さえよければいい
