@@ -4,7 +4,7 @@
 Web Application Firewall 読本
 https://www.ipa.go.jp/archive/security/vuln/waf.html
 
-リステリン
+リステリン（歯石予防）
 クリーニング用袋破損
 モニターの箱捨てる
 reebok: USA9 27mm
