@@ -14,6 +14,9 @@ https://spring.io/projects/spring-boot#support
 ※JavaとPHPの違いおさらい<br>
 PHPと異なりアプリケーションサーバという概念がある。（アプリケーションでステータスを保持する仕組み）<br>
 
+【良記事】Spring Boot 開発備忘録 基本構成・画面表示編<br>
+https://qiita.com/NOMAN551/items/8bde1381e3f2ec1523da<br>
+
 勉強に最適最強動画<br>
 https://www.youtube.com/@spring1657/videos<br>
 
