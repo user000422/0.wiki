@@ -1,4 +1,4 @@
-Qiita セキュリティの勉強になるサイト138選(2026年版)<br>
+【良記事】Qiita セキュリティの勉強になるサイト138選(2026年版)<br>
 https://qiita.com/Nakanishi_RareTECH/items/16fd0b847aa68c152e00<br>
 
 ■ OWASP Top 10<br>
