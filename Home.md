@@ -125,6 +125,7 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
 靴磨き ビジネスバッグ
 
 どこか削りたい
+[設定 → システム → ストレージ → 一時ファイル] で Tempを削除できる。
 C:\Users\名前_名前\AppData\Local\Docker 123GB
 C:\Users\名前_名前\AppData\Local\Google 5GB
 C:\Users\名前_名前\AppData\Local\Microsoft 10GB
