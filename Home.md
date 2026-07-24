@@ -124,8 +124,12 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
 
 靴磨き ビジネスバッグ
 
-C:\Users\名前_名前\AppData
-仕事PC ここのディレクトリ50GB（実際は 170GB（Docker関連） + 50GB）使ってるから削りたい
+どこか削りたい
+C:\Users\名前_名前\AppData\Local\Docker 123GB
+C:\Users\名前_名前\AppData\Local\Google 5GB
+C:\Users\名前_名前\AppData\Local\Microsoft 10GB
+C:\Users\名前_名前\AppData\Local\Packages 70GB
+C:\Users\名前_名前\AppData\Local\Temp 41GB
 
 5月18日（金）: 勤務先移転 改札左 17F
 
