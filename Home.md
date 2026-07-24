@@ -96,8 +96,8 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
 
   60レベル転生でAP354獲得
 
-  D: guild: 水17
-  P: guild: 火1, 水3, 木10, 金20（夕）,土2（rk）
+  D: guild: 水17, 木70（kmr）
+  P: guild: 火1, 水3, 木10-17, 金20（夕）,土2（rk）
 ---
   ★ ARCN2倍ポーション併用の場合は: 転生ポーション * 20で済む
   ★ ARCN適合者から転生ポーション獲得可能
