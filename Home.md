@@ -4,6 +4,8 @@
 Web Application Firewall 読本
 https://www.ipa.go.jp/archive/security/vuln/waf.html
 
+賃貸更新資料
+
 リステリン（歯石予防）
 クリーニング用袋破損
 モニターの箱捨てる
