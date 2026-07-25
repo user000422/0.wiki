@@ -125,13 +125,16 @@ https://www.youtube.com/watch?v=4ZYcqmJW1_I<br>
 
 **■ SG**<br>
 2026/7 改変後のすべてはここに装備解説 https://arca.live/b/mabi/172781969
+誓いは諸々上げて（黄金羊毛やシールド等）から使うこと。
+
+↓ 2026/7 以降
 
 Pierce resist 10
 | | Saiku | ES | Protection |
 | --- | --- | --- | --- |
 | Ax | Windmill damage | [] : Heavy rain | S45（36） + S50（50）|
 | Shield | Protection | Violent : 大佐 | 13 +（細工 5）+ 2（ES）|
-| BED circlet | [Protection] or Auto guard | | 3 |
+| BED circlet | マジックシールド持続 | | 3 |
 | Imperial glove | [Ax mastery] or [Atttack max damage] | | 4 |
 | BED armor | Protection | 洗練 : 金城 | 16 + 3（ES）+（細工 3） |
 | Shoes | 突進最大距離 | | 3 |
@@ -147,26 +150,3 @@ Protection = 62（（人形カバン: 12）+（フェス: 30）+（活力の声:
 Protection: 130 → シージャーラビット対応可
 コンボカード: バッシュ6で良い。ミルバッシュはコンボ進まない致命傷。
 
----
-
-**■ DD**
-| | Saiku | Magic mastery | Critical damage | ES |
-| --- | --- | --- | --- | --- |
-| Leanghirith circlet | Fire mastery | - | - | |
-| BEC glove | Ice Storm | - | 3 | |
-| BEC suit | - | 5 | 4 | |
-| BEC shoes | - | 5 | 3 | |
-
----
-
-**■ BL**
-| | Saiku | Max damage | Critical damage | ES |
-| --- | --- | --- | --- | --- |
-| Lance | Lance charge xxxxx | | | |
-| BEI circlet | Lance charge CT | 4 | 3 | |
-| BEI glove | Lance charge damage | 3 | 3 | |
-| Eternal | [Cross buster] or [Closer] | - | - | |
-| BEI boots | - | 3 | 3 | |
-| Accessories | Lance charge damage | - | - | |
-
-Echo stone: Lance charge xxxxx <br>
