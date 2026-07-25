@@ -104,6 +104,24 @@ https://www.youtube.com/watch?v=4ZYcqmJW1_I<br>
 
 ---
 
+## FF
+2026/7 オーブによりTier1級ディーラーに昇格。
+
+| | Saiku |
+| --- | --- |
+| 拳 | Max Damage |
+| 頭 | 優先度低 ダッシュパンチCT or イクリプス |
+| 腕 | チェーンダメージ |
+| 銅 | スクリューアッパー |
+| 足 | Drop Kick |
+| Accessories | Max Damage | |
+
+銀: 武器と手にない効果
+赤: アタックダメージ
+黒: 最大攻撃力
+
+---
+
 **■ SG**<br>
 Pierce resist 10
 | | Saiku | ES | Protection |
