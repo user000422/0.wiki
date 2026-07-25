@@ -30,7 +30,7 @@ Piercing: 1 + 3（mod）<br>
 | name | num | cost |
 | --- | --- | --- |
 | Orange Memory Fragment | 3 | 90M（30M×3） |
-| Aragonite | 10 | 50M（5M×10） |
+| Aragonite | 10 | 20M（2M×10） |
 | Enchanted Melding Agent | 5 | NPC 2.5M（500,000×5）|
 | Pure Gemstone | 2 | |
 <br>
