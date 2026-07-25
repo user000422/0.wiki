@@ -20,7 +20,7 @@ Piercing: 1 + 3（mod）<br>
 | Bri Leith Essence | 10 | 20億（2億×10）|
 | Brilliant Memory Crystal | 10 | ↓ |
 | Mana-Saturated Spin Gear | 2 | ↓ 10M（5M×2） |
-| Pure Fused Hillwen Alloy | 2 | |
+| Pure Fused Hillwen Alloy | 2 | 精髄100 2個必要だから 100*2 |
 | Honed Blade | 10 | |
 | Enchanted Blade | 24 | GreenBladeFragment MagicStone |
 | Battleworn Covering | 20 | Tech Duinn Material |
