@@ -124,6 +124,8 @@ https://www.youtube.com/watch?v=4ZYcqmJW1_I<br>
 ---
 
 **■ SG**<br>
+2026/7 改変後のすべてはここに装備解説 https://arca.live/b/mabi/172781969
+
 Pierce resist 10
 | | Saiku | ES | Protection |
 | --- | --- | --- | --- |
