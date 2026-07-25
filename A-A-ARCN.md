@@ -56,6 +56,7 @@ Piercing: 11 = 4（武器 SR 未改造）+ 2（武器 ES）+ 3（ローブ）+ 2
 | 軽鎧 | 軽鎧 | Marionette max damage | - | - | 消えた / 軌跡 |
 | Ultimate geass boots | 靴 | Sprint CT | - |
 | Accessories | - | Sprint CT | - |
+
 エコーストーン: 黄（武器に付いてないダメージ）、青（メロディーショック 持続/移動速度減少/ダメージ どれか）、赤（最大ダメージ）
 <br>
 
