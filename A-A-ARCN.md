@@ -50,12 +50,13 @@ Piercing: 11 = 4（武器 SR 未改造）+ 2（武器 ES）+ 3（ローブ）+ 2
 2026/03 韓国廃人研究: https://arca.live/b/breaking/163978692?keyword=%EB%A9%9C%EB%A1%9C%EB%94%95+%ED%8D%BC%ED%94%BC%ED%8B%B0%EC%96%B4&p=1<br>
 | | | Saiku | ES |
 | --- | --- | --- | --- |
-| ハンドル | | Sprint damage | |
+| ハンドル | | 1/2/4/7/max damage | |
 | BEI circlet | 兜 | 優先度低 | - |
 | Ultimate geass grove | 手袋 | Marionette max bonus | - |
 | 軽鎧 | 軽鎧 | Marionette max damage | - | - | 消えた / 軌跡 |
 | Ultimate geass boots | 靴 | Sprint CT | - |
 | Accessories | - | Sprint CT | - |
+エコーストーン: 黄（武器に付いてないダメージ）、青（メロディーショック 持続/移動速度減少/ダメージ どれか）、赤（最大ダメージ）
 <br>
 
 ## EN
