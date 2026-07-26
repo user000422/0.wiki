@@ -1,13 +1,12 @@
 ```
 ■ Schedule
 
-Web Application Firewall 読本
-https://www.ipa.go.jp/archive/security/vuln/waf.html
-
-賃貸更新資料
+★★ 賃貸更新資料
 
 エコーマリオネット 8/1に制作すること（誕生日扱い）
 ハンドル: 精霊移転
+
+リポート用本 買い込む
 
 リステリン（歯石予防）
 クリーニング用袋破損
