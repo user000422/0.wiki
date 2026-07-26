@@ -15,8 +15,6 @@ https://www.ipa.go.jp/archive/security/vuln/waf.html
 reebok: USA9 27mm
 Tシャツ: Yahooショッピング
 
-7/31（必着）: 卒業届
-
 8月11日（火）～ 8月13日（木）: 夏期 スクーリング4期 日本思想史
   教科書不要
   12日 有休申請必要な気がする。
