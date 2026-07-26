@@ -6,6 +6,8 @@ https://www.ipa.go.jp/archive/security/vuln/waf.html
 
 賃貸更新資料
 
+エコーマリオネット 8/1に制作すること（誕生日扱い）
+
 リステリン（歯石予防）
 クリーニング用袋破損
 モニターの箱捨てる
