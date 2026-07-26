@@ -15,9 +15,6 @@ https://www.ipa.go.jp/archive/security/vuln/waf.html
 reebok: USA9 27mm
 Tシャツ: Yahooショッピング
 
-7月6日（月）～ : Sメディア「英米文学」
-  必携教科書 なし。
-
 7/31（必着）: 卒業届
 
 8月11日（火）～ 8月13日（木）: 夏期 スクーリング4期 日本思想史
