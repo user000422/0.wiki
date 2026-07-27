@@ -17,6 +17,7 @@
 モニターの箱捨てる
 reebok: USA9 27mm
 夏服 もう1着購入 Tシャツ: Yahooショッピング
+  【コスパ重視】メンズにおすすめのTシャツブランド7つを紹介【安くて良いもの】https://www.maa-kun.com/osusume-cospa-tshirt/#toc2
 
 ★ 盆休み: 13（木）～17（日）
 
@@ -75,11 +76,6 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
   ラッパ（垢2個制限）: 300 coin（150 * 2）
   ARCN 10種炎の結び選択ボックス(10個セット)（垢1個制限）: 900 coin
 
-  転生potion かき集めて重ねて維持（週7個 30コイン = 週210コイン）
-  ★ 毎週購入した場合 = 2,310 coin（11周 * 210 coin（7個））※77個
-
-  ※ARCN適合者から転生potion獲得可能
-
   フライング level 成長支援box（1時間 経験値30倍 転生ポ1つ入っている）40coin
 
   ARCN 10種炎の結び選択box: 100coin 週3個
@@ -134,9 +130,6 @@ Pass: Ff5fffff_
 デジタル庁 AI源内 Github:
 https://github.com/digital-go-jp/genai-web
 https://github.com/digital-go-jp/genai-ai-api
-
-【コスパ重視】メンズにおすすめのTシャツブランド7つを紹介【安くて良いもの】
-https://www.maa-kun.com/osusume-cospa-tshirt/#toc2
 
 エンジニアに読んで欲しい技術書90選
 https://qiita.com/S4nTo/items/66f8339bfc6ad61b25b4
