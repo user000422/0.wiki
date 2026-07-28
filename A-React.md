@@ -47,6 +47,12 @@ useEffect - 外部との連携を管理<br>
 ```shell
 # Viteの導入
 npm create vite@latest sample-project -- --template react-ts
+
+cd sample-project
+
+npm install # 依存関係をインストール
+
+npm run dev # サーバの起動
 ```
 
 <br>
