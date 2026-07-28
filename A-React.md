@@ -62,12 +62,15 @@ TypeScriptの中にHTMLのような記述を埋め込むことができます。
 TSXはブラウザが直接理解できないため、ビルド時にJavaScriptに変換されます。<br>
 
 ```tsx
-{/* src/sample.tsx */}
+{/* src/Sample.tsx */}
 
-{/* これはコメントです */}
-
-{/* class属性 */}
-<div className="sample"></div>
+{/* 関数コンポーネント */}
+function Sample() {
+  return (
+    {/* class属性 */}
+    <div className="sample"></div>
+  );
+}
 ```
 
 <br>
