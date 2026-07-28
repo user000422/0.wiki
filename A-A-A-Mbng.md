@@ -1,5 +1,8 @@
 ## Task
 ```
+■ Every week
+FLY HIGH: [転生ポ] [level 成長支援box]
+
 エコーマリオネット: 8/1に制作すること（誕生日扱い）
 パペット: 協会室 → リンク開放
 楽器7段: フィーバーバフ + アートンシミニ + 保護石
@@ -21,8 +24,6 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
   COMBO CARD 選択BOX: 200 coin
   ラッパ（垢2個制限）: 300 coin（150 * 2）
   ARCN 10種炎の結び選択ボックス(10個セット)（垢1個制限）: 900 coin
-
-  フライング level 成長支援box（1時間 経験値30倍 転生ポ1つ入っている）40coin
 
   ARCN 10種炎の結び選択box: 100coin 週3個
   ARCN 10種凍りついた炎の結び選択box: 100coin 週1個
