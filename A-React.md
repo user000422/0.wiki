@@ -57,11 +57,12 @@ npm run dev # サーバの起動
 
 <br>
 
-## JSX
-JavaScriptの中にHTMLのような記述を埋め込むことができます。<br>
+## TSX（JSX）
+TypeScriptの中にHTMLのような記述を埋め込むことができます。<br>
+TSXはブラウザが直接理解できないため、ビルド時にJavaScriptに変換されます。<br>
 
-```jsx
-<!-- src/sample.jsx -->
+```tsx
+<!-- src/sample.tsx -->
 
 <!-- class -->
 <div className="sample"></div>
