@@ -14,6 +14,7 @@
 reebok: USA9 27mm
 夏服 もう1着購入 Tシャツ: Yahooショッピング
   【コスパ重視】メンズにおすすめのTシャツブランド7つを紹介【安くて良いもの】https://www.maa-kun.com/osusume-cospa-tshirt/#toc2
+  FRED PERRY: 8000円だけど最強
 
 ★ 盆休み: 13（木）～17（日）
 
