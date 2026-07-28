@@ -36,7 +36,15 @@ Reactは段階的に導入することが可能である。<br>
 
 <br>
 
-# JSX
+## 環境構築
+```shell
+# Viteの導入
+npm create vite@latest
+```
+
+<br>
+
+## JSX
 JavaScriptの中にHTMLのような記述を埋め込むことができます。<br>
 
 ```jsx
