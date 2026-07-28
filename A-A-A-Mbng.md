@@ -9,6 +9,8 @@ FLY HIGH: [転生ポ] [level 成長支援box]
 猫入替: 利口 → 勇敢
 
 main: 不要item 銀行に
+
+FLY HIGH: crombas, gren belna
 ```
 
 ## Note
