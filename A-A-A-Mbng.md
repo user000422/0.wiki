@@ -12,6 +12,9 @@ FLY HIGH: [転生ポ] [level 成長支援box]
 main: 不要item 銀行に
 
 FLY HIGH: crombas, gren belna
+
+combo card:
+
 ```
 
 ## Note
