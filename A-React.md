@@ -53,9 +53,10 @@ npm create vite@latest
 
 ## JSX
 JavaScriptの中にHTMLのような記述を埋め込むことができます。<br>
-`src/sample.jsx`<br>
 
 ```jsx
+<!-- src/sample.jsx -->
+
 <!-- class -->
 <div className="sample"></div>
 ```
