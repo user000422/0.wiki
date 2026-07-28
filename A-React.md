@@ -35,6 +35,11 @@ Reactは段階的に導入することが可能である。<br>
 # JSX
 JavaScriptの中にHTMLのような記述を埋め込むことができます。<br>
 
+```jsx
+<!-- class -->
+<div className="sample"></div>
+```
+
 <br>
 
 # On Laravel
