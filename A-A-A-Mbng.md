@@ -14,6 +14,7 @@ main: 不要item 銀行に
 FLY HIGH: crombas, gren belna
 
 combo card:
+韓国情報1 > 4→2→7 or 2→4→7
 
 ```
 
