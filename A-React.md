@@ -64,11 +64,18 @@ TSXはブラウザが直接理解できないため、ビルド時にJavaScript�
 ```tsx
 {/* src/Sample.tsx */}
 
+function CallHello() {
+  return <div>Hello!</div>
+}
+
 {/* 関数コンポーネント */}
 function Sample() {
   return (
     {/* class属性 */}
     <div className="sample"></div>
+
+    // コンポーネント呼び出し
+    <CallHello />
   );
 }
 ```
