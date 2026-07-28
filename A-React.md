@@ -78,6 +78,8 @@ function Sample() {
     <CallHello />
   );
 }
+
+export default Sample
 ```
 
 <br>
