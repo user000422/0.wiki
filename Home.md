@@ -8,6 +8,7 @@
 エコーマリオネット: 8/1に制作すること（誕生日扱い）
 パペット: 協会室 → リンク開放
 楽器7段: フィーバーバフ + アートンシミニ + 保護石
+猫入替: 利口 → 勇敢
 
 リポート: 本 買い込む、合格リポート購入
 
@@ -83,8 +84,8 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
 
   60レベル転生でAP354獲得
 
-  D: guild: 水17, 木70（kmr）,金38（kmr）,土20（夕）, 日30（rk）
-  P: guild: 火1, 水3, 木10-17, 金20（夕）-7（MMW）,土2-20（rk）, 日14（kurar）
+  D: guild: 月x（）, 水17, 木70（韋）,金38（kmr）,土20（夕）, 日30（る）
+  P: guild: 月x（）, 火1, 水3, 木10-17, 金20（夕）-7（MMW）,土2-20（る）, 日14（クラ）
 ---
   ★ ARCN2倍ポーション併用の場合は: 転生ポーション * 20で済む ←?（レベル200で転生をするなら19回でアルカナレベル50になる。https://wikiwiki.jp/mabinogi/%E3%82%B9%E3%82%AD%E3%83%AB/%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%8A）
   ★ ARCN適合者から転生ポーション獲得可能
@@ -102,18 +103,16 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
   ケットシー: ケットシー2連 ちゃんと増える
   雲6連: ちゃんと 150 × 6体 = 900 回復してる
 
-エポス
-色んな支払いを少しづつ集約していく:
-  済: LINEMO PASMO Disney+ Amazonプライム OPENAI
-  ※電気は口座振替割があるのでカード非推奨
+■ EPOS
+設定済: LINEMO PASMO Disney+ Amazonプライム OPENAI
+※電気は口座振替割があるのでカード非推奨
 
-グラフィックボード: 4060 5070 人気
+■ グラフィックボード
+人気: 4060 5070
 
 どこか削りたい
 [設定 → システム → ストレージ → 一時ファイル] で Tempを削除できる。
 C:\Users\名前_名前\AppData\Local\Docker 123GB
-C:\Users\名前_名前\AppData\Local\Google 5GB
-C:\Users\名前_名前\AppData\Local\Microsoft 10GB
 C:\Users\名前_名前\AppData\Local\Packages 70GB
 C:\Users\名前_名前\AppData\Local\Temp 41GB
 
