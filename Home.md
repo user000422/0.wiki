@@ -106,6 +106,7 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
 ■ EPOS
 設定済: LINEMO PASMO Disney+ Amazonプライム OPENAI
 ※電気は口座振替割があるのでカード非推奨
+エポスカード ゴールド: インビテーション経由で申し込めば永年年会費無料
 
 ■ グラフィックボード
 人気: 4060 5070
@@ -119,8 +120,6 @@ C:\Users\名前_名前\AppData\Local\Temp 41GB
 5月18日（金）: 勤務先移転 改札左 17F
 
 2026/10上旬予定: ブルーフロント芝浦 Tower S 30階 
-
-エポスカード ゴールド: インビテーション経由で申し込めば永年年会費無料
 
 Pass: Ff5fffff_
 
