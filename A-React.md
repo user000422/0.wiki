@@ -62,7 +62,10 @@ npm run dev # サーバの起動
 
 | ディレクトリ | 詳細 |
 | --- | --- |
-| src/components | コンポーネント |
+| src/components | コンポーネント 下位にサブディレクトリを作成することが多い |
+| src/utils | |
+| src/hooks | |
+| src/pages | |
 
 <br>
 
