@@ -28,7 +28,8 @@ combo card:
 
 ## Note
 ```
-Maintenance: https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10942
+Maintenance: https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10946
+Update: https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10947
 
 期限付きのARCN 10種炎の結び選択box = 50個 * 5box = 炎の結び250個 = レベル3までしか上がらない
 
