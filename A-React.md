@@ -71,11 +71,13 @@ function CallHello() {
 {/* 関数コンポーネント */}
 function Sample() {
   return (
-    {/* class属性 */}
-    <div className="sample"></div>
+    <>
+      {/* class属性 */}
+      <div className="sample"></div>
 
-    // コンポーネント呼び出し
-    <CallHello />
+      // コンポーネント呼び出し
+      <CallHello />
+    </>
   );
 }
 
