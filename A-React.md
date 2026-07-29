@@ -57,6 +57,15 @@ npm run dev # サーバの起動
 
 <br>
 
+## ディレクトリ構成
+おすすめ https://zenn.dev/nosuke15/articles/2ea7884fd41cc3<br>
+
+| ディレクトリ | 詳細 |
+| --- | --- |
+| src/components | コンポーネント |
+
+<br>
+
 ## TSX（JSX）
 TypeScriptの中にHTMLのような記述を埋め込むことができます。<br>
 TSXはブラウザが直接理解できないため、ビルド時にJavaScriptに変換されます。<br>
