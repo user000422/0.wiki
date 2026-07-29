@@ -61,7 +61,7 @@ npm run dev # サーバの起動
 TypeScriptの中にHTMLのような記述を埋め込むことができます。<br>
 TSXはブラウザが直接理解できないため、ビルド時にJavaScriptに変換されます。<br>
 
-```tsx
+```TypeScript
 {/* src/Sample.tsx */}
 
 function CallHello() {
