@@ -25,7 +25,9 @@ Korea
 
 [2025/11] New Life:                  Japan: 20xx/xx/xx（Delay xか月）
 
-[20xx/xx] Update Arcana:             Japan: 20xx/xx/xx（Delay xか月）
+[20xx/xx] Update Arcana:
+
+[2026/02] Update Brilech & Arcana:   Japan: 20xx/xx/xx（Delay xか月）（ピザ緩和）（集中挑発 仕様変更）（ガード・バード改変）
 
 [2026/05] Update クロムバス深淵:
 
