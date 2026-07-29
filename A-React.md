@@ -86,6 +86,13 @@ export default Sample
 
 <br>
 
+## エントリーポイント（src/main.tsx）
+
+```TypeScript
+```
+
+<br>
+
 # On Laravel
 
 **■ディレクトリ構成（例）**<br>
