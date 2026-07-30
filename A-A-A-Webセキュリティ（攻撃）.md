@@ -7,4 +7,5 @@
 /docker-compose.yml
 /composer.json
 /storage/logs/laravel.log
+/api/関連
 ```
