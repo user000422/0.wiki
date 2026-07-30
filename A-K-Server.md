@@ -27,7 +27,7 @@ Korea
 
 [20xx/xx] Update Arcana:
 
-[2026/02] Update Brilech & Arcana:   Japan: 20xx/xx/xx（Delay xか月）（ピザ緩和）（集中挑発 仕様変更）（ガード・バード改変）
+[2026/05] Update Brilech & Arcana:   Japan: 20xx/xx/xx（Delay xか月）（ピザ緩和）（集中挑発 仕様変更）（ガード・バード改変）
 
 [2026/05] Update クロムバス深淵:
 
@@ -38,8 +38,6 @@ Korea
 
 ```
 2026/02/11: Main server: G28 Part2 + New Arcana
-            ブリーレフ3層クリア 130万ゴールド、4層クリア 150万ゴールド
-            バスイージーにバス素材追加、ベルナイージーに残骸結晶追加、ナイトブリンガーミニチュア実装
 
 2026/04/30: モモ重複解消 保障1匹55M
 
