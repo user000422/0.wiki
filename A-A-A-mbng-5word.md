@@ -1,4 +1,5 @@
 ```
+https://ja.namu.wiki/w/%EB%B0%B0%EB%A6%AC%EC%96%B4%EB%B8%94%20%EA%B1%B0%EB%84%88
 
 ■ Gun
 ・連続砲撃
