@@ -33,6 +33,9 @@ xxx<br>
 ★ 2026/03 Qiita体験 pingTおすすめ<br>
 https://qiita.com/nikke_hikage/items/02db2f61413a89d50091<br>
 
+★ 2026/07 Qiita体験 pingTおすすめ<br>
+https://qiita.com/MiuIseki/items/61add79614eff347cec9<br>
+
 ・徹底攻略 AWS認定 ソリューションアーキテクト − アソシエイト教科書 第3版［SAA-C03］対応<br>
 定番の対策本 よく使用されている 巻末の問題集は本番と比べて簡単<br>
 
