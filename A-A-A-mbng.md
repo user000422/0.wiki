@@ -82,6 +82,9 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
 公式aTest 推奨スペック: i7-12700 RTX3070 16GB
 韓国X QHD推奨スペック: Ultra7(265K) RTX5070 32GB
 
+オガム文字
+中世初期に原アイルランド語および古アイルランド語の表記に用いられたアルファベット。
+
 アッパーしてすぐカウンターパンチを押すと、モーションが消せます！
 
 韓国廃人「DXVKを導入したら火力回し跳ね上がった」
