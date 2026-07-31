@@ -105,6 +105,13 @@ export default Sample
 
 <br>
 
+## React Router
+React製のSPAで非常に一般的なルーティングライブラリです。<br>
+React本体には画面とURLを対応させる機能がないため、その部分を担当します。<br>
+URLに応じて、表示するReactコンポーネントを切り替える仕組みです。<br>
+
+<br>
+
 # On Laravel
 
 **■ディレクトリ構成（例）**<br>
