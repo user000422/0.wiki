@@ -103,7 +103,8 @@ https://www.youtube.com/watch?v=4ZYcqmJW1_I<br>
 ---
 
 ## FF
-2026/7 オーブによりTier1級ディーラーに昇格。
+2026/7 オーブによりTier1級ディーラーに昇格。<br>
+2026/7 Japan combo card: DP → スクリューアッパー → Drop Kick<br>
 
 | | Saiku |
 | --- | --- |
