@@ -61,6 +61,8 @@ zippo
 8/28: Madoka
 12月: Doomsday
 2026年内: mabi mobile: TW:7/22
+
+mabi: 1月再開予定
 ```
 <br>
 
