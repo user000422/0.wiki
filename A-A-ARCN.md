@@ -51,7 +51,7 @@ Piercing: 11 = 4（武器 SR 未改造）+ 2（武器 ES）+ 3（ローブ）+ 2
 2026/03 韓国廃人研究: https://arca.live/b/breaking/163978692?keyword=%EB%A9%9C%EB%A1%9C%EB%94%95+%ED%8D%BC%ED%94%BC%ED%8B%B0%EC%96%B4&p=1<br>
 2026/08/01: 台湾子娘solo: MaxDam 2670, R7, Piac11, 遺物0, 序曲77%, アルギア頭腕足 セレニオス体<br>
 
-Max Damage 伸びしろ: 510 = 150（ERG:S50）+ 210（聖水 7 理論値）+ 50（Soul武器）+ 50（BEI 兜）+ 50（ES武器末尾）<br>
+Max Damage 伸びしろ: 530 = 150（ERG:S50）+ 210（聖水 7 理論値）+ 50（Soul武器）+ 50（BEI 兜）+ 50（ES武器末尾）+ 20（音石 赤）<br>
 
 | | | Saiku | ES |
 | --- | --- | --- | --- |
