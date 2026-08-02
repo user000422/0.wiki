@@ -77,7 +77,7 @@ FLY HIGH: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10871
 ---
 
 ■ Guild
-転生ポーションは回数にカウントされない。（8回飲んだのに結果3回になってた）
+転生ポーションは回数にカウントされない。（8回飲んだのに結果3回になってた = 物理ポ1 + アルカナ秘薬1 + ？）
 
 ```
 
