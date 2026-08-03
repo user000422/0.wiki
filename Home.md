@@ -13,9 +13,6 @@ React ts vite v19 の本欲しい
 
 モニターの箱捨てる
 reebok: USA9 27mm
-夏服 もう1着購入 Tシャツ: Yahooショッピング
-  【コスパ重視】メンズにおすすめのTシャツブランド7つを紹介【安くて良いもの】https://www.maa-kun.com/osusume-cospa-tshirt/#toc2
-  FRED PERRY: 8000円だけど最強
 
 ■ 8月11日（火）～ 8月13日（木）: 夏期 スクーリング4期 日本思想史
   教科書不要
