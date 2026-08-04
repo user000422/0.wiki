@@ -1,7 +1,7 @@
 ```
 ■ Schedule
 
-reebok: USA9 27mm
+購入: reebok: USA9 27mm
 
 ■ 夏休み 8/10 一旦日大に足を運ぶ 目的「卒業論文指導願の提出」「リポート読む」
 
@@ -53,8 +53,6 @@ React ts vite v19 の本欲しい
 
 zippo
 布団処分
-歯間ブラシとフロスを両方使う
-プライベート革靴
 積み本: [オライリー WebAPI] [Github Actions] [IPA情報セキュリティ]
 
 発達障害の人の趣味の見つけ方: https://dd-career.com/blog/biwako1_20260612/
