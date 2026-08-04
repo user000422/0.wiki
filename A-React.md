@@ -115,6 +115,21 @@ URLに応じて、表示するReactコンポーネントを切り替える仕組
 npm install react-router
 ```
 
+```TypeScript
+// App.tsx
+
+// ルート定義
+function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/users" element={<Users />} />
+      <Route path="*" element={<NotFound />} />
+    </Routes>
+  );
+}
+```
+
 <br>
 
 # On Laravel
