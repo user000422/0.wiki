@@ -10,6 +10,7 @@ Body（Right armor） > Foot（Heavy boots）> その他<br>
 | Hat | [Ultimate Geas] [BEC] [Troubadour] |
 
 Ultimate Geas Crusty Circlet: 連続攻撃なし<br>
+フルーア 帽子<br>
 
 <br>
 
