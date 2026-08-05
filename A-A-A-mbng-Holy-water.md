@@ -14,8 +14,6 @@ Ultimate Geas Crusty Circlet: 連続攻撃なし<br>
 | Gauntlet | [inper] [BEI] [Refined Majestic Knight] |
 | Gloves | [Ultimate Geas] [BEC] [音楽] |
 
-Reマジェは？<br>
-
 <br>
 
 ## Foot
