@@ -4,7 +4,9 @@
 | Helmet | BEI |
 | Hat | UltimateG BEC Troubadour |
 
-ulga2種どうなの？
+ulga2種どうなの？<br>
+Ultimate Geas Devastation Circlet: Hat<br>
+xxx<br>
 
 <br>
 
@@ -14,7 +16,7 @@ ulga2種どうなの？
 | gun | inper BEI |
 | tebuku | UltimateG BEC 音楽 |
 
-Reマジェは？
+Reマジェは？<br>
 
 <br>
 
