@@ -1,5 +1,5 @@
 ## 優先度
-軽鎧 > 金属ブーツ<br>
+Body（Right armor） > Foot（Heavy boots）> その他<br>
 
 <br>
 
