@@ -11,15 +11,14 @@ Ultimate Geas Crusty Circlet: 連続攻撃なし<br>
 ## Hand
 | 項目 | Gear|
 | --- | --- |
-| gun | [inper] [BEI] |
-| tebuku | [Ultimate Geas] [BEC] [音楽] |
+| Gauntlet | [inper] [BEI] |
+| Gloves | [Ultimate Geas] [BEC] [音楽] |
 
 Reマジェは？<br>
 
 <br>
 
 ## Foot
-
 | 項目 | Gear|
 | --- | --- |
 | Heavy boots | [Ultimate Geas] [tems] [BEI] |
