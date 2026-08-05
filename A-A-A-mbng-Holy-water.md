@@ -19,7 +19,7 @@ Ultimate Geas Crusty Circlet: 連続攻撃なし<br>
 ## Foot
 | 項目 | Gear|
 | --- | --- |
-| Heavy boots | [Ultimate Geas] [tems] [BEI] |
+| 〇 Heavy boots | [Ultimate Geas] [tems] [BEI] |
 | Shoes | [BEC] |
 
 <br>
