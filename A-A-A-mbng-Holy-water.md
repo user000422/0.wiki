@@ -4,4 +4,6 @@
 | Helmet | BEI |
 | Hat | UltimateG BEC Troubadour |
 
+ulga2種どうなの？
+
 <br>
