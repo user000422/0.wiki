@@ -42,6 +42,7 @@ combo card:
 ```
 Maintenance: https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10956
 Update: https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10947
+Notice & Item: https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10692
 
 ★★★ 復帰はグラッシーウェア たった1日復帰しただけで大評判（知らない人から）
 
