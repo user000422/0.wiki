@@ -2,7 +2,7 @@
 | 項目 | Gear |
 | --- | --- |
 | Helmet | [BEI] |
-| Hat | [Ultimate Geas Devastation Circlet] [BEC] [Troubadour] |
+| Hat | [Ultimate Geas] [BEC] [Troubadour] |
 
 Ultimate Geas Crusty Circlet: 連続攻撃なし<br>
 
@@ -12,7 +12,7 @@ Ultimate Geas Crusty Circlet: 連続攻撃なし<br>
 | 項目 | Gear|
 | --- | --- |
 | gun | [inper] [BEI] |
-| tebuku | [UltimateG] [BEC] [音楽] |
+| tebuku | [Ultimate Geas] [BEC] [音楽] |
 
 Reマジェは？<br>
 
@@ -22,7 +22,7 @@ Reマジェは？<br>
 
 | 項目 | Gear|
 | --- | --- |
-| Metal boots | [UltimateG] [tems] [BEI] |
+| Heavy boots | [Ultimate Geas] [tems] [BEI] |
 | Shoes | [BEC] |
 
 <br>
