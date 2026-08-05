@@ -4,7 +4,6 @@
 | Helmet | BEI |
 | Hat | UltimateG BEC Troubadour |
 
-ulga2種どうなの？<br>
 Ultimate Geas Devastation Circlet: Hat<br>
 Ultimate Geas Crusty Circlet: 連続攻撃なし<br>
 
@@ -24,7 +23,7 @@ Reマジェは？<br>
 
 | 項目 | Gear|
 | --- | --- |
-| Metal boots | tems BEI |
-| Shoes | UltimateG BEC |
+| Metal boots | UltimateG, tems, BEI |
+| Shoes | BEC |
 
 <br>
