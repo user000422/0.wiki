@@ -6,7 +6,7 @@
 
 ulga2種どうなの？<br>
 Ultimate Geas Devastation Circlet: Hat<br>
-xxx<br>
+Ultimate Geas Crusty Circlet: 連続攻撃なし<br>
 
 <br>
 
