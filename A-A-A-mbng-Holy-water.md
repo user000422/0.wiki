@@ -1,10 +1,9 @@
 ## Head
 | 項目 | Gear |
 | --- | --- |
-| Helmet | BEI |
-| Hat | UltimateG BEC Troubadour |
+| Helmet | [BEI] |
+| Hat | [Ultimate Geas Devastation Circlet] [BEC] [Troubadour] |
 
-Ultimate Geas Devastation Circlet: Hat<br>
 Ultimate Geas Crusty Circlet: 連続攻撃なし<br>
 
 <br>
@@ -12,8 +11,8 @@ Ultimate Geas Crusty Circlet: 連続攻撃なし<br>
 ## Hand
 | 項目 | Gear|
 | --- | --- |
-| gun | inper BEI |
-| tebuku | UltimateG BEC 音楽 |
+| gun | [inper] [BEI] |
+| tebuku | [UltimateG] [BEC] [音楽] |
 
 Reマジェは？<br>
 
@@ -23,7 +22,7 @@ Reマジェは？<br>
 
 | 項目 | Gear|
 | --- | --- |
-| Metal boots | UltimateG, tems, BEI |
-| Shoes | BEC |
+| Metal boots | [UltimateG] [tems] [BEI] |
+| Shoes | [BEC] |
 
 <br>
