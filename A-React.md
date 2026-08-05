@@ -132,6 +132,16 @@ function App() {
 
 <br>
 
+## useState
+Reactの関数コンポーネントで使われる代表的なAPIの1つで、シンプルかつ便利。<br>
+状態とはコンポーネントのレンダリング間で保持され、変更することで再レンダリングが起きるような値のことを指します。<br>
+ReactのuseStateについて丁寧に理解する https://qiita.com/k8o/items/c16a8daf03acdbd6c911<br>
+```TypeScript
+
+```
+
+<br>
+
 # On Laravel
 
 **■ディレクトリ構成（例）**<br>
