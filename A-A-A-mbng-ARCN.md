@@ -116,6 +116,8 @@ https://www.youtube.com/watch?v=4ZYcqmJW1_I<br>
 2026/7 オーブによりTier1級ディーラーに昇格。<br>
 2026/7 Japan combo card: DP → スクリューアッパー → Drop Kick<br>
 
+https://namu.wiki/w/%ED%93%A8%EB%A6%AC%20%ED%8C%8C%EC%9D%B4%ED%84%B0
+
 | | Saiku |
 | --- | --- |
 | 拳 | Max Damage |
