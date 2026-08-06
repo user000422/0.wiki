@@ -1,6 +1,6 @@
 ```
 
-■ FF ヒューリーファイター
+■ Fury F ヒューリーファイター
 https://mabitem.memo.wiki/d/%A5%A2%A5%EB%A5%AB%A5%CA%BA%CD%C7%BD/%A5%D2%A5%E5%A1%BC%A5%EA%A1%BC%A5%D5%A5%A1%A5%A4%A5%BF%A1%BC
 
 復習:
