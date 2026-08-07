@@ -3,6 +3,13 @@ Body（Right armor） > Foot（Heavy boots）> その他<br>
 
 <br>
 
+## 保有
+靴（最大30）
+靴（錬金22）
+帽子（最大24）
+
+<br>
+
 ## Head
 | 項目 | Gear |
 | --- | --- |
