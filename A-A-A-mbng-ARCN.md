@@ -67,13 +67,13 @@ Max Damage 伸びしろ: 530 = 150（ERG:S50）+ 210（聖水 7 理論値）+ 50
 <br>
 
 ## EN
-| | Saiku | |
+| | saiku | saiku 保有状況 |
 | --- | --- | --- |
 | Sword | Max Damage | - |
 | ★ BEI circlet | | |
-| ★ Imperial glove | Sword mastery | |
+| ★ Imperial glove | Sword mastery or Arack | 20（Atack） |
 | セレニオス | - | |
-| テムズboots | - | Smash Efect |
+| テムズboots | DA距離 | 14 |
 | Accessories | Max Damage | |
 
 2025/01/08: ダメージ効率: 連続攻撃（1.8%） > 最大ダメ（1.75%）、レイジ増加（1.69）> クリダメ（1.51%）<br>
