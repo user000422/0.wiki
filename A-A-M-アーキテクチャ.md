@@ -110,14 +110,6 @@ Erg exp 150（ドロップ品）
 | +3,899 | +9,214 | +21,775 | +51,458 | +121,604 |
 <br>
 
-**Type of Equipment**
-| series | head | hand | legs |
-| --- | --- | --- | --- |
-| Ultimate geass | Hat | Gloves | Heavy boots　|
-| Brian intense | Helmet | Gauntlet | Heavy boots |
-| Brian crash | Hat | Gloves | Shoes |
-<br>
-
 **Bri Leith**
 | 1回 | 5回 | 8回 |
 | --- | --- | --- |
