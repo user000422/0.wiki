@@ -1,7 +1,5 @@
 ```
 ■ Schedule
-cdko21002@g.nihon-u.ac.jp
-Nu-19950715
 
 React ts vite v19 の本欲しい
 購入: reebok: USA9 27mm
