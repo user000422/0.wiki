@@ -119,10 +119,10 @@ https://namu.wiki/w/%ED%93%A8%EB%A6%AC%20%ED%8C%8C%EC%9D%B4%ED%84%B0
 
 | | Saiku |
 | --- | --- |
-| 拳 | Max Damage > パウンディング |
-| 頭 | 優先度低 ダッシュパンチCT or イクリプス |
+| 拳 | Max Damage or パウンディング |
+| 頭 | 不要 |
 | 腕 | チェーンダメージ > ナックルマスタリ最大 |
-| 軽鎧 | スクリューアッパー |
+| 軽鎧 | スクリューアッパー > チャージングフィスト |
 | 足 | Drop Kick or サマーソルト |
 | Accessories | Max Damage | |
 
