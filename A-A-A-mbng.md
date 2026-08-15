@@ -8,6 +8,7 @@ FLY HIGH: SPコイン（糸BOX）
 
 おすすめマウス
 https://www.razer.com/jp-jp/pc/gaming-mice/naga-line
+or ロジクール g502 x
 
 5剣のラインブレイク、結局異常に強い
 改変後ベールを外すこと。
