@@ -1,5 +1,8 @@
 ## Task
 ```
+K-Server board
+https://gall.dcinside.com/mgallery/board/lists/?id=morianmabi
+
 ■ Every week
 FLY HIGH: SPコイン（糸BOX）
 
