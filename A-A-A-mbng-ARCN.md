@@ -69,7 +69,7 @@ Max Damage 伸びしろ: 530 = 150（ERG:S50）+ 210（聖水 7 理論値）+ 50
 | BEI circlet | 兜 | 優先度低 | - |
 | Ultimate geass grove | 手袋 | Marionette max bonus | - |
 | 軽鎧 | 軽鎧 | Marionette max damage | - | - | 消えた / 軌跡 |
-| Ultimate geass boots | 靴 | Sprint CT | 〇 10/10 |
+| Ultimate geass boots | ヘビーブーツ | Sprint CT | 〇 10/10 |
 | Accessories | - | Sprint CT | - |
 
 エコーストーン: 黄（武器に付いてないダメージ）、青（メロディーショック 持続/移動速度減少/ダメージ どれか）、赤（最大ダメージ）
