@@ -52,3 +52,13 @@ From: sample@gmail.com
 Postfix Success.
 EOF
 ```
+<br>
+
+## 応用
+**■ 先頭に「-」の付くアドレス宛へ送信許可**<br>
+main.cfに下記を追加し、再起動。<br>
+```shell
+allow_min_user = yes
+```
+
+<br>
