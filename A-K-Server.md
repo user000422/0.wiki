@@ -22,8 +22,7 @@ Korea
 [2025/11] Brilech Gate4:             Japan: 2026/05/20（Delay 6か月）
 [2026/01] G28 Part1:                 Japan: 2026/06/17（Delay 5か月）
 [2026/02] New Arcana:                Japan: 2026/07/22（Delay 5か月）Fighter + Puppet
-
-[2025/11] New Life:                  Japan: 20xx/xx/xx（Delay xか月）
+[2025/11] New Life:                  Japan: 2026/08/19（Delay 9か月）
 
 [20xx/xx] Update Arcana:
 
