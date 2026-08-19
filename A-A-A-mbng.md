@@ -6,9 +6,6 @@ https://gall.dcinside.com/mgallery/board/lists/?id=morianmabi
 ■ Every week
 FLY HIGH: SPコイン（糸BOX）
 
-セガ、フーパ、シングルターンブランチ、二刀流メルパー、スタッフの順です。
-セガ > FF > ハンドル・ブラン > 双数 > メルパー > スタッフの順です。
-
 おすすめマウス
 https://www.razer.com/jp-jp/pc/gaming-mice/naga-line
 or ロジクール g502 x
