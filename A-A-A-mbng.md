@@ -60,7 +60,7 @@ Echo Marionette: 地雷系キャラ
 Maintenance: https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10977
 Update: https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10947
 Notice & Item: https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10982
-https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10979
+Event: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10980
 
 ★★★ 復帰はグラッシーウェア たった1日復帰しただけで大評判（知らない人から）
 
