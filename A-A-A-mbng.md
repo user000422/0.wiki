@@ -20,6 +20,7 @@ https://gall.dcinside.com/mgallery/board/view/?id=morianmabi&no=344371&page=1
   火: 笛売却
 
 ・優先度（高）
+★★ 農場は作るな（入場される）★★
 片手剣 R7: ダンジョン素材を改造
 エモーションカードすばらしい
 青音石: ライトニングマスタリ 2億5000万くらいで売りたい
