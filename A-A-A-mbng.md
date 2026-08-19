@@ -56,6 +56,12 @@ Echo Marionette: 地雷系キャラ
 エルグ武器は継承しないこと。エルグ転移アイテムで大量にエルグ装備を増産できる。
 ```
 
+Guild D
+
+| 月 | 火 | 水 | 木 | 金 | 土 | 日 |
+| --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | |
+
 ## Note
 ```
 Maintenance: https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10977
