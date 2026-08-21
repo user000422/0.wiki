@@ -21,7 +21,7 @@ chown apache:apache /sample/sample.txt
 ```
 <br>
 
-スクールで使っていたコマンド<br>
+## スクールで使っていたコマンド
 ```shell
 # git clone
 cd フォルダ位置パス # アップロード等で使う階層より1つ上
