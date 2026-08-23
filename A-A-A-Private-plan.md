@@ -18,7 +18,7 @@ React ts vite v19 の本欲しい
 胸郭出口症候群
 
 ポケピース POP UP STORE BY FLOWERING:
-  刺繍ハンドタオル
+  刺繍ハンドタオル 10/13かも
 ```
 
 ```
