@@ -3,6 +3,8 @@
 K-Server board
 https://gall.dcinside.com/mgallery/board/lists/?id=morianmabi
 
+2026年8月 26 日(水)午後 7時 ~　Mabinogi Connect Live放送
+
 ■ Every week
 FLY HIGH: SPコイン（糸BOX）
 
