@@ -10,11 +10,8 @@ FLY HIGH: SPコイン（糸BOX）
 https://www.razer.com/jp-jp/pc/gaming-mice/naga-line
 or ロジクール g502 x
 
-5剣のラインブレイク、結局異常に強い
-改変後ベールを外すこと。
 
-[質問] 初心者向けのアルカナのメリットとデメリットの紹介はないのですか?
-https://gall.dcinside.com/mgallery/board/view/?id=morianmabi&no=344371&page=1
+改変後ベールを外すこと。
 
 タスク:
   火: 笛売却
