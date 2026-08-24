@@ -16,6 +16,8 @@ https://okuno-y-clinic.com/itami_qa/tos.html
 
 趣味は季節で変えても良い
 
+Qiitaに投稿「国産AI（中身は外国産AI）ということを理解しよう。」
+
 React ts vite v19 の本欲しい
 購入: reebok: USA9 27mm
 動画制作: 幼児向け AI アニメーション 無限に視聴回数
