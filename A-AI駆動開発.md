@@ -20,6 +20,10 @@ HTML: インラインスタイルを使用しない。<br>
 <br>
 
 # 課題
+2026/8/26<br>
+「動くコード」と「正しいソフトウェア」は違う<br>
+https://qiita.com/nogataka/items/272a9020c2d7da0d3373<br>
+
 2026/6/22 Claude Code vs Codex CLI どっちを選ぶべき？違いと使い分けを解説<br>
 https://zenn.dev/tmasuyama1114/books/claude_code_basic/viewer/claude-code-vs-codex-cli<br>
 
