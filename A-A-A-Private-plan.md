@@ -1,4 +1,11 @@
 ```
+■ Talk theme
+LINEMO
+GPT 課金プラン
+avengers doomsday
+```
+
+```
 おかえり!ピカチュウ1/1: もう一匹欲しい
 ぬいぐるみ クリアケース
 
