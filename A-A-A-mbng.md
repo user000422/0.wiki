@@ -3,8 +3,6 @@
 K-Server board
 https://gall.dcinside.com/mgallery/board/lists/?id=morianmabi
 
-2026年8月 26 日(水)午後 7時 ~　Mabinogi Connect Live放送
-
 ■ Every week
 FLY HIGH: SPコイン（糸BOX）
 
@@ -12,14 +10,13 @@ FLY HIGH: SPコイン（糸BOX）
 https://www.razer.com/jp-jp/pc/gaming-mice/naga-line
 or ロジクール g502 x
 
-
 改変後ベールを外すこと。
 
 タスク:
   【詫びBOX】プレミアパッケージ使用
   【詫びBOX】↑の後、競売安いものは受取
-  【詫びBOX】修理保護 遺物に使用して完了
-  【詫びBOX】聖水は韓国新ダンジョン待ちましょう
+  【詫びBOX】修理保護: 遺物に使用して完了
+  【詫びBOX】聖水: 装備種別継承解放アプデがあるので何につけても良い
   火: 笛売却
 
 ・優先度（高）
@@ -34,7 +31,7 @@ or ロジクール g502 x
 
 ・優先度（中）
 ハムちゃんBOX: 10月21日（水）まで ※欲しい: ハム1匹、クーン2匹
-レンタルアクセサリー: 治癒/音楽 2択 他は荒っぽいに勝てない
+レンタルアクセサリー: 音楽 2択 他は荒っぽいに勝てない
 ERG: 片手剣A29, ハンドルS16: 光るアルビで下位等級武器キープ
 ヒューリーファイター: 炎BOX集め（必要数2250）（氷 150） → 協会室 → リンク開放
 
