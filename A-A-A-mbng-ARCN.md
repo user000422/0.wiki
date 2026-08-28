@@ -66,7 +66,7 @@ Max Damage 伸びしろ: 530 = 150（ERG:S50）+ 210（聖水 7 理論値）+ 50
 
 | | | Saiku | Saiku 保有状況 |
 | --- | --- | --- | --- |
-| ハンドル | | 1/2/4/7/max damage | |
+| ハンドル | | 2 4 > 7 > 1 > max damage  | |
 | BEI circlet | 兜 | 優先度低 | - |
 | Ultimate geass grove | 手袋 | Marionette max bonus | - |
 | 軽鎧 | 軽鎧 | Marionette max damage | - | - | 消えた / 軌跡 |
