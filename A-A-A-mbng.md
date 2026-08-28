@@ -73,6 +73,8 @@ Update: https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10947
 Notice & Item: https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10982
 Event: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10995
 
+グランドマスター裁縫: 33%の確率で素材の1/5返還 + 生活協会10% = 43%の確率
+
 ★★★ 復帰はグラッシーウェア たった1日復帰しただけで大評判（知らない人から）
 
 期限付きのARCN 10種炎の結び選択box = 50個 * 5box = 炎の結び250個 = レベル3までしか上がらない
