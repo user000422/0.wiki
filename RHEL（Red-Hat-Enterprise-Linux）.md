@@ -69,4 +69,18 @@ getenforce
 
 <br>
 
+## 特定の日時に固定したい（libfaketime）
 
+```shell
+dnf install libfaketime
+
+# 環境変数（再起動でリセットされます）
+export TZ=Asia/Tokyo
+export LD_PRELOAD=/usr/lib64/libfaketime.so.1
+export FAKETIME='@2026-07-31 12:00:00'
+export FAKETIME_DONT_FAKE_MONOTONIC=1
+export FAKETIME_DONT_RESET=1
+export NO_FAKE_STAT=1
+```
+
+<br>
