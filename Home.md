@@ -147,41 +147,18 @@ Pass: Ff5fffff_
 https://github.com/digital-go-jp/genai-web
 https://github.com/digital-go-jp/genai-ai-api
 
-エンジニアに読んで欲しい技術書90選
-https://qiita.com/S4nTo/items/66f8339bfc6ad61b25b4
-
-【全50冊】読んだことある技術書、自己啓発本についてひとこと書きながらひたすら挙げていく。
-https://zenn.dev/hiroms/articles/bc23e9a8bf82b0
-
-歴史背景からLaravelにはVue
-
 改めて気づいた Webデザインレイアウト得意なのは圧倒的な強みだった…対抗が本当にいない…
 土日繁華街怪しい道歩き
 市原ぞうの国
 
-東京ポイントアプリ: 2月8日（日）ポイント付与状況確認 → PayPay対応待ち期間へ
-  dポイント → Amazon使用可
-
 ロッソノービレ（デュヒューザー）
 
-靴磨き: No.3 → No.1
-
 iPhone17 整備:
-準備（メモ移動　連絡帳）
 Gmail: 二段階認証を6aからiPhone17へ
 
 ★ 日比谷ヒフ科クリニック 老人性血管腫（Ｖビームレーザー） 土曜可 早い WEB予約
 
-■視聴
-Onepiece s2
-Doomsday
-
-技術書:
-  Webを支える技術
-
 ビットコイン ※配当もないし税金も高い 買うな
-
-日大シラバス検索: https://syllabus.dld.nihon-u.ac.jp/student
 
 30歳からでも戦える分野: 研究・エンターテイメント
 
@@ -230,80 +207,13 @@ https://www.haier.com/jp/refrigerators/jr-n130c.shtml
 ぼくらの
 
 ■ 始発 7:34（起: 6:56, 家出: 7:24）
-
-■ 美容院: 家→目的地: 30m
-https://beauty.hotpepper.jp/slnH000581126/
-
-他のエンジニアの指導、品質管理、進捗管理といった責任を持った経験
 ```
 
 真理: 人間は電気信号の反応
 
 老人性血管腫
 
-人のフリ見て我がフリ直せ<br>
-
-お知らせ モバイルモードなので被害は少ない<br>
-https://m.mabinogi.nexon.com/m/main/index.asp<br>
-
-https://m.mabinogi.nexon.com/m/main/index.asp<br>
-
-水筒 加湿器 洗う<br>
-
-
-青スーツ ズボン切<br>
-
-マウススタンド PCスタンド<br>
-
-12700 65ｗでも無制限でもシングルスレッド性能は大差なし。マルチになると大きく変わる。<br>
-出典: https://mogalabo-gaming.jp/core-i7-12700/<br>
-
-ランスの準備をしたい気持ちは分かるがまだ先なので目の前の課題を優先すること。準備しても箱装備出たら無駄になるよ。<br>
-ノートPCスタンド<br>
-
-初心者向け：AWS Route 53 を使い、お名前.com の独自ドメインを紐付けてブラウザからアクセスする検証<br>
-https://qiita.com/free-honda/items/7a1fa3336273c3b7cfab<br>
-
 Ff5fffff<br>
-
-人格者: 常に穏やかでいなさい。誰かが困っていたらすぐ助けなさい。誰にでも平等に接しなさい。<br>
-
-**■Laravelアーキテクチャ**<br>
-マスター目指して趣味的にLaravelの本をもう一冊くらい買う<br>
-Livewireについてまとめるのもよさそう。（https://qiita.com/iwahchi/items/49b703f3d1fb08167bb0）<br>
-LivewireはVue.jsやReactほど複雑ではなく、Laravelと密に連携できるため、フロントエンドの学習コストを下げつつ動的な機能を実現できます。<br>
-Livewireを使っててAlpine.jsを使わないのは誠に罪深きことでございます。<br>
-アーキテクチャ考察: https://kaki-note-02.netlify.app/2020/11/25/<br>
-
-
-
-mabi aaa: `https://mabitem.memo.wiki`<br>
-mabi wiki（セット効果 戦闘）: 
-`https://wikiwiki.jp/mabinogi/%E8%A3%85%E5%82%99/%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E5%8A%B9%E6%9E%9C/%E8%A9%B3%E7%B4%B01`
-`https://wikiwiki.jp/mabinogi/%E8%A3%85%E5%82%99/%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E5%8A%B9%E6%9E%9C/%E8%A9%B3%E7%B4%B02`<br>
-
-LPIC Ping-tがあれば本当に余裕 1週間レベル レベル2ですら2週間レベル<br>
-
-2ページ目以降にクエリパラメータを引き継がせる : https://tech.tiger-rack.co.jp/programming/laravel-pagination-append/<br>
-
-```
-今回の反省点
-・基本設計～詳細設計くらいでモックを提示できたらクライアントが要件を詰めやすい
-・知見のある人のいないメジャーではない技術をメインに添えるプロジェクトからは降りなさい 死ぬよ
-```
-
-```
-★
-仕様変更が発生した場合、それがどのように工数や納期に影響するかを、具体的なデータや事例を用いて説明します。
-変更に伴うリスクやコストがユーザーにも伝わるようにし、「見えないコスト」を見える化します。
-★
-
-ユーザーの仕様検討不足をベンダーの我々だけの責任だと決めつけ，追加工数を出さず現状の工数や期間で吸収するように強要。
-ユーザーからは一切責任を取る態度は見えない。これは一度や二度ではなく，発生の都度定常的に行われている。
-
-あからさまな仕様変更時でも，「要件は変えていない。実装はあんたらベンダーが考える事」と取り合ってくれない。 
-結果，お金や納期が圧迫され，我々開発チームは心身共にボロボロになる。
-```
 
 webページ編集は別フローにしたい。基本サイトからMTログイン画面へ遷移するイメージ。認証フローとかなし<br>
 記事制御 … POST cookie送信 web.php: article/permission/control<br>
