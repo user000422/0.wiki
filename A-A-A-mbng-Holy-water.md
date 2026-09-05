@@ -4,8 +4,6 @@ Body（Right armor） > Foot（Heavy boots）> その他<br>
 <br>
 
 ## 保有
-靴（最大30）, 靴（錬金22）<br>
-
 兜  : 最大27<br>
 帽子: 最大24<br>
 手袋: 最大24<br>
