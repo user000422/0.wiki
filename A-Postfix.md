@@ -54,6 +54,13 @@ EOF
 ```
 <br>
 
+## 自動起動
+
+```shell
+systemctl enable postfix
+```
+<br>
+
 ## 応用
 **■ 先頭に「-」の付くアドレス宛へ送信許可**<br>
 main.cfに下記を追加し、再起動。<br>
