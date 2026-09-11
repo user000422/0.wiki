@@ -15,23 +15,12 @@ crombas:50-100, grenbrn:easy-normal-hard, Bri-leith:1-4
 
 ## Task
 ```
-K-Server board
-https://gall.dcinside.com/mgallery/board/lists/?id=morianmabi
-
-■ Every week
-FLY HIGH: SPコイン（糸BOX）
-
-おすすめマウス
-https://www.razer.com/jp-jp/pc/gaming-mice/naga-line
-or ロジクール g502 x
-
-タスク:
-  【詫びBOX】プレミアパッケージ使用（競売安い物は受け取り and 銀行小切手化）
-  【詫びBOX】修理保護: 遺物に使用して完了
-  【詫びBOX】ES+1: 理想は音楽ES, 間に合わなかったらベルナ産最大ES
-  ヒューリーファイター リンク8: 手持ち: 火150, 凍100 = 火850不足, 凍〇, 1箱=火50個
-  週: 生活協会Cランク
-  火: 笛売却
+【詫びBOX】プレミアパッケージ使用（競売安い物は受け取り and 銀行小切手化）
+【詫びBOX】修理保護: 遺物に使用して完了
+【詫びBOX】ES+1: 理想は音楽ES, 間に合わなかったらベルナ産最大ES
+ ヒューリーファイター リンク8: 手持ち: 火150, 凍100 = 火850不足, 凍〇, 1箱=火50個
+ 週: 生活協会Cランク
+ 火: 笛売却
 
 ・優先度（高）
 ★★ 農場は作るな（入場される）★★
