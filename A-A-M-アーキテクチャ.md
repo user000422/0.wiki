@@ -1,16 +1,3 @@
-
-<b>■ Holy water</b><br>
-Magic Damage
-| head | hands | body | legs | acs A | acs B | weapon |
-| --- | --- | --- | --- | --- | --- | --- |
-| 19 | 20 | 28 | 27 | 0 | 0 | 0 |
-
-Max Damage
-| head | hands | body | legs | acs A | acs B | weapon |
-| --- | --- | --- | --- | --- | --- | --- |
-| 30 | - | - | - | - | - | - |
-<br>
-
 ```
 ■ rate
 100M = 6,500円 ～ 6,800円
@@ -21,46 +8,21 @@ Need Level 200. でなければステータスは上昇しない。（2025/11）
 年齢による増加係数は廃止された。つまり13歳で転生等は不要に。（2025/11）
 つまり高齢でレベリングがお得。
 
-■ 特性切り替えで切れる特性
-「フラガ」「歪曲」「急所貫通」「固い意志」は特性切り替えで切れる。
-「再生の領域」は切れない。
-
 ■ Music God
 SBird > 0:5%, 1:28% , 2:43%, 3:52%, 4:59%, 5:64%, 6:68%, 7:71%, 8:74%
 Other > 0:5%, 1:xx% , 2:xx%, 3:14%, 4:16%, 5:18%, 6:20%
 
-■ Music Best
-（神がかった演奏efect + 楽器演奏efect）or（神がかった演奏efect + 神がかった演奏比率）
-
-■ Soul liberate lyra
-[純度の高い強化剤*90][覚醒した力の粉*300][覚醒した力の結晶*300][覚醒した力の欠片*300][目覚めた力の精髄*600]
-
-■継承
-ヘビーブーツ → 靴 への継承は不可。
-女性用 → 男性用への継承は可。
-エルフ用 → 人間用への継承は可。
-デモニックグルーミーサンデー → ソウルリバレートリラ 継承可能。（出典 5ch）
-ウィングシューズ 欠片90消費
-
 Void robe（piace 1）:
 進行率 10%（Avg 7工程？）
 崩壊した魔力のエキス * 7, 凝縮された混沌のルーン * 4
-
-■ リファインドノーザンライトガントレット
-マナ消費減少: 5, ヒール: 4
 
 ■（New Rise後）崩壊した魔力のエキス 確率
 予想: 1.7%～1.9% ※サンプル 1500周した人
 
 ■ 細工の限界突破確率: 2倍イベント中は 1/160
 
-不完全ヘイロー相場: 150億-200億（100億は即転売される）
-  MOM: 200万NP履歴あり
-
 ケットーシー: 防御と保護を１下げる（重複5）
 https://ja.namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0/%ED%8E%AB#s-3.6.13
-
-保護は下がるほど軽減率1%下げるのに必要な値が減る。
 
 ■ 最大ダメージ集計（2026/01）
 EN: 2800
@@ -68,10 +30,6 @@ DD: 2400
 AS: 2600
 BL: 2700
 銃: 2700
-
-■ Dual weapon EN の強み
-バッシュスタック。
-2層合間に雄叫び弾ける。
 
 ファメス30: 142人（2025/03/31）, 144人（2025/04/10）, 146人（2025/04/25）
 ```
@@ -141,19 +99,6 @@ Material: coin:15,000 s（75 items）
 | White dragon | 2,500 |
 <br>
 
-番号は各URLで共有している（だから被ることがない）<br>
-現在のMAX値 ` 10704 ` <br>
-| category | url |
-| --- | --- |
-| Notice List | `https://mabinogi.nexon.co.jp/notice/infoBoardList.asp` |
-| Notice & Item | `https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10692` |
-| Update | `https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10687` |
-| Maintenance | `https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10704` |
-| Random box | `https://mabinogi.nexon.co.jp/shop/random.asp` |
-| Event | `https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10653` |
-
-<br>
-
 **■Name**<br>
 キャラ削除で枠空くのか？<br>
 `Killerqueen` `KILLERQUEEN` `D4C` `whitesnake`<br>
@@ -183,27 +128,6 @@ Material: coin:15,000 s（75 items）
 1回の半神化でフィリアMT西で稼げる遺物発見回数：70前後<br>
 
 <br>
-
-| 名称 | critical damage | 魔法マスタり | 錬金 |
-| --- | --- | --- | --- |
-| Brian・enders・crash 頭 | 3 | 2-5 | 2-5 |
-| Brian・enders・crash 手 | 3 | 0 | 2-5 |
-| Brian・enders・crash 服 | 4 | 2-5 | 2-5 |
-| Brian・enders・crash 靴 | 3 | 2-5 | 2-5 |
-
-| 名称 | critical damage | 最大ダメ | ピア抵抗 |
-| --- | --- | --- | --- |
-| Brian・enders・intense 頭 | 3 | 4 | 2-5 |
-| Brian・enders・intense 手 | 3 | 3 | 2-5 |
-| Brian・enders・intense 靴 | 3 | 3 | 2-5 |
-
-| 名称 | スマ | ミル | ダウンアタック |
-| --- | --- | --- | --- |
-| テムズプレートヘルム | 3 |  | 3 |
-| Refined マジェスティックナイト頭 | | | |
-| Refined マジェスティックナイトガントレット | 5 | 5 | 5 |
-| Refined マジェスティックナイトアーマー | 7 | 7 | |
-| ブロークンホーンハンターブーツ | 4 | | |
 
 ■ 2024年12月25日(水)より福袋の販売を開始いたしました。<br>
 Big袋 … 武器強化セット（抽出保護・7段石（3500yen））x 5個購入<br>
