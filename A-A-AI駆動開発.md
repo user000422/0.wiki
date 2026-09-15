@@ -4,7 +4,7 @@
 <br>
 
 # 導入
-CLAUDE.md（AGENTS.md）<br>
+CLAUDE.md（AGENTS.md）の整備。<br>
 
 <br>
 
