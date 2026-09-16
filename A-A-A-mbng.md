@@ -24,7 +24,7 @@ crombas:50-100, grenbrn:easy-normal-hard, Bri-leith:1-4
 ・クリティカルダメージ 3%増加
 ・移動速度 7%増加
 
-■ 
+■ Free
 ・最大生命力/マナ/スタミナ 200増加
 ・最小/最大ダメージ 32増加
 ・Str/Dex/Int/Will/Luck 25増加
