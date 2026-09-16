@@ -72,7 +72,7 @@ Guild
 
 ## Note
 ```
-Maintenance: https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=10989
+Maintenance: https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=11022
 Update: https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=10947
 Notice & Item: https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=10982
 Event: https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=10995
