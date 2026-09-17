@@ -1,4 +1,3 @@
-# CloudFront
 マネージド型のCDNサービス。<br>
 
 **■CDN**<br>
