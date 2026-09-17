@@ -9,5 +9,6 @@ Webサービスの高速化。<br>
 DDoS攻撃への対策にもなる。<br>
 
 ## S3連携
+（OAC）Origin Access Control … S3へのアクセス制御。<br>
 
 <br>
