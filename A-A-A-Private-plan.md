@@ -3,6 +3,7 @@
 LINEMO
 GPT 課金プラン
 avengers doomsday
+詐欺に気を付けて　いつでも相談して
 ```
 
 ```
