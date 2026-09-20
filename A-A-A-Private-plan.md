@@ -16,7 +16,8 @@ AWS SAA
 DiscordがMr. Beastの詐欺の件で変な画像を全サーバーに送ってきてるんだけど、どう直せばいい？
 
 おかえり!ピカチュウ1/1: もう一匹欲しい
-ぬいぐるみ クリアケース
+ランクルス
+ウサハナ
 
 胸郭出口症候群
 https://okuno-y-clinic.com/itami_qa/tos.html
