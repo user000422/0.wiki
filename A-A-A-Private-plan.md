@@ -1,5 +1,6 @@
 ```
 ■ Talk theme
+東京きてどこに行った
 LINEMO
 GPT 課金プラン
 avengers doomsday
