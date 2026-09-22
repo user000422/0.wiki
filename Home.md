@@ -6,6 +6,7 @@
 
 白:ロキソプロフェン, ピンク:胃保護, 緑:タリージェ神経
 
+ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
 ★ 定期: 10月5日まで更新しないこと 普通にIC払いの方がお得 定期の払い戻しはないため。
 クリーニング（スラックス）
 ズボン裾上げ
