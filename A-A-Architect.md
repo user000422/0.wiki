@@ -46,6 +46,8 @@ AWS（NRI）
 ```
 
 ```
+■ メガベンチャー https://www.onecareer.jp/articles/3641#c2_2
+
 ■ 中途採用から見る求められるスキル（会社別技術スタック）
 
 NRI テックリード:
