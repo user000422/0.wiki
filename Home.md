@@ -6,14 +6,15 @@
 
 白:ロキソプロフェン, ピンク:胃保護, 緑:タリージェ神経
 
+★ クリーニング（スラックス）9月26日（土）
 ★ 香典袋: 100均おすすめ https://www.gishiki.co.jp/columns/532
 ★ 月曜日帰宅時のスーパーで火曜夕飯準備: ブロッコリー キムチ 肉
-ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
 ★ 定期: 10月5日まで更新しないこと 普通にIC払いの方がお得 定期の払い戻しはないため。
-クリーニング（スラックス）
-布団 コインランドリー
+モンコレ ピカチュウ
+ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
+布団（コインランドリー）
 ズボン裾上げ
-白靴売り
+メルカリ（売:白靴）
 ★ RMT受け取り（売上金失効期限: 2027/9）: 年間20万超えないように出金すること。
 
 Chrome リモート デスクトップ
