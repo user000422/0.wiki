@@ -9,6 +9,12 @@ https://qiita.com/tomada/items/6c11d5c4750ba2724fdf<br>
 
 <br>
 
+# 2026-09-25 バージョンアップ不具合対応
+```shell
+# 起動
+codex --no-daemon
+```
+
 # 導入
 
 ```shell
