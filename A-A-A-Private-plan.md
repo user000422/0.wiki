@@ -3,6 +3,7 @@
 東京きてどこに行った
 LINEMO
 GPT 課金プラン
+Tver
 avengers doomsday
 詐欺に気を付けて　いつでも相談して 契約の話が来たら息子に相談すると言って
 ```
