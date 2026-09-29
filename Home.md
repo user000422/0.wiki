@@ -8,7 +8,7 @@
 ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
 布団（コインランドリー）
 ズボン裾上げ
-★ RMT受け取り（売上金失効期限: 2027/9）: 年間20万超えないように出金すること。
+★ RMT受け取り（売上金失効期限: 2027/9）
 靴磨き
 替え刃
 快活CLUBアプリ会員登録
