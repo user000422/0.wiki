@@ -9,6 +9,15 @@ avengers doomsday
 ```
 
 ```
+■ Web漫画
+マンガボックス（インディーズ）
+https://www-indies.mangabox.me
+
+ジャンプルーキー
+https://rookie.shonenjump.com
+```
+
+```
 ■ 資格試験
 AWS SAA
 プロフェッショナルデジタルスキル（マネジメント）試験
