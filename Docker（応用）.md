@@ -1,13 +1,24 @@
-# PowerShell で Docker操作
+## PowerShell で Docker操作
 ```shell
 # コンテナに入る
 docker exec -it <コンテナID or コンテナ名> /bin/bash
 ```
-
-
 <br>
 
-# Dockerfile（RHEL + PHP8.1 Laravelの下地）
+## Dockerコンテナで起動したWebアプリをスマートフォンで確認したい
+1. ローカル（windows）に「Cloudflare Tunnel」をダウンロード
+2. Webアプリを起動（php artisan serve 等）
+3. PowerShellで「Cloudflare Tunnel」を起動
+4. スマートフォンでアクセス可能
+
+```shell
+# 起動例
+C:\Cloudflared\cloudflared-windows-amd64.exe tunnel --url http://127.0.0.1:8000
+```
+
+<br> 
+
+## Dockerfile（RHEL + PHP8.1 Laravelの下地）
 ```Dockerfile
 FROM redhat/ubi9:latest
 
