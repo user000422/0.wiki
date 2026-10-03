@@ -1,15 +1,4 @@
 ```
-■ Talk theme
-東京きてどこに行った
-ハッカーに攻撃された（会員名の書き換え）、メールアドレス不正で定期便が
-LINEMO
-GPT 課金プラン
-Tver
-avengers doomsday
-詐欺に気を付けて　いつでも相談して 契約の話が来たら息子に相談すると言って
-```
-
-```
 ■ Web漫画
 マンガボックス（インディーズ）
 https://www-indies.mangabox.me
