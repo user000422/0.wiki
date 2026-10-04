@@ -7,7 +7,7 @@
 
 美容院予約
 ★ 卒論本購入しておく
-★ 月曜日 PCつけっぱなしで出社する
+★ 火曜日 PCつけっぱなしで出社する
 ★ 月曜日帰宅時のスーパーで火曜夕飯準備: ブロッコリー キムチ 肉
 まどか映画: https://www.smt-cinema.com/site/kameari/index.html
 ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
