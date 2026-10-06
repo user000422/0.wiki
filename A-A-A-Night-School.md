@@ -7,7 +7,7 @@
 
 ```
 ■ 残りオンライン
-12回
+11回
 
 ■ 9月22日（火）～ 12月22日（火） 夜間スクーリング ZOOM 19:00 - 20:40 西洋思想史Ⅱ
   シラバス: https://syllabus.dld.nihon-u.ac.jp/student/Syllabus/Index/3592
