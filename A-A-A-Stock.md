@@ -5,8 +5,9 @@
 9月: JT<br>
 
 ```
-短期戦略
-NEC売って UFJ トヨタ INPEX 買い増し
+■ TOPIX 上位
+https://www.jpx.co.jp/markets/indices/topix/
+UFJ, トヨタ, 三菱商事, 三菱重工, 任天堂
 
 ■ オルカン
 実は円安銘柄。円高に弱すぎる。
