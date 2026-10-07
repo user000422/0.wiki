@@ -7,7 +7,7 @@
 ```
 ■ TOPIX 上位
 https://www.jpx.co.jp/markets/indices/topix/
-UFJ, トヨタ, 三菱商事, 三菱重工, 任天堂
+UFJ, トヨタ, ソニーグループ, 三菱商事, 三菱重工, 任天堂
 
 ■ オルカン
 実は円安銘柄。円高に弱すぎる。
