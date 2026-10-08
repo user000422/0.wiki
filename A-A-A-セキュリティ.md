@@ -3,6 +3,11 @@ IPA 安全なウェブサイトの作り方 https://www.ipa.go.jp/security/vuln/
 
 <br>
 
+# 一般活動
+Webサービスはパスキーや多要素認証で利用すること。（ここを起点に情報を奪取される）
+
+<br>
+
 # ファイアウォール
 解説サイト: https://www.itmanage.co.jp/column/firewall/<br>
 
