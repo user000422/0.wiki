@@ -16,7 +16,6 @@ UFJ セキュリティ
 持ち帰りPC用の袋準備
 美容院予約
 ★ 卒論本購入しておく
-まどか映画: https://www.smt-cinema.com/site/kameari/index.html
 ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
 布団（コインランドリー）
 ズボン裾上げ
@@ -26,6 +25,7 @@ UFJ セキュリティ
 
 ■ 10月12日（月）: ★ 祝日 スーパーで（ブロッコリー キムチ 肉）、火 PCつけっぱなしで出勤
   madoka movie: 予約 日比谷9:10-
+  8:20 家出
 
 ■ 10月13日（火）: 夜間スクーリング ※PC電源オンのまま出社 前日にブロッコリーとチキンと夕飯の準備
 
