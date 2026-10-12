@@ -14,7 +14,6 @@ UFJ セキュリティ
 
 出社先: モニタとノートの左右位置を入れ替える（余裕のある日）
 持ち帰りPC用の袋準備: ダイソー 横40cm × 縦28cm
-美容院予約
 ★ 卒論本購入しておく
 ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
 布団（コインランドリー）
