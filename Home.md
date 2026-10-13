@@ -5,7 +5,6 @@
 （リカバリープラン）国会議事堂前から浜松町駅: 丸の内線 → 東京駅 → JR → 浜松町駅
 
 zippo オイル
-『AWS認定資格試験テキスト AWS認定ソリューションアーキテクト-アソシエイト 改訂第3版』
 出社先: モニタとノートの左右位置を入れ替える（余裕のある日）
 ★ 卒論本購入しておく
 ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
