@@ -8,5 +8,6 @@ EC2でデータベースを運用するよりRDSで運用するほうがもの�
 ## Amazon Aurora
 MySQL、PostgreSQLと互換性のあるリレーショナルデータベース。<br>
 高いスループット能力: MySQLの5倍、PostgreSQLの3倍。<br>
+ストレージ: 10GB単位で自動拡張。<br>
 
 <br>
