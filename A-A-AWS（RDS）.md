@@ -11,7 +11,6 @@ EC2でデータベースを運用するよりRDSで運用するほうがもの�
 <br>
 
 ## Amazon Aurora
-```
-```
+MySQL、PostgreSQLと互換性のあるリレーショナルデータベース。<br>
 
 <br>
