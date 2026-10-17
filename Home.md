@@ -6,7 +6,6 @@
 
 替え刃 マスク
 コンビニ: zippo オイル
-出社先: モニタとノートの左右位置を入れ替える（余裕のある日）
 ★ 卒論本購入しておく
 ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
 布団（コインランドリー）
