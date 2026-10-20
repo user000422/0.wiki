@@ -4,6 +4,7 @@
 
 （リカバリープラン）国会議事堂前から浜松町駅: 丸の内線 → 東京駅 → JR → 浜松町駅
 
+Teppay 11/4-
 替え刃
 ★ 卒論本購入しておく
 ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
