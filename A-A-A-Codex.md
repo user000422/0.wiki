@@ -11,8 +11,10 @@ https://qiita.com/tomada/items/6c11d5c4750ba2724fdf<br>
 
 # 2026-09-25 バージョンアップ不具合対応
 ```shell
-# 起動
-codex --no-daemon
+Error: failed to record pid-managed app-server process 5594 startup: failed to invoke ps for pid-managed app server: No such file or directory (os error 2)
+
+# Install ps
+dnf install procps-ng
 ```
 
 # 導入
