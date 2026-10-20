@@ -13,9 +13,11 @@ https://qiita.com/tomada/items/6c11d5c4750ba2724fdf<br>
 ```shell
 Error: failed to record pid-managed app-server process 5594 startup: failed to invoke ps for pid-managed app server: No such file or directory (os error 2)
 
+# Docker UBI の場合
 # Install ps
 dnf install procps-ng
 ```
+<br>
 
 # 導入
 
