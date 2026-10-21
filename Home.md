@@ -5,7 +5,7 @@
 （リカバリープラン）国会議事堂前から浜松町駅: 丸の内線 → 東京駅 → JR → 浜松町駅
 
 スキルシート 3か月毎更新（前回 2026/10/21）
-Teppay 11/4-
+Teppay 11/4-: エントリーが必要。1人最大5,000teppayポイント。7営業日後に付与。
 替え刃
 ★ 卒論本購入しておく
 ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
