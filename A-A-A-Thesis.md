@@ -1,6 +1,9 @@
 ```
 ■ 手帳
 教務課に直接提出することも可能。
+
+事務取扱時間（月別）
+https://www.dld.nihon-u.ac.jp/office-monthly/
 ```
 
 ```
