@@ -1,5 +1,8 @@
 
 ```
+■ 趣味
+海洋観察
+
 ■ Web漫画
 マンガボックス（インディーズ）
 https://www-indies.mangabox.me
