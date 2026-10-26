@@ -62,6 +62,9 @@ https://okuno-y-clinic.com/itami_qa/tos.html
 
 ■ 個人研究
 
+■ 政府とItmedianewsは癒着
+政府への提言が即時記事になっている。まあ正直デメリットはない。
+
 趣味は季節で変えても良い
 
 Qiitaに投稿「国産AI（中身は外国産AI）ということを理解しよう。」
