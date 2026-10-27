@@ -25,6 +25,6 @@
 
 
 バー:
-BAR BLUE BRIDGE: 東南側 高級路線
-
+BAR BLUE BRIDGE: 西南側 高級路線
+キャパドニック: 西奥側 ウイスキー強い
 ```
