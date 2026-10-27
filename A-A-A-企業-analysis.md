@@ -1,5 +1,7 @@
 ```
 ■ SIer ランキング
+参考A: https://talentsquare.co.jp/career/sier-industry-tenshoku/
+
 S:
 NTTデータ
 野村総合研究所
