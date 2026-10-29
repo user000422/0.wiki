@@ -14,6 +14,9 @@ https://blog.nightonly.com/2024/11/03/github-flow%E3%81%AF%E6%9C%AC%E5%BD%93%E3%
 
 空のディレクトリをgit管理に含めるには「.gitkeep」というファイルをディレクトリに格納する<br>
 
+リモート内容を最新化していない状態（pull）でコミットするとエラーになるあれ<br>
+`git pull --rebase` で回避可能。<br>
+
 <br>
 
 ## 確認
