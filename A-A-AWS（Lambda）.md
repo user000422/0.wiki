@@ -15,14 +15,14 @@
 最小メモリサイズにしておけば稼働し続けても無料枠で収まる。<br>
 <br>
 
-# API Gateway
+## API Gateway
 AWSサービスと連携するAPIの作成や管理ができる機能。<br>
 Lambdaと相性が良い。<br>
 インターネットからHTTPリクエストを受信し、Lambda関数を実行することができる。<br>
 
 <br>
 
-# コーディング
+## コーディング
 ここでは基本的に「Python」前提で考える。<br>
 
 ```python
@@ -38,7 +38,7 @@ def lambda_handler(event, context):
 
 <br>
 
-# 基本設定（一般設定）
+## 基本設定（一般設定）
 `設定` → `一般設定`<br>
 
 **タイムアウト設定**<br>
