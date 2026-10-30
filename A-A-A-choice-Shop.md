@@ -24,8 +24,8 @@
 ■ 新橋
 
 
-バー:
-BAR Trillion: ずっと南 雰囲気〇
-BAR BLUE BRIDGE: 西南側 高級路線
+BAR:
+Trillion: ずっと南 雰囲気〇
+BLUE BRIDGE: 西南側 高級路線
 キャパドニック: 西奥側 ウイスキー強い
 ```
