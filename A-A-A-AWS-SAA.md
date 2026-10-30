@@ -8,7 +8,6 @@ AWS再受験無料プロモコード「?」※7月15日までに受験必須 8�
 **■出題形式**<br>
 択一問題（4択）or 複数選択問題（5択）。<br>
 
-
 スコアに影響しない問題が「15問」出題される。<br>
 スコアに影響しない問題は難易度が高すぎる問題らしい。<br>
 合格点720点とあるが実際は100点スタートなので720点（620点+100点）で合格の意味。つまり約6割で合格。<br>
@@ -31,7 +30,7 @@ Auto Scaling<br>
 # ping-t（2026 秋）
 模擬試験で80%-90%あればとりあえず合格できる。<br>
 問題はPing-tと同レベルでした。<br>
-どうもping-tの「Well-Architected Frameworkに基づいた設計」の演習がめちゃくちゃ重要らしい おそらくこれが裏技<br>
+どうもping-tの「Well-Architected Frameworkに基づいた設計」の演習がめちゃくちゃ重要らしい<br>
 
 <br>
 
@@ -108,23 +107,4 @@ https://aws-exam.net/saa/saa_question.php<br>
 https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/<br>
 
 <br>
-
-# 学習
-**■苦手意識が強い**<br>
-ECS<br>
-Lambda + API Gateway + VPCのネットワーク経路<br>
-
-**■AWSの責任共有モデル**<br>
-・ユーザー責任<br>
-ゲストOSへのセキュリティ対応<br>
-
-**■Well-Architected Frameworkにおける「一般的な設計原則」（6つ）**<br>
-・自動化によってアーキテクチャでの実験を容易にする<br>
-
-「運用上の優秀性」、「セキュリティ」、「信頼性」、「パフォーマンス効率」、「コスト最適化」<br>
-
-**■AWS SDK**<br>
-
-**■プレイスメントグループ**<br>
-複数のEC2インスタンスを論理的にグループ化し遅延を軽減できる機能<br>
 
