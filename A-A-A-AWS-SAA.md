@@ -24,8 +24,8 @@ VPC NATゲートウェイ<br>
 VPC NATインスタンス<br>
 VPC ルートテーブル<br>
 Auto Scaling<br>
-SQS<br>
-SNS<br>
+SQS <br>
+SNS メッセージングサービス<br>
 
 <br>
 
