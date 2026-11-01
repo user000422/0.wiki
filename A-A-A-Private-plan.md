@@ -24,6 +24,9 @@ AWS SAA
 ```
 
 ```
+官公庁 都道府県 リアルタイム 採用情報
+https://www.soumu.go.jp/denshijiti/dxjinzai/
+
 ミイダス: 市場価値 650万
 ポジション: チームリーダー/テックリード
 2026/10 PHP脆弱対応
