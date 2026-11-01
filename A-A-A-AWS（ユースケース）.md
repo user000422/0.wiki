@@ -4,6 +4,8 @@
 
 ■ 取引データを API Gateway RESTAPI 送信 → S3 格納 → Athena 分析
 
+■ マイクロサービス: API Lambda → DynamoDB
+
 ■ EC2可用性: ALB 配下に Auto Scaling を設置
 
 ■ PDF → S3 格納 → S3イベント 検知 通知 → Lambda サービス呼び出し → Textract OCR（テキスト化）
