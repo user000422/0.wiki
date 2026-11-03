@@ -6,6 +6,8 @@
 
 ■ マイクロサービス: API Lambda → DynamoDB
 
+■ ダウンロード/アップロード するWebフォーム: S3署名付きURLで対応可
+
 ■ セキュリティリスクを検出: xxx
 
 ■ EC2可用性: ALB 配下に Auto Scaling を設置
