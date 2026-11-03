@@ -26,6 +26,10 @@ https://www-indies.mangabox.me
 
 ジャンプルーキー
 https://rookie.shonenjump.com
+
+■ 冷蔵庫
+ヤマダ
+古いの引き取り: https://www.yamada-denkiweb.com/info/wcontents/guide_recycle.html
 ```
 
 ```
