@@ -6,6 +6,8 @@
 
 ■ マイクロサービス: API Lambda → DynamoDB
 
+■ セキュリティリスクを検出: xxx
+
 ■ EC2可用性: ALB 配下に Auto Scaling を設置
 
 ■ PDF → S3 格納 → S3イベント 検知 通知 → Lambda サービス呼び出し → Textract OCR（テキスト化）
