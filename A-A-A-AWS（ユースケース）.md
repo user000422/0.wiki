@@ -4,6 +4,8 @@
 
 ■ 取引データを API Gateway RESTAPI 送信 → S3 格納 → Athena 分析
 
+■ S3トリガー 格納検知 → Lambda起動
+
 ■ マイクロサービス: API Lambda → DynamoDB
 
 ■ ダウンロード/アップロード するWebフォーム: S3署名付きURLで対応可
