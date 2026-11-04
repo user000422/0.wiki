@@ -25,7 +25,8 @@ VPC NATインスタンス<br>
 VPC ルートテーブル<br>
 Auto Scaling<br>
 SQS <br>
-SNS メッセージングサービス<br>
+SNS <br>
+ECS<br>
 
 <br>
 
