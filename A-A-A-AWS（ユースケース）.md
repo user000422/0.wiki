@@ -6,7 +6,7 @@
 
 ■ S3トリガー 格納検知 → Lambda起動
 
-■ マイクロサービス: API Lambda → DynamoDB
+■ マイクロサービス: API Gateway → Lambda → DynamoDB or RDS
 
 ■ ダウンロード/アップロード するWebフォーム: S3署名付きURLで対応可
 
