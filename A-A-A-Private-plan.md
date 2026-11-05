@@ -1,8 +1,7 @@
 
 ```
-… 占い最強
-
-あんさんぶるスターズ
+■ ドラッグストア買いだめ
+歯ブラシ, 洗濯用洗剤（洗剤, ハイター）, キッチンペーパー, トイレットペーパー
 
 ■ 趣味
 
@@ -30,6 +29,9 @@ https://rookie.shonenjump.com
 ■ 冷蔵庫
 ヤマダ
 古いの引き取り: https://www.yamada-denkiweb.com/info/wcontents/guide_recycle.html
+
+… 占い最強
+あんさんぶるスターズ
 ```
 
 ```
