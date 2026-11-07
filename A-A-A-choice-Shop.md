@@ -32,3 +32,9 @@ Trillion: ずっと南 雰囲気〇
 BLUE BRIDGE: 西南側 高級路線
 キャパドニック: 西奥側 ウイスキー強い
 ```
+
+```
+■ 上野 夜
+https://www.cabaseku.jp/kanto/ueno/shop
+Lovely: 40m 8,000円 BookOffの交差点を西 [バスローブ]
+```
