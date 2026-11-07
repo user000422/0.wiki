@@ -36,6 +36,7 @@ BLUE BRIDGE: 西南側 高級路線
 ```
 ■ 上野 夜
 https://www.cabaseku.jp/kanto/ueno/shop
+R410: 経験有 中町通り 少し進んだのぶちゃんの地下 20:30～開店 割引 https://www.cabaseku.jp/kanto/ueno/shop/1484
 Lovely: 40m 8,000円 BookOffの交差点を西 [バスローブ]
 ぎゅーぎゅー電車: 会計10,000円程度 ヨドバシとかの大きな交差点付近 松屋を東 PETSHOP4F
 ```
