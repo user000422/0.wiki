@@ -43,6 +43,8 @@ BLUE BRIDGE: 西南側 高級路線
 
 ```
 ■ 上野 夜
+出会いカフェキラリ 上野店: ～24:00 初回登録2500円+入場料2500円+成立料2500円
+
 https://www.cabaseku.jp/kanto/ueno/shop
 R410: 経験有 中町通り 少し進んだのぶちゃんの地下 20:30～開店 割引 https://www.cabaseku.jp/kanto/ueno/shop/1484
 レモンカフェ: 中町通り少し進んだ案内所近くのビル地下 安い 股緩多い
