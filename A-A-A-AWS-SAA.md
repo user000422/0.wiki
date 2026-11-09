@@ -20,9 +20,9 @@ AWS再受験無料プロモコード「?」※7月15日までに受験必須 8�
 <br>
 
 ## 苦手
-VPC NATゲートウェイ<br>
-VPC NATインスタンス<br>
-VPC ルートテーブル<br>
+★ VPC NATゲートウェイ<br>
+★ VPC NATインスタンス<br>
+★ VPC ルートテーブル<br>
 Auto Scaling<br>
 SQS <br>
 SNS <br>
