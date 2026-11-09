@@ -26,6 +26,7 @@ Privateサブネット内のEC2から、S3やDynamoDBにインターネットゲ
 <br>
 
 # NATゲートウェイ
+Network Address Translation Gateway<br>
 Privateサブネットからインターネット（アウトバウンドのみ）への通信を可能にするIPv4専用の機能。<br>
 
 <br>
