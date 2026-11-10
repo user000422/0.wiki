@@ -5,6 +5,8 @@
 9月: JT<br>
 
 ```
+NVDA: https://jp.investing.com/equities/nvidia-corp
+
 ■ 2026/12 暴落後に拾っていく
 UFJ, 三井住友, トヨタ, ホンダ, ソニーグループ, 三菱商事, 任天堂, [薬品系]
 
