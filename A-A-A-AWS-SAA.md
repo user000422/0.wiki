@@ -28,6 +28,7 @@ Auto Scaling<br>
 SQS <br>
 SNS <br>
 ECS<br>
+Data Firehose<br>
 Site-to-Site と Direct Conect の違いは？<br>
 
 <br>
