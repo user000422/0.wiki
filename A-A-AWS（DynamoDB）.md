@@ -15,7 +15,7 @@ https://aws.amazon.com/jp/dynamodb/pricing/on-demand/<br>
 <br>
 
 ## Table class
-| 項目 | Standard | Standard IA |
+| 項目 | Standard | Standard IA（低頻度用）|
 | --- | --- | --- |
 | コスト（ストレージ）| 高 | 安 |
 | コスト（読/書）| 安 | 高 |
