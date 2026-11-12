@@ -1,18 +1,25 @@
-# 基本概要
-`NoSQL` `フルマネージド` `高可用性` `容量無制限`<br>
+## 基本概要
 「JOIN」はできない。<br>
 大容量のデータ保持には向いていない（コストが割高）。<br>
 柔軟な検索は行えない。<br>
 
-**■料金**<br>
+**■ストレージ**<br>
+自動拡張<br>
+容量無制限<br>
+<br>
+
+## 料金
 https://aws.amazon.com/jp/dynamodb/pricing/on-demand/<br>
 | 項目 | 金額 |
 | --- | --- |
 | ストレージ | 1GB単位 |
 <br>
 
-**■ストレージ**<br>
-自動拡張<br>
+## Table class
+Standard<br>
+Standard IA<br>
+
+<br>
 
 **■テーブル**<br>
 `パーティションキー` + `属性（値）` で構成される。<br>
