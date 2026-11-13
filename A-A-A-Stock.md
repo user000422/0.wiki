@@ -1,9 +1,3 @@
-配当 受領日（実際に入金日）<br>
-3月: JT<br>
-6月: ソフトバンク, 旭化成, 武田薬品, 三菱重工, 日清<br>
-6月 + 11月: NTT<br>
-9月: JT<br>
-
 ```
 NVDA: https://jp.investing.com/equities/nvidia-corp
 
@@ -11,6 +5,9 @@ NVDA: https://jp.investing.com/equities/nvidia-corp
 UFJ, 三井住友, トヨタ, ホンダ, ソニーグループ, 三菱商事, 任天堂, [薬品系]
 
 AMZN, KO, [金融], グーグル
+
+■ JT
+ロシアリスクが高い、実際に起きた（2026/11）ため絶対に購入しないこと。
 ```
 
 ```
