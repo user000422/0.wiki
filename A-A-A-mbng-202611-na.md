@@ -43,3 +43,34 @@
 注意:マスタープラン:成長の季節サポートボックスは、銀行を通じてアカウント内の別のキャラクターに取引可能です。
 [更新 2026年11月12日 午前10時30分 - エフラムが誤ってミレティアンズがコンビネーションVIPサービスの効果を受けると述べています。今シーズンは無料のVIPサービスは提供されません。]
 ```
+
+```
+<html>
+<body>
+<!--StartFragment--><h2 class="notice" style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0.5rem; font-weight: 700; line-height: 1.7rem; font-size: 1.45rem; font-family: &quot;Exo 2&quot;, sans-serif; letter-spacing: 0.1rem; color: rgb(247, 129, 162); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: center;"><strong _msttexthash="27447225" _msthash="111" style="box-sizing: border-box; font-weight: 600;">スタープラン ホットデイズ</strong></h2><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem; color: rgb(0, 0, 0); font-family: &quot;Exo 2&quot;, sans-serif; font-size: 25.52px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: center;"><em _msttexthash="457443636" _msthash="112" style="box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;">マスタープランシーズン中に登録キャラクターでログインすると、アルカナ成長目標達成に役立つ強力なアイテムが手に入ります!</em></p>
+暑い日の期間 | 報酬 | 追加情報
+-- | -- | --
+2026年11月12日木曜日、メンテナンス後 ~2027年1月14日木曜日、メンテナンス前 | **新た**アルカナ・オガム ルーン シナジー選択ボックス(20種類) | この箱を開けると、必要なオガムルーンを発動させるために必要なマスターワーク・オガムルーン1つとファイン・オガムルーン2個が手に入ります。選択ボックスは60日後に期限切れです。
+11月13日金曜日 午前7時 PST ~ 11月16日月曜日 午前7時 PST | DIY名/チャットカラーダイモールド詳細は下記をご覧ください。ファインDIY染料型ファインDIYペットダイモールドファインDIY魔法器具の染料型ファインDIYスターダスト染料モールド | 染料型は15日で期限切れです。
+アルカナ 2倍EXPポーション(1時間) | ポーションはあと3日で期限切れです。
+11月20日金曜日 午前7時 PST ~ 11月23日月曜日 午前7時 PST | ロイヤル完全スキル経験値ポーション(1日)ラッキープリズム選択ボックス | すべての商品は15日以内に有効期限が切れます。
+アルカナ 2倍EXPポーション(1時間) | ポーションはあと3日で期限切れです。
+11月27日金曜日 午前7時 PST ~ 11月30日(月) 午前7時 PST | エンチャントプロテクションポーションエンチャント抽出防護ポーション | 防護ポーションは15日後に有効期限が切れます。
+アルカナ 2倍EXPポーション(1時間) | ポーションはあと3日で期限切れです。
+12月4日金曜日 午前7時 PST ~ 12月7日月曜日 午前7時 PST | 在庫拡大クーポンエクストラ装備スロット拡張クーポン | クーポンは15日で期限切れです。
+アルカナ 2倍EXPポーション(1時間) | ポーションはあと3日で期限切れです。
+12月11日(金)午前7時(PST)~ 12月14日(月)午前7時(PST) | スピリットウェポン追加契約クーポンスピリット外観スロット拡張クーポン | クーポンは15日で期限切れです。
+アルカナ 2倍EXPポーション(1時間) | ポーションはあと3日で期限切れです。
+12月18日金曜日 午前7時 PST ~ 12月21日月曜日 午前7時 PST | 結界の教義束縛の教義打ちの教義絆の教義 | すべての商品は15日以内に有効期限が切れます。
+アルカナ 2倍EXPポーション(1時間) | ポーションはあと3日で期限切れです。
+12月25日金曜日 午前7時 PST ~ 12月28日月曜日 午前7時 PST | 固定カラーヘアダイアンプルセレクションボックス(エリンビューティー 2021)固定カラーヘアダイアンプルセレクションボックス(プレエリンビューティー2021) | 選択ボックスは15日後に有効期限が切れます。
+アルカナ 2倍EXPポーション(1時間) | ポーションはあと3日で期限切れです。
+1月1日金曜日 午前7時 PST ~ 1月4日(月) 午前7時 PST | 5つの勝利の10個のアルカナ・スコーチング・クレスト選択ボックス2つの勝利の10個のアルカナ・アイス・スコーチド・クレスト選択ボックス | 選択ボックスは15日後に有効期限が切れます。
+アルカナ 2倍EXPポーション(1時間) | ポーションはあと3日で期限切れです。
+1月8日(金)午前7時(PST)~ 1月11日(月)午前7時(PST) | 虹の経験値フルーツ(レベル200)特別な虹のアーティファクト(レベル50) | 商品は15日後に期限切れです。
+アルカナ 2倍EXPポーション(1時間) | ポーションはあと3日で期限切れです。
+
+<!--EndFragment-->
+</body>
+</html>
+```
