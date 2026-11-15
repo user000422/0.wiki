@@ -315,77 +315,14 @@ Change your Weapon/Armor/Accessory type
 While the event is active, you’ll be able to freely use the inventory.
 Once the event has ended, you’ll only be able to take items out of the inventory space.
 Note: The 20x15 Event Inventory is not in effect this season.
-Daily Gift
+<html>
+<body>
+<!--StartFragment--><h3 style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0.5rem; font-weight: 700; line-height: 1.65rem; font-size: 1.4rem; font-family: &quot;Exo 2&quot;, sans-serif; letter-spacing: 0.1rem; color: rgb(0, 0, 0); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: center;"><strong _msttexthash="11369293" _msthash="394" style="box-sizing: border-box; font-weight: 600;">デイリーギフト</strong></h3><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem; color: rgb(0, 0, 0); font-family: &quot;Exo 2&quot;, sans-serif; font-size: 25.52px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; text-align: center;"><strong style="box-sizing: border-box; font-weight: 600;"></strong></p><ul style="box-sizing: border-box; margin-bottom: 1rem; margin-top: 0px; padding-left: 1.25rem; color: rgb(0, 0, 0); font-family: &quot;Exo 2&quot;, sans-serif; font-size: 25.52px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;"><font _mstmutation="1" _msttexthash="151014370" _msthash="395" style="box-sizing: border-box;">エフラムにキャラクターを登録すると、ボーナススクロールが贈られます。</font><br style="box-sizing: border-box;"><ul style="box-sizing: border-box; margin-bottom: 0px; margin-top: 0px; padding-left: 1.25rem;"><li _msttexthash="189563361" _msthash="396" style="box-sizing: border-box;">ログインボーナススクロール#1は11月12日から12月17日の間に入手可能です。</li><li _msttexthash="186251780" _msthash="397" style="box-sizing: border-box;">ログインボーナススクロール#2は12月17日から1月14日の間に入手可能です。</li></ul></li><li style="box-sizing: border-box;"><font _mstmutation="1" _msttexthash="80092714" _msthash="398" style="box-sizing: border-box;">毎日ログインすると、毎日の賞品がもらえます。</font><em style="box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;"><br style="box-sizing: border-box;"></em></li></ul>
+ログインボーナススクロール #1 | ログインボーナススクロール#2
+-- | --
+1日目:ゴールデンエクスペリエンスフルーツ(300%)×32日目:ロイヤル完全スキルEXPポーション(1日)3日目:特殊アーティファクト(300%)×34日目:ラッキープリズム選択ボックス5日目:ミステリアス・スピリット・ストーン(300%)6日目:強化技能訓練印章(50)7日目:ゴールデンエクスペリエンスフルーツ(300%)×38日目:ロイヤルコンバット経験値ポーション(30分)9日目:特殊アーティファクト(300%)×310日目:再生の薬11日目:ミステリアス・スピリット・ストーン(300%)12日目:ラッキーアドバンスメントチケットセレクションボックス13日目:ゴールデンエクスペリエンスフルーツ(300%)×314日目:ロイヤル完全スキルEXPポーション(1日)15日目:スペシャルアーティファクト(300%)x316日目:ラッキープリズム選択ボックス17日目:ミステリアス・スピリット・ストーン(300%)18日目:強化技能訓練印章(50)19日目:ゴールデンエクスペリエンスフルーツ(300%)×320日目:ロイヤルコンバット経験値ポーション(30分)21日目:スペシャルアーティファクト(300%)×322日目:再生の薬23日目:ミステリアス・スピリット・ストーン(300%)24日目:ラッキーアドバンスメントチケット選択ボックス25日目:ゴールデンエクスペリエンスフルーツ(300%)×326日目:ロイヤル完全スキルEXPポーション(1日)27日目:特殊アーティファクト(300%)×328日目:ラッキープリズム選択ボックス29日目:ミステリアス・スピリット・ストーン(300%)30日目:再生の薬31日目:EXP選択ボックス32日目:経験値選択ボックス x233日目:EXP選択ボックスx334日目:経験値選択ボックス x435日目:経験値選択ボックス x5 | 1日目:ゴールデンエクスペリエンスフルーツ(300%)×32日目:シャインシーカーオーブ3日目:特殊アーティファクト(300%)×34日目:シャインシーカーオーブ5日目:ミステリアス・スピリット・ストーン(300%)6日目:ラビー・ファンタズム・ダンジョンパス7日目:ゴールデンエクスペリエンスフルーツ(300%)×38日目:クロム・バス追加入場パス9日目:特殊アーティファクト(300%)×310日目:グレン・ベアナ追加入場パス11日目:ミステリアス・スピリット・ストーン(300%)12日目:Any Pass選択ボックス13日目:ゴールデンエクスペリエンスフルーツ(300%)×314日目:シャインシーカーオーブ15日目:スペシャルアーティファクト(300%)x316日目:シャインシーカーオーブ17日目:ミステリアス・スピリット・ストーン(300%)18日目:戦闘支援ボックス19日目:ゴールデンエクスペリエンスフルーツ(300%)×320日目:グレン・バーナ追加入場パス21日目:スペシャルアーティファクト(300%)×322日目:任意のパス選択ボックス23日目:ミステリアス・スピリット・ストーン(300%)24日目:ブリ・リース・ダンジョンパス25日目:ゴールデンエクスペリエンスフルーツ(300%)×326日目:EXP選択ボックス27日目:EXP選択ボックス x228日目:EXP選択ボックス x3
 
-After registering your character with Efflam, you’ll receive a Bonus Scroll.
-Login Bonus Scroll #1 will be available to acquire between November 12th ~ December 17th.
-Login Bonus Scroll #2 will be available to acquire between December 17th ~ January 14th.
-Log in each day to receive a daily prize.
-Login Bonus Scroll #1	Login Bonus Scroll #2
-Day 1: Golden Experience Fruit (300%) x3
-Day 2: Royal Complete Skill EXP Potion (1 Day)
-Day 3: Special Artifact (300%) x3
-Day 4: Lucky Prism Selection Box
-Day 5: Mysterious Spirit Stone (300%)
-Day 6: Amplified Skill Training Seal (50)
-Day 7: Golden Experience Fruit (300%) x3
-Day 8: Royal Combat EXP Potion (30 min.)
-Day 9: Special Artifact (300%) x3
-Day 10: Rebirth Potion
-Day 11: Mysterious Spirit Stone (300%)
-Day 12: Lucky Advancement Ticket Selection Box
-Day 13: Golden Experience Fruit (300%) x3
-Day 14: Royal Complete Skill EXP Potion (1 Day)
-Day 15: Special Artifact (300%) x3
-Day 16: Lucky Prism Selection Box
-Day 17: Mysterious Spirit Stone (300%)
-Day 18: Amplified Skill Training Seal (50)
-Day 19: Golden Experience Fruit (300%) x3
-Day 20: Royal Combat EXP Potion (30 min.)
-Day 21: Special Artifact (300%) x3
-Day 22: Rebirth Potion
-Day 23: Mysterious Spirit Stone (300%)
-Day 24: Lucky Advancement Ticket Selection Box
-Day 25: Golden Experience Fruit (300%) x3
-Day 26: Royal Complete Skill EXP Potion (1 Day)
-Day 27: Special Artifact (300%) x3
-Day 28: Lucky Prism Selection Box
-Day 29: Mysterious Spirit Stone (300%)
-Day 30: Rebirth Potion
-Day 31: EXP Selection Box
-Day 32: EXP Selection Box x2
-Day 33: EXP Selection Box x3
-Day 34: EXP Selection Box x4
-Day 35: EXP Selection Box x5
-Day 1: Golden Experience Fruit (300%) x3
-Day 2: Shineseeker Orb
-Day 3: Special Artifact (300%) x3
-Day 4: Shineseeker Orb
-Day 5: Mysterious Spirit Stone (300%)
-Day 6: Rabbie Phantasm Dungeon Pass
-Day 7: Golden Experience Fruit (300%) x3
-Day 8: Crom Bas Additional Entry Pass
-Day 9: Special Artifact (300%) x3
-Day 10: Glenn Bearna Additional Entry Pass
-Day 11: Mysterious Spirit Stone (300%)
-Day 12: Any Pass Selection Box
-Day 13: Golden Experience Fruit (300%) x3
-Day 14: Shineseeker Orb
-Day 15: Special Artifact (300%) x3
-Day 16: Shineseeker Orb
-Day 17: Mysterious Spirit Stone (300%)
-Day 18: Combat Support Box
-Day 19: Golden Experience Fruit (300%) x3
-Day 20: Glenn Bearna Additional Entry Pass
-Day 21: Special Artifact (300%) x3
-Day 22: Any Pass Selection Box
-Day 23: Mysterious Spirit Stone (300%)
-Day 24: Bri Leith Dungeon Pass
-Day 25: Golden Experience Fruit (300%) x3
-Day 26: EXP Selection Box
-Day 27: EXP Selection Box x2
-Day 28: EXP Selection Box x3
-Master Plan Event Shop
-費用はフィーバーコイン
-の週間制限で、毎週木曜日午前7時(PST)にリセットされます
+<!--EndFragment-->
+</body>
+</html>
 ```
