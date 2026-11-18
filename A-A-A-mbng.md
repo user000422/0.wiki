@@ -5,6 +5,7 @@
 https://www.nexon.com/mabinogi/news/48492/notice-october-2026-account-sanctions
 
 ■ ES増加産（mokona所持）
+★義侠的な
 ステラ（pierce:3　最大:36/50）, 蒼白（pierce:3 最大65/65）, ヒューリー（pierce:3 最大45/45）
 カーテンコール（最大:30/30）
 大変な（なし）, 巧みな（なし）, 熟練者（なし）
