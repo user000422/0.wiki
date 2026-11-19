@@ -15,7 +15,7 @@ https://www.nexon.com/mabinogi/news/48492/notice-october-2026-account-sanctions
   RMT: 40億済（218,000円）
 
 ■ OGM
-理想1: ピアス150, フレバ50, マグナム20 ※要確認
+理想1: フレバ50, マグナム20 ボウマス
 
 ■ S50 Tier
 S: main武器, 鎌, 鎖
