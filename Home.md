@@ -86,7 +86,7 @@ Gundam seed
 
 ■ 歯医者: 定期検診 11月15日（日）14:00 ※次回3か月後以降 1月～頃 
 
-賃貸更新 2026/10（保証会社未払い, 火災保険支払い済, 賃貸更新料支払い済）※次回 2028/10
+賃貸更新 次回 2028/10
 ```
 <br>
 
@@ -97,6 +97,7 @@ Gundam seed
 
 ■ 病院
 【整形外科】北千住 名倉医院: 親切 スムーズ 土曜可
+日比谷ヒフ科クリニック 老人性血管腫（Ｖビームレーザー） 土曜可 早い WEB予約
 
 ■ EPOS
 2026/6 頃 利用開始
@@ -113,19 +114,8 @@ C:\Users\名前_名前\AppData\Local\Docker 123GB
 C:\Users\名前_名前\AppData\Local\Packages 70GB
 C:\Users\名前_名前\AppData\Local\Temp 41GB
 
-5月18日（金）: 勤務先移転 改札左 17F
-
-Pass: Ff5fffff_
-
-賃貸更新: 2026/10/1 ※支払い済
-
 災害対策: 耳栓
 
-デジタル庁 AI源内 Github:
-https://github.com/digital-go-jp/genai-web
-https://github.com/digital-go-jp/genai-ai-api
-
-改めて気づいた Webデザインレイアウト得意なのは圧倒的な強みだった…対抗が本当にいない…
 土日繁華街怪しい道歩き
 市原ぞうの国
 
@@ -134,19 +124,12 @@ https://github.com/digital-go-jp/genai-ai-api
 iPhone17 整備:
 Gmail: 二段階認証を6aからiPhone17へ
 
-★ 日比谷ヒフ科クリニック 老人性血管腫（Ｖビームレーザー） 土曜可 早い WEB予約
-
-ビットコイン ※配当もないし税金も高い 買うな
-
 30歳からでも戦える分野: 研究・エンターテイメント
 
-SBI新生銀行キャンペーン
-https://www.sbishinseibank.co.jp/lp/cam_welcome.html?intcid=sbihyper_fes_2509_btn_10
-
+■ クレジットカード 時効援用 
 おそらく移管が 令和3年3月（保有期限: 令和8年2月）
 つまり8年2月に解消されるか、時効援用 
-つまり8年3月頃にCIC開示すると答えが分かる
-  ここで情報が消えてたらカードも作れそうだし、時効援用もこのタイミング
+つまり8年3月頃にCIC開示すると答えが分かる ← 正解CIC消えたしカード作れた
 
 Dbun pass:kB2dm3nh
 
@@ -155,15 +138,7 @@ https://www.youtube.com/watch?v=68fIGIzBKzU
 ```
 
 ```
-Gg5ggggg_ ←記号も
-
-【2026年3月】エンジニア求人約250万件を分析して技術スタックの需要を可視化してみた
-https://qiita.com/jobmore/items/fed3e6b85ac82cd90853
-
-ヘッドセット
-
 カスクストレングス
-焼肉うしごろ 池袋店: 雰囲気100点 味100点 接客100点
 
 TIMEX
 
