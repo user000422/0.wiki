@@ -19,7 +19,7 @@ teppay 20%: 11月4日（水）～12月25日（金）※お1人さま最大5,000�
 
 IME https://note.com/shiny_slug3609/n/n5808f9165adb
 静音ワイヤレスマウス: 購入
-ボタン取れそう
+ボタン取れそう: ボタンの付け方 https://handmadefor.net/2014/11/03/coat-button
 数万財布に用意
 
 12月13日（日）: SAA 試験日 申し込み
