@@ -16,6 +16,9 @@ https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=11123
 
 ・B
 【Fever】AP2倍
+【Fever】特性ブリー 上限撤廃 2倍経験値
+【Fever】特別班経験値2倍
+【Fever】交易信用度2倍
 【Fever】グランドマスター 偉大な才能スキルトレーニングの印章選択ボックス
 
 ```
