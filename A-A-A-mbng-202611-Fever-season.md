@@ -1,3 +1,5 @@
+https://mabinogi.nexon.co.jp/notice/maintenanceBoardContent.asp?ix=11120
+
 ```
 ■ 結局どんな特典があって何を優先すべきで何をしなかったら困るのか
 
