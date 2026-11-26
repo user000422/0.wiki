@@ -57,6 +57,8 @@ git branch sample_branch # ブランチを作成
 git branch -d sample_branch
 # ブランチ削除（リモート）
 git push origin --delete sample_branch
+# ブランチ削除（リモート追跡）
+git branch -dr sample_branch
 ```
 
 ## git restore
