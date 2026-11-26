@@ -4,7 +4,7 @@
 | --- | --- |
 | main | 永続管理 マージのみ許可 本番環境ブランチ |
 | develop | 開発の軸 マージのみ許可 |
-| feature | 開発者個人別 最終的にdevelopにマージ |
+| feature/ブランチ名 | 開発者個人別 最終的にdevelopにマージ ※絶対に「feature」というブランチは切るな |
 <br>
 
 GitHub Flowは本当に良いのか？（リバート等）<br>
