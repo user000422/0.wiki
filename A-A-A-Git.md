@@ -44,6 +44,8 @@ git branch sample_branch # ブランチを作成
 
 # ブランチ削除（ローカル）
 git branch -d sample_branch
+# ブランチ削除（リモート）
+git push origin --delete sample_branch
 ```
 
 ## git restore
