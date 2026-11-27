@@ -25,7 +25,7 @@ Korea
 [2025/11] New Life:                  Japan: 2026/08/19（Delay 9か月）
 [2026/05] Crombas VHD:               Japan: 2026/09/16（Delay 4か月）
 [2026/05] Update Brilech & Arcana:   Japan: 2026/09/16（Delay 4か月）（ピザ緩和）（集中挑発 仕様変更）（ガード・バード改変）
-
+[2026/xx]                            Japan: 2026/10/xx（Delay xか月）
 [2026/07] Reaction                   Japan: 2026/11/18（Delay 4か月）ARCN覚醒、OGM、ネアル廃止、ブリレフ個人報酬
 
 ※傾向: メインストリームやアルカナやダンジョンは半年遅れ、その他デバフ等改善はめっちゃ早い
