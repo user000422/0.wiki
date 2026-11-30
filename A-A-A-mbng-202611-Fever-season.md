@@ -12,6 +12,7 @@ https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=11123
 【Fever】30等級特別なエコーストーン選択ボックス
 【Fever】オンタイム 追加装備スロット拡張券
 【Fever】SHOP メインストリームスキップチケット選択ボックス
+【Fever】SHOP スターダストの支援効果10レベルスクロール
 
 ・A
 【Fever】毎日光る玉 10個配布
