@@ -1,4 +1,9 @@
 ```
+■ 配当 権利付き最終日（3/29）
+三菱UFJ, 三井住友, 三菱商事, トヨタ, ホンダ, 任天堂, ソニーG, 武田薬品, NTT
+```
+
+```
 NVDA: https://jp.investing.com/equities/nvidia-corp
 
 ■ リーマンショック目線で購入時期を検討
