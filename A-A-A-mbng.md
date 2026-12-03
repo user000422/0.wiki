@@ -138,6 +138,14 @@ Item: https://mabinogi.nexon.co.jp/shop/random.asp
 https://mabinogi.nexon.co.jp/notice/updateBoardContent.asp?ix=9594#ud05
 RE:FINEシステムではクリア時の報酬から一部のアイテムが出現する確率がパーティの人数にかかわらず同一となります。
 シードフィナハ/ベテラン魔族ダンジョン/夢幻のラビダンジョン/アルバン騎士団訓練所/テフドゥインミッション/マグメル
+
+■ Holy water
+兜 : 最大27
+帽子: 最大24
+手袋: 最大24
+軽鎧: 最大18, 最大19, ヒール5%
+靴　: 最大30, 錬金22
+重靴: 錬金31, 錬金44, クリダメ4%
 ```
 
 ```
