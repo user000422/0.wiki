@@ -15,21 +15,22 @@ Korea
 [2024/12] G27:                       Japan: 2025/08/20（Delay 8か月）
 [2025/01] Brilech:                   Japan: 2025/09/17（Delay 8か月）
 [2025/07] New Rise:                  Japan: 2025/11/19（Delay 4か月）
-[2025/08] New Arcana:                Japan: 2025/12/17（Delay 4か月）Gun + Alchemy
+[2025/08] New Arcana:                Japan: 2025/12/17（Delay 4か月）Variable gunner
 [2025/09] Update EchoStone:          Japan: 2026/01/21（Delay 4か月）
 [2025/11] Update Contents:           Japan: 2026/02/25（Delay 3か月）（クロムバス緩和 楽器特殊改造 セイントバード スティンガー）
 [2026/01] Update debuff:             Japan: 2026/04/22（Delay 3か月）（デバフ統合 アッパーヒュドラデスマ）
 [2025/11] Brilech Gate4:             Japan: 2026/05/20（Delay 6か月）
 [2026/01] G28 Part1:                 Japan: 2026/06/17（Delay 5か月）
-[2026/02] New Arcana:                Japan: 2026/07/22（Delay 5か月）Fighter + Puppet
+[2026/02] New Arcana:                Japan: 2026/07/22（Delay 5か月）Fury fighter
 [2025/11] New Life:                  Japan: 2026/08/19（Delay 9か月）
 [2026/05] Crombas VHD:               Japan: 2026/09/16（Delay 4か月）
-[2026/05] Update Brilech & Arcana:   Japan: 2026/09/16（Delay 4か月）（ピザ緩和）（集中挑発 仕様変更）（ガード・バード改変）
+[2026/05] Update Brilech & Arcana:   Japan: 2026/09/16（Delay 4か月）Brilech（ピザ緩和、集中挑発）、Guard・Bird改変
 [2026/xx]                            Japan: 2026/10/xx（Delay xか月）
 [2026/07] Reaction                   Japan: 2026/11/18（Delay 4か月）ARCN覚醒、OGM、ネアル廃止、ブリレフ個人報酬
+[2026/xx]                            Japan: 2026/12/xx（Delay xか月）
 
-※傾向: メインストリームやアルカナやダンジョンは半年遅れ、その他デバフ等改善はめっちゃ早い
-※夏のプレシーズン: アルカナはプレシーズン開始時（7月）に実装。ブリーレフはプレシーズン終了日（9月）に実装された。
+※傾向: Main stream, Arcanaやダンジョンは半年遅れ、その他Debuf等改善はめっちゃ早い
+※夏のプレシーズン: Arcanaはプレシーズン開始時（7月）に実装。Brilechはプレシーズン終了日（9月）に実装された。
 ```
 
 ```
