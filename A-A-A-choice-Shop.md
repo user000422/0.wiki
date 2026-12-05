@@ -2,6 +2,9 @@
 ■ L Chance
 Anju: vietnam old35 日本語○ 美人 プレイ○ DK○ 墨有
 
+■ Gokujo
+Kanako: old35 日本語○ 細 DK○ プレイ★ ギャル メイク濃
+Leo:    old35 日本語○ 細 DK○ プレイ★ 伝説級人気
 ```
 
 ```
