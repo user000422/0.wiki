@@ -29,8 +29,6 @@ Dooms Day: Logan → Deadpool2 → Deadpool&ウルヴァリン → Brave new wor
 ```
 ■ Schedule
 
-12月27日（日）: SAA 試験日 申し込み ※申し込み不可日:12月29日～1月3日
-
 Sメディア12月（英語音声学）: ～ 12月20日（日）
 
 Dooms Day候補: 26日（土）～31日、1日～2日 ※TOHO次第　TOHOウェンズデイ30日水
