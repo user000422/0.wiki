@@ -7,3 +7,12 @@
 
 補集合:Aの上に線…否定<br>
 <br>
+
+## MTBF MTTR
+
+| 名前 | 意味 |
+| --- | --- |
+| Mean Time Between Failures | 平均故障間隔 |
+| Mean Time To Repair | 平均修復時間 |
+
+<br>
