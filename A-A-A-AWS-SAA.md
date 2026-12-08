@@ -30,6 +30,7 @@ SNS <br>
 ECS<br>
 Data Firehose<br>
 Site-to-Site と Direct Conect の違いは？<br>
+S3の暗号化が1ミリも分かってない。<br>
 
 <br>
 
