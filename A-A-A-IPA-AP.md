@@ -12,7 +12,7 @@
 
 | 名前 | 意味 |
 | --- | --- |
-| Mean Time Between Failures | 平均故障間隔 |
-| Mean Time To Repair | 平均修復時間 |
+| Mean Time Between Failures | 平均故障間隔（正常に動いた時間） |
+| Mean Time To Repair | 平均修復時間（故障してる時間） |
 
 <br>
