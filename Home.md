@@ -21,7 +21,7 @@ NITORI: まくら, シーツ（綿 フラット シングル）
 ボタン取れそう: ボタンの付け方 https://handmadefor.net/2014/11/03/coat-button
 デビッドで支払いしているものを全て見直す（電気料金等）→ もうEPOSに以降でもいい。
 
-Dooms Day: Logan → デッドプール2 → デッドプール&ウルヴァリン → ブレイブニューワールド → サンダーボルツ → ヴィジョンクエスト
+Dooms Day: Logan → Deadpool2 → Deadpool&ウルヴァリン → Brave new world → サンダー bolts → Vision quest
 
 12月27日（日）: SAA 試験日 申し込み ※申し込み不可日:12月29日～1月3日
 
