@@ -20,6 +20,8 @@ NITORI: まくら, シーツ（綿 フラット シングル）
 ボタン取れそう: ボタンの付け方 https://handmadefor.net/2014/11/03/coat-button
 デビッドで支払いしているものを全て見直す（電気料金等）→ もうEPOSに以降でもいい。
 
+のこぎり: プラスチック切断
+
 Dooms Day: Logan → Deadpool2 → Deadpool&ウルヴァリン → Brave new world → サンダー bolts → F4 → Vision quest
 ```
 
