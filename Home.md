@@ -12,6 +12,7 @@ teppay: もういいや終了。12月13日頃から引き上げる。teppayア�
   https://money-hensachi.com/teppaytsukaikiru/#toc5
 新橋店探し
 アイロン（コンセント限界）
+ドライヤー: ナノケア
 NITORI: まくら, シーツ（綿 フラット シングル）
 ★ 卒論本購入しておく
 ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
