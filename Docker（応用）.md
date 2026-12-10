@@ -5,6 +5,18 @@ docker exec -it <コンテナID or コンテナ名> /bin/bash
 ```
 <br>
 
+## 容量削減
+```
+# コマンド 確認
+du -xhd1 /root 2>/dev/null | sort -hr
+
+# 自身のなかで効果のあった安全なコマンド
+npm cache clean --force # npmキャッシュクリア
+du -sh /root/.npm # npm容量確認
+```
+
+<br>
+
 ## Dockerコンテナで起動したWebアプリをスマートフォンで確認したい
 1. ローカル（windows）に「Cloudflare Tunnel」をダウンロード
 2. Webアプリを起動（php artisan serve 等）
