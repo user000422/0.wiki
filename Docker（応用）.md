@@ -6,8 +6,8 @@ docker exec -it <コンテナID or コンテナ名> /bin/bash
 <br>
 
 ## 容量削減
-```
-# コマンド 確認
+```shell
+# 確認
 du -xhd1 /root 2>/dev/null | sort -hr
 
 # 自身のなかで効果のあった安全なコマンド
