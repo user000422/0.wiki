@@ -35,7 +35,7 @@ NITORI: まくら, シーツ（綿 フラット シングル）
 
 健康を意識しておやつを選ぶのであれば、ミックスナッツ・チーズちくわ・いかげそするめの3種類をローテーションするのがおすすめです。
 
-Dooms Day: Logan → Deadpool2 → Deadpool&ウルヴァリン → Brave new world → サンダー bolts → F4 → Vision quest
+Dooms Day: Deadpool&ウルヴァリン → Brave new world → サンダー bolts → F4 → Vision quest
 ```
 
 ```
