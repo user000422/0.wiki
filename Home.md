@@ -44,7 +44,7 @@ Dooms Day: Deadpool&ウルヴァリン → Brave new world → サンダー bolt
 
 Sメディア12月（英語音声学）: ～ 12月20日（日）
 
-Dooms Day候補: 26日（土）～31日、1日～2日 ※TOHO次第　TOHOウェンズデイ30日水
+Dooms Day候補: 27日（日）～31日、1日～2日 ※TOHO次第　TOHOウェンズデイ30日水
 
 ■ 12月15日（火）: 有休 FREE
 ■ 12月15日（火）: 夜間スクーリング（12/13）
