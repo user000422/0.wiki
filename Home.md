@@ -17,6 +17,7 @@ AP（社内）: H27 秋: 0/80
 Paypayプレミアム商品券: 3/10口 購入済: 小規模残高 6,000/6,000
 teppay: まずSuicaにすべて移す → Suicaおさいふタッチ決済可能なように準備 → セブンセルフレジで残高使い切り+現金決済
   https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13315021738
+  teppayポイントをJRE POINTへ交換 → JRE POINTをモバイルSuicaにチャージ
 新橋店探し
 アイロン（コンセント限界）
 ドライヤー: ナノケア
