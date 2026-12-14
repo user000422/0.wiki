@@ -25,7 +25,6 @@ NITORI: まくら, シーツ（綿 フラット シングル）
 ★ 卒論本購入しておく
 ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
   プライベートバッグも良いのある
-布団: 両面使える ひんやりケット シングル(Nクール ブルー S2601)
 
 ボタン取れそう: ボタンの付け方 https://handmadefor.net/2014/11/03/coat-button
 
