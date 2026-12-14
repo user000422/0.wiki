@@ -22,7 +22,6 @@ teppay: まずSuicaにすべて移す → Suicaおさいふタッチ決済可能
 アイロン（コンセント限界）
 ドライヤー: ナノケア
 NITORI: まくら, シーツ（綿 フラット シングル）
-★ 卒論本購入しておく
 ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
   プライベートバッグも良いのある
 
