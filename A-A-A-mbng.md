@@ -4,7 +4,7 @@
 NA BAN: https://www.nexon.com/mabinogi/news/48492/notice-october-2026-account-sanctions
 
 ■ Gold:
-  12億6000万 = 1億6000万（銀行） + 11億（小切手）+ 0万（競売）
+  13億6000万 = 1億6000万（銀行） + 12億（小切手）+ 0万（競売）
   RMT: 40億済（218,000円）
 
 ■ OGM理想: フレバ50, マグナム20 ボウマス
