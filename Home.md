@@ -40,7 +40,7 @@ NITORI: まくら, シーツ（綿 フラット シングル）
 
 脱毛: 顎下・首 10～15回 5～12万円
 
-Dooms Day: Deadpool&ウルヴァリン → Brave new world → サンダー bolts → F4 → Vision quest
+Dooms Day: Brave new world → サンダー bolts → F4 → Vision quest
 ```
 
 ```
