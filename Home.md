@@ -38,7 +38,7 @@ teppay: まずSuicaにすべて移す → Suicaおさいふタッチ決済可能
 
 枕処分
 
-Dooms Day: Brave new world → サンダー bolts → F4 → Vision quest
+Dooms Day: Brave new world → Thunderbolts → F4 → Vision quest
 ```
 
 ```
