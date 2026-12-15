@@ -36,8 +36,6 @@ teppay: まずSuicaにすべて移す → Suicaおさいふタッチ決済可能
 
 脱毛: 顎下・首 10～15回 5～12万円
 
-枕処分
-
 Dooms Day: Brave new world → Thunderbolts → F4 → Vision quest
 ```
 
