@@ -21,9 +21,7 @@ teppay: まずSuicaにすべて移す → Suicaおさいふタッチ決済可能
 新橋店探し
 アイロン（コンセント限界）
 ドライヤー: ナノケア
-NITORI: まくら, シーツ（綿 フラット シングル）
 ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
-  プライベートバッグも良いのある
 
 ボタン取れそう: ボタンの付け方 https://handmadefor.net/2014/11/03/coat-button
 
@@ -35,6 +33,8 @@ NITORI: まくら, シーツ（綿 フラット シングル）
 健康を意識しておやつを選ぶのであれば、ミックスナッツ・チーズちくわ・いかげそするめの3種類をローテーションするのがおすすめです。
 
 脱毛: 顎下・首 10～15回 5～12万円
+
+枕処分
 
 Dooms Day: Brave new world → サンダー bolts → F4 → Vision quest
 ```
