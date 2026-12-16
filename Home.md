@@ -40,7 +40,7 @@ Dooms Day: Brave new world → Thunderbolts → F4 → Vision quest
 
 Dooms Day候補: 27日（日）～31日、1日～2日 ※TOHO次第　TOHOウェンズデイ30日水
 
-髭脱毛予約
+髭脱毛予約: リゼ
 
 ■ 12月18日（金）: 常駐先18:00退勤のお願い ← 確定で18:00退勤可
 
