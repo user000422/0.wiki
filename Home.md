@@ -39,7 +39,6 @@ Dooms Day: Brave new world → Thunderbolts → F4 → Vision quest
 ■ Schedule
 
 Dooms Day候補: 27日（日）～31日、1日～2日 ※TOHO次第　TOHOウェンズデイ30日水
-  ※TOHO 5日前から座席予約可
 
 髭脱毛予約
 
@@ -52,7 +51,7 @@ EPOS Gold: ★ 届いたら即 支払い方法カード番号変更 ※12/15 申
 
 ■ 12月22日（火）: 夜間スクーリング（13/13）※PC電源オンのまま出社 前日にブロッコリーとチキンと炭酸水と夕飯の準備
 
-■ 12月23日（水）: DoomsDay予約 日曜
+■ 12月25日（金）: DoomsDay予約 日曜
 
 ■ 12月26日（土）: 15:00 美容院
 ■ 12月27日（日）: FREE
