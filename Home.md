@@ -41,6 +41,7 @@ Dooms Day: Brave new world → Thunderbolts → F4 → Vision quest
 ■ Schedule
 
 Dooms Day候補: 27日（日）～31日、1日～2日 ※TOHO次第　TOHOウェンズデイ30日水
+  ※TOHO 5日前から座席予約可
 
 ■ 12月18日（金）: 常駐先18:00退勤のお願い ← 確定で18:00退勤可
 
