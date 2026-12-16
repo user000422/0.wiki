@@ -40,8 +40,6 @@ Dooms Day: Brave new world → Thunderbolts → F4 → Vision quest
 ```
 ■ Schedule
 
-Sメディア12月（英語音声学）: ～ 12月20日（日）
-
 Dooms Day候補: 27日（日）～31日、1日～2日 ※TOHO次第　TOHOウェンズデイ30日水
 
 ■ 12月18日（金）: 常駐先18:00退勤のお願い ← 確定で18:00退勤可
