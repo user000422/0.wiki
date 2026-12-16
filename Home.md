@@ -19,7 +19,7 @@ teppay: まずSuicaにすべて移す → Suicaおさいふタッチ決済可能
   teppayポイントをJRE POINTへ交換 → JRE POINTをモバイルSuicaにチャージ
 新橋店探し
 アイロン（コンセント限界）
-ドライヤー: ナノケア
+ドライヤー: イオニティ
 ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
 
 ボタン取れそう: ボタンの付け方 https://handmadefor.net/2014/11/03/coat-button
