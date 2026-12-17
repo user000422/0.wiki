@@ -2,6 +2,8 @@
 316,000 > 249,000
 510,000 > 410,000
 
+★ ビジネスバッグ（破損中）
+  候補: aucentic https://aucentic.com/products/italian-leather-briefcase
 ★ プライベートバッグ ボディバッグ 黒 革 高級
   パタゴニア: アトム・スリング 8L
   COLUMBIA: グレートスモーキーガーデンBKボディバッグ
@@ -20,7 +22,6 @@ teppay: まずSuicaにすべて移す → Suicaおさいふタッチ決済可能
 新橋店探し
 アイロン（コンセント限界）
 ドライヤー: イオニティ
-ビジネスバッグ: aucentic https://aucentic.com/products/italian-leather-briefcase
 
 ボタン取れそう: ボタンの付け方 https://handmadefor.net/2014/11/03/coat-button
 
