@@ -11,13 +11,13 @@ Korea
 [2024/11] Update Arcana:             Japan: 2025/07/16（Delay 4か月）（2025/03の大型update）
 [2024/05] Update Arcana:             Japan: 2025/07/16（Delay 2か月）（ENインジェクション統合、SB神比率改善）
 [2024/05] Update Magic atack:        Japan: 2025/07/16（Delay 2か月）（MagicAtack仕様変更 ヴィヴァーチェMagic）
-[2024/04] Update debuff unify:       Japan: 2025/08/20（Delay 4か月）（デバフ統一 持続時間改善 保護弱体）
+[2024/04] Update debuff unify:       Japan: 2025/08/20（Delay 4か月）（デバフ統合 持続時間改善 保護弱体）
 [2024/12] G27:                       Japan: 2025/08/20（Delay 8か月）
 [2025/01] Brilech:                   Japan: 2025/09/17（Delay 8か月）
 [2025/07] New Rise:                  Japan: 2025/11/19（Delay 4か月）
 [2025/08] New Arcana:                Japan: 2025/12/17（Delay 4か月）Variable gunner
 [2025/09] Update EchoStone:          Japan: 2026/01/21（Delay 4か月）
-[2025/11] Update Contents:           Japan: 2026/02/25（Delay 3か月）（クロムバス緩和 楽器特殊改造 セイントバード スティンガー）
+[2025/11] Update Contents:           Japan: 2026/02/25（Delay 3か月）（Crombas緩和 楽器特殊改造 セイントバード スティンガー）
 [2026/01] Update debuff:             Japan: 2026/04/22（Delay 3か月）（デバフ統合 アッパーヒュドラデスマ）
 [2025/11] Brilech Gate4:             Japan: 2026/05/20（Delay 6か月）
 [2026/01] G28 Part1:                 Japan: 2026/06/17（Delay 5か月）
@@ -26,7 +26,7 @@ Korea
 [2026/05] Crombas VHD:               Japan: 2026/09/16（Delay 4か月）
 [2026/05] Update Brilech & Arcana:   Japan: 2026/09/16（Delay 4か月）Brilech（ピザ緩和、集中挑発）、Guard・Bird改変
 [2026/xx]                            Japan: 2026/10/xx（Delay xか月）
-[2026/07] Reaction 1                 Japan: 2026/11/18（Delay 4か月）ARCN覚醒システム、OGM、ネアル廃止、ブリレフ個人報酬
+[2026/07] Reaction 1                 Japan: 2026/11/18（Delay 4か月）ARCN覚醒システム、OGM、ネアル廃止、Brilech個人報酬
 [2026/08] Reaction 2                 Japan: 2026/12/16（Delay 4か月）ARCN覚醒スキル
 
 [2026/09] Tala Gah                   Japan: 2026/xx/xx（Delay xか月）
