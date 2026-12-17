@@ -26,8 +26,8 @@ Korea
 [2026/05] Crombas VHD:               Japan: 2026/09/16（Delay 4か月）
 [2026/05] Update Brilech & Arcana:   Japan: 2026/09/16（Delay 4か月）Brilech（ピザ緩和、集中挑発）、Guard・Bird改変
 [2026/xx]                            Japan: 2026/10/xx（Delay xか月）
-[2026/07] Reaction                   Japan: 2026/11/18（Delay 4か月）ARCN覚醒、OGM、ネアル廃止、ブリレフ個人報酬
-[2026/xx]                            Japan: 2026/12/xx（Delay xか月）
+[2026/07] Reaction                   Japan: 2026/11/18（Delay 4か月）ARCN覚醒1、OGM、ネアル廃止、ブリレフ個人報酬
+[2026/xx] Update                     Japan: 2026/12/16（Delay xか月）ARCN覚醒2
 
 [2026/09] Tala Gah                   Japan: 2026/xx/xx（Delay xか月）
 
