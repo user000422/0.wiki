@@ -35,8 +35,6 @@ Dooms Day: Thunderbolts → F4 → Vision quest
 ```
 ■ Schedule
 
-Dooms Day候補: 27日（日）～31日、1日～2日 ※TOHO次第　TOHOウェンズデイ30日水
-
 髭脱毛予約: リゼ
 
 EPOS Gold: ★ 届いたら即 支払い方法カード番号変更 ※12/15 申請
