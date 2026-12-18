@@ -29,7 +29,7 @@ teppay: まずSuicaにすべて移す → Suicaおさいふタッチ決済可能
 
 本買取: ～1/8 送料無料 30%UP
 
-Dooms Day: Brave new world → Thunderbolts → F4 → Vision quest
+Dooms Day: Thunderbolts → F4 → Vision quest
 ```
 
 ```
