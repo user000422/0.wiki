@@ -11,7 +11,6 @@ https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=11123
 ・S
 【Fever】ファーガシウス武器（S50）
 【Fever】30等級特別なエコーストーン選択ボックス
-【Fever】SHOP メインストリームスキップチケット選択ボックス
 【Fever】SHOP スターダストの支援効果10レベルスクロール
 
 ・A
