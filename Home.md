@@ -25,8 +25,6 @@ teppay: まずSuicaにすべて移す → Suicaおさいふタッチ決済可能
 
 ボタン取れそう: ボタンの付け方 https://handmadefor.net/2014/11/03/coat-button
 
-★ 東京電力: 申請済み（12/15）※デビットカード → 口座振替
-
 本買取: ～1/8 送料無料 30%UP
 
 Dooms Day: Thunderbolts → F4 → Vision quest
