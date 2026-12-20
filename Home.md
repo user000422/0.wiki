@@ -27,7 +27,9 @@ teppay: まずSuicaにすべて移す → Suicaおさいふタッチ決済可能
 
 本買取: ～1/8 送料無料 30%UP
 
-Dooms Day: Thunderbolts → F4 → Vision quest
+食器用洗剤: 花王 キュキュットクリア除菌
+
+Dooms Day: F4 → Vision quest
 ```
 
 ```
