@@ -28,6 +28,6 @@ JCBカードW
 | --- | --- | --- |
 | 銀行口座振替 | 銀行口座振替 | 銀行口座振替 |
 
-| Povo | Amazon | Open AI | Disney+ |
-| --- | --- | --- | --- |
-| EPOS 一般 | EPOS 一般 | EPOS 一般 | EPOS 一般 |
+| Povo | Amazon | Open AI | Disney+ | PASMO |
+| --- | --- | --- | --- | --- |
+| EPOS 一般 | EPOS 一般 | EPOS 一般 | EPOS 一般 | EPOS 一般 |
