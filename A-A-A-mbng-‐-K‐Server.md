@@ -1,6 +1,6 @@
 
 ```
-Korea
+Korea : JP
 [2024/08] New Destiny astrology:   JP: 2025/01/22（Delay 5か月）
 [2024/10] Update Partner:          JP: 2025/03/19（Delay 5か月）
 [2024/10] Update Skill:            JP: 2025/05/21（Delay 7か月）Alchemy/Marionette
