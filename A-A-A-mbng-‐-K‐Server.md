@@ -29,7 +29,7 @@ Korea
 [2026/07] Reaction 1               JP: 2026/11/18（Delay 4か月）Arcana awakening、OGM、ネアル廃止、Brilech個人報酬
 [2026/08] Reaction 2               JP: 2026/12/16（Delay 4か月）Arcana awakening skill
 
-[2026/09] Tala Gah                   JP: 2026/xx/xx（Delay xか月）
+[2026/09] Tala Gah                 JP: 2026/xx/xx（Delay xか月）
 
 ※傾向: Main stream, Arcanaやダンジョンは半年遅れ、その他Debuf等改善はめっちゃ早い
 ※夏のプレシーズン: Arcanaはプレシーズン開始時（7月）に実装。Brilechはプレシーズン終了日（9月）に実装された。
