@@ -1,33 +1,33 @@
 
 ```
 Korea
-[2024/08] New Destiny astrology:     JP: 2025/01/22（Delay 5か月）
-[2024/10] Update Partner:            JP: 2025/03/19（Delay 5か月）
-[2024/10] Update Alchemy/Marionette: JP: 2025/05/21（Delay 7か月）
-[2024/11] Update Guns/Ninja:         JP: 2025/05/21（Delay 6か月）
-[2024/11] Update Debuf:              JP: 2025/05/21（Delay 6か月）（ケラ30s、ヒュドラkeep、フラガブリュ統一化）
-[2024/11] Update Guild:              JP: 2025/06/18
-[2024/11] New Arcana:                JP: 2025/07/16（Delay 6か月）Guard + Lancer
-[2024/11] Update Arcana:             JP: 2025/07/16（Delay 4か月）（2025/03の大型update）
-[2024/05] Update Arcana:             JP: 2025/07/16（Delay 2か月）（ENインジェクション統合、SB神比率改善）
-[2024/05] Update Magic atack:        JP: 2025/07/16（Delay 2か月）（MagicAtack仕様変更 ヴィヴァーチェMagic）
-[2024/04] Update debuff unify:       JP: 2025/08/20（Delay 4か月）（デバフ統合 持続時間改善 保護弱体）
-[2024/12] G27:                       JP: 2025/08/20（Delay 8か月）
-[2025/01] Brilech:                   JP: 2025/09/17（Delay 8か月）
-[2025/07] New Rise:                  JP: 2025/11/19（Delay 4か月）
-[2025/08] New Arcana:                JP: 2025/12/17（Delay 4か月）Variable gunner
-[2025/09] Update EchoStone:          JP: 2026/01/21（Delay 4か月）
-[2025/11] Update Contents:           JP: 2026/02/25（Delay 3か月）（Crombas緩和 楽器特殊改造 セイントバード スティンガー）
-[2026/01] Update debuff:             JP: 2026/04/22（Delay 3か月）（デバフ統合 アッパーヒュドラデスマ）
-[2025/11] Brilech Gate4:             JP: 2026/05/20（Delay 6か月）
-[2026/01] G28 Part1:                 JP: 2026/06/17（Delay 5か月）
-[2026/02] New Arcana:                JP: 2026/07/22（Delay 5か月）Fury fighter + Melodic p
-[2025/11] New Life:                  JP: 2026/08/19（Delay 9か月）
-[2026/05] Crombas VHD:               JP: 2026/09/16（Delay 4か月）
-[2026/05] Update Brilech & Arcana:   JP: 2026/09/16（Delay 4か月）Brilech（ピザ緩和、集中挑発）、Guard・Bird改変
-[2026/xx]                            JP: 2026/10/xx（Delay xか月）
-[2026/07] Reaction 1                 JP: 2026/11/18（Delay 4か月）Arcana awakening、OGM、ネアル廃止、Brilech個人報酬
-[2026/08] Reaction 2                 JP: 2026/12/16（Delay 4か月）Arcana awakening skill
+[2024/08] New Destiny astrology:   JP: 2025/01/22（Delay 5か月）
+[2024/10] Update Partner:          JP: 2025/03/19（Delay 5か月）
+[2024/10] Update Skill:            JP: 2025/05/21（Delay 7か月）Alchemy/Marionette
+[2024/11] Update Skill:            JP: 2025/05/21（Delay 6か月）Guns/Ninja
+[2024/11] Update Debuf:            JP: 2025/05/21（Delay 6か月）（ケラ30s、ヒュドラkeep、フラガブリュ統一化）
+[2024/11] Update Guild:            JP: 2025/06/18
+[2024/11] New Arcana:              JP: 2025/07/16（Delay 6か月）Guard + Lancer
+[2024/11] Update Arcana:           JP: 2025/07/16（Delay 4か月）（2025/03の大型update）
+[2024/05] Update Arcana:           JP: 2025/07/16（Delay 2か月）（ENインジェクション統合、SB神比率改善）
+[2024/05] Update Magic atack:      JP: 2025/07/16（Delay 2か月）（MagicAtack仕様変更 ヴィヴァーチェMagic）
+[2024/04] Update debuff unify:     JP: 2025/08/20（Delay 4か月）（デバフ統合 持続時間改善 保護弱体）
+[2024/12] G27:                     JP: 2025/08/20（Delay 8か月）
+[2025/01] Brilech:                 JP: 2025/09/17（Delay 8か月）
+[2025/07] New Rise:                JP: 2025/11/19（Delay 4か月）
+[2025/08] New Arcana:              JP: 2025/12/17（Delay 4か月）Variable gunner
+[2025/09] Update EchoStone:        JP: 2026/01/21（Delay 4か月）
+[2025/11] Update Contents:         JP: 2026/02/25（Delay 3か月）（Crombas緩和 楽器特殊改造 セイントバード スティンガー）
+[2026/01] Update debuff:           JP: 2026/04/22（Delay 3か月）（デバフ統合 アッパーヒュドラデスマ）
+[2025/11] Brilech Gate4:           JP: 2026/05/20（Delay 6か月）
+[2026/01] G28 Part1:               JP: 2026/06/17（Delay 5か月）
+[2026/02] New Arcana:              JP: 2026/07/22（Delay 5か月）Fury fighter + Melodic p
+[2025/11] New Life:                JP: 2026/08/19（Delay 9か月）
+[2026/05] Crombas VHD:             JP: 2026/09/16（Delay 4か月）
+[2026/05] Update Brilech & Arcana: JP: 2026/09/16（Delay 4か月）Brilech（ピザ緩和、集中挑発）、Guard・Bird改変
+[2026/xx]                          JP: 2026/10/xx（Delay xか月）
+[2026/07] Reaction 1               JP: 2026/11/18（Delay 4か月）Arcana awakening、OGM、ネアル廃止、Brilech個人報酬
+[2026/08] Reaction 2               JP: 2026/12/16（Delay 4か月）Arcana awakening skill
 
 [2026/09] Tala Gah                   JP: 2026/xx/xx（Delay xか月）
 
