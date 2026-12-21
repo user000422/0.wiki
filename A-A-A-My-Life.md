@@ -37,4 +37,4 @@ JCBカードW
 
 | Povo | Amazon | Open AI | Disney+ | PASMO |
 | --- | --- | --- | --- | --- |
-| EPOS | 未登録 | EPOS | EPOS | EPOS |
+| EPOS | EPOS | EPOS | EPOS | EPOS |
