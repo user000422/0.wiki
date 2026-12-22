@@ -31,7 +31,7 @@ Paypay増額申請 20万
 
 jojorands10巻
 
-本棚
+本棚 ぬいぐるみケース
 
 Dooms Day: F4 → Vision quest
 ```
