@@ -28,7 +28,7 @@ teppay: まずSuicaにすべて移す → Suicaおさいふタッチ決済可能
 
 jojorands10巻
 
-本棚 ぬいぐるみケース
+ぬいぐるみケース
 
 Dooms Day: F4 → Vision quest
 ```
