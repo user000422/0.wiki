@@ -27,7 +27,7 @@ teppay: まずSuicaにすべて移す → Suicaおさいふタッチ決済可能
 
 食器用洗剤: 花王 キュキュットクリア除菌
 
-Paypay増額申請
+Paypay増額申請 20万
 
 Dooms Day: F4 → Vision quest
 ```
