@@ -29,6 +29,8 @@ teppay: まずSuicaにすべて移す → Suicaおさいふタッチ決済可能
 
 Paypay増額申請 20万
 
+jojorands
+
 Dooms Day: F4 → Vision quest
 ```
 
@@ -95,7 +97,7 @@ Dooms Day: F4 → Vision quest
 PC PW: Gg666ggg_
 
 12月18日: Doomsday
-12月-1月: jojorands
+3月-4月: jojorands
 Gundam seed
 ハウス・オブ・ザ・ドラゴン
 スター・ウォーズ
