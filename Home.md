@@ -29,7 +29,9 @@ teppay: まずSuicaにすべて移す → Suicaおさいふタッチ決済可能
 
 Paypay増額申請 20万
 
-jojorands
+jojorands10巻
+
+本棚
 
 Dooms Day: F4 → Vision quest
 ```
