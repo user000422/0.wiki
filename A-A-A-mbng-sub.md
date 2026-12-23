@@ -22,7 +22,8 @@
 
 ## memo
 ```
-【福袋】12/23（水）～
+【福袋】12/23（水）: https://mabinogi.nexon.co.jp/notice/infoBoardContent.asp?ix=11195
+
 【Event フィーバーシーズン】～ 1月20日（水）まで
 【Event エリンの塔】～ 3月24日（水）まで
 
