@@ -13,3 +13,8 @@ $result = $currentDateTime->subWeek();
 ```
 
 <br>
+
+Laravelで日付操作をする場合は、Carbonではなく「CarbonImmutable」を使用する<br>
+https://qiita.com/kbys-fumi/items/b923cdfb09c8f5c35fce<br>
+
+<br>
