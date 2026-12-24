@@ -23,6 +23,10 @@ NA BAN: https://www.nexon.com/mabinogi/news/48492/notice-october-2026-account-sa
 ステラ（pierce:3　最大:36/50）, ヒューリー（pierce:3 最大45/45）, カーテンコール（最大:30/30）, 決意手あまり（17/17）
 手: 決意（17/17）+ 大変な（15/15）
 足: 決意（17/17）+ 熟練者（15/15）
+
+■ セイントバード
+体: 慈悲深い FREE
+残: FREE
 ```
 
 ## Main
