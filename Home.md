@@ -31,7 +31,8 @@ jojorands10巻
 冷蔵庫:
 120cm+電子レンジ=余裕のある高さ。125cmは許容範囲の高さ。130cmは苦しくなってくる。
 
-★ 多関節4足歩行ロボットの組み立てキット「クアッド・クローラー」
+★ Raspberry Pi
+https://sozorablog.com/razupai_hajimekata
 ```
 
 ```
