@@ -31,7 +31,7 @@ jojorands10巻
 冷蔵庫:
 120cm+電子レンジ=余裕のある高さ。125cmは許容範囲の高さ。130cmは苦しくなってくる。
 
-★ Raspberry Pi
+★ Raspberry Pi 初心者
 https://sozorablog.com/razupai_hajimekata
 ```
 
