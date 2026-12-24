@@ -2,8 +2,6 @@
 316,000 > 249,000
 510,000 > 410,000
 
-https://papers-ict-webpage-sector.trycloudflare.com/
-
 ★ ビジネスバッグ（破損中）
   候補: aucentic https://aucentic.com/products/italian-leather-briefcase
 
