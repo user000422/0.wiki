@@ -27,6 +27,9 @@ NA BAN: https://www.nexon.com/mabinogi/news/48492/notice-october-2026-account-sa
 ■ セイントバード
 体: 慈悲深い FREE
 残: FREE
+
+■ Echo stone 需要
+青: メロディーショック移動速度減少
 ```
 
 ## Main
