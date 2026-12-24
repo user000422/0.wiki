@@ -43,8 +43,8 @@ https://sozorablog.com/razupai_hajimekata
 
 ■ 12月24日（木）: DoomsDay予約 日曜
 
-■ 12月26日（土）: 15:00 美容院
-■ 12月26日（土）: スーツクリーニング
+■ 12月26日（土）AM: ドラッグストア スーツクリーニング
+■ 12月26日（土）PM: 15:00 美容院
 
 ■ 12月27日（日）AM: FREE ※DoomsDay予定
 ■ 12月27日（日）PM: FREE
