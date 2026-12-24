@@ -37,9 +37,9 @@ https://mabinogi.nexon.co.jp/notice/eventBoardContent.asp?ix=11123
 
 ■ Coin shop
 ※つまり最低限必要数: 11,400 = 10,000（研磨石10個）+ 1,400（専用解除P 2個）
-Echo stone 研磨石 1個 1,000coin 期間中10個
-★★ 専用解除P 1個 700coin 期間中2個 ※銀行共有可
-最高級Echo stone 触媒剤 1個 20 coin 週50個
+Echo stone 研磨石 1個 1,000coin 期間中10個 ※有効期限:30日
+専用解除P 1個 700coin 期間中2個 ※銀行共有可 ※有効期限:30日
+最高級Echo stone 触媒剤 1個 20 coin 週50個 ※有効期限:30日
 ```
 
 ```
