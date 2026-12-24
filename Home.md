@@ -38,6 +38,7 @@ jojorands10巻
 ■ Schedule
 
 整形外科: 右肘レントゲン
+御朱印: 亀戸天神社
 
 ■ 12月24日（木）: DoomsDay予約 日曜
 
