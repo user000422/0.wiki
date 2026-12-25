@@ -35,6 +35,7 @@ jojorands10巻
 ロボ: SunFounder Da Vinci Kit
   「ラズパイで使用できるセンサーキットのおすすめランキング」
 本体: Raspberry Pi 5 2GB 初心者キット
+モニタは不要（WindowsからSSHでいける）
 ```
 
 ```
