@@ -29,7 +29,8 @@ NA BAN: https://www.nexon.com/mabinogi/news/48492/notice-october-2026-account-sa
 残: FREE
 
 ■ Echo stone 需要
-青: メロディーショック移動速度減少
+青: 楽器演奏効果
+青: メロディーショック移動速度減少 50M～
 ```
 
 ## Main
