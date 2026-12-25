@@ -42,6 +42,7 @@ https://sozorablog.com/razupai_hajimekata
 整形外科: 右肘レントゲン
 御朱印: 亀戸天神社
 Paypay小規模使用可店に行く
+・読書（世界史、日本史）※小学館版学習まんが 日本の歴史1
 
 ■ 12月24日（木）: DoomsDay予約 日曜
 
