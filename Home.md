@@ -31,10 +31,10 @@ jojorands10巻
 冷蔵庫:
 120cm+電子レンジ=余裕のある高さ。125cmは許容範囲の高さ。130cmは苦しくなってくる。
 
-★ Raspberry Pi 初心者 最終的に二つ必要だがまずはロボから
+★ Raspberry Pi 両方必要
 ロボ: SunFounder Da Vinci Kit ※購入優先
   「ラズパイで使用できるセンサーキットのおすすめランキング」
-本体: Raspberry Pi 5 8GB 初心者キット
+本体: Raspberry Pi 5 2GB 初心者キット
 ```
 
 ```
