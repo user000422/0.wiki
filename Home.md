@@ -41,6 +41,7 @@ https://sozorablog.com/razupai_hajimekata
 ベルクス: 12月31日まで営業してそう？ 1月1日のみ休業の可能性が高い
 整形外科: 右肘レントゲン
 御朱印: 亀戸天神社
+Paypay小規模使用可店に行く
 
 ■ 12月24日（木）: DoomsDay予約 日曜
 
