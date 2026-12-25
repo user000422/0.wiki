@@ -33,6 +33,8 @@ jojorands10巻
 
 ★ Arduino入門（マイコン）
 ELEGOO UNO R3 スーパースターターキット
+  Uno R3は情報量・手軽さ重視
+  Uno R4は処理性能やWi-Fi対応などの強化モデル
 ```
 
 ```
