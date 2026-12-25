@@ -38,6 +38,7 @@ https://sozorablog.com/razupai_hajimekata
 ```
 ■ Schedule
 
+ベルクス: 12月31日まで営業してそう？
 整形外科: 右肘レントゲン
 御朱印: 亀戸天神社
 
