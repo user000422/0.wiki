@@ -32,7 +32,8 @@ jojorands10巻
 120cm+電子レンジ=余裕のある高さ。125cmは許容範囲の高さ。130cmは苦しくなってくる。
 
 ★ Raspberry Pi 初心者 最終的に二つ必要だがまずはロボから
-ロボ: SunFounder Da Vinci Kit ※購入優先 ※Raspberry Pi 5対応の電子工作総合キットで、日本語レビューが多いものがあればそちらでもいい
+ロボ: SunFounder Da Vinci Kit ※購入優先
+  「ラズパイで使用できるセンサーキットのおすすめランキング」
 本体: Raspberry Pi 5 8GB 初心者キット
 ```
 
