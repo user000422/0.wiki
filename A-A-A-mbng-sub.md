@@ -60,7 +60,7 @@
 ★ 毎週: フィーバーコインショップ 転生ポーション週5個
 ★ 毎週: Guild [4,000GP 寄付] [Guild ミッション 5回] [PT 遭遇戦5周]
 
-Alchemic Stinger: 炎糸 820/2250, 凍糸 30/150
+Alchemic Stinger: 炎糸 840/2250, 凍糸 30/150
 Alchemic Stinger: Lv.6 炎糸 850/2250 必要数 属性エネルギー増加量30%UP
 Alchemic Stinger: Lv.7 ダストショット持続時間UP
 Alchemic Stinger: Lv.8 ハイドロピアス 時間短縮 チャージダメージ増加
